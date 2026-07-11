@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+
+# shellcheck source=ensure-zola.sh
+source "$(dirname "$0")/ensure-zola.sh"
+
+if [ ! -d node_modules ]; then
+  npm install
+fi
+
+python3 scripts/generate-search-index.py
+rm -rf authors i18n practice_areas.toml
+cp -r data/authors authors
+cp -r data/i18n i18n
+cp data/practice_areas.toml practice_areas.toml
+npm run build:css
+"$ZOLA" build

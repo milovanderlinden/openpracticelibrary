@@ -1,0 +1,45 @@
+{% extends "page.html" %}
+{% import "macros.html" as m %}
+
+{% block content %}
+<div class="w-full px-4 py-8">
+  {% include "partials/mobius-hero.html" %}
+
+  {% include "partials/filter-bar.html" %}
+
+  {% set page_extra = section.extra | default(value=page.extra) %}
+  {% set selected = page_extra.selected_tag | default(value="all") %}
+  {% if selected != "all" and m::is_mobius_tag(tag=selected) != "1" %}
+  <h2 class="mt-6 text-2xl font-semibold capitalize">{{ m::tag_label(tag=selected) }}</h2>
+  {% endif %}
+
+  <div class="my-8">
+    <div class="w-full md:hidden">
+      {% set search_input_id = "practice-search" %}
+      {% include "partials/practice-search-input.html" %}
+    </div>
+    <div id="practice-grid" class="my-8 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-testid="practice-grid"></div>
+  </div>
+</div>
+{% endblock content %}
+
+{% block scripts %}
+{% set page_extra = section.extra | default(value=page.extra) %}
+{% set current_lang = lang | default(value=config.default_language) %}
+{% set search_i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
+<script src="{{ get_url(path='js/search.js') | safe }}" defer></script>
+<script>
+  window.OPL_SEARCH = {
+    lang: "{{ current_lang }}",
+    tag: "{{ page_extra.selected_tag | default(value='all') }}",
+    indexUrl: "{{ get_url(path='search-index.json') | safe }}",
+    mobiusLabels: {
+      foundation: "{{ search_i18n.mobius_foundation }}",
+      discovery: "{{ search_i18n.mobius_discover }}",
+      options: "{{ search_i18n.mobius_decide }}",
+      delivery: "{{ search_i18n.mobius_deliver }}"
+    },
+    mobiusTags: ["foundation", "discovery", "options", "delivery"]
+  };
+</script>
+{% endblock scripts %}

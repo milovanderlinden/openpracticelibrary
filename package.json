@@ -1,0 +1,26 @@
+{
+  "name": "openpracticelibrary",
+  "description": "Open Practice Library web application",
+  "version": "4.0.0",
+  "author": "Open Practice Library Community",
+  "homepage": "https://openpracticelibrary.com",
+  "bugs": {
+    "url": "https://github.com/openpracticelibrary/openpracticelibrary/issues",
+    "email": "info@openpracticelibrary.com"
+  },
+  "repository": "github:openpracticelibrary/openpracticelibrary",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "apache",
+  "scripts": {
+    "build": "./scripts/build.sh",
+    "develop": "./scripts/build.sh && ./scripts/serve.sh 1111",
+    "serve": "./scripts/serve.sh 1111",
+    "build:css": "BROWSERSLIST_IGNORE_OLD_DATA=true tailwindcss -i styles/input.css -o static/css/main.css --minify",
+    "build:css:dev": "BROWSERSLIST_IGNORE_OLD_DATA=true tailwindcss -i styles/input.css -o static/css/main.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

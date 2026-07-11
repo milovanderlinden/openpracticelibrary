@@ -1,0 +1,17 @@
+base_url = "https://openpracticelibrary.com"
+default_language = "en"
+title = "Open Practice Library"
+description = "Practices that empower teams to collaborate and deliver iteratively"
+compile_sass = false
+# The built-in minifier merges block elements (e.g. <ol>) into preceding <p> tags.
+minify_html = false
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+
+[markdown]
+highlight_code = true
+highlight_theme = "base16-ocean-dark"
+
+[extra]
+default_og_image = "/images/opl-logo.png"
+mobius_tags = ["all", "foundation", "discovery", "options", "delivery"]

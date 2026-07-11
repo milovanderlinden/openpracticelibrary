@@ -1,0 +1,54 @@
+{% import "macros.html" as m %}
+
+{% set page_extra = section.extra | default(value=page.extra) %}
+{% set selected = page_extra.selected_tag | default(value="all") %}
+{% set prefix = m::localize_path(path="") %}
+{% set current_lang = lang | default(value=section.lang) | default(value=config.default_language) %}
+{% set content_key = "mobius" %}
+{% if selected == "foundation" %}{% set content_key = "foundation" %}{% endif %}
+{% if selected == "discovery" %}{% set content_key = "discovery" %}{% endif %}
+{% if selected == "options" %}{% set content_key = "options" %}{% endif %}
+{% if selected == "delivery" %}{% set content_key = "delivery" %}{% endif %}
+{% set mobius_page = get_page(path="mobius/" ~ content_key ~ ".md", metadata_only=false, lang=current_lang, force=true) %}
+{% set license_page = get_page(path="mobius/license.md", metadata_only=false, lang=current_lang, force=true) %}
+{% set mobius_open = selected == "all" or m::is_mobius_tag(tag=selected) == "1" %}
+
+<details class="mobius-section"{% if mobius_open %} open{% endif %} data-testid="mobius-section">
+  <summary class="mobius-section__summary">
+    <span>{{ i18n.mobius_section_title }}</span>
+    <span class="mobius-section__chevron" aria-hidden="true">▼</span>
+  </summary>
+  <div class="mobius-section__content">
+    <div class="flex flex-col items-center gap-4 md:flex-row md:items-start">
+      <div class="w-full md:flex-1">
+        <div class="flex items-center justify-center">
+          <a href="{{ prefix }}/tags/discovery/" class="relative mr-1 w-1/4 cursor-pointer {% if selected == 'discovery' or selected == 'all' %}text-mobiusDiscover{% else %}text-neutral-400{% endif %}">
+            <span class="absolute left-[60%] top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs sm:text-base">{{ i18n.mobius_discover }}</span>
+            {% include "partials/mobius-svg/discovery.html" %}
+          </a>
+          <a href="{{ prefix }}/tags/options/" class="relative w-[44%] cursor-pointer {% if selected == 'options' or selected == 'all' %}text-mobiusDecide{% else %}text-neutral-400{% endif %}">
+            <span class="absolute bottom-[10%] left-1/2 -translate-x-1/2 text-xs sm:text-base">{{ i18n.mobius_decide }}</span>
+            {% include "partials/mobius-svg/options.html" %}
+          </a>
+          <a href="{{ prefix }}/tags/delivery/" class="relative ml-1 w-1/4 cursor-pointer {% if selected == 'delivery' or selected == 'all' %}text-mobiusDeliver{% else %}text-neutral-400{% endif %}">
+            <span class="absolute left-[40%] top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs sm:text-base">{{ i18n.mobius_deliver }}</span>
+            {% include "partials/mobius-svg/delivery.html" %}
+          </a>
+        </div>
+        <a href="{{ prefix }}/tags/foundation/" class="relative mx-auto block max-w-[95%] cursor-pointer text-center {% if selected == 'foundation' or selected == 'all' %}text-mobiusFoundation{% else %}text-neutral-400{% endif %}">
+          {% include "partials/mobius-svg/foundation.html" %}
+          <span class="text-xs sm:text-base">{{ i18n.mobius_foundation }}</span>
+        </a>
+      </div>
+
+      <div class="w-full md:max-w-sm md:shrink-0 lg:max-w-md">
+        <div class="mobius-info-card" data-testid="mobius-display-{{ selected }}">
+          <div class="mobius-info-card__content prose-opl">{{ mobius_page.content | safe }}</div>
+          <footer class="mobius-info-card__footer prose-opl">
+            {{ license_page.content | safe }}
+          </footer>
+        </div>
+      </div>
+    </div>
+  </div>
+</details>

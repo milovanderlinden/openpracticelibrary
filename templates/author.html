@@ -1,0 +1,55 @@
+{% extends "page.html" %}
+{% import "macros.html" as m %}
+{% set current_lang = lang | default(value=config.default_language) %}
+{% set i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
+
+{% block title %}{{ page.title }} | {{ config.title }}{% endblock title %}
+{% block description %}Practices contributed by {{ page.title }}{% endblock description %}
+
+{% block content %}
+{% set author_slug = page.extra.author | lower %}
+{% set author = load_data(path="authors/" ~ author_slug ~ ".json") %}
+{% set practice_section = get_section(path="practice/_index.md", lang=lang) %}
+
+<section class="bg-hero-gradient-grey py-12 text-white">
+  <div class="mx-auto max-w-5xl px-4">
+    <h1 class="text-4xl font-bold">{{ author.title }}</h1>
+    {% if author.bio %}<p class="mt-2 max-w-3xl text-lg opacity-90">{{ author.bio }}</p>{% endif %}
+    <dl class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+      {% if author.location %}
+      <div>
+        <dt class="text-xs uppercase tracking-wide opacity-70">{{ i18n.author_location }}</dt>
+        <dd class="mt-0.5 font-medium">{{ author.location }}</dd>
+      </div>
+      {% endif %}
+      {% if author.github %}
+      <div>
+        <dt class="text-xs uppercase tracking-wide opacity-70">{{ i18n.author_github }}</dt>
+        <dd class="mt-0.5 font-medium">
+          <a href="https://github.com/{{ author.github }}" class="text-white underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">@{{ author.github }}</a>
+        </dd>
+      </div>
+      {% endif %}
+      {% if author.website %}
+      <div>
+        <dt class="text-xs uppercase tracking-wide opacity-70">{{ i18n.author_website }}</dt>
+        <dd class="mt-0.5 font-medium">
+          <a href="{{ author.website | safe }}" class="text-white underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">{{ author.website }}</a>
+        </dd>
+      </div>
+      {% endif %}
+    </dl>
+  </div>
+</section>
+
+<div class="mx-auto max-w-7xl px-4 py-8">
+  <h2 class="mb-6 text-2xl font-semibold">{{ i18n.author_practices_heading }}</h2>
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-testid="author-practice-grid">
+    {% for practice in practice_section.pages %}
+      {% if author_slug in practice.extra.authors %}
+        {% include "partials/practice-card.html" %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+{% endblock content %}

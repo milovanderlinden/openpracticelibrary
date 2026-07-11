@@ -1,0 +1,53 @@
+---
+title: Continuous Delivery
+template: practice.html
+lang: en
+date: '2018-09-04T06:44:12.545000+00:00'
+extra:
+  subtitle: Automated testing and releasing of software.
+  authors:
+  - syvanen
+  - zenigata
+  - rmarting
+  tags:
+  - methods
+  mobiusTag: foundation
+  icon: /images/continuousdelivery_original.png
+  participants:
+  - Team members
+  area: foundation-technical
+  people: 1+
+  time: Minutes
+  perspectives:
+  - ''
+  difficulty: moderate
+---
+
+## What Is
+
+Continuous Delivery (CD) is an engineering practice where each change could be a potential release ready for production. This practice builds on top of the Continuous Integration practice as its starting point and adds to the end a step that releases artifacts for anyone to use. These artifacts could be software packages, container images or virtual machine images.
+
+## Why Do
+
+* Automation reduces the manual work required to do the release, such as publishing the artifact to required locations for deployment and releasing of change notes that can now be taken from version control commit messages.
+* Faster feedback cycles from customers as each change to software can be deployed to production.
+* Happier operations as released software is tested to be ready for production deployment.
+* Readiness to do push button deployments. This can also be taken to the next level which is [Continuous Deployment](/practice/continuous-deployment/).
+
+## How To
+
+This practice typically requires automation that is run on a server such as [Jenkins](https://jenkins.io/) or [Tekton](https://tekton.dev/).
+
+## Media
+
+![](/images/continuous%20delivery.png)
+
+## Links we love
+
+Check out these great links which can help you dive a little deeper into running the Continuous Delivery practice with your team, customers or stakeholders.
+
+- [CI/CD Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/CICD-w-Tyler-Auerbeck-ejr13l)
+- [Jenkins](https://jenkins.io/)
+- [Tekton](https://tekton.dev/)
+- [Continuous Deployment](/practice/continuous-deployment/)
+- [Wikipedia definition of Continuous delivery](https://en.wikipedia.org/wiki/Continuous_delivery)

@@ -1,0 +1,13 @@
+{% set search_id = search_input_id | default(value="practice-search") %}
+{% set search_class = search_input_class | default(value="practice-search w-full rounded border border-neutral-300 px-3 py-2 text-sm") %}
+
+<input
+  type="search"
+  id="{{ search_id }}"
+  class="{{ search_class }}"
+  placeholder="{{ i18n.search_placeholder }}"
+  data-testid="searchTextField"
+  data-practice-search
+  autocomplete="off"
+  aria-label="{{ i18n.search_placeholder }}"
+>

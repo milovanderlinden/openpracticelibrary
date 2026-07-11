@@ -1,0 +1,22 @@
+{% extends "page.html" %}
+
+{% block content %}
+<section class="bg-hero-gradient-1 py-16 text-white">
+  <div class="content-width">
+    <h1 class="text-4xl font-bold">Blog</h1>
+    <p class="mt-2 text-xl">Perspectives from the Open Practice Library</p>
+  </div>
+</section>
+<div class="content-width py-8">
+  {% set blog_section = get_section(path="blog/_index.md", lang=lang) %}
+  {% for post in blog_section.pages %}
+  <article class="border-b py-6">
+    <a href="{{ post.permalink | safe }}" class="no-underline">
+      <h2 class="text-2xl font-semibold text-primary">{{ post.title }}</h2>
+    </a>
+    {% if post.date %}<p class="text-xs uppercase tracking-wide text-neutral-500">Published {{ post.date | date(format="%B %d, %Y") }}</p>{% endif %}
+    {% if post.summary %}<p class="mt-2 text-neutral-700">{{ post.summary | striptags | truncate(length=240) }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</div>
+{% endblock content %}

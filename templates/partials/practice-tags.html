@@ -1,0 +1,17 @@
+{% import "macros.html" as m %}
+
+{% set mobius_tag = page.extra.mobiusTag | default(value="foundation") | lower %}
+{% set on_dark = tag_on_dark | default(value=false) %}
+
+<div class="mt-4 flex flex-wrap items-center gap-2">
+  <a href="{{ m::tag_path(tag=mobius_tag) }}" class="{{ m::mobius_btn_class(tag=mobius_tag, selected=true) }}{% if on_dark %} practice-tag-mobius--on-dark{% endif %}" data-testid="{{ m::fix_mobius_label(tag=mobius_tag) }}-button">
+    {{ m::mobius_icon(tag=mobius_tag, class="h-4 w-4 shrink-0") }} {{ m::fix_mobius_label(tag=mobius_tag) | upper }}
+  </a>
+  {% if page.extra.tags %}
+    {% for regular_tag in page.extra.tags %}
+      {% if regular_tag %}
+      <a href="{{ m::tag_path(tag=regular_tag) }}" class="{% if on_dark %}practice-tag--on-dark{% else %}practice-tag--light{% endif %}">{{ m::tag_label(tag=regular_tag) }}</a>
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+</div>

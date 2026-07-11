@@ -1,0 +1,28 @@
+{% import "macros.html" as m %}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }}{% endblock title %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
+  <meta property="og:title" content="{% block og_title %}{{ config.title }}{% endblock og_title %}">
+  <meta property="og:description" content="{% block og_description %}{{ config.description }}{% endblock og_description %}">
+  <meta property="og:site_name" content="{{ config.title }}">
+  <meta property="og:image" content="{% block og_image %}{%- if config.extra.default_og_image is starting_with("http") -%}{{ config.extra.default_og_image }}{%- else -%}{{ get_url(path=config.extra.default_og_image | trim_start(pat="/")) | safe }}{%- endif -%}{% endblock og_image %}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{% block twitter_image %}{%- if config.extra.default_og_image is starting_with("http") -%}{{ config.extra.default_og_image }}{%- else -%}{{ get_url(path=config.extra.default_og_image | trim_start(pat="/")) | safe }}{%- endif -%}{% endblock twitter_image %}">
+  <link rel="icon" href="{{ get_url(path='favicon.ico') | safe }}" type="image/x-icon">
+  <link rel="stylesheet" href="{{ get_url(path='css/main.css') | safe }}">
+  {% block head_extra %}{% endblock head_extra %}
+</head>
+<body>
+  {% set current_lang = lang | default(value=section.lang) | default(value=config.default_language) %}
+  {% set i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
+  {% block body %}{% endblock body %}
+  <script src="{{ get_url(path='js/nav.js') | safe }}" defer></script>
+  <script src="{{ get_url(path='js/links.js') | safe }}" defer></script>
+  <script src="{{ get_url(path='js/embed-videos.js') | safe }}" defer></script>
+  {% block scripts %}{% endblock scripts %}
+</body>
+</html>

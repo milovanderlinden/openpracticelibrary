@@ -1,0 +1,29 @@
+.DS_Store
+node_modules/
+
+# built things
+
+# Cropped images (generated at build)
+static/images/scaled
+
+# Editor files
+*.swp
+
+# Publish directory
+public/
+
+# Copied from data/ during build (see scripts/build.sh)
+authors/
+i18n/
+practice_areas.toml
+
+# Zola binary (downloaded by scripts/ensure-zola.sh if not installed)
+.bin/
+
+.cache/
+yarn-error.log
+
+# Local Netlify folder
+.netlify
+
+.env*

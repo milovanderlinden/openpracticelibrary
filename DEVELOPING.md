@@ -1,0 +1,62 @@
+# Developing
+
+## How we work together
+
+We're using the "optimistic merging" strategy to make contributing simple and enjoyable.
+
+1. To propose a change, log an issue.
+2. Seek consensus on the value of that change.
+   - Give the community a day or two to provide feedback on your issue.
+   - If the feedback is mostly positive, move forward.
+   - If you don't get any feedback after a day or two, move forward.
+3. Create a pull request to make the change described in the issue.
+4. The maintainers review the PR to determine whether it is a "correct patch". That means the PR:
+  - Solves one "identified and agreed problem"
+  - Clearly explains the problem and the proposed solution
+  - Builds without errors, warnings, or test failures
+  - Does not break our Code of Conduct  
+5. If the PR is a "correct patch", the maintainer merges the PR. If not, the maintainer provides feedback.
+
+If the person reviewing the PR has feedback on a change that is a "correct patch", they will merge the PR and include that feedback in a new issue.
+
+To learn more, see [Why Optimistic Merging Works Better](http://hintjens.com/blog:106) and [Collective Code Construction Contract (C4)](https://rfc.zeromq.org/spec:42/C4/) from Pieter Hintjens, who coined the term "optimistic merging". The Open Practice Library community has discussed this way of working in #208.
+
+This workflow can and will be refined and improved. If you have feedback, feel free to raise an issue here in GitHub.
+
+## Running the site locally
+
+Open Practice Library is built with [Zola](https://www.getzola.org/) and [Tailwind CSS](https://tailwindcss.com/).
+
+### Quick start
+
+1. [Install Node.js 18+](https://nodejs.org/en/download/) (Node 20 recommended; see Netlify CI).
+2. [Install Zola](https://www.getzola.org/documentation/getting-started/installation/) (or let the build script download it on Netlify).
+3. Check out this repo.
+4. Run `npm install` in the repo root (optional; only needed if you change Tailwind styles).
+5. Run `npm run build` to build the site to `public/`.
+6. Run `npm run serve` and open http://127.0.0.1:1111
+
+(Zola is auto-downloaded to `.bin/` on first build if not installed system-wide.)
+
+### Content workflow
+
+1. Edit markdown in `content/practice/`, `content/blog/`, or `content/page/`
+2. Edit author profiles in `data/authors/` as JSON files
+3. Run `npm run build` after editing content (or `npm run develop` to build and serve)
+
+Mobius loop descriptions and license text live in `content/mobius/`. UI strings live in `data/i18n/en.toml` (copied to `i18n/` during build for Zola templates).
+
+### Site structure
+
+- `config.toml` — site configuration
+- `content/` — practices, blog posts, pages, tags, and author index pages
+- `data/authors/` — author profile JSON (source of truth)
+- `data/i18n/` — UI string translations
+- `templates/` — Tera HTML templates with Tailwind classes
+- `static/` — CSS, JS, images, favicon, Netlify redirects, and search index
+- `scripts/build.sh` — production build pipeline
+- `scripts/generate-search-index.py` — builds practice search index
+
+## Deploying
+
+When changes are merged to main, the `npm run build` script will run, and the site will be deployed to https://openpracticelibrary.com. The [build log](https://app.netlify.com/sites/openpracticelibrary/deploys?filter=main) shows the status of each build.

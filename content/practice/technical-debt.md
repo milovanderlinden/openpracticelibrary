@@ -1,0 +1,46 @@
+---
+title: Technical Debt
+template: practice.html
+lang: en
+date: '2020-02-17T13:56:42.629000+00:00'
+extra:
+  subtitle: The cost of reworking quickly implemented solutions
+  authors:
+  - dappleyard93
+  tags:
+  - value
+  - methods
+  mobiusTag: delivery
+  icon: /images/Tech debt Radar.jpg
+  participants: []
+  area: delivery-measure-and-learn
+  perspectives: []
+---
+
+## What Is
+
+Technical debt as a concept reflects the cost of rework caused by taking shortcuts or choosing an easier solution, instead of using a better approach that may take longer. Technical debt can in some ways be compared to monetary debt in that it can accumulate 'interest', making it harder to implement changes later on. Unaddressed technical debt increases software entropy, slows development and may cause much bigger problems further down the line.
+
+You may question if it causes all these issues why use it in the first place?
+
+## Why Do
+
+In the short term ; Technical debt is not necessarily a bad thing, and sometimes technical debt is required to move projects forward and access value now. The key is staying on top of this technical debt, ensuring visibility and managing it in the backlog.
+
+Beware, beware the technical debt cycle! Oh too often this can become the death of a product or company as things gradually get slower and less stable all in the false believe that the decisions being made will somehow bring more value.  However as we can see below this value is short lived.
+
+## How To
+
+See below for further information.
+
+## Media
+
+![](/images/technical-debt-cycle.png)
+
+![](/images/tech-debt-radar.jpg)
+
+## Links we love
+
+Check out these great links which can help you dive a little deeper into running the Technical Debt practice with your team, customers or stakeholders.
+
+- [Linkedin's Project Inversion](https://www.linkedin.com/pulse/when-your-tech-debt-comes-due-kevin-scott/)

@@ -1,0 +1,3441 @@
+{
+  "practices": [
+    {
+      "title": "1-2-4-All",
+      "subtitle": "Tap into the wisdom of crowds",
+      "slug": "1-2-4-all",
+      "path": "/practice/1-2-4-all/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/1-2-4-all.jpg",
+      "people": "8+",
+      "time": "15 - 30 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "10-for-10",
+      "subtitle": "The ultimate brainstorming exercise!",
+      "slug": "10-for-10",
+      "path": "/practice/10-for-10/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/10-for-10-by-aj-smart-1-.jpg",
+      "people": "Min. 2",
+      "time": "10min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "$100 Prioritisation",
+      "subtitle": "To help groups prioritise anything",
+      "slug": "100-prioritisation",
+      "path": "/practice/100-prioritisation/",
+      "mobiusTag": "options",
+      "tags": [
+        "methods",
+        "insight"
+      ],
+      "icon": "/images/100.webp",
+      "people": "4+",
+      "time": "30-60",
+      "difficulty": "easy"
+    },
+    {
+      "title": "15/5 Reports",
+      "subtitle": "Reporting for people who don't have time for reports",
+      "slug": "15-5-reports",
+      "path": "/practice/15-5-reports/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/person-pencil.jpeg"
+    },
+    {
+      "title": "4Ls Retrospective",
+      "subtitle": "A team activity to understand what was liked, learned, lacked, and longed for at the completion of a sprint or project. ",
+      "slug": "4ls-retrospective",
+      "path": "/practice/4ls-retrospective/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/dd8b1513-5617-49c4-b80f-f26b00691124.jpeg",
+      "time": "30-60 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "5 Elements Canvas",
+      "subtitle": "Building empathy and collaboration between silos to solve complex problems.",
+      "slug": "5-elements-canvas",
+      "path": "/practice/5-elements-canvas/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "value",
+        "insight"
+      ],
+      "icon": "/images/screenshot-2021-04-13-at-12.33.22.png",
+      "time": "Quick pass = 30 minutes, fully completed and validated = several hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "6 Dimensions of Discovery",
+      "subtitle": "Gather, document, sort and prioritise  our challenges and bright spots across 6 dimensions.",
+      "slug": "6-dimensions-of-discovery",
+      "path": "/practice/6-dimensions-of-discovery/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/6dimensions.png",
+      "people": "4+",
+      "time": "1 hour",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Abstraction Laddering",
+      "subtitle": "Reconsider a problem statement by broadening or narrowing its focus",
+      "slug": "abstraction-ladder",
+      "path": "/practice/abstraction-ladder/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/abstraction-ladder-example.jpeg",
+      "people": "1-6",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Action steps",
+      "subtitle": "Commit the first step towards action",
+      "slug": "action-steps",
+      "path": "/practice/action-steps/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/actionsteps-miro-template.png",
+      "people": "3 or more",
+      "time": "10 - 40 mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "AEIOU Observation Framework",
+      "subtitle": "A heuristic framework used for ethnographic observations.",
+      "slug": "aeiou-observation-framework",
+      "path": "/practice/aeiou-observation-framework/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/aeiou-empathy-map.png",
+      "people": "2+",
+      "time": "1+ Hours",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Affinity Mapping",
+      "subtitle": "Identify insights, patterns and trends in research and ideas",
+      "slug": "affinity-mapping",
+      "path": "/practice/affinity-mapping/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/am4.jpg",
+      "people": "3+",
+      "time": "5-90 min",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Agile Agenda",
+      "subtitle": "A flexible way to manage the agenda for an in-person workshop.",
+      "slug": "agile-agenda",
+      "path": "/practice/agile-agenda/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/agile_agenda.png",
+      "people": "2+",
+      "time": "10 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Agile Health Check",
+      "subtitle": "A quick team assessment based on agile manifesto principles",
+      "slug": "agile-health-check",
+      "path": "/practice/agile-health-check/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure",
+        "learn"
+      ],
+      "icon": "/images/health-check-sliders.jpg",
+      "people": "5-9",
+      "time": "1 hour",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Alternative Worlds",
+      "subtitle": "Use different perspectives to generate fresh ideas",
+      "slug": "alternative-worlds",
+      "path": "/practice/alternative-worlds/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/alternative-worlds.png",
+      "people": "1-10+",
+      "time": "15-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Architectural Decision Records (ADR)",
+      "subtitle": "Open & Transparent Decision History",
+      "slug": "architectural-decision-records-adr",
+      "path": "/practice/architectural-decision-records-adr/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/decisions-1.jpg",
+      "people": "2+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Autoscaling",
+      "subtitle": "Cloud native applications reacting to demand.",
+      "slug": "autoscaling",
+      "path": "/practice/autoscaling/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/auto-scaling-1.png"
+    },
+    {
+      "title": "Backcasting / Pre-mortem (Premortem)",
+      "subtitle": "Performing a project or product premortem",
+      "slug": "backcasting-pre-mortem-premortem",
+      "path": "/practice/backcasting-pre-mortem-premortem/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/pre-mortem.jpg",
+      "people": "3+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Backlog Refinement",
+      "subtitle": "Understand, prioritise, and clarify items in the backlog to ensure they're ready to work on.",
+      "slug": "backlog-refinement",
+      "path": "/practice/backlog-refinement/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/productbacklogrefinementoriginal.png",
+      "people": "2+",
+      "time": "30 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Behavior-Driven Development",
+      "subtitle": "Creating a shared understanding of requirements in product teams",
+      "slug": "behavior-driven-development",
+      "path": "/practice/behavior-driven-development/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/bdd.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "BHAGs (Big, Hairy, Audacious Goals) ",
+      "subtitle": "Create compelling, long-term goal that can inspire and motivate groups of people to take action. ",
+      "slug": "bhags-big-hairy-audacious-goals",
+      "path": "/practice/bhags-big-hairy-audacious-goals/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/group-333.png"
+    },
+    {
+      "title": "Blameless Postmortem",
+      "subtitle": "Turn incident into an investment in future reliability",
+      "slug": "blameless-postmortem",
+      "path": "/practice/blameless-postmortem/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/markus-winkler-afw1hht0nss-unsplash.jpg"
+    },
+    {
+      "title": "Blue Green Deployments",
+      "subtitle": "Always have a fall back solution",
+      "slug": "blue-green-deployments",
+      "path": "/practice/blue-green-deployments/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/bluegreendeployments-deliver.png",
+      "people": "2+",
+      "time": "2+ hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Build The Bridges",
+      "subtitle": "To identify, visualize, evaluate, and actively improve cross-team collaboration",
+      "slug": "build-the-bridges",
+      "path": "/practice/build-the-bridges/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/1.png",
+      "time": "1h30/2h",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Burndown",
+      "subtitle": "Visualisation of work left to do within a specified time period",
+      "slug": "burndown",
+      "path": "/practice/burndown/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/burndown_original.png",
+      "people": "2+",
+      "time": "5-10 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Burnup Chart",
+      "subtitle": "Burnup Chart main objective is to track the progress of a project over time. ",
+      "slug": "burnup-chart",
+      "path": "/practice/burnup-chart/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/dall-e-2024-01-17-11.39.57-a-realistic-and-detailed-burnup-chart-used-in-project-management.-the-chart-should-include-a-horizontal-axis-labeled-time-and-a-vertical-axis-labele.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Business Priorities Exercise",
+      "subtitle": "Get alignment on what will drive value and realise goals.",
+      "slug": "business-priorities-exercise",
+      "path": "/practice/business-priorities-exercise/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/img_0713-3.jpg",
+      "people": "1-2",
+      "time": "60 Mins",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Bytesize Architecture Sessions",
+      "subtitle": "Iteratively collaborate to learn about your systems ",
+      "slug": "bytesize-architecture-sessions",
+      "path": "/practice/bytesize-architecture-sessions/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/bytesize-infographic.png",
+      "people": "2 to 10",
+      "time": "45 to 90 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "C4 Architecture",
+      "subtitle": "Allows for simple layers of abstraction (Context, Containers, Components, Code) for different components of an architecture design",
+      "slug": "c4-architecture",
+      "path": "/practice/c4-architecture/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "insight",
+        "culture",
+        "learn"
+      ],
+      "icon": "/images/opl-c4-overview.png",
+      "people": "3+",
+      "time": "Initially, 2 hours",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Canary Release",
+      "subtitle": "Exposing a small number of real users to a new version",
+      "slug": "canary-release",
+      "path": "/practice/canary-release/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/canaryreleaseoriginal.png",
+      "people": "2+",
+      "time": "2+ hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Candy or Swag",
+      "subtitle": "Demonstrate the value of open organization principles like collaboration and transparency",
+      "slug": "candy-or-swag",
+      "path": "/practice/candy-or-swag/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/candy-or-swag.png",
+      "people": "8+",
+      "time": "30min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Celebrating Failure",
+      "subtitle": "Raise the team's collective awareness of product failure root causes",
+      "slug": "celebrating-failure",
+      "path": "/practice/celebrating-failure/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/fail-wall.jpg",
+      "people": "2+",
+      "time": "1 hour 30 mins (product inception), 5 mins per share throughout with continuous reflection",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Change Agenda",
+      "subtitle": "Capture and define the strategy changes or shifts that an organization or engagement needs to achieve in order to realize their desired outcomes",
+      "slug": "change-agenda",
+      "path": "/practice/change-agenda/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/change-agenda-cover.png",
+      "people": "1 or more",
+      "time": "2-4 hours, if the overarching strategic vision, corporate goal, or engagement destination is defined",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Chaos Engineering",
+      "subtitle": "Chaos engineering is a practice of testing distributed software that deliberately introduces failure and faulty scenarios to verify its resilience in the face of random disruptions.",
+      "slug": "chaos-engineering",
+      "path": "/practice/chaos-engineering/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/chaos-engineering.png"
+    },
+    {
+      "title": "Chase the State",
+      "subtitle": "Assess progress and the current state of any type of software delivery work in a holistic way",
+      "slug": "chase-the-state",
+      "path": "/practice/chase-the-state/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/chase-the-state.jpg",
+      "people": "1-9 people",
+      "time": "30-60 mins",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Check-ins",
+      "subtitle": "Foster deeper connections and belonging with simple questions",
+      "slug": "check-ins",
+      "path": "/practice/check-ins/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/checkinclock-openpracticelibrary-kattekrab.png",
+      "people": "2+",
+      "time": "5-10 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Code Review",
+      "subtitle": "Improve quality and knowledge sharing through collaboration and peer review.",
+      "slug": "code-review",
+      "path": "/practice/code-review/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/code-review.png",
+      "people": "2+",
+      "time": "10-60 mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Cognitive Loadometer",
+      "subtitle": "A simple tool to measure cognitive load and improve focus",
+      "slug": "cognitive-loadometer",
+      "path": "/practice/cognitive-loadometer/",
+      "mobiusTag": "options",
+      "tags": [
+        "culture",
+        "insight"
+      ],
+      "icon": "/images/cognitive-loadometer-thumb-opl.png",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Cognitive walkthrough",
+      "subtitle": "Make your service more useful",
+      "slug": "cognitive-walkthrough",
+      "path": "/practice/cognitive-walkthrough/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "learn",
+        "value"
+      ],
+      "icon": "/images/inclusive.jpeg",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Cohort Analysis",
+      "subtitle": "Which group are you in?",
+      "slug": "cohort-analysis",
+      "path": "/practice/cohort-analysis/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/cohort-analysis.jpg",
+      "people": "2+",
+      "time": "2-4 hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Collaborative Pathways",
+      "subtitle": "Turning shared purpose into shared results",
+      "slug": "collaboration-pathways",
+      "path": "/practice/collaboration-pathways/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/dall-e-2024-05-03-15.50.19-a-conceptual-scene-depicting-a-collaborative-workspace-designed-abstractly.-the-setting-includes-a-large-oval-table-surrounded-by-abstract-humanoid-f.webp",
+      "people": "2+",
+      "time": "2+ hours",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Comparing Concept Maps",
+      "subtitle": "Identify differences in team members' mental models",
+      "slug": "comparing-concept-maps",
+      "path": "/practice/comparing-concept-maps/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/screenshot-2023-09-05-at-6.33.08-am.png",
+      "people": "3 or more. The meeting moderator may be one of the participants (i.e., may draw a concept map as well).",
+      "time": "5 minutes to draw concept maps, 10-30 minutes to compare depending on team size and how similar/different they are.",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Confidence Voting",
+      "subtitle": "Gains consensus around a team's agreement or disagreement on the current activity, event or questions",
+      "slug": "confidence-voting",
+      "path": "/practice/confidence-voting/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/fist-of-five-voting-method.jpg",
+      "people": "2+",
+      "time": "1 minute",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Container",
+      "subtitle": "A software package that contains everything the software needs to run. ",
+      "slug": "containers",
+      "path": "/practice/containers/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/containers.png",
+      "people": "1",
+      "time": "Ongoing",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Continuous Delivery",
+      "subtitle": "Automated testing and releasing of software.",
+      "slug": "continuous-delivery",
+      "path": "/practice/continuous-delivery/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/continuousdelivery_original.png",
+      "people": "1+",
+      "time": "Minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Continuous Deployment",
+      "subtitle": "Deploying changes more frequently to get faster end-user feedback.",
+      "slug": "continuous-deployment",
+      "path": "/practice/continuous-deployment/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/continuousdeployment_original.png",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Continuous Integration",
+      "subtitle": "Submit small, frequent changes instead of large, infrequent changes",
+      "slug": "continuous-integration",
+      "path": "/practice/continuous-integration/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/continuousintegration_original.png",
+      "people": "1+",
+      "time": "Minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Contract-First Development",
+      "subtitle": "Get agreement upfront when creating reusable services",
+      "slug": "contract-first-development",
+      "path": "/practice/contract-first-development/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/contract-first-api-development.png",
+      "people": "2+",
+      "time": "2+ hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Crazy 8s",
+      "subtitle": "A fast sketching exercise to generate solution ideas",
+      "slug": "crazy-8s",
+      "path": "/practice/crazy-8s/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/crazy-8s-1.jpg",
+      "people": "3+",
+      "time": "30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Creativity Warmups",
+      "subtitle": "Break down mental barriers and stretch creative thought before ideating solutions",
+      "slug": "creativity-warmups",
+      "path": "/practice/creativity-warmups/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/creativity-warmups.png",
+      "people": "1-100+",
+      "time": "10-30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Cynefin Framework",
+      "subtitle": "Understand context complexity to make better decisions.",
+      "slug": "cynefin-framework",
+      "path": "/practice/cynefin-framework/",
+      "mobiusTag": "options",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/cynefin18feb2021.png",
+      "people": "2+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Daily Standup",
+      "subtitle": "A short time-boxed synchronization of the team activities that occurs in a cadence determined by the team",
+      "slug": "daily-standup",
+      "path": "/practice/daily-standup/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/dailystanduporiginal.png",
+      "people": "2+",
+      "time": "15 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Dark Launches",
+      "subtitle": "Letting a small group of interested users test features before others",
+      "slug": "dark-launches",
+      "path": "/practice/dark-launches/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/darklaunchesoriginal.png",
+      "people": "2+",
+      "time": "2-10 weeks",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Lightning Decision Jam",
+      "subtitle": "A workshop to solve any problem, with any amount of people",
+      "slug": "decision-jam",
+      "path": "/practice/decision-jam/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/decision-jam-small.png",
+      "people": "4-100+",
+      "time": "60 - 90 min",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Defence in Depth",
+      "subtitle": "Layering security controls through your application",
+      "slug": "defence-in-depth",
+      "path": "/practice/defence-in-depth/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/julia-joppien-g51k-d_klte-unsplash.jpg"
+    },
+    {
+      "title": "Definition of Done",
+      "subtitle": "Shared knowledge and understanding of what it means for a work item to be done by a team",
+      "slug": "definition-of-done",
+      "path": "/practice/definition-of-done/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/definitionofdone_original.png",
+      "people": "2+",
+      "time": "15 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Definition of Ready",
+      "subtitle": "Shared knowledge regarding what it means for a work item to be ready to be worked on",
+      "slug": "definition-of-ready",
+      "path": "/practice/definition-of-ready/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/dor.jpg",
+      "people": "2+",
+      "time": "15 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Design Retro : Active",
+      "subtitle": "Improve the quality and usability of your product design",
+      "slug": "design-actions",
+      "path": "/practice/design-actions/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/design-retro-active.jpeg",
+      "people": "5+",
+      "time": "1 hour",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Design of Experiments",
+      "subtitle": "Learn Fast, Move Even Faster",
+      "slug": "design-of-experiments",
+      "path": "/practice/design-of-experiments/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/designofexperimentsoriginal.png",
+      "people": "2+",
+      "time": "60+ min",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Design Sprint",
+      "subtitle": "A five-day process for testing new ideas",
+      "slug": "design-sprint",
+      "path": "/practice/design-sprint/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/designsprintoriginal.png",
+      "people": "4-7+",
+      "time": "5 Days",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Design The Box",
+      "subtitle": "From ideas to essential features and outcomes",
+      "slug": "design-the-box",
+      "path": "/practice/design-the-box/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/design-the-box.jpg",
+      "people": "2+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Disagree and Commit",
+      "subtitle": "The key to collaboration: enabling everybody to commit to action, without needing consensus.",
+      "slug": "disagree-and-commit",
+      "path": "/practice/disagree-and-commit/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate",
+        "insight"
+      ],
+      "icon": "/images/img_5175.jpg"
+    },
+    {
+      "title": "Dissent Cards",
+      "subtitle": "Create an environment in which people can disagree in a productive way.",
+      "slug": "dissent-cards",
+      "path": "/practice/dissent-cards/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate",
+        "insight"
+      ],
+      "icon": "/images/potatoes-1585060_1920.jpg",
+      "people": "3+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Docs As Code",
+      "subtitle": "Have the whole team deliver current, useful, documentation using the minimum of effort.",
+      "slug": "docs-as-code",
+      "path": "/practice/docs-as-code/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/treat-docs-like-code.png",
+      "people": "1+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Document Review Process",
+      "subtitle": "Efficiently review documents in complex environments, avoid loops, and get a more predictable timeline.",
+      "slug": "document-review-process",
+      "path": "/practice/document-review-process/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/doc-review-process.png",
+      "people": "3+",
+      "time": "2 weeks",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Domain Storytelling",
+      "subtitle": "Learn domain language. Talk about requirements. Tell domain stories.",
+      "slug": "domain-storytelling",
+      "path": "/practice/domain-storytelling/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "ideate"
+      ],
+      "icon": "/images/domain-storytelling.png",
+      "people": "2-20",
+      "time": "10-30 min per Domain Story",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Dominating Forces",
+      "subtitle": "Surface risks and issues, identify metrics, and define the impact of strategy execution before it starts.",
+      "slug": "dominating-forces",
+      "path": "/practice/dominating-forces/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/dominatingforces.png",
+      "people": "3+",
+      "time": "2 hrs",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Dot voting",
+      "subtitle": "Quickly build consensus to prioritise available options",
+      "slug": "dot-voting",
+      "path": "/practice/dot-voting/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/11678089443_16a61b0fec_c.jpg",
+      "people": "3+"
+    },
+    {
+      "title": "Double Diamond",
+      "subtitle": "A structured approach to tackle challenges in four phases, from exploring to taking focused actions.",
+      "slug": "double-diamond",
+      "path": "/practice/double-diamond/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/pasted-image-0.png"
+    },
+    {
+      "title": "Dual Track Delivery",
+      "subtitle": "A collaborative practice for developers and designers to build shared understanding in service of outcomes based delivery.",
+      "slug": "dual-track-development",
+      "path": "/practice/dual-track-development/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/img_1863.jpg",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Eisenhower Box or Urgent-Important Matrix",
+      "subtitle": "Help individuals and teams prioritize tasks by categorizing them based on two key dimensions: urgency and importance.",
+      "slug": "eisenhower-box-or-urgent-important-matrix",
+      "path": "/practice/eisenhower-box-or-urgent-important-matrix/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/eisenhower2.avif",
+      "people": "1 - 10",
+      "time": "Individual 10-25 mins / Team Session 30-45 mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "An Elephant in the Room",
+      "subtitle": "To surface and address unspoken issues for improved team dynamics and progress.",
+      "slug": "elephant-in-the-room",
+      "path": "/practice/elephant-in-the-room/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/elephantintheroom.jpeg",
+      "people": "2+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Emerging Architecture",
+      "subtitle": "Capture enough information to get started, build something, learn and iterate.",
+      "slug": "emerging-architecture",
+      "path": "/practice/emerging-architecture/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/emergingarchitecture_original.png"
+    },
+    {
+      "title": "Emotional Journey",
+      "subtitle": "How users feel at each stage of the experience",
+      "slug": "emotional-journey",
+      "path": "/practice/emotional-journey/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "validate"
+      ],
+      "icon": "/images/jordi-s-board-journey-map-1-1-.jpg",
+      "people": "2+",
+      "time": "1+ hours",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Empathy Mapping",
+      "subtitle": "A collaborative tool for gaining insight about humans (customers, users, stakeholders, etc.).",
+      "slug": "empathy-mapping",
+      "path": "/practice/empathy-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "insights"
+      ],
+      "icon": "/images/empathymap-brainstorm.jpg",
+      "people": "2+",
+      "time": "30 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Establish Shared Principles",
+      "subtitle": "Principles Over Practices",
+      "slug": "establish-shared-principles",
+      "path": "/practice/establish-shared-principles/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/establish-shared-principles.jpg",
+      "people": "1+",
+      "time": "1 hour+",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Evals",
+      "subtitle": "Systematically measuring AI output quality when there is no single right answer",
+      "slug": "evals",
+      "path": "/practice/evals/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/evals.jpg",
+      "people": "2+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Event Modeling",
+      "subtitle": "To model Event-Driven Software Systems",
+      "slug": "event-modeling",
+      "path": "/practice/event-modeling/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/Event Modeling Tutorial - New frame.jpg",
+      "people": "1+",
+      "time": "1 afternoon",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Tormenta de eventos",
+      "subtitle": "Un m\u00e9todo r\u00e1pido e interactivo de descubrir los procesos de negocio.",
+      "slug": "event-storming-tormenta-de-eventos",
+      "path": "/practice/event-storming-tormenta-de-eventos/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/final_event-storming.png",
+      "time": "4+ hours",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Event Storming",
+      "subtitle": "A rapid, interactive approach to business process discovery and design that yields high quality models",
+      "slug": "event-storming",
+      "path": "/practice/event-storming/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/eventstorming_original.png",
+      "people": "5+",
+      "time": "~6 Hours not including breaks",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Everything-as-Code",
+      "subtitle": "Save everything as code - configuration, infrastructure and pipelines",
+      "slug": "everything-as-code",
+      "path": "/practice/everything-as-code/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/everything-as-code.jpeg"
+    },
+    {
+      "title": "Example Mapping",
+      "subtitle": "Involving stakeholders in defining acceptance criteria",
+      "slug": "example-mapping",
+      "path": "/practice/example-mapping/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/example-mapping-2-.png",
+      "people": "2+",
+      "time": "up to 30 minutes per story",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Expand and Contract Pattern",
+      "subtitle": "A pattern to help in modernisation and migration projects.",
+      "slug": "expand-and-contract-pattern",
+      "path": "/practice/expand-and-contract-pattern/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/expand-contract-pattern.jpg"
+    },
+    {
+      "title": "Experience Mapping for Agile",
+      "subtitle": "Understand individuals' actual experience through a process, to identify priorities from a new prespective",
+      "slug": "experience-mapping",
+      "path": "/practice/experience-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/customer_experience_journey_map_graphic.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Experiment Canvas",
+      "subtitle": "Be specific with your idea experiments to improve scope, collaboration, and alignment",
+      "slug": "experiment-canvas",
+      "path": "/practice/experiment-canvas/",
+      "mobiusTag": "options",
+      "tags": [
+        "validate",
+        "measure",
+        "learn"
+      ],
+      "icon": "/images/experiment-canvas.jpeg",
+      "people": "1-25",
+      "time": "1hr",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Feature Flag",
+      "subtitle": "AKA Feature Toggle / Bits / Flipping / Controls",
+      "slug": "feature-toggles",
+      "path": "/practice/feature-toggles/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/featureflagoriginal.png",
+      "people": "1+",
+      "time": "1+ hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Fire Drills",
+      "subtitle": "Increase the confidence of your Team by gamifying Incident Management.",
+      "slug": "fire-drills",
+      "path": "/practice/fire-drills/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/emergency-prep-openclipart.png",
+      "people": "5+ (2 Persons to facilitate and at least a team of 3+ to experience the Fire Drill.)",
+      "time": "3 days (minimum)",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Five Whys (5 Whys)",
+      "subtitle": "Get past the symptoms of a problem to the root cause",
+      "slug": "five-whys-5-whys",
+      "path": "/practice/five-whys-5-whys/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/fivewhys.webp",
+      "people": "1+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Fly on the Wall",
+      "subtitle": "A Crowdsourced Approach to Problem Solving ",
+      "slug": "fly-on-the-wall",
+      "path": "/practice/fly-on-the-wall/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/fly-on-the-wall.jpeg",
+      "people": "4+",
+      "time": "15-45 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Force Field Analysis - Force Field Map",
+      "subtitle": "Understanding change/goals",
+      "slug": "force-field-analysis-force-field-map",
+      "path": "/practice/force-field-analysis-force-field-map/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/force-field.jpg",
+      "people": "2+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Formal Relational Contract",
+      "subtitle": "Govern highly complex relationships that demand collaboration and flexibility which exist in an ecosystem",
+      "slug": "formal-relational-contract",
+      "path": "/practice/formal-relational-contract/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "culture",
+        "validate"
+      ],
+      "icon": "/images/screenshot-2021-09-30-at-15.23.12.png",
+      "people": "2+"
+    },
+    {
+      "title": "Funnel Analysis",
+      "subtitle": "Go all the way ... through the funnel",
+      "slug": "funnel-analysis",
+      "path": "/practice/funnel-analysis/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/funnel-analysis.jpg",
+      "people": "2+",
+      "time": "2-10 days",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Futurespective",
+      "subtitle": "Looking to the future",
+      "slug": "futurespective",
+      "path": "/practice/futurespective/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/silhouette-looking-to-the-future.jpg",
+      "time": "4 min. ",
+      "difficulty": "easy"
+    },
+    {
+      "title": "GEMs",
+      "subtitle": "An alternative to OKRs (Objective Key Results) for those that think in experiments",
+      "slug": "gems",
+      "path": "/practice/gems/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/gems.jpeg",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Generative AI Cost Equation",
+      "subtitle": "Validate viability by calculating cost of AI tooling, adaptation, and supervision compared with manual efforts. ",
+      "slug": "generative-ai-cost-equation",
+      "path": "/practice/generative-ai-cost-equation/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/genai-cost-ecuation.png",
+      "people": "2+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "GitOps",
+      "subtitle": "If it\u2019s not in Git, it\u2019s not real.",
+      "slug": "gitops",
+      "path": "/practice/gitops/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/screenshot-2021-04-21-at-01.01.49.png"
+    },
+    {
+      "title": "Group Launch Facilitation",
+      "subtitle": "Create alignment with shared purpose, clear work flows, decision-making authority, and effective collaboration.",
+      "slug": "group-launch-facilitation",
+      "path": "/practice/group-launch-facilitation/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture"
+      ],
+      "icon": "/images/nikhil-mitra-gsscjrdr5y4-unsplash.jpg"
+    },
+    {
+      "title": "Group Planning",
+      "subtitle": "Adapt to change through continuous, short-cycle planning.  ",
+      "slug": "group-planning",
+      "path": "/practice/group-planning/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "measure"
+      ],
+      "icon": "/images/geojango-maps-z8ugb80_46w-unsplash.jpg"
+    },
+    {
+      "title": "GROW Model for 1-2-1 Coaching",
+      "subtitle": "The purpose of coaching is to unlock people's potential to maximise their performance, facilitate personal and professional development . Here's a tool to structure your coaching interaction.",
+      "slug": "grow-model-for-1-1-coaching",
+      "path": "/practice/grow-model-for-1-1-coaching/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/40453-5-grow-free-transparent-image-hq.jpeg",
+      "people": "2 ",
+      "time": "30-45-60 mins",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Guerilla Testing",
+      "subtitle": "Lean, agile and low-cost method of quickly capturing user feedback",
+      "slug": "guerilla-testing",
+      "path": "/practice/guerilla-testing/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/guerrillatestingoriginal.png",
+      "people": "3+",
+      "time": "10- 20 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Hackathon",
+      "subtitle": "A collaborative event; encouraging teams to come together and build solutions",
+      "slug": "hackathon",
+      "path": "/practice/hackathon/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/problem-3303396_1920.png",
+      "people": "8+ ",
+      "time": "At least one day",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Hello, World! networking event",
+      "subtitle": "Say \"Hello\" to the World and the World will say \"Hello\" to you!",
+      "slug": "hello-world-event",
+      "path": "/practice/hello-world-event/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/hello-world.png",
+      "people": "minimum 2 peers",
+      "time": "20-30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Heuristic Evaluation",
+      "subtitle": "Provide expert review of UX designs",
+      "slug": "heuristic-evaluation",
+      "path": "/practice/heuristic-evaluation/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/heuristic-evaluation.png",
+      "people": "2",
+      "time": "30 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "How Might We _____ ?",
+      "subtitle": "Turning insights into questions that spur creative solutioning",
+      "slug": "hmw",
+      "path": "/practice/hmw/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/hmw.jpg",
+      "people": "2+",
+      "time": "30-60 min",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Hopes and Fears",
+      "subtitle": "Reveal your team's expectations and doubts before starting a new journey",
+      "slug": "hopes-and-fears",
+      "path": "/practice/hopes-and-fears/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/screenshot-2024-02-04-at-23.16.28.png",
+      "time": "30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "How-Now-Wow Prioritization (Matrix)",
+      "subtitle": "Experiments Prioritization",
+      "slug": "how-now-wow-prioritization-matrix",
+      "path": "/practice/how-now-wow-prioritization-matrix/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/hownowwoworiginal.png",
+      "people": "2+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Human in the loop",
+      "subtitle": "Keeping people at the center of AI-assisted decision-making",
+      "slug": "human-in-the-loop",
+      "path": "/practice/human-in-the-loop/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/human-in-the-loop.jpg",
+      "people": "2+",
+      "time": "ongoing",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "I Have a Dream",
+      "subtitle": "Build deeper team relationships",
+      "slug": "i-have-a-dream",
+      "path": "/practice/i-have-a-dream/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/i-have-a-dream-open-innovation-labs.jpg",
+      "people": "2+",
+      "time": "10-20min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Ice Breakers",
+      "subtitle": "Breaking barriers and connecting people",
+      "slug": "ice-breakers",
+      "path": "/practice/ice-breakers/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/icebreakers_original.png",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Idea Cyclone",
+      "subtitle": "Generate a massive volume of ideas in a structured, time-bound manner. ",
+      "slug": "idea-cyclone",
+      "path": "/practice/idea-cyclone/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/gemini_generated_image_93ayif93ayif93ay.jpeg",
+      "people": "4to30",
+      "time": "60 to 75 mins",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Impact & Effort Prioritization (Matrix)",
+      "subtitle": "Prioritization of Experiments",
+      "slug": "impact-effort-prioritization-matrix",
+      "path": "/practice/impact-effort-prioritization-matrix/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/impacteffortoriginal.png",
+      "people": "2+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Impact Mapping",
+      "subtitle": "An engaging, graphical, strategic planning technique",
+      "slug": "impact-mapping",
+      "path": "/practice/impact-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/impact-mapping.jpeg",
+      "people": "2+",
+      "time": "2-4 hours of prep to establish a goal or problem statement before the session. This is important, or your session will go sideways! optionally - 2 hours before the session to create an outline of the Impact Map based on your current understanding, as a way to introduce the subject to participants ~4 Hours to facilitate the session, not including breaks Facilitate in small sessions @ around 60-90 minutes each Session can be done on different days For the executive level session format, see the Impact Mapping book1:",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Independent Service Heuristics (ISH)",
+      "subtitle": "Sparking collaborative conversations to identify software boundaries that facilitate fast flow.",
+      "slug": "independent-service-heuristics-ish",
+      "path": "/practice/independent-service-heuristics-ish/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/opl-tt-ish2.png",
+      "people": "2+",
+      "time": "1-2 hours",
+      "difficulty": "easy"
+    },
+    {
+      "title": "InnerSource",
+      "subtitle": "Re-use code, collaborate, and use open practices inside your organisation.",
+      "slug": "innersource",
+      "path": "/practice/innersource/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/innersource-for-dummies.jpeg",
+      "people": "2+"
+    },
+    {
+      "title": "Inter-Team Agreement",
+      "subtitle": "Enhance collaboration and value delivery across teams in remote/hybrid environments.",
+      "slug": "interaction-design-for-team-collaboration",
+      "path": "/practice/interaction-design-for-team-collaboration/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "ideate",
+        "methods"
+      ],
+      "icon": "/images/collins-lesulie-qph6b7une1k-unsplash.jpg"
+    },
+    {
+      "title": "Is \u2013 Is not \u2013 Does \u2013 Does not",
+      "subtitle": "Provide a structured approach for clearly understanding and defining a problem, object, concept, or situation.",
+      "slug": "is-is-not-does-does-not",
+      "path": "/practice/is-is-not-does-does-not/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/image.png",
+      "people": "1+",
+      "time": "60 mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Iteration (Sprint) Planning",
+      "subtitle": "A collaborative meeting, where the Product Owner together with the team define the work and effort required to meet the Iteration (Sprint) goal.",
+      "slug": "iteration-planning",
+      "path": "/practice/iteration-planning/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/sprintplanningoriginal.png",
+      "people": "3+",
+      "time": "1-2 hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Jobs to be Done",
+      "subtitle": "Focus on your customers underlying desires and motivation.",
+      "slug": "jobs-to-be-done",
+      "path": "/practice/jobs-to-be-done/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/jtbd2.webp",
+      "people": "2+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Kanban Picture",
+      "subtitle": "The Kanban Picture suggests a \"work dynamic\" for teams starting with the Kanban Method.",
+      "slug": "kanban-picture",
+      "path": "/practice/kanban-picture/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/kanban-picture-english.png"
+    },
+    {
+      "title": "Kanban Priorities",
+      "subtitle": "Prioritise tasks on the board before daily standup to facilitate better communication and team work",
+      "slug": "kanban-priorities",
+      "path": "/practice/kanban-priorities/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/kanban-board.png"
+    },
+    {
+      "title": "Kanban",
+      "subtitle": "Visualized workflow management method to maximize efficiency and become more agile.",
+      "slug": "kanban",
+      "path": "/practice/kanban/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/kanbanoriginal.png",
+      "people": "4+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Kano Model",
+      "subtitle": "Easily visualize and explain the impact and priority of different features",
+      "slug": "kano-model",
+      "path": "/practice/kano-model/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/kano.jpg",
+      "people": "2+",
+      "time": "60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Knowledge Sharing",
+      "subtitle": "Share what we know, and what we wish to learn.",
+      "slug": "knowledge-sharing",
+      "path": "/practice/knowledge-sharing/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/knowledge-sharing-openpracticelibrary.png",
+      "people": "This practice is effective to team sizes of 4 or more",
+      "time": "15 minutes"
+    },
+    {
+      "title": "Leaders Eat Last",
+      "subtitle": "Building Trust Between Leaders and Teams",
+      "slug": "leaders-eat-last",
+      "path": "/practice/leaders-eat-last/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/jehyun-sung-486247-unsplash.jpg",
+      "people": "1",
+      "time": "N/A"
+    },
+    {
+      "title": "Leadership Launch",
+      "subtitle": "Get strategic leadership focus with structured synchronous and asynchronous facilitation",
+      "slug": "leadership-launch",
+      "path": "/practice/leadership-launch/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/nasa-dcgbraqmtqa-unsplash.jpg"
+    },
+    {
+      "title": "Leadership Map",
+      "subtitle": "Create actionable improvement backlogs and foster leadership development through dialogue and problem-solving.",
+      "slug": "leadership-map",
+      "path": "/practice/leadership-map/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/annie-spratt-kzo9xqmo_ta-unsplash.jpg"
+    },
+    {
+      "title": "Lean Canvas",
+      "subtitle": "A 1-page business plan template to help you focus on problems, solutions, key metrics and competitive advantages.",
+      "slug": "lean-canvas",
+      "path": "/practice/lean-canvas/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/lean-canvas.png",
+      "people": "1+",
+      "time": "1hr +",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Lean Coffee",
+      "subtitle": "Democratically generated agendas for more valuable conversations",
+      "slug": "lean-coffee",
+      "path": "/practice/lean-coffee/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/lean-coffee-2.jpg",
+      "time": "30+ min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Lean Inception",
+      "subtitle": "how to align people and build the right product via the MVP",
+      "slug": "lean-inception",
+      "path": "/practice/lean-inception/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/book-training-lean-inception.jpg",
+      "people": "7+",
+      "time": "5 days",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Lean UX Workshop",
+      "subtitle": "Solve real problems for real users",
+      "slug": "lean-ux-workshop",
+      "path": "/practice/lean-ux-workshop/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/img_20190402_114951.jpg",
+      "people": "3 per group",
+      "time": "1 hour",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Lean Value Tree",
+      "subtitle": "A simple tool to align people and initiatives across all levels of the business",
+      "slug": "lean-value-tree",
+      "path": "/practice/lean-value-tree/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/lean-value-tree-2.jpg",
+      "people": "4+",
+      "time": "1hr+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Lego Labs",
+      "subtitle": "Experiment with processes for rapidly developing digital products. Go from problem to prototype with feedback and iterations while building a Colony on Mars (with legos)!",
+      "slug": "lego-labs",
+      "path": "/practice/lego-labs/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture",
+        "learn"
+      ],
+      "icon": "/images/productcon_legolabs_010.png",
+      "time": "90-120 min",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Lightning Talks",
+      "subtitle": "Short, highly focused presentations",
+      "slug": "lightning-talks",
+      "path": "/practice/lightning-talks/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "value",
+        "learn",
+        "insight"
+      ],
+      "icon": "/images/lightning-talks.png",
+      "people": "2+",
+      "time": "minimum 5 mins, can be up to 90 minutes for a Lightning talk event",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Limit Work in Progress",
+      "subtitle": "Pipes that aren't clogged increase the flow through the system",
+      "slug": "limit-work-in-progress",
+      "path": "/practice/limit-work-in-progress/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/valves.jpg",
+      "people": "1",
+      "time": "0",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Manage Flow",
+      "subtitle": "Optimize the processing work items",
+      "slug": "manage-flow",
+      "path": "/practice/manage-flow/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/pullstuckcar.jpg",
+      "people": "2+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "MBOs (Management by Objective)",
+      "subtitle": "Improves employee motivation and commitment. ",
+      "slug": "mbos-management-by-objective",
+      "path": "/practice/mbos-management-by-objective/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/mbos.jpeg"
+    },
+    {
+      "title": "Means to End",
+      "subtitle": "Define and communicate Vision, Mission, Strategy, Goals, Tactics & Objectives",
+      "slug": "means-to-end",
+      "path": "/practice/means-to-end/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/means2end.png",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Measuring Psychological Safety",
+      "subtitle": "How to measure the Psychological Safety in teams and organisations",
+      "slug": "measuring-psychological-safety",
+      "path": "/practice/measuring-psychological-safety/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/stagedive.jpg",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Meditaci\u00f3n ",
+      "subtitle": "Generar emociones positivas para el equipo y ayudar a desarrollar una mentalidad emp\u00e1tica hacia los miembros del equipo.",
+      "slug": "meditacion",
+      "path": "/practice/meditacion/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/meditation.jpeg"
+    },
+    {
+      "title": "Meditation",
+      "subtitle": "Generate positive emotions for the team and help to develop an empathetic mindset towards team members",
+      "slug": "meditation-to-generate-positive-emotions-for-the-team",
+      "path": "/practice/meditation-to-generate-positive-emotions-for-the-team/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/meditation.jpg",
+      "people": "2+",
+      "time": "15 minutes ",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Mentorship",
+      "subtitle": "Resource mentors and mentees with structured mentoring.",
+      "slug": "mentorship",
+      "path": "/practice/mentorship/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture"
+      ],
+      "icon": "/images/mentorship-kick-off-open-pattern-mentorship-agreement.jpg",
+      "people": "2+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Metrics Based Process Mapping (MBPM)",
+      "subtitle": "Map your process in detail and collect key baseline metrics",
+      "slug": "metrics-based-process-mapping",
+      "path": "/practice/metrics-based-process-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/mbpm_original.png",
+      "people": "2+",
+      "time": "2+ hours",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Minimum Viable Product (MVP)",
+      "subtitle": "MVP/ETP - Develop, Get feedback, Repeat",
+      "slug": "minimum-viable-product-mvp",
+      "path": "/practice/minimum-viable-product-mvp/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/mvp.jpg"
+    },
+    {
+      "title": "Mission Statements",
+      "subtitle": "Capture and define an inspirational purpose of an organization as the starting point of a strategy development process",
+      "slug": "mission-statements",
+      "path": "/practice/mission-statements/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/graphic-for-opl-mission-statement.png",
+      "people": "2+ ",
+      "time": "2-4 hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Mob Programming",
+      "subtitle": "Like pair programming but with the whole team",
+      "slug": "mob-programming",
+      "path": "/practice/mob-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/mobprogramming_original.png",
+      "people": "3+",
+      "time": "Varies",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Monte Carlo Simulation",
+      "subtitle": "Assess and manage project uncertainty and risk, enabling better decision-making and improving project outcomes.",
+      "slug": "monte-carlo-simulation",
+      "path": "/practice/monte-carlo-simulation/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/monte-carlo.jpeg",
+      "people": "2+",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Mood Board",
+      "subtitle": "Find and share inspiration for solutions, features, and/or design elements",
+      "slug": "mood-board",
+      "path": "/practice/mood-board/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/mood-board.png",
+      "people": "1-10",
+      "time": "1 hour",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Mood Marbles",
+      "subtitle": "A mechanism for gauging team sentiment",
+      "slug": "mood-marbles",
+      "path": "/practice/mood-marbles/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/mood-marbles.jpeg",
+      "people": "2-100+",
+      "time": "Ongoing",
+      "difficulty": "easy"
+    },
+    {
+      "title": "MoSCow Method",
+      "subtitle": " The objective of using the MoSCoW method is to prioritize and categorize requirements or features based on their importance and relevance to a project. ",
+      "slug": "moscow-method",
+      "path": "/practice/moscow-method/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "methods"
+      ],
+      "icon": "/images/moscow_matrix.png",
+      "people": "The number of people participating in a MoSCoW session can vary based on the complexity of the project, the number of stakeholders, and the level of detail required in the prioritization process.",
+      "time": "60 mins",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Motivation Mapping",
+      "subtitle": "Understanding the motivation",
+      "slug": "motivation-mapping",
+      "path": "/practice/motivation-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "value"
+      ],
+      "icon": "/images/motivationmapping.png"
+    },
+    {
+      "title": "Moving Motivators",
+      "subtitle": "Uncover what motivates your colleagues and yourself",
+      "slug": "moving-motivators",
+      "path": "/practice/moving-motivators/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/2018-09-28-08.04.09.jpg",
+      "people": "1+",
+      "time": "30 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "MSPOTs (Mission, Strategy, Plays, Omissions & Targets)",
+      "subtitle": "Set product goals when you need to unite your team around a strategic vision. ",
+      "slug": "mspots-mission-strategy-plays-omissions-targets",
+      "path": "/practice/mspots-mission-strategy-plays-omissions-targets/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/ricardo-arce-cy_tckr5bek-unsplash.jpg"
+    },
+    {
+      "title": "Mutation Testing",
+      "subtitle": "Mutation testing is used to design new software tests and evaluate the quality of existing software tests.",
+      "slug": "mutation-testing",
+      "path": "/practice/mutation-testing/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/mutation-testing.png"
+    },
+    {
+      "title": "NCTs (Narrative, Commitment, Task)",
+      "subtitle": "Give more context around goals as to \u2018why\u2019 they were defined",
+      "slug": "ncts-narrative-commitment-task",
+      "path": "/practice/ncts-narrative-commitment-task/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/kelly-sikkema-1_rzl8bgbm-unsplash.jpg"
+    },
+    {
+      "title": "Network Mapping",
+      "subtitle": "Build a network of relationships in your organization or team",
+      "slug": "network-mapping",
+      "path": "/practice/network-mapping/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/networkmapping_original.png",
+      "people": "4+",
+      "time": "15min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "News Headlines aka Cover Story",
+      "subtitle": "From idea to essential product features and outcomes",
+      "slug": "news-headlines-aka-cover-story",
+      "path": "/practice/news-headlines-aka-cover-story/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/cover-story.png",
+      "people": "2+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Niko Niko Calendar",
+      "subtitle": "Are a visual tool that helps managers and teams measure happiness and motivation (Mood).",
+      "slug": "niko-niko-board",
+      "path": "/practice/niko-niko-board/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/niko-niko-calendar.jpg",
+      "people": "3+",
+      "time": "5 minutes per day",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Non-Functional Requirements Map",
+      "subtitle": "A collaborative approach for capturing non-functional requirements",
+      "slug": "non-functional-requirements-map",
+      "path": "/practice/non-functional-requirements-map/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/nonfunctionalreqs_original.png",
+      "people": "2+",
+      "time": "30 mins - 2 hours depending on the complexity of the system under consideration",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "North Star Framework",
+      "subtitle": "Helps achieve alignment on the 'why' and overall purpose.",
+      "slug": "north-star-framework",
+      "path": "/practice/north-star-framework/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/northstar-dcp8.2.png",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Objectives & Key Results (OKRs)",
+      "subtitle": "Align people around a shared ambitious goal and then maintain focus through measuring progress regularly",
+      "slug": "objectives-key-results-okrs",
+      "path": "/practice/objectives-key-results-okrs/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure",
+        "culture"
+      ],
+      "icon": "/images/okr-triangle-1-.png",
+      "people": "1+",
+      "time": "Typically 3 months cycles, that run back-to-back",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Observability",
+      "subtitle": "Handling the unknown unknowns.",
+      "slug": "observability",
+      "path": "/practice/observability/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/observability_original.png"
+    },
+    {
+      "title": "Offboarding",
+      "subtitle": "Practice destroying and re-creating your applications",
+      "slug": "off-boarding",
+      "path": "/practice/off-boarding/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/axel-ahoi-hjeesk4ksds-unsplash.jpg",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "One Minute Mindfulness",
+      "subtitle": "Calm the mind and body to help team members manage stress levels",
+      "slug": "one-minute-mindfulness",
+      "path": "/practice/one-minute-mindfulness/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/one-minute-mindfulness.png",
+      "time": "1 minute",
+      "difficulty": "easy"
+    },
+    {
+      "title": "One-Pager",
+      "subtitle": "Communicate objectives clearly, establish shared understanding and create enthusiasm for an initiative ",
+      "slug": "one-pager",
+      "path": "/practice/one-pager/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/onepager.png",
+      "people": "The Team needed to deliver the initiative/project/product or at least representatives of all capabilities required",
+      "time": "Creating a one-pager typically takes 1-2 hours, depending on complexity. Should be continuously updated as long as the initiative is ongoing.",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "One-word story",
+      "subtitle": "This practice sharpens the ability of a team to listen and progress collectively.",
+      "slug": "one-word-story",
+      "path": "/practice/one-word-story/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/tell-a-story.webp",
+      "people": "2+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Open Decision Framework",
+      "subtitle": "How to make transparent, inclusive, and customer-centric decisions",
+      "slug": "open-decision-framework",
+      "path": "/practice/open-decision-framework/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/odf.png"
+    },
+    {
+      "title": "Open Leadership Mindset",
+      "subtitle": "A specific fusion of behaviors and mindsets characterizes the next generation of leaders.",
+      "slug": "open-decision-making",
+      "path": "/practice/open-decision-making/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/pic-students-working-on-project.jpg",
+      "time": "Depends on the size of an initiative, objective or decision to be taken.",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Open Leader Persona",
+      "subtitle": " Identify the mindset, challenges, behaviours, and strengths of open leaders",
+      "slug": "open-leader-persona",
+      "path": "/practice/open-leader-persona/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/screenshot-2023-07-25-at-14.32.05.png",
+      "people": "2",
+      "time": "25mins+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Opportunity Solution Tree",
+      "subtitle": "Show how your product solutions map back to a desired outcome",
+      "slug": "opportunity-solution-tree",
+      "path": "/practice/opportunity-solution-tree/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/opp-solution-tree.jpg",
+      "people": "3+",
+      "time": "30-90 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "The Organum",
+      "subtitle": "Structuring project knowledge to save time and reduce cognitive overload.",
+      "slug": "organum",
+      "path": "/practice/organum/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/speam-activities.jpg"
+    },
+    {
+      "title": "Outcome Mapping",
+      "subtitle": "Quickly create alignment, focus, and clarity with a group",
+      "slug": "outcome-mapping",
+      "path": "/practice/outcome-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/outcome-map.png",
+      "people": "2+",
+      "time": "2 hours to start, further iterations can be 30-90 mins",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Painstorming",
+      "subtitle": "Uncover the friction, frustrations, and obstacles in your users' or team's journey to identify high-value opportunities for improvement.",
+      "slug": "painstorming",
+      "path": "/practice/painstorming/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/painstorming.png",
+      "time": "30m"
+    },
+    {
+      "title": "Pair Programming",
+      "subtitle": "Increasing the knowledge sharing and communication between team members",
+      "slug": "pair-programming",
+      "path": "/practice/pair-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture"
+      ],
+      "icon": "/images/pairprogramming_original.png",
+      "people": "2",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Parking Lot (Car Park)",
+      "subtitle": "A visible area to help track important items, ideas, questions, and issues that may not be important to discuss at the time, but the group does wish to discuss later.",
+      "slug": "parking-lot-car-park",
+      "path": "/practice/parking-lot-car-park/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/parking-lot-example2.png",
+      "people": "2+",
+      "time": "varies",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Personal User Manuals",
+      "subtitle": "Connecting with colleagues in a deep and meaningful way",
+      "slug": "personal-user-manuals",
+      "path": "/practice/personal-user-manuals/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/manual-3684460_1280.jpg",
+      "people": "1",
+      "difficulty": "easy"
+    },
+    {
+      "title": "PESTEL Analysis",
+      "subtitle": "Understand your environment",
+      "slug": "pestel-analysis",
+      "path": "/practice/pestel-analysis/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/pestel.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Pick-Play-Pass",
+      "subtitle": "Gamify group engagement",
+      "slug": "pick-play-pass",
+      "path": "/practice/pick-play-pass/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/pickplaypassicon.png",
+      "people": "2+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Ping-Pong Programming",
+      "subtitle": "Where Pair Programming meets TDD",
+      "slug": "ping-pong-programming",
+      "path": "/practice/ping-pong-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/ping-pong-programming-tile.png",
+      "people": "2+"
+    },
+    {
+      "title": "Plan Your Trip",
+      "subtitle": "Manage risks by considering the 4Cs: Costs, Consequences, Context, and Choices.",
+      "slug": "plan-your-trip",
+      "path": "/practice/plan-your-trip/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/woodland-trail-1229089.jpg",
+      "time": "10 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Plus, Minus, Interesting (PMI +-?) Retro",
+      "subtitle": "A quick team retrospective, or way to evaluate ideas",
+      "slug": "pmi",
+      "path": "/practice/pmi/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/screenshot-2025-06-17-at-2.27.47-pm.png",
+      "people": "1+",
+      "time": "30 mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Priority Sliders",
+      "subtitle": "Facilitate conversations about relative priorities to focus upcoming activities",
+      "slug": "priority-sliders",
+      "path": "/practice/priority-sliders/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/prioritysliders_original.png",
+      "people": "2+",
+      "time": "30 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Proto-Persona",
+      "subtitle": "Define your target users",
+      "slug": "proto-persona",
+      "path": "/practice/proto-persona/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/persona1.png",
+      "people": "2+",
+      "time": "30 min - 1 hour depends on the complexity",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Purpose to practice (P2P) ",
+      "subtitle": "Enables stakeholders to collaboratively shape the success of their initiative. ",
+      "slug": "purpose-to-practice-p2p",
+      "path": "/practice/purpose-to-practice-p2p/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate",
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/p2p-worksheet-liberating-structures.jpeg",
+      "people": "2+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Quote Wall",
+      "subtitle": "A collection of quotes or phrases captured from the team that may be motivational, inspiring, or down-right hilarious!",
+      "slug": "quote-wall",
+      "path": "/practice/quote-wall/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/post-it-notes-1284667_1920.jpg",
+      "people": "2+",
+      "time": "Ad Hoc",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Raison d'\u00eatre",
+      "subtitle": "Defining the teams reason for being",
+      "slug": "raison-detre",
+      "path": "/practice/raison-detre/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/steps.jpg",
+      "people": "5+",
+      "time": "20 Minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Rapid Value Stream Mapping",
+      "subtitle": "Quickly visualize and measure end-to-end flow to reveal the most critical focal point for performance improvement",
+      "slug": "rapid-value-stream-mapping",
+      "path": "/practice/rapid-value-stream-mapping/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "measure",
+        "insight"
+      ],
+      "icon": "/images/simplified-value-stream-map.png",
+      "people": "<12",
+      "time": "2 hours for the first time, subsequent mappings can be 90mins or less",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Realtime Retrospective",
+      "subtitle": "Getting feedback faster and improving the overall experience of your event.",
+      "slug": "realtime-retrospective",
+      "path": "/practice/realtime-retrospective/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/realtimeretro_original.png",
+      "people": "2+",
+      "time": "one week",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Relative Sizing",
+      "subtitle": "Facilitate conversation and gain shared alignment on sizing of complexity and value",
+      "slug": "relative-estimation",
+      "path": "/practice/relative-estimation/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/relativesizing_original.png",
+      "people": "2+",
+      "time": "Varies",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Backlog Filter",
+      "subtitle": "Identify and action high complexity backlog items in any context.",
+      "slug": "remote-af-backlog-filter",
+      "path": "/practice/remote-af-backlog-filter/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "value"
+      ],
+      "icon": "/images/remoteaf-backlog-filter.png",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Retrospectives",
+      "subtitle": "Reflect, inspect and adapt ways of working to drive continuous team improvement",
+      "slug": "retrospectives",
+      "path": "/practice/retrospectives/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/retrooriginal.png"
+    },
+    {
+      "title": "Risk Management",
+      "subtitle": "Identify potential problems that might occur during the course of your project and identify ways of avoiding them. Risks, which are occurring, will become issues.",
+      "slug": "risk-issue-management",
+      "path": "/practice/risk-issue-management/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/img_1606.jpg",
+      "people": "2+",
+      "time": "60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Risk Radar",
+      "subtitle": "Keep risks in view for effective monitoring and control ",
+      "slug": "risk-radar-monitoring-and-controlling-risks",
+      "path": "/practice/risk-radar-monitoring-and-controlling-risks/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/istockphoto-1330287885-612x612.jpg"
+    },
+    {
+      "title": "ROAM Boards",
+      "subtitle": "A Foundational Practice for Risk Management",
+      "slug": "roam-boards",
+      "path": "/practice/roam-boards/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/arboretum.jpg",
+      "time": "30-60 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Rose Chart",
+      "subtitle": "Identify knowledge gaps and create learning focus areas for team members",
+      "slug": "rose-chart",
+      "path": "/practice/rose-chart/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/rose-chart-example.png",
+      "people": "1 - 100+",
+      "time": "30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Rose, Thorn, Bud",
+      "subtitle": "Understand what's working, what's not, and areas of opportunity",
+      "slug": "rose-thorn-bud",
+      "path": "/practice/rose-thorn-bud/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "insight",
+        "measure"
+      ],
+      "icon": "/images/rose-thorn-bud.png",
+      "people": "2-20",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Scenario Casting",
+      "subtitle": "Get a handle on a complex and elusive domain.",
+      "slug": "scenario-casting",
+      "path": "/practice/scenario-casting/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/opl-scenariocasting-historic-maritime-map.png",
+      "people": "1+",
+      "time": "30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Scrum",
+      "subtitle": "A delivery framework for deliver value early and often",
+      "slug": "scrum",
+      "path": "/practice/scrum/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/scrum.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Security checklist",
+      "subtitle": "Shift left security by running through a checklist during code review. ",
+      "slug": "security-checklist",
+      "path": "/practice/security-checklist/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/glenn-carstens-peters-rlw-uc03gwc-unsplash.jpg"
+    },
+    {
+      "title": "Service Blueprint",
+      "subtitle": "A business process diagram analyzed from the people perspective.",
+      "slug": "service-blueprint",
+      "path": "/practice/service-blueprint/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/service_design_blueprint.png",
+      "people": "3+",
+      "time": "4+ Hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Service Level Indicators",
+      "subtitle": "Quantify the quality of your service",
+      "slug": "service-level-indicators",
+      "path": "/practice/service-level-indicators/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/slaslosli_original.png"
+    },
+    {
+      "title": "Seven So-Whats",
+      "subtitle": "Critical thinking to help uncover the consequences of fresh ideas ",
+      "slug": "seven-so-whats",
+      "path": "/practice/seven-so-whats/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/7sowhats..jpg",
+      "people": "1+",
+      "time": "30 minutes",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Showcase",
+      "subtitle": "An event to demonstrate and show the outputs and outcomes of a team's work over a recent time period",
+      "slug": "showcase",
+      "path": "/practice/showcase/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/showcaseoriginal.png",
+      "people": "2+",
+      "time": "1 hour",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Silent Brainstorming / Brainwriting ",
+      "subtitle": "Generate greater diversity of ideas and foster inclusivity",
+      "slug": "silent-brainstorming-brainwriting",
+      "path": "/practice/silent-brainstorming-brainwriting/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "value"
+      ],
+      "icon": "/images/silentbrainwriting-openpracticelibrary.jpg",
+      "people": "2+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "SMART Goals ",
+      "subtitle": "Setting SMART objectives ensure that your goals hit 5 key criteria, to ensure progress. ",
+      "slug": "smart-goals",
+      "path": "/practice/smart-goals/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/hand-writing-definition-smart-goal-setting-notebook.jpg"
+    },
+    {
+      "title": "Social Contract",
+      "subtitle": "Build a constructive, fun team culture",
+      "slug": "social-contract",
+      "path": "/practice/social-contract/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/socialcontract_original.png",
+      "people": "3+",
+      "time": "10 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Spaghetti Wall",
+      "subtitle": "An always-open space for collaborating on new problems and ideas",
+      "slug": "spaghetti-wall",
+      "path": "/practice/spaghetti-wall/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/wall-of-ideas.jpeg",
+      "people": "2+",
+      "time": "Constant",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Split Testing - A/B Testing",
+      "subtitle": "Quantitative testing of two alternative designs to learn which better leads to a specific goal",
+      "slug": "split-testing-a-b-testing",
+      "path": "/practice/split-testing-a-b-testing/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/abtestingoriginal.png",
+      "people": "2+",
+      "time": "Several days",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Split Testing - Multivari Testing",
+      "subtitle": "Quantitatively test how multiple factors influence the success of a design",
+      "slug": "split-testing-multivari-testing",
+      "path": "/practice/split-testing-multivari-testing/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/steve-harvey-702421-unsplash.jpg",
+      "time": "2-12 weeks",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Stacey Matrix",
+      "subtitle": "Decide on a management approach by evaluating the level of agreement and certainty.",
+      "slug": "stacey-matrix",
+      "path": "/practice/stacey-matrix/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/dfinegood-stacey-matrix-3-scaled-e1590521113869.jpg",
+      "people": "2+",
+      "time": "1",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Stakeholder Map",
+      "subtitle": "Create a stakeholders map to build a communication plan",
+      "slug": "stakeholder-map",
+      "path": "/practice/stakeholder-map/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/stakeholder-map-1.jpg",
+      "people": "2+",
+      "time": "~1h of preparation to identify the attendees and prepare the canvas before the session. ~1 Hours to facilitate the session",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Stakeholder Mapping (Mobius Outcome Delivery)",
+      "subtitle": "Who is impacted and has a stake in the game?",
+      "slug": "stakeholder-mapping",
+      "path": "/practice/stakeholder-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "value"
+      ],
+      "icon": "/images/stakeholdermapping.png"
+    },
+    {
+      "title": "Stakeholder RACI Map",
+      "subtitle": "Clearly define the roles and responsibilities of stakeholders in a project or initiative, ensuring alignment, transparency, and efficiency in decision-making.",
+      "slug": "stakeholder-raci-map",
+      "path": "/practice/stakeholder-raci-map/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/logo-raci.png",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Stakeholders Interview",
+      "subtitle": "Help identify concrete objectives, targets and main priority areas",
+      "slug": "stakeholders-interview",
+      "path": "/practice/stakeholders-interview/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/screenshot-2021-02-05-at-16.11.47.png"
+    },
+    {
+      "title": "Start At The End",
+      "subtitle": "Describe what success looks like and use this to define the goal of effort",
+      "slug": "start-at-the-end",
+      "path": "/practice/start-at-the-end/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/all-icons_-start-end.png",
+      "people": "3+",
+      "time": "30 - 60 mins",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Start With Why",
+      "subtitle": "Connect to your purpose",
+      "slug": "start-with-why",
+      "path": "/practice/start-with-why/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/golden-circle.png",
+      "people": "1+",
+      "time": "1 day to 1 year",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Stop the World Event",
+      "subtitle": "Empower team members to stop everything when they feel engagement is off course",
+      "slug": "stop-the-world-event",
+      "path": "/practice/stop-the-world-event/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/stoptheworld_original.png"
+    },
+    {
+      "title": "Story Kick-offs",
+      "subtitle": "The act of explaining a story to the pair of developers right before they pick it up.",
+      "slug": "story-kick-offs",
+      "path": "/practice/story-kick-offs/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/story-kickoff.jpeg",
+      "people": "3+",
+      "time": "1-20 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Story RePointing",
+      "subtitle": "Improve Story Pointing over time",
+      "slug": "story-repointing",
+      "path": "/practice/story-repointing/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/sizing_cards.jpg",
+      "people": "3+",
+      "time": "1-3 min per Story",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Storytelling Framework",
+      "subtitle": "Morph ideas into impactful, emotive stories to resonate with your audience.",
+      "slug": "storytelling-framework",
+      "path": "/practice/storytelling-framework/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/fireplace-storytelling.jpg"
+    },
+    {
+      "title": "Strategic Pre-Mortem",
+      "subtitle": "Identify risks and failure points *before* you begin. ",
+      "slug": "strategic-pre-mortem",
+      "path": "/practice/strategic-pre-mortem/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/griffin-quinn-pw49mq_0u8-unsplash.jpg"
+    },
+    {
+      "title": "Strategy Design",
+      "subtitle": "Turn chaos into clarity",
+      "slug": "strategy-design",
+      "path": "/practice/strategy-design/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/example_ecosystem.jpg"
+    },
+    {
+      "title": "SWOT Analysis",
+      "subtitle": "Review business strengths, weaknesses, opportunities, and threats.",
+      "slug": "swot-analysis-strengths-weaknesses-opportunities-threats",
+      "path": "/practice/swot-analysis-strengths-weaknesses-opportunities-threats/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/swot_wikimedia.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "System Context Mapping",
+      "subtitle": "Understand and model the scope and environment a solution will operate in, i.e. systems and actors the solution will be interfacing with.",
+      "slug": "system-context-mapping",
+      "path": "/practice/system-context-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/screenshot-2025-10-02-at-14.43.59.png"
+    },
+    {
+      "title": "System Diagram",
+      "subtitle": "A method for describing a system at the highest level possible",
+      "slug": "system-diagram",
+      "path": "/practice/system-diagram/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/screenshot_2022-02-16_10-41-33.png",
+      "people": "1+",
+      "time": "15 minutes or more, as required to flesh out all the components of the diagram",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Systemic Consensing",
+      "subtitle": "How to find minimal viable decisions in a group",
+      "slug": "systemic-consensing",
+      "path": "/practice/systemic-consensing/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "ideate",
+        "value"
+      ],
+      "icon": "/images/20220216_180527.jpg",
+      "people": "3+",
+      "time": "Quick Vote (arm gestures, scale 0-2) < 5 minutes, larger solution spaces  >= 30 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "T2R2 - Talk, type, read, review!",
+      "subtitle": "Help everyone be heard, understood, and move to act.",
+      "slug": "t2r2-talk-type-read-review",
+      "path": "/practice/t2r2-talk-type-read-review/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/t2r2.jpg",
+      "people": "3+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Target Outcomes",
+      "subtitle": "Capture and articulate the goals and outcomes a team are striving to deliver",
+      "slug": "target-outcomes",
+      "path": "/practice/target-outcomes/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/targetoutcomes_original.png",
+      "people": "2+",
+      "time": "30 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Team Canvas",
+      "subtitle": "Achieve better team alignment, collaboration, and productivity.",
+      "slug": "team-canvas",
+      "path": "/practice/team-canvas/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/team-canvas.png",
+      "time": "1.5 Hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Team Empowerment Agreement",
+      "subtitle": "Accelerate confident decision-making and reduce bottlenecks by clarifying boundaries to foster autonomy, trust, and accountability.",
+      "slug": "team-empowerment-agreement",
+      "path": "/practice/team-empowerment-agreement/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/people-2569234_1280.jpg",
+      "people": "2",
+      "time": "30mins + (depends on the team size)",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Team Identity",
+      "subtitle": "Converting groups of individuals into high performing teams",
+      "slug": "team-identity",
+      "path": "/practice/team-identity/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/teamidentity_original.png",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Team Sentiment",
+      "subtitle": "Track the mood of a team with visible feedback",
+      "slug": "team-sentiment",
+      "path": "/practice/team-sentiment/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/teamsentiment_original.png"
+    },
+    {
+      "title": "Team Workspaces",
+      "subtitle": "How to create the right workspace(s) for high-performing teams",
+      "slug": "team-spaces",
+      "path": "/practice/team-spaces/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/teamworkspaces_original.png",
+      "people": "1+",
+      "time": "4 weeks (lead time), 1 day (setup)",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Team Story ",
+      "subtitle": "Tracing the evolution of your teams.",
+      "slug": "team-story-tracing-the-evolution-of-teams",
+      "path": "/practice/team-story-tracing-the-evolution-of-teams/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/screenshot-2023-07-25-at-13.19.36.png",
+      "people": "2+",
+      "time": "30-90 mins (depends on the team size)",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Team Success Beacon",
+      "subtitle": "Gather team sentiment and observations to incite team discussions",
+      "slug": "team-success-beacon",
+      "path": "/practice/team-success-beacon/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/screen-shot-2021-09-20-at-2.46.35-pm.png",
+      "time": "30 mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Technical Debt",
+      "subtitle": "The cost of reworking quickly implemented solutions",
+      "slug": "technical-debt",
+      "path": "/practice/technical-debt/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "value",
+        "methods"
+      ],
+      "icon": "/images/Tech debt Radar.jpg"
+    },
+    {
+      "title": "Test Automation",
+      "subtitle": "Shortening the feedback loop and increasing the quality of code.",
+      "slug": "test-automation",
+      "path": "/practice/test-automation/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/testautomation_original.png",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Test Driven Development",
+      "subtitle": "Improving your software in short development cycles.",
+      "slug": "test-driven-development",
+      "path": "/practice/test-driven-development/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/testdrivendevelopment_original.png",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "The Art Gallery",
+      "subtitle": "A collection of doodles that are captured from the team",
+      "slug": "the-art-gallery",
+      "path": "/practice/the-art-gallery/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/abstract-art-artist-820673.jpg",
+      "people": "2+",
+      "time": "Ad Hoc",
+      "difficulty": "easy"
+    },
+    {
+      "title": "The Big Picture",
+      "subtitle": "A simple workshop for getting shared understanding in a complex space",
+      "slug": "the-big-picture",
+      "path": "/practice/the-big-picture/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/big-pic.png",
+      "people": "3+",
+      "time": "60mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "The Flow Engineering Game",
+      "subtitle": "Introduce a group to rapid Value Stream Mapping in 30 mins or less.",
+      "slug": "the-flow-engineering-game",
+      "path": "/practice/the-flow-engineering-game/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/opl-flow-eng-game2.png",
+      "time": "30 mins",
+      "difficulty": "easy"
+    },
+    {
+      "title": "The Matrix of Principles",
+      "subtitle": "A reflection tool to capture how stakeholders understand Deming's 14 Management Principles.",
+      "slug": "the-matrix-of-principles",
+      "path": "/practice/the-matrix-of-principles/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/2018-09-25-09.18.25.jpg",
+      "people": "1+",
+      "time": "30 min",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "The RICE Scoring Model",
+      "subtitle": "The RICE Scoring Model is used for prioritizing projects or decisions.",
+      "slug": "the-rice-scoring-model",
+      "path": "/practice/the-rice-scoring-model/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/rice-scoring-method-2x-1024x536.jpg",
+      "people": "2+"
+    },
+    {
+      "title": "The Theory of Constraints",
+      "subtitle": "\u201cAny improvements made anywhere besides the bottleneck are an illusion.\u201d ",
+      "slug": "the-theory-of-constraints",
+      "path": "/practice/the-theory-of-constraints/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/three-contract-management-bottlenecks-eliminated-by-automation.png",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Threat Modeling",
+      "subtitle": "A practice to learn What Could Go Wrong and What Are We Going To Do About It",
+      "slug": "threat-modeling",
+      "path": "/practice/threat-modeling/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/data-flow-diagram-elements.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Tribute Wall",
+      "subtitle": "Share and spread feedback to the whole team.",
+      "slug": "tribute-wall",
+      "path": "/practice/tribute-wall/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/img_4285.jpg",
+      "people": "1+",
+      "time": "30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Ubiquitous Language",
+      "subtitle": "Unambigulously define the term and concepts of a business domain.",
+      "slug": "ubiquitous-language",
+      "path": "/practice/ubiquitous-language/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "learn"
+      ],
+      "icon": "/images/ubiquitous_language_galaxy_stable_difussion.jpeg",
+      "difficulty": "easy"
+    },
+    {
+      "title": "UI Design Workshop",
+      "subtitle": "Quickly sketch rough ideas for the user interface.",
+      "slug": "ui-design-workshop",
+      "path": "/practice/ui-design-workshop/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/ui-donal.png",
+      "people": "2+",
+      "time": "30 min - 1 hour",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Usability Testing",
+      "subtitle": "Observe and learn from real users",
+      "slug": "usability-testing",
+      "path": "/practice/usability-testing/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/usabilitytestingoriginal-honourilaria.png",
+      "people": "2+",
+      "time": "30 minutes",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "User Persona",
+      "subtitle": "Develop detailed profiles of target users to inform and guide product design and development.",
+      "slug": "user-persona",
+      "path": "/practice/user-persona/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/screenshot-2023-11-27-at-3.23.30-pm.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "User Story Mapping & Value Slicing",
+      "subtitle": "Create lightweight release plans by slicing value out of collections of features",
+      "slug": "user-story-mapping",
+      "path": "/practice/user-story-mapping/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/valueslicingoriginal.png"
+    },
+    {
+      "title": "Unicorn, Skunk, Rat (USR)",
+      "subtitle": "Ensure your meeting/workshop stays on track",
+      "slug": "usr",
+      "path": "/practice/usr/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/usr-small.png",
+      "people": "4+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "V2MOMs (Vision, Values, Methods, Obstacles, & Measures)",
+      "subtitle": "Enable communication of strategy, especially when you need strong top-down alignment. ",
+      "slug": "v2moms-vision-values-methods-obstacles-measures",
+      "path": "/practice/v2moms-vision-values-methods-obstacles-measures/",
+      "mobiusTag": "discovery",
+      "tags": [],
+      "icon": "/images/diego-ph-fiq0tet6llw-unsplash.jpg"
+    },
+    {
+      "title": "Virtual Obeya Design Studio",
+      "subtitle": "Create a centralized digital hub (\"Obeya\") to aggregate and radiate critical information across teams. ",
+      "slug": "virtual-obeya-design-studio",
+      "path": "/practice/virtual-obeya-design-studio/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/jan-jakub-nanista-uhyrjkpsshk-unsplash.jpg"
+    },
+    {
+      "title": "Virtual Office",
+      "subtitle": "Identify pre-existing dynamics and build team spirit when forming a new team",
+      "slug": "virtual-office",
+      "path": "/practice/virtual-office/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/virtual-office_cover.jpg",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Vision Statement",
+      "subtitle": "Capture and define a strategic destination for strategy or enterprise engagement  ",
+      "slug": "vision-statement",
+      "path": "/practice/vision-statement/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/graphic-for-opl-vision-statement.png",
+      "people": "2+",
+      "time": "1-3 hours",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Visualisation of Work",
+      "subtitle": "Visually represent all aspects of your team's work",
+      "slug": "visualisation-of-work",
+      "path": "/practice/visualisation-of-work/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/visualizationofwork_original.png"
+    },
+    {
+      "title": "Value Stream Mapping",
+      "subtitle": "Visual Representation of how work flows through your system, with associated metrics to inform improvement decisions.",
+      "slug": "vsm-and-mbpm",
+      "path": "/practice/vsm-and-mbpm/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/vsm.jpg",
+      "people": "<10",
+      "time": "2 - 3 Days",
+      "difficulty": "hard"
+    },
+    {
+      "title": "VUE your priorities",
+      "subtitle": "Identify Value, Urgency, and Effort to prioritise the items in your backlog or ToDo list.",
+      "slug": "vue-your-priorities",
+      "path": "/practice/vue-your-priorities/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/johncutler-vue-miro.png"
+    },
+    {
+      "title": "Wardley Mapping",
+      "subtitle": "Strategic decisioning through visualization of a value chain's evolution.",
+      "slug": "wardley-mapping",
+      "path": "/practice/wardley-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "insight",
+        "learn"
+      ],
+      "icon": "/images/wardleymap.jpg",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Weighted Shortest Job First",
+      "subtitle": "Practice for quantitatively assessing and agreeing backlog prioritisation",
+      "slug": "weighted-shortest-job-first",
+      "path": "/practice/weighted-shortest-job-first/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/wsjf_original.png",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Westrums Cultural Typology Assessment",
+      "subtitle": "Organisational culture bears a predictive relationship with safety and performance",
+      "slug": "westrums-cultural-typology-assessment",
+      "path": "/practice/westrums-cultural-typology-assessment/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/meghan-lamle-rupbbdebcfs-unsplash.jpg"
+    },
+    {
+      "title": "What If...",
+      "subtitle": "Lightly challenge rules and norms to spur innovation",
+      "slug": "what-if",
+      "path": "/practice/what-if/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/what-if-template.png",
+      "people": "1-20",
+      "time": "15-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Wheel-of-Misfortune",
+      "subtitle": "A game that aims to build confidence via simulated outage scenarios.",
+      "slug": "wheel-of-misfortune",
+      "path": "/practice/wheel-of-misfortune/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "learn",
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/fposter-small-wall_texture-product-750x1000.u5.jpg",
+      "time": "2+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Where to Start",
+      "subtitle": "Solve the problem of choosing properly which product should be treated in a digital transformation journey",
+      "slug": "where-to-start",
+      "path": "/practice/where-to-start/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "value",
+        "culture"
+      ],
+      "icon": "/images/where-to-start.jpeg",
+      "people": "5+",
+      "time": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Whole Product Plotting",
+      "subtitle": "A visual approach for scoping the most important features of a product/service.",
+      "slug": "whole-product-plotting",
+      "path": "/practice/whole-product-plotting/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/whole-product.jpg",
+      "people": "2+",
+      "time": "60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Why do we exist",
+      "subtitle": "Achieve a shared understanding of the organizational purpose",
+      "slug": "why-do-we-exist",
+      "path": "/practice/why-do-we-exist/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "culture",
+        "insight",
+        "learn"
+      ],
+      "icon": "/images/screenshot-2023-07-25-at-12.27.46.png",
+      "people": "2+",
+      "time": "Depends on the group size but we recommend 30-40 mins including wholesome meaningful discussions",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "World Coffee",
+      "subtitle": "To leverage our collective intelligence to generate fresh perspectives and actionable ideas on the central theme.",
+      "slug": "world-coffee",
+      "path": "/practice/world-coffee/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/world-coffee.jpeg",
+      "time": "Minimun Time 90 mins Standard Time: 2.5 to 4 Hours (rounds of 20-30 minutes each)",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Yes! And...",
+      "subtitle": "Improvise to create more good ideas, and build strong team work skills.",
+      "slug": "yes-and",
+      "path": "/practice/yes-and/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/yes-and.jpeg",
+      "people": "4+",
+      "time": "1-2 hours",
+      "difficulty": "easy"
+    }
+  ]
+}

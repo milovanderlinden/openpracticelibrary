@@ -1,0 +1,59 @@
+{% extends "page.html" %}
+{% import "macros.html" as m %}
+
+{% block title %}{{ page.title }} | {{ config.title }}{% endblock title %}
+{% block description %}{{ page.extra.subtitle | default(value="") }}{% endblock description %}
+
+{% block og_image %}
+{%- set hero_image = page.extra.jumbotron | default(value=page.extra.icon) -%}
+{%- if hero_image -%}
+{%- if hero_image is starting_with("http") -%}
+{{ hero_image | safe }}
+{%- else -%}
+{{ get_url(path=hero_image | trim_start(pat="/")) | safe }}
+{%- endif -%}
+{%- else -%}
+{%- if config.extra.default_og_image is starting_with("http") -%}
+{{ config.extra.default_og_image }}
+{%- else -%}
+{{ get_url(path=config.extra.default_og_image | trim_start(pat="/")) | safe }}
+{%- endif -%}
+{%- endif -%}
+{% endblock og_image %}
+
+{% block content %}
+{% set tag = page.extra.mobiusTag | default(value="foundation") | lower %}
+{% set hero_image = page.extra.jumbotron | default(value=page.extra.icon) %}
+
+{%- if hero_image -%}
+{%- if hero_image is starting_with("http") -%}
+{%- set hero_image_url = hero_image -%}
+{%- else -%}
+{%- set hero_image_url = get_url(path=hero_image | trim_start(pat="/")) -%}
+{%- endif -%}
+<section class="practice-hero">
+  <div class="flex flex-col md:flex-row">
+    <figure class="practice-hero__media md:w-1/2">
+      <img
+        src="{{ hero_image_url | safe }}"
+        alt="{{ page.extra.jumbotronAlt | default(value=page.title) }}"
+        class="h-56 w-full object-cover sm:h-72 md:h-full md:min-h-[24rem]"
+      >
+    </figure>
+    <div class="practice-hero__content {{ m::mobius_gradient(tag=tag) }} flex flex-col justify-center px-6 py-8 text-white md:w-1/2 md:px-10 md:py-10">
+      {% include "partials/practice-hero-content.html" %}
+    </div>
+  </div>
+</section>
+{%- else -%}
+<section class="{{ m::mobius_gradient(tag=tag) }} py-12 text-white">
+  <div class="content-width">
+    {% include "partials/practice-hero-content.html" %}
+  </div>
+</section>
+{%- endif -%}
+
+<article class="content-width py-8 prose-opl">
+  {{ page.content | safe }}
+</article>
+{% endblock content %}

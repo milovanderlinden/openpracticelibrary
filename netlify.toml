@@ -1,0 +1,14 @@
+[build]
+  publish = "public"
+  command = "./scripts/build.sh"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[context.deploy-preview]
+  command = "./scripts/build.sh"
+  publish = "public"
+
+[context.production]
+  command = "./scripts/build.sh"
+  publish = "public"
