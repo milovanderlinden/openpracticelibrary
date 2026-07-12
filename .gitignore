@@ -26,4 +26,10 @@ yarn-error.log
 # Local Netlify folder
 .netlify
 
+# Book export output (see npm run export:book)
+book/output/
+
+# uv virtual environment (see pyproject.toml)
+.venv/
+
 .env*

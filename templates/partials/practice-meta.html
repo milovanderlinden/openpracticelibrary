@@ -43,9 +43,9 @@
     <dd class="mt-1">
       {% if area_info %}
       <span class="font-medium">{{ area_info.label }}</span>
-      <div class="mt-2 flex flex-wrap gap-2">
+      <div class="mt-2 flex flex-wrap items-center gap-2">
         {% if area_info.mobius %}
-        <a href="{{ m::tag_path(tag=area_info.mobius) }}" class="practice-card__badge practice-card__badge--{{ area_info.mobius }} practice-tag-mobius--on-dark">{{ m::fix_mobius_label(tag=area_info.mobius) | upper }}</a>
+        <a href="{{ m::tag_path(tag=area_info.mobius) }}" class="{{ m::mobius_btn_class(tag=area_info.mobius, selected=true) }} practice-tag-mobius--on-dark">{{ m::mobius_icon(tag=area_info.mobius, class="h-4 w-4 shrink-0") }} {{ m::fix_mobius_label(tag=area_info.mobius) | upper }}</a>
         {% endif %}
         {% for area_tag in area_info.tags %}
         <a href="{{ m::tag_path(tag=area_tag) }}" class="practice-tag--on-dark">{{ m::tag_label(tag=area_tag) }}</a>
@@ -60,7 +60,7 @@
 </dl>
 {% else %}
 <section class="content-width pb-2" aria-label="Practice details">
-  <dl class="grid gap-3 rounded-lg border border-neutral-200 bg-white p-4 text-sm sm:grid-cols-2">
+  <dl class="practice-meta-panel grid gap-3 sm:grid-cols-2">
     {% if page.extra.area %}
     {% set area_key = page.extra.area %}
     {% set area_info = areas[area_key] | default(value=false) %}

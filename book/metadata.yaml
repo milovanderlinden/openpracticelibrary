@@ -1,0 +1,18 @@
+title: "Open Practice Library"
+subtitle: "Practices for the Mobius Loop"
+version: "1.0.0-draft"
+license: "CC BY 4.0"
+mobius_order:
+  - foundation
+  - discovery
+  - options
+  - delivery
+mobius_labels:
+  foundation: Foundation
+  discovery: Discover
+  options: Decide
+  delivery: Deliver
+editorial_pages:
+  - editorial.md
+  - contribution-guide.md
+  - cms.md

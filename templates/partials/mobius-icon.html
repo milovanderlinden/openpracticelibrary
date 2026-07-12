@@ -1,0 +1,18 @@
+{% set icon_selected = selected | default(value="all") %}
+
+<span class="mobius-icon" aria-hidden="true">
+  <span class="mobius-icon__top">
+    <span class="mobius-icon__segment mobius-icon__segment--discovery {% if icon_selected == 'discovery' or icon_selected == 'all' %}text-mobiusDiscover{% else %}text-neutral-400{% endif %}">
+      {% include "partials/mobius-svg/discovery.html" %}
+    </span>
+    <span class="mobius-icon__segment mobius-icon__segment--options {% if icon_selected == 'options' or icon_selected == 'all' %}text-mobiusDecide{% else %}text-neutral-400{% endif %}">
+      {% include "partials/mobius-svg/options.html" %}
+    </span>
+    <span class="mobius-icon__segment mobius-icon__segment--delivery {% if icon_selected == 'delivery' or icon_selected == 'all' %}text-mobiusDeliver{% else %}text-neutral-400{% endif %}">
+      {% include "partials/mobius-svg/delivery.html" %}
+    </span>
+  </span>
+  <span class="mobius-icon__segment mobius-icon__segment--foundation {% if icon_selected == 'foundation' or icon_selected == 'all' %}text-mobiusFoundation{% else %}text-neutral-400{% endif %}">
+    {% include "partials/mobius-svg/foundation.html" %}
+  </span>
+</span>

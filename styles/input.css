@@ -8,11 +8,11 @@
   }
 
   body {
-    @apply bg-neutral-50 font-sans text-neutral-900 antialiased;
+    @apply bg-neutral-50 font-sans text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
   }
 
   a {
-    @apply text-primary hover:text-primary-light;
+    @apply text-primary hover:text-primary-light dark:text-primary-light dark:hover:text-white;
   }
 }
 
@@ -42,11 +42,11 @@
   }
 
   .btn-grey {
-    @apply btn border-2 border-transparent bg-neutral-300 text-neutral-900 hover:border-primary hover:bg-neutral-400 hover:text-neutral-900;
+    @apply btn border-2 border-transparent bg-neutral-300 text-neutral-900 hover:border-primary hover:bg-neutral-400 hover:text-neutral-900 dark:bg-neutral-700 dark:text-neutral-100 dark:hover:bg-neutral-600;
   }
 
   .btn-grey-outline {
-    @apply btn border-2 border-neutral-400 bg-white font-semibold text-neutral-800 shadow-sm hover:border-primary hover:bg-neutral-50 hover:text-neutral-800;
+    @apply btn border-2 border-neutral-400 bg-white font-semibold text-neutral-800 shadow-sm hover:border-primary hover:bg-neutral-50 hover:text-neutral-800 dark:border-neutral-600 dark:bg-neutral-900 dark:text-neutral-100 dark:hover:bg-neutral-800;
   }
 
   .practice-tag--on-dark {
@@ -54,7 +54,7 @@
   }
 
   .practice-tag--light {
-    @apply inline-flex items-center rounded-full border-2 border-neutral-400 bg-white px-3 py-1.5 text-sm font-semibold lowercase text-neutral-800 no-underline shadow-sm transition hover:border-primary hover:text-primary;
+    @apply inline-flex items-center rounded-full border-2 border-neutral-400 bg-white px-3 py-1.5 text-sm font-semibold lowercase text-neutral-800 no-underline shadow-sm transition hover:border-primary hover:text-primary dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100 dark:hover:border-primary-light dark:hover:text-primary-light;
   }
 
   .practice-tag-mobius--on-dark {
@@ -70,23 +70,23 @@
   }
 
   .prose-opl {
-    @apply max-w-none leading-relaxed;
+    @apply max-w-none leading-relaxed dark:text-neutral-200;
   }
 
   .prose-opl h2 {
-    @apply mb-4 mt-8 text-2xl font-semibold;
+    @apply mb-4 mt-8 text-2xl font-semibold dark:text-neutral-100;
   }
 
   .prose-opl h3 {
-    @apply mb-3 mt-6 text-xl font-semibold;
+    @apply mb-3 mt-6 text-xl font-semibold dark:text-neutral-100;
   }
 
   .prose-opl h4 {
-    @apply mb-2 mt-4 text-lg font-semibold;
+    @apply mb-2 mt-4 text-lg font-semibold dark:text-neutral-100;
   }
 
   .prose-opl blockquote {
-    @apply my-4 border-l-4 border-primary/30 pl-4 text-neutral-700;
+    @apply my-4 border-l-4 border-primary/30 pl-4 text-neutral-700 dark:border-primary-light/40 dark:text-neutral-300;
   }
 
   .prose-opl blockquote h2,
@@ -101,6 +101,15 @@
 
   .prose-opl img {
     @apply my-4 w-full rounded-lg shadow;
+  }
+
+  .prose-opl__media-grid {
+    @apply mb-4 grid grid-cols-1 items-start gap-4 md:grid-cols-2;
+  }
+
+  .prose-opl__media-grid .media-embed,
+  .prose-opl__media-grid img {
+    @apply my-0 w-full;
   }
 
   .prose-opl ul {
@@ -121,12 +130,12 @@
 
   .prose-opl th,
   .prose-opl td {
-    @apply break-words border border-neutral-200 px-3 py-3 align-top sm:px-4;
+    @apply break-words border border-neutral-200 px-3 py-3 align-top sm:px-4 dark:border-neutral-700;
     overflow-wrap: anywhere;
   }
 
   .prose-opl thead th {
-    @apply bg-neutral-100 font-semibold text-neutral-900;
+    @apply bg-neutral-100 font-semibold text-neutral-900 dark:bg-neutral-800 dark:text-neutral-100;
   }
 
   .prose-opl--comparison-table table {
@@ -231,7 +240,7 @@
   }
 
   .practice-card {
-    @apply flex h-full flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg;
+    @apply flex h-full flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg dark:bg-neutral-900 dark:shadow-neutral-950/50;
   }
 
   .practice-card > a {
@@ -266,8 +275,20 @@
     @apply flex flex-1 flex-col p-4;
   }
 
+  .practice-card__title {
+    @apply text-lg font-semibold text-neutral-900 dark:text-neutral-100;
+  }
+
+  .practice-card__subtitle {
+    @apply mt-1 flex-1 text-sm text-neutral-600 dark:text-neutral-400;
+  }
+
+  .practice-card__meta {
+    @apply mt-2 text-xs text-neutral-500 dark:text-neutral-500;
+  }
+
   .practice-card__footer {
-    @apply mt-auto border-t border-neutral-100 px-4 pb-4 pt-3;
+    @apply mt-auto border-t border-neutral-100 px-4 pb-4 pt-3 dark:border-neutral-800;
   }
 
   .practice-card__media--foundation {
@@ -291,7 +312,7 @@
   }
 
   .practice-card__tag {
-    @apply inline-flex rounded-full border-2 border-neutral-400 bg-white px-3 py-1 text-xs font-semibold lowercase text-neutral-800 no-underline shadow-sm transition hover:border-primary hover:text-primary;
+    @apply inline-flex rounded-full border-2 border-neutral-400 bg-white px-3 py-1 text-xs font-semibold lowercase text-neutral-800 no-underline shadow-sm transition hover:border-primary hover:text-primary dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-200 dark:hover:border-primary-light dark:hover:text-primary-light;
   }
 
   .practice-card__badge--foundation {
@@ -311,7 +332,7 @@
   }
 
   .practice-hero__media {
-    @apply bg-neutral-200;
+    @apply bg-neutral-200 dark:bg-neutral-800;
   }
 
   .practice-hero__media img {
@@ -319,15 +340,16 @@
   }
 
   .mobius-info-card {
-    @apply flex flex-col rounded-lg bg-white p-4 shadow;
+    /* Sized for mobius.md (all) — tallest card on narrow viewports */
+    @apply flex min-h-[20.5rem] flex-col rounded-lg bg-white p-4 shadow dark:bg-neutral-900 dark:shadow-neutral-950/40 md:min-h-0;
   }
 
   .mobius-info-card__content.prose-opl {
-    @apply text-sm text-neutral-600;
+    @apply flex-1 text-sm text-neutral-600 dark:text-neutral-400;
   }
 
   .mobius-info-card__content.prose-opl h1 {
-    @apply mb-2 mt-0 text-lg font-semibold text-neutral-900;
+    @apply mb-2 mt-0 text-lg font-semibold text-neutral-900 dark:text-neutral-100;
   }
 
   .mobius-info-card__content.prose-opl p {
@@ -335,7 +357,7 @@
   }
 
   .mobius-info-card__footer {
-    @apply mt-3 border-t border-neutral-100 pt-3 text-center text-sm text-neutral-500;
+    @apply mt-3 border-t border-neutral-100 pt-3 text-center text-sm text-neutral-500 dark:border-neutral-800 dark:text-neutral-400;
   }
 
   .mobius-info-card__footer.prose-opl p {
@@ -343,11 +365,11 @@
   }
 
   .mobius-section {
-    @apply my-4 overflow-hidden rounded-lg border border-neutral-200 bg-white shadow-sm;
+    @apply my-4 overflow-hidden rounded-lg border border-neutral-200 bg-white shadow-sm dark:border-neutral-700 dark:bg-neutral-900;
   }
 
   .mobius-section__summary {
-    @apply flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-4 text-lg font-semibold text-neutral-900 sm:px-10 lg:px-12;
+    @apply flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-4 text-lg font-semibold text-neutral-900 sm:px-10 lg:px-12 dark:text-neutral-100;
   }
 
   .mobius-section__summary::-webkit-details-marker {
@@ -355,7 +377,7 @@
   }
 
   .mobius-section__chevron {
-    @apply shrink-0 text-sm text-neutral-500 transition-transform duration-200;
+    @apply shrink-0 text-sm text-neutral-500 transition-transform duration-200 dark:text-neutral-400;
   }
 
   .mobius-section[open] .mobius-section__chevron {
@@ -363,7 +385,261 @@
   }
 
   .mobius-section__content {
-    @apply border-t border-neutral-100 px-6 pb-6 pt-4 sm:px-10 lg:px-12;
+    @apply border-t border-neutral-100 px-6 pb-4 pt-3 sm:px-10 lg:px-12 dark:border-neutral-800;
+  }
+
+  .mobius-section__layout {
+    @apply grid grid-cols-1 items-start justify-items-start gap-3 md:grid-cols-[auto_auto_auto] md:gap-4;
+  }
+
+  .mobius-section__info {
+    @apply w-full md:w-auto md:max-w-sm lg:max-w-md;
+  }
+
+  .mobius-section__filters {
+    @apply flex w-full flex-col gap-2 md:w-auto md:min-w-[9.5rem];
+  }
+
+  .mobius-section__filters .btn {
+    @apply w-full justify-start whitespace-nowrap;
+  }
+
+  .mobius-loop {
+    @apply shrink-0;
+  }
+
+  .mobius-loop__top {
+    display: grid;
+    grid-template-columns: 88fr 158fr 88fr;
+    align-items: end;
+    gap: 2px;
+  }
+
+  .mobius-loop__top > a {
+    display: block;
+    min-width: 0;
+    line-height: 0;
+  }
+
+  .mobius-loop__top svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .mobius-loop__segment--options {
+    transform: translateY(-0.2rem);
+  }
+
+  .mobius-loop__segment--foundation {
+    margin-top: 0.5rem;
+  }
+
+  /* Mobius loop brand colors stay the same in dark mode */
+  .mobius-loop a {
+    transition: color 150ms ease;
+  }
+
+  .mobius-loop a.mobius-loop__link--inactive,
+  .dark .mobius-loop a.mobius-loop__link--inactive {
+    color: theme("colors.neutral.400");
+  }
+
+  .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--foundation:hover,
+  .dark .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--foundation:hover {
+    color: theme("colors.mobiusFoundation.DEFAULT");
+  }
+
+  .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--discovery:hover,
+  .dark .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--discovery:hover {
+    color: theme("colors.mobiusDiscover.DEFAULT");
+  }
+
+  .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--options:hover,
+  .dark .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--options:hover {
+    color: theme("colors.mobiusDecide.DEFAULT");
+  }
+
+  .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--delivery:hover,
+  .dark .mobius-loop a.mobius-loop__link--inactive.mobius-loop__segment--delivery:hover {
+    color: theme("colors.mobiusDeliver.DEFAULT");
+  }
+
+  .mobius-loop a.text-mobiusFoundation,
+  .dark .mobius-loop a.text-mobiusFoundation {
+    color: theme("colors.mobiusFoundation.DEFAULT");
+  }
+
+  .mobius-loop a.text-mobiusFoundation:hover,
+  .dark .mobius-loop a.text-mobiusFoundation:hover {
+    color: theme("colors.mobiusFoundation.dark");
+  }
+
+  .mobius-loop a.text-mobiusDiscover,
+  .dark .mobius-loop a.text-mobiusDiscover {
+    color: theme("colors.mobiusDiscover.DEFAULT");
+  }
+
+  .mobius-loop a.text-mobiusDiscover:hover,
+  .dark .mobius-loop a.text-mobiusDiscover:hover {
+    color: theme("colors.mobiusDiscover.dark");
+  }
+
+  .mobius-loop a.text-mobiusDecide,
+  .dark .mobius-loop a.text-mobiusDecide {
+    color: theme("colors.mobiusDecide.DEFAULT");
+  }
+
+  .mobius-loop a.text-mobiusDecide:hover,
+  .dark .mobius-loop a.text-mobiusDecide:hover {
+    color: theme("colors.mobiusDecide.dark");
+  }
+
+  .mobius-loop a.text-mobiusDeliver,
+  .dark .mobius-loop a.text-mobiusDeliver {
+    color: theme("colors.mobiusDeliver.DEFAULT");
+  }
+
+  .mobius-loop a.text-mobiusDeliver:hover,
+  .dark .mobius-loop a.text-mobiusDeliver:hover {
+    color: theme("colors.mobiusDeliver.dark");
+  }
+
+  .dark a.btn-mobius-foundation {
+    border-color: transparent;
+    background-color: theme("colors.mobiusFoundation.DEFAULT");
+    color: #fff;
+  }
+
+  .dark a.btn-mobius-foundation:hover {
+    border-color: theme("colors.primary.DEFAULT");
+    background-color: theme("colors.mobiusFoundation.dark");
+    color: #fff;
+  }
+
+  .dark a.btn-mobius-discover {
+    border-color: transparent;
+    background-color: theme("colors.mobiusDiscover.DEFAULT");
+    color: #fff;
+  }
+
+  .dark a.btn-mobius-discover:hover {
+    border-color: theme("colors.primary.DEFAULT");
+    background-color: theme("colors.mobiusDiscover.dark");
+    color: #fff;
+  }
+
+  .dark a.btn-mobius-decide {
+    border-color: transparent;
+    background-color: theme("colors.mobiusDecide.DEFAULT");
+    color: #fff;
+  }
+
+  .dark a.btn-mobius-decide:hover {
+    border-color: theme("colors.primary.DEFAULT");
+    background-color: theme("colors.mobiusDecide.dark");
+    color: #fff;
+  }
+
+  .dark a.btn-mobius-deliver {
+    border-color: transparent;
+    background-color: theme("colors.mobiusDeliver.DEFAULT");
+    color: #fff;
+  }
+
+  .dark a.btn-mobius-deliver:hover {
+    border-color: theme("colors.primary.DEFAULT");
+    background-color: theme("colors.mobiusDeliver.dark");
+    color: #fff;
+  }
+
+  .dark a.practice-card__badge {
+    color: #fff;
+  }
+
+  .dark a.practice-card__badge:hover {
+    color: #fff;
+  }
+
+  .dark a.practice-card__badge--foundation {
+    background-color: theme("colors.mobiusFoundation.DEFAULT");
+  }
+
+  .dark a.practice-card__badge--discovery {
+    background-color: theme("colors.mobiusDiscover.DEFAULT");
+  }
+
+  .dark a.practice-card__badge--options {
+    background-color: theme("colors.mobiusDecide.DEFAULT");
+  }
+
+  .dark a.practice-card__badge--delivery {
+    background-color: theme("colors.mobiusDeliver.DEFAULT");
+  }
+
+  .dark .practice-hero__content a,
+  .dark .bg-hero-gradient-1 a,
+  .dark .bg-hero-gradient-2 a,
+  .dark .bg-hero-gradient-3 a,
+  .dark .bg-hero-gradient-4 a,
+  .dark .bg-hero-gradient-grey a {
+    color: #fff;
+  }
+
+  .dark .practice-hero__content a:hover,
+  .dark .bg-hero-gradient-1 a:hover,
+  .dark .bg-hero-gradient-2 a:hover,
+  .dark .bg-hero-gradient-3 a:hover,
+  .dark .bg-hero-gradient-4 a:hover,
+  .dark .bg-hero-gradient-grey a:hover {
+    color: rgb(255 255 255 / 0.9);
+  }
+
+  .dark .practice-hero__content a.practice-tag--on-dark,
+  .dark .bg-hero-gradient-1 a.practice-tag--on-dark,
+  .dark .bg-hero-gradient-2 a.practice-tag--on-dark,
+  .dark .bg-hero-gradient-3 a.practice-tag--on-dark,
+  .dark .bg-hero-gradient-4 a.practice-tag--on-dark,
+  .dark .bg-hero-gradient-grey a.practice-tag--on-dark {
+    color: theme("colors.neutral.800");
+    background-color: #fff;
+  }
+
+  .dark .practice-hero__content a.practice-tag--on-dark:hover,
+  .dark .bg-hero-gradient-1 a.practice-tag--on-dark:hover,
+  .dark .bg-hero-gradient-2 a.practice-tag--on-dark:hover,
+  .dark .bg-hero-gradient-3 a.practice-tag--on-dark:hover,
+  .dark .bg-hero-gradient-4 a.practice-tag--on-dark:hover,
+  .dark .bg-hero-gradient-grey a.practice-tag--on-dark:hover {
+    color: theme("colors.neutral.800");
+    background-color: theme("colors.neutral.100");
+  }
+
+  .dark .practice-hero__content a.btn-mobius-foundation,
+  .dark .practice-hero__content a.btn-mobius-discover,
+  .dark .practice-hero__content a.btn-mobius-decide,
+  .dark .practice-hero__content a.btn-mobius-deliver,
+  .dark .bg-hero-gradient-1 a.btn-mobius-foundation,
+  .dark .bg-hero-gradient-1 a.btn-mobius-discover,
+  .dark .bg-hero-gradient-1 a.btn-mobius-decide,
+  .dark .bg-hero-gradient-1 a.btn-mobius-deliver,
+  .dark .bg-hero-gradient-2 a.btn-mobius-foundation,
+  .dark .bg-hero-gradient-2 a.btn-mobius-discover,
+  .dark .bg-hero-gradient-2 a.btn-mobius-decide,
+  .dark .bg-hero-gradient-2 a.btn-mobius-deliver,
+  .dark .bg-hero-gradient-3 a.btn-mobius-foundation,
+  .dark .bg-hero-gradient-3 a.btn-mobius-discover,
+  .dark .bg-hero-gradient-3 a.btn-mobius-decide,
+  .dark .bg-hero-gradient-3 a.btn-mobius-deliver,
+  .dark .bg-hero-gradient-4 a.btn-mobius-foundation,
+  .dark .bg-hero-gradient-4 a.btn-mobius-discover,
+  .dark .bg-hero-gradient-4 a.btn-mobius-decide,
+  .dark .bg-hero-gradient-4 a.btn-mobius-deliver {
+    color: #fff;
+  }
+
+  .site-header {
+    @apply sticky top-0 z-drawer border-b border-neutral-200 bg-white shadow-sm dark:border-neutral-700 dark:bg-neutral-900;
   }
 
   .site-header__inner {
@@ -379,31 +655,132 @@
   }
 
   .site-header__link {
-    @apply shrink-0 whitespace-nowrap rounded px-3 py-2 text-sm font-medium text-neutral-700 no-underline transition hover:bg-neutral-100 hover:text-primary;
+    @apply shrink-0 whitespace-nowrap rounded px-3 py-2 text-sm font-medium text-neutral-700 no-underline transition hover:bg-neutral-100 hover:text-primary dark:text-neutral-200 dark:hover:bg-neutral-800 dark:hover:text-primary-light;
   }
 
   .site-header__divider {
-    @apply mx-1 h-5 w-px shrink-0 bg-neutral-200;
+    @apply mx-1 h-5 w-px shrink-0 bg-neutral-200 dark:bg-neutral-700;
   }
 
   .site-header__actions {
-    @apply shrink-0 items-center;
+    @apply ml-auto shrink-0 items-center md:ml-0;
+  }
+
+  .site-header__theme-btn {
+    @apply flex h-10 w-10 items-center justify-center rounded-md text-neutral-700 transition hover:bg-neutral-100 dark:text-neutral-200 dark:hover:bg-neutral-800;
+  }
+
+  .mobius-section--header .mobius-section__summary {
+    display: none;
+  }
+
+  .mobius-icon {
+    display: block;
+    width: 2.25rem;
+    line-height: 0;
+  }
+
+  .mobius-icon__top {
+    display: grid;
+    grid-template-columns: 88fr 158fr 88fr;
+    align-items: end;
+    gap: 1px;
+  }
+
+  .mobius-icon__segment {
+    display: block;
+    min-width: 0;
+  }
+
+  .mobius-icon__segment--options {
+    transform: translateY(-0.04rem);
+  }
+
+  .mobius-icon__segment--foundation {
+    display: block;
+    margin-top: 0.125rem;
+  }
+
+  .mobius-icon svg {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
   .site-header__search-row {
-    @apply border-t border-neutral-100 px-4 pb-3 pt-2 sm:px-8 lg:px-12;
+    @apply items-center gap-3 border-t border-neutral-100 px-4 pb-3 pt-2 sm:px-8 lg:px-12 dark:border-neutral-800;
+  }
+
+  .site-header__mobius-toggle {
+    @apply flex h-9 w-11 shrink-0 items-center justify-center rounded-md bg-transparent p-1 transition hover:bg-neutral-100 dark:hover:bg-neutral-800;
+  }
+
+  .site-header__mobius {
+    @apply hidden border-t-0 md:block;
+  }
+
+  .site-header__mobius--open {
+    @apply border-t border-neutral-100 dark:border-neutral-800;
+  }
+
+  .site-header__mobius .mobius-section {
+    @apply my-0 rounded-none border-0 shadow-none;
+  }
+
+  .site-header__mobius .mobius-section__summary {
+    @apply px-4 py-3 sm:px-8 lg:px-12;
+  }
+
+  .site-header__mobius .mobius-section__content {
+    @apply px-4 pb-3 sm:px-8 lg:px-12;
   }
 
   .site-header__search-input {
-    @apply w-full rounded-md border border-neutral-300 bg-white px-3 py-1.5 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary;
+    @apply w-full rounded-md border border-neutral-300 bg-white px-3 py-1.5 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100 dark:placeholder:text-neutral-500;
   }
 
   .site-header__menu-btn {
-    @apply ml-auto flex h-10 w-10 shrink-0 items-center justify-center rounded-md text-neutral-700 transition hover:bg-neutral-100;
+    @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-md text-neutral-700 transition hover:bg-neutral-100 dark:text-neutral-200 dark:hover:bg-neutral-800;
+  }
+
+  .site-header__mobile {
+    @apply border-t border-neutral-200 dark:border-neutral-700;
+  }
+
+  .site-header__mobile-heading {
+    @apply text-xs font-semibold uppercase tracking-wider text-primary dark:text-primary-light;
+  }
+
+  .site-header__mobile-divider {
+    @apply my-3 border-neutral-200 dark:border-neutral-700;
   }
 
   .site-header__mobile-link {
-    @apply block rounded px-2 py-2 text-sm text-neutral-700 no-underline hover:bg-neutral-100;
+    @apply block rounded px-2 py-2 text-sm text-neutral-700 no-underline hover:bg-neutral-100 dark:text-neutral-200 dark:hover:bg-neutral-800;
+  }
+
+  .practice-search {
+    @apply w-full rounded border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100 dark:placeholder:text-neutral-500;
+  }
+
+  .practice-meta-panel {
+    @apply rounded-lg border border-neutral-200 bg-white p-4 text-sm dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .practice-meta-panel dt {
+    @apply font-semibold uppercase tracking-wide text-neutral-500 dark:text-neutral-400;
+  }
+
+  .practice-meta-panel dd {
+    @apply mt-1 text-neutral-800 dark:text-neutral-200;
+  }
+
+  .site-footer {
+    @apply border-t border-neutral-200 bg-white dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .site-footer__license {
+    @apply mt-6 text-center text-sm text-neutral-600 dark:text-neutral-400;
   }
 
   .footer-social {
@@ -411,7 +788,7 @@
   }
 
   .footer-social__link {
-    @apply inline-flex h-10 w-10 items-center justify-center rounded-full text-neutral-600 no-underline transition hover:bg-neutral-100 hover:text-primary;
+    @apply inline-flex h-10 w-10 items-center justify-center rounded-full text-neutral-600 no-underline transition hover:bg-neutral-100 hover:text-primary dark:text-neutral-400 dark:hover:bg-neutral-800 dark:hover:text-primary-light;
   }
 
   .footer-social__icon {

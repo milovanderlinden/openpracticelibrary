@@ -123,7 +123,7 @@ Avoid building a social contract that encourages antagonistic, command-and-contr
 
 ## Media
 
-https://www.youtube.com/o1le81ZgVLk
+{{ youtube(id="o1le81ZgVLk") }}
 
 ![](/images/social-contract.jpg)
 

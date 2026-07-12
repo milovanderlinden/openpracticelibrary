@@ -11,7 +11,13 @@
           return href;
         }
         const id = url.searchParams.get("v");
-        return id ? `https://www.youtube.com/embed/${id}` : null;
+        if (id) {
+          return `https://www.youtube.com/embed/${id}`;
+        }
+        const pathMatch = url.pathname.match(/^\/([A-Za-z0-9_-]{11})$/);
+        if (pathMatch) {
+          return `https://www.youtube.com/embed/${pathMatch[1]}`;
+        }
       }
     } catch {
       return null;

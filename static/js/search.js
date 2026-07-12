@@ -50,7 +50,7 @@ function cardMetaHtml(practice) {
     items.push(`<span class="capitalize">${practice.difficulty}</span>`);
   }
   if (!items.length) return "";
-  return `<p class="mt-2 text-xs text-neutral-500">${items.join(" · ")}</p>`;
+  return `<p class="practice-card__meta">${items.join(" · ")}</p>`;
 }
 
 function cardHtml(practice) {
@@ -74,8 +74,8 @@ function cardHtml(practice) {
           </div>
         </div>
         <div class="practice-card__body">
-          <h3 class="text-lg font-semibold text-neutral-900" data-testid="practicetitle">${practice.title}</h3>
-          <p class="mt-1 flex-1 text-sm text-neutral-600">${practice.subtitle || ""}</p>
+          <h3 class="practice-card__title" data-testid="practicetitle">${practice.title}</h3>
+          <p class="practice-card__subtitle">${practice.subtitle || ""}</p>
           ${cardMetaHtml(practice)}
         </div>
       </a>

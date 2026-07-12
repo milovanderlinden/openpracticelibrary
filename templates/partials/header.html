@@ -1,6 +1,6 @@
 {% import "macros.html" as m %}
 
-<header class="site-header sticky top-0 z-drawer border-b border-neutral-200 bg-white shadow-sm" data-testid="drawer">
+<header class="site-header" data-testid="drawer">
   <div class="site-header__inner">
     <a href="{{ m::localize_path(path='/') }}" class="site-header__logo shrink-0">
       <img src="{{ get_url(path='images/opl-logo.png') | safe }}" alt="Open Practice Library" class="h-10" data-testid="site-logo">
@@ -16,40 +16,65 @@
       <a href="{{ m::localize_path(path='/page/contribution-guide/') }}" class="site-header__link">{{ i18n.nav_contributing }}</a>
     </nav>
 
-    <button
-      type="button"
-      class="site-header__menu-btn md:hidden"
-      data-mobile-nav-toggle
-      data-testid="drawerActions"
-      aria-expanded="false"
-      aria-controls="mobile-nav"
-      aria-label="Toggle menu"
-    >
-      <svg class="h-6 w-6 site-header__menu-icon-open" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-      <svg class="hidden h-6 w-6 site-header__menu-icon-close" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-    </button>
+    <div class="site-header__actions flex items-center gap-1">
+      {% include "partials/theme-toggle.html" %}
+      <button
+        type="button"
+        class="site-header__menu-btn md:hidden"
+        data-mobile-nav-toggle
+        data-testid="drawerActions"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle menu"
+      >
+        <svg class="h-6 w-6 site-header__menu-icon-open" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="hidden h-6 w-6 site-header__menu-icon-close" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
   </div>
 
   {% set library_extra = section.extra | default(value=page.extra | default(value=false)) %}
   {% if library_extra and library_extra.selected_tag %}
-  <div class="site-header__search-row hidden md:block">
-    {% set search_input_id = "practice-search-header" %}
-    {% set search_input_class = "site-header__search-input" %}
-    {% include "partials/practice-search-input.html" %}
+  <div class="site-header__search-row hidden md:flex">
+    <button
+      type="button"
+      class="site-header__mobius-toggle"
+      data-mobius-toggle
+      data-testid="mobius-toggle"
+      aria-expanded="false"
+      aria-controls="header-mobius-section"
+      aria-label="{{ i18n.mobius_toggle_label }}"
+    >
+      {% set selected = library_extra.selected_tag %}
+      {% include "partials/mobius-icon.html" %}
+    </button>
+    <div class="site-header__search-field min-w-0 flex-1">
+      {% set search_input_id = "practice-search-header" %}
+      {% set search_input_class = "site-header__search-input" %}
+      {% include "partials/practice-search-input.html" %}
+    </div>
+  </div>
+
+  <div class="site-header__mobius hidden md:block">
+    {% set mobius_in_header = true %}
+    {% include "partials/mobius-hero.html" %}
   </div>
   {% endif %}
 
-  <div id="mobile-nav" class="site-header__mobile hidden border-t border-neutral-200 md:hidden" aria-hidden="true">
+  <div id="mobile-nav" class="site-header__mobile hidden md:hidden" aria-hidden="true">
     <nav class="px-4 py-4" aria-label="Mobile navigation">
-      <p class="text-xs font-semibold uppercase tracking-wider text-primary">{{ i18n.nav_practices }}</p>
+      <p class="site-header__mobile-heading">{{ i18n.nav_practices }}</p>
       <a href="{{ m::localize_path(path='/') }}" class="site-header__mobile-link">{{ i18n.nav_view_library }}</a>
       <a href="{{ m::localize_path(path='/learn/') }}" class="site-header__mobile-link">{{ i18n.nav_learn_more }}</a>
       <a href="{{ m::localize_path(path='/page/contribution-guide/') }}" class="site-header__mobile-link">{{ i18n.nav_add_practice }}</a>
-      <hr class="my-3 border-neutral-200">
-      <p class="text-xs font-semibold uppercase tracking-wider text-primary">{{ i18n.nav_community }}</p>
+      <hr class="site-header__mobile-divider">
+      <p class="site-header__mobile-heading">{{ i18n.nav_community }}</p>
       <a href="{{ m::localize_path(path='/about/') }}" class="site-header__mobile-link">{{ i18n.nav_about_us }}</a>
       <a href="{{ m::localize_path(path='/blog/') }}" class="site-header__mobile-link">{{ i18n.nav_blog }}</a>
       <a href="{{ m::localize_path(path='/page/contribution-guide/') }}" class="site-header__mobile-link">{{ i18n.nav_contributing }}</a>
+      <div class="mt-4 flex items-center gap-2 border-t border-neutral-200 pt-4 dark:border-neutral-700 site-header__mobile-theme">
+        {% include "partials/theme-toggle.html" %}
+      </div>
     </nav>
   </div>
 </header>

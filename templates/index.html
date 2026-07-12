@@ -3,14 +3,14 @@
 
 {% block content %}
 <div class="w-full px-4 py-8">
-  {% include "partials/mobius-hero.html" %}
-
-  {% include "partials/filter-bar.html" %}
+  <div class="md:hidden">
+    {% include "partials/mobius-hero.html" %}
+  </div>
 
   {% set page_extra = section.extra | default(value=page.extra) %}
   {% set selected = page_extra.selected_tag | default(value="all") %}
   {% if selected != "all" and m::is_mobius_tag(tag=selected) != "1" %}
-  <h2 class="mt-6 text-2xl font-semibold capitalize">{{ m::tag_label(tag=selected) }}</h2>
+  <h2 class="mt-6 text-2xl font-semibold capitalize text-neutral-900 dark:text-neutral-100">{{ m::tag_label(tag=selected) }}</h2>
   {% endif %}
 
   <div class="my-8">

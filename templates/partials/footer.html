@@ -1,6 +1,6 @@
 {% import "macros.html" as m %}
 
-<footer class="border-t bg-white">
+<footer class="site-footer">
   <div class="mx-auto max-w-3xl px-4 py-8">
     <div class="flex flex-col items-center justify-between gap-6 md:flex-row">
       <div class="flex flex-col items-center gap-2 md:flex-row">
@@ -13,7 +13,7 @@
         {% include "partials/footer-social-icons.html" %}
       </div>
     </div>
-    <p class="mt-6 text-center text-sm text-neutral-600">
+    <p class="site-footer__license">
       {{ i18n.footer_license_prefix }}
       <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">❤ {{ i18n.footer_license_name }}</a>
       {{ i18n.footer_license_suffix }}

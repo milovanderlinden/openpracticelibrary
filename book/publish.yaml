@@ -1,0 +1,17 @@
+title: "Open Practice Library"
+subtitle: "Practices for the Mobius Loop"
+author: "Open Practice Library Community"
+lang: en
+rights: "CC BY 4.0"
+date: "2026"
+toc: true
+toc-depth: 3
+page-numbering: "1"
+papersize: us-letter
+margin:
+  x: 1in
+  y: 1in
+include-after: |
+  ---
+
+  *Open Practice Library — Practices for the Mobius Loop. Licensed under CC BY 4.0.*

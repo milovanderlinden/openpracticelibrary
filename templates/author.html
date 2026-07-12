@@ -43,7 +43,7 @@
 </section>
 
 <div class="mx-auto max-w-7xl px-4 py-8">
-  <h2 class="mb-6 text-2xl font-semibold">{{ i18n.author_practices_heading }}</h2>
+  <h2 class="mb-6 text-2xl font-semibold text-neutral-900 dark:text-neutral-100">{{ i18n.author_practices_heading }}</h2>
   <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-testid="author-practice-grid">
     {% for practice in practice_section.pages %}
       {% if author_slug in practice.extra.authors %}
