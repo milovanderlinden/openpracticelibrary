@@ -780,7 +780,7 @@
   }
 
   .site-footer__license {
-    @apply mt-6 text-center text-sm text-neutral-600 dark:text-neutral-400;
+    @apply mt-6 text-center text-xs text-neutral-600 dark:text-neutral-400;
   }
 
   .footer-social {

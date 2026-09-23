@@ -8,9 +8,8 @@ minify_html = false
 generate_feeds = true
 feed_filenames = ["atom.xml"]
 
-[markdown]
-highlight_code = true
-highlight_theme = "base16-ocean-dark"
+[markdown.highlighting]
+theme = "material-theme-ocean"
 
 [extra]
 default_og_image = "/images/opl-logo.png"
