@@ -43,7 +43,7 @@ This helps teams:
 By the end of the process, you'll have a much more comprehensive understanding of your initial idea's consequences, leading to more robust and well-considered decisions.
 
 ## Media
-{{ youtube(id="NOokE9zamQY") }}
+{{ <youtube id="NOokE9zamQY" /> }}
 
 ![](/images/TLE-Solution-Analysis-768x456.png)
 

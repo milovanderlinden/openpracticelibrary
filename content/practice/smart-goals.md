@@ -63,5 +63,5 @@ T﻿o set SMART goals, you need to ensure that any goal you draft hits the 5 cri
 Check out these great links which can help you dive a little deeper into running the SMART Goals  practice with your team, customers or stakeholders.
 
 - [The Ultimate Guide to SMART Goals](https://www.forbes.com/advisor/business/smart-goals/)
-{{ youtube(id="1-SvuFIQjK8", title="SMART Goals Overview") }}
+  {{ <youtube id="1-SvuFIQjK8" title="SMART Goals Overview" /> }}
 - [Guide & Template for SMART Goals](https://www.smartsheet.com/blog/essential-guide-writing-smart-goals#the-easiest-way-to-write-smart-goals)

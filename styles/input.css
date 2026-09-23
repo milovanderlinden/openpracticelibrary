@@ -8,7 +8,7 @@
   }
 
   body {
-    @apply bg-neutral-50 font-sans text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+    @apply bg-neutral-50 font-sans text-base text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
   }
 
   a {
@@ -224,11 +224,11 @@
   }
 
   .content-circle {
-    @apply flex h-72 w-72 flex-col items-center justify-center rounded-full border-4 border-primary p-6 text-center;
+    @apply mx-auto flex aspect-square w-72 max-w-full flex-col items-center justify-center rounded-full border-4 border-primary p-6 text-center;
   }
 
   .prose-opl .content-circle img {
-    @apply my-0 w-auto max-h-24 rounded-none shadow-none;
+    @apply my-0 w-auto max-h-24 rounded-none shadow-none dark:invert;
   }
 
   .prose-opl .content-circle h3 {

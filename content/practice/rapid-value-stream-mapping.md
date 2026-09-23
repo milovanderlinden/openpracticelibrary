@@ -124,11 +124,13 @@ T﻿o act on what you discover, either dig deeper into the constraint causes wit
 
 ![](/images/Screenshot-2024-03-06-at-12.28.16%E2%80%AFPM.png.webp)
 
-{{ youtube(id="j6BszAWckFw") }}
+{{ <youtube id="j6BszAWckFw" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Rapid Value Stream Mapping practice with your team, customers or stakeholders.
 
-{{ youtube(id="j6BszAWckFw", title="Step by step mapping guidance and context") }}
+{{ <youtube id="j6BszAWckFw" title="Step by step mapping guidance and context" /> }}
+
 - [All five maps of Flow Engineering](https://itrevolution.com/articles/the-five-maps-of-flow-engineering/)
 - [Description of Rapid Value Stream Mapping](https://www.infoq.com/articles/value-stream-management/)

@@ -7,7 +7,6 @@ extra:
   subtitle: Introduce a group to rapid Value Stream Mapping in 30 mins or less.
   authors:
   - stevepereira
-  tags: null
   mobiusTag: discovery
   icon: /images/opl-flow-eng-game2.png
   time: 30 mins

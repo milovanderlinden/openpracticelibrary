@@ -166,7 +166,8 @@ Discuss any network connections that could provide further support to the mentor
 Capture the mentor’s and mentee’s intentions for what they will do next as a consequence of the mentorship.
 
 ## Media
-{{ youtube(id="2OPpJcbUAmw") }}
+{{ <youtube id="2OPpJcbUAmw" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Mentorship practice with your team, customers or stakeholders.

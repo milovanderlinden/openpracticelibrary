@@ -76,6 +76,6 @@ Check out these great links which can help you dive a little deeper into running
 - [Retrospectives](/practice/retrospectives/)
 - [Premortem on Gamestorming.com](https://gamestorming.com/pre-mortem/)
 - [Thinking Fast And Slow, Daniel Kahneman](https://www.amazon.com/Thinking-Fast-Daniel-Kahneman-2011-10-25/dp/B01FIYNOKU/)
-{{ youtube(id="MzTNMalfyhM", title="Daniel Kahneman explaining Premortem in a 3 min video") }}
+  {{ <youtube id="MzTNMalfyhM" title="Daniel Kahneman explaining Premortem in a 3 min video" /> }}
 - [Gary Klein HBR, Performing a project premortem](https://hbr.org/2007/09/performing-a-project-premortem)
 - [Matt Botsford](https://unsplash.com/photos/wxuPH6QRvJc)

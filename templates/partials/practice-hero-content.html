@@ -12,7 +12,7 @@
       {% if github %}
       {% set github_slug = github | lower %}
       {% set author = load_data(path="authors/" ~ github_slug ~ ".json") %}
-      <li><a href="{{ m::author_path(slug=github_slug) }}" class="text-white underline-offset-2 hover:underline">{{ author.title }}</a></li>
+      <li><a href="{{ <author_path slug={github_slug} /> }}" class="text-white underline-offset-2 hover:underline">{{ author.title }}</a></li>
       {% endif %}
     {% endfor %}
   </ul>

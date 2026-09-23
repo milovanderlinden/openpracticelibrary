@@ -52,7 +52,8 @@ When there are enough examples that everyone is comfortable with what is being a
 
 ![](/images/example-mapping-2-.png)
 
-{{ youtube(id="VwvrGfWmG_U") }}
+{{ <youtube id="VwvrGfWmG_U" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Example Mapping practice with your team, customers or stakeholders.

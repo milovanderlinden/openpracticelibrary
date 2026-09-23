@@ -1,6 +1,4 @@
 {% extends "page.html" %}
-{% import "macros.html" as m %}
-
 {% block content %}
 <section class="flex min-h-[70vh] items-center justify-center bg-cover bg-center px-8 text-white sm:px-12" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('{{ get_url(path='images/hero.jpg') | safe }}');">
   <div class="content-width text-center">
@@ -27,6 +25,6 @@
 
 <div class="bg-primary px-8 py-8 text-center text-white sm:px-12 lg:px-16">
   <h2 class="text-2xl font-bold">Explore the practices</h2>
-  <a href="{{ m::localize_path(path='/') }}" class="btn-primary mt-4 bg-white text-primary">View Library</a>
+  <a href="{{ <localize_path path="/" /> }}" class="btn-primary mt-4 bg-white text-primary">View Library</a>
 </div>
 {% endblock content %}

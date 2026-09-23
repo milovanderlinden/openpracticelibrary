@@ -76,4 +76,4 @@ Check out these great links which can help you dive a little deeper into running
 
 - [Dotmocracy](https://dotmocracy.org/)
 - [Wikipedia - Dot-voting](https://en.wikipedia.org/wiki/Dot-voting)
-{{ youtube(id="Ss29XbfkKSE", title="Dot Voting: How Many Dots? - NNgroup") }}
+  {{ <youtube id="Ss29XbfkKSE" title="Dot Voting: How Many Dots? - NNgroup" /> }}

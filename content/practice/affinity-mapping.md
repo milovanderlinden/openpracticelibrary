@@ -64,9 +64,10 @@ Use an affinity diagram when you want to find categories and meta-categories wit
 - It works quite well online, it is one of the practices used in combination with others, to group ideas. - Get used to it as is is very useful in any kind of remote work. - Show an example, and allow different people to playback the results at the end to get more engagement.
 
 ## Media
-{{ youtube(id="iFXBI5NguYk") }}
+{{ <youtube id="iFXBI5NguYk" /> }}
 
-{{ youtube(id="UynxDyr0lAo") }}
+{{ <youtube id="UynxDyr0lAo" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Affinity Mapping practice with your team, customers or stakeholders.

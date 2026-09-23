@@ -56,7 +56,8 @@ Steps for a successful futurespective:
 </ol>
 
 ## Media
-{{ youtube(id="KawR6XUYZt8") }}
+{{ <youtube id="KawR6XUYZt8" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Futurespective practice with your team, customers or stakeholders.

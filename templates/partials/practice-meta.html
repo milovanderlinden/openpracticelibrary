@@ -1,5 +1,3 @@
-{% import "macros.html" as m %}
-
 {% set on_hero = on_hero | default(value=false) %}
 {% set has_participants = page.extra.participants and page.extra.participants | length > 0 %}
 {% set has_meta = page.extra.area or page.extra.people or page.extra.time or page.extra.difficulty or has_participants %}
@@ -45,10 +43,10 @@
       <span class="font-medium">{{ area_info.label }}</span>
       <div class="mt-2 flex flex-wrap items-center gap-2">
         {% if area_info.mobius %}
-        <a href="{{ m::tag_path(tag=area_info.mobius) }}" class="{{ m::mobius_btn_class(tag=area_info.mobius, selected=true) }} practice-tag-mobius--on-dark">{{ m::mobius_icon(tag=area_info.mobius, class="h-4 w-4 shrink-0") }} {{ m::fix_mobius_label(tag=area_info.mobius) | upper }}</a>
+        <a href="{{ <tag_path tag={area_info.mobius} /> }}" class="{{ <mobius_btn_class tag={area_info.mobius} selected={true} /> }} practice-tag-mobius--on-dark">{{ <mobius_icon tag={area_info.mobius} class="h-4 w-4 shrink-0" /> }} {{ <fix_mobius_label tag={area_info.mobius} upper={true} /> }}</a>
         {% endif %}
         {% for area_tag in area_info.tags %}
-        <a href="{{ m::tag_path(tag=area_tag) }}" class="practice-tag--on-dark">{{ m::tag_label(tag=area_tag) }}</a>
+        <a href="{{ <tag_path tag={area_tag} /> }}" class="practice-tag--on-dark">{{ <tag_label tag={area_tag} /> }}</a>
         {% endfor %}
       </div>
       {% else %}
@@ -71,10 +69,10 @@
         <span>{{ area_info.label }}</span>
         <div class="mt-2 flex flex-wrap gap-2">
           {% if area_info.mobius %}
-          <a href="{{ m::tag_path(tag=area_info.mobius) }}" class="practice-card__badge practice-card__badge--{{ area_info.mobius }}">{{ m::fix_mobius_label(tag=area_info.mobius) | upper }}</a>
+          <a href="{{ <tag_path tag={area_info.mobius} /> }}" class="practice-card__badge practice-card__badge--{{ area_info.mobius }}">{{ <fix_mobius_label tag={area_info.mobius} upper={true} /> }}</a>
           {% endif %}
           {% for area_tag in area_info.tags %}
-          <a href="{{ m::tag_path(tag=area_tag) }}" class="practice-card__tag">{{ m::tag_label(tag=area_tag) }}</a>
+          <a href="{{ <tag_path tag={area_tag} /> }}" class="practice-card__tag">{{ <tag_label tag={area_tag} /> }}</a>
           {% endfor %}
         </div>
         {% else %}

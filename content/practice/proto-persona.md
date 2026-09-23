@@ -69,7 +69,8 @@ Creating this ad-hoc persona allows product teams to begin designing and buildin
 
 ![](/images/Proto%20Persona.png)
 
-{{ youtube(id="rG-_N38Ho2Y") }}
+{{ <youtube id="rG-_N38Ho2Y" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Proto-Persona practice with your team, customers or stakeholders.

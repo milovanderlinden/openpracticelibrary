@@ -59,7 +59,8 @@ Stage 4: **Elevate** the constraint. Maybe you need to add capacity or resources
 Stage 5: **Repeat** the process. You've just moved the bottleneck somewhere else. Find out where that is, and start again. This is a continuous process and there will always be a bottleneck somewhere!
 
 ## Media
-{{ youtube(id="7ft3G-ZSHgo") }}
+{{ <youtube id="7ft3G-ZSHgo" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the The Theory of Constraints practice with your team, customers or stakeholders.

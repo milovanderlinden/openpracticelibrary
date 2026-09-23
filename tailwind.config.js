@@ -99,11 +99,24 @@ module.exports = {
           "linear-gradient(135deg, #ec6624 0%, #f08451 100%)",
         "hero-gradient-4":
           "linear-gradient(135deg, #76b82a 0%, #91c655 100%)",
+        "hero-gradient-brand":
+          "linear-gradient(135deg, #272c8c 0%, #5d55bd 100%)",
         "hero-gradient-grey":
           "linear-gradient(135deg, #bdbdbd 0%, #eeeeee 100%)",
       },
       zIndex: {
         drawer: "1200",
+      },
+      // Tailwind's default scale, 2px smaller per step (line heights unchanged).
+      fontSize: {
+        xs: ["0.625rem", { lineHeight: "1rem" }],
+        sm: ["0.75rem", { lineHeight: "1.25rem" }],
+        base: ["0.875rem", { lineHeight: "1.5rem" }],
+        lg: ["1rem", { lineHeight: "1.75rem" }],
+        xl: ["1.125rem", { lineHeight: "1.75rem" }],
+        "2xl": ["1.375rem", { lineHeight: "2rem" }],
+        "3xl": ["1.75rem", { lineHeight: "2.25rem" }],
+        "4xl": ["2.125rem", { lineHeight: "2.5rem" }],
       },
     },
   },

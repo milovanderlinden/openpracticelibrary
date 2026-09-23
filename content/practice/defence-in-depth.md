@@ -47,6 +47,7 @@ Considerations may include (but are not in any way limited to):
 
 Check out these great links which can help you dive a little deeper into running the Defence in Depth practice with your team, customers or stakeholders.
 
-{{ youtube(id="1vcCisj6XXw", title="Secure Design Concepts talk by Tanya Janca, which covers defence in depth as well as many other foundational software security concepts") }}
+{{ <youtube id="1vcCisj6XXw" title="Secure Design Concepts talk by Tanya Janca, which covers defence in depth as well as many other foundational software security concepts" /> }}
+
 - [The Wikipedia article on Defence in Depth](https://en.wikipedia.org/wiki/Defense_in_depth_(computing))
 - [Cloudflare's overview of Defence in Depth](https://www.cloudflare.com/en-au/learning/security/glossary/what-is-defense-in-depth/)

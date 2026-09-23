@@ -65,7 +65,7 @@ The best is to try different variations and judge which one works for what conte
 * Showcase (demonstrate process & findings)
 
 ## Media
-{{ youtube(id="K2vSQPh6MCE") }}
+{{ <youtube id="K2vSQPh6MCE" /> }}
 
 ![](/images/img_20181219_140828.jpg)
 

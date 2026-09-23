@@ -53,9 +53,9 @@ The LDJ is awesome for helping the team find areas of improvement. It helps driv
 Check out the step-by-step video from the creator of the Lightning Decision Jam (AJ&Smart) in the gallery below on how to facilitate this jazz.
 
 ## Media
-{{ youtube(id="33hBnZzoFAg") }}
+{{ <youtube id="33hBnZzoFAg" /> }}
 
-{{ youtube(id="w9MvYDaA1Bk") }}
+{{ <youtube id="w9MvYDaA1Bk" /> }}
 
 ![](/images/LDJ%202.jpeg)
 
@@ -64,7 +64,7 @@ Check out the step-by-step video from the creator of the Lightning Decision Jam 
 Check out these great links which can help you dive a little deeper into running the Lightning Decision Jam practice with your team, customers or stakeholders.
 
 - [Step-by-step blog post from the Creator of the Lightning Decision Jam (AJ&Smart)](https://uxplanet.org/lightning-decision-jam-a-workshop-to-solve-any-problem-65bb42af41dc)
-{{ youtube(id="33hBnZzoFAg", title="Step-by-step video walkthrough") }}
+  {{ <youtube id="33hBnZzoFAg" title="Step-by-step video walkthrough" /> }}
 - [Design Thinking](https://www.interaction-design.org/literature/article/what-is-design-thinking-and-why-is-it-so-popular)
 - [LDJ Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/Lightning-Decision-Jam-w-Jonathan-Courtney-ee9dqi)
 - [Design Sprint](/practice/design-sprint/)

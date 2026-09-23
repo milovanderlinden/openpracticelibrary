@@ -55,7 +55,7 @@ A usability test can be run on an existing product, a prototype, or even a compe
 - [Objectified: Smart Design OXO Good Grips Story](https://vimeo.com/106963722)
 
 ## Media
-{{ youtube(id="MPKLHDKzHQM") }}
+{{ <youtube id="MPKLHDKzHQM" /> }}
 
 ![](/images/user-testing-val.png)
 

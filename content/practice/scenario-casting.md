@@ -62,7 +62,8 @@ A *Scenario Casting* is carried out *iteratively*. Whenever you start a *new ite
 If you already have a *bulging Scenario Backlog*, you can skip step 1 (brainstorming) and move on to step 2 (prioritizing). If the highest priority scenarios seem *manageable* and each seems *interesting enough on its own*, skip step 3 (combining) and flesh out the individual scenarios directly. *Scenario Casting* can be *extensive and in-depth* or *very short and concise* - depending on your situational needs. Keep it lightweight!
 
 ## Media
-{{ youtube(id="YXmLG_rjRvg") }}
+{{ <youtube id="YXmLG_rjRvg" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Scenario Casting practice with your team, customers or stakeholders.

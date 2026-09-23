@@ -125,7 +125,8 @@ Before ending the retrospective, ask for volunteers to own next steps. For any f
 
 ![](/images/Modal-Article3.jpg)
 
-{{ youtube(id="HuR0ISFhz4g") }}
+{{ <youtube id="HuR0ISFhz4g" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the 4Ls Retrospective practice with your team, customers or stakeholders.

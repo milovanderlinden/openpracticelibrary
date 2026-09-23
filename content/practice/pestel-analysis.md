@@ -54,7 +54,8 @@ Reviewing context from multiple lenses in a single analysis builds a shared unde
 Image designed by Greg Emmerich
 
 ## Media
-{{ youtube(id="bYn4CyL3r5w") }}
+{{ <youtube id="bYn4CyL3r5w" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the PESTEL Analysis practice with your team, customers or stakeholders.

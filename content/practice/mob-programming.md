@@ -58,9 +58,9 @@ The whole team then implement the feature together by talking through the develo
 * It’s ok to have periods of silence where people are thinking and working. Someone doesn’t need to be talking throughout the session.
 
 ## Media
-{{ youtube(id="jhImlR4_Vto") }}
+{{ <youtube id="jhImlR4_Vto" /> }}
 
-{{ youtube(id="SHOVVnRB4h0") }}
+{{ <youtube id="SHOVVnRB4h0" /> }}
 
 ![](/images/mob%20programming.jpg)
 

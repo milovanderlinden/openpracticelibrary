@@ -59,7 +59,8 @@ I﻿n order to start developing an Ubiquitous Language:
 </ol>
 
 ## Media
-{{ youtube(id="pMuiVlnGqjk") }}
+{{ <youtube id="pMuiVlnGqjk" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Ubiquitous Language practice with your team, customers or stakeholders.
@@ -67,4 +68,4 @@ Check out these great links which can help you dive a little deeper into running
 - [Martin Fowler article on Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
 - [Eric Evans book: "Domain-Driven Design: Tackling Complexity in the Heart of Software"](https://www.amazon.com/exec/obidos/ASIN/0321125215/domainlanguag-20)
 - [How to develop an Ubiquitous Language](https://thedomaindrivendesign.io/developing-the-ubiquitous-language/)
-{{ youtube(id="pMuiVlnGqjk", title="What is DDD - Eric Evans - DDD Europe 2019") }}
+  {{ <youtube id="pMuiVlnGqjk" title="What is DDD - Eric Evans - DDD Europe 2019" /> }}

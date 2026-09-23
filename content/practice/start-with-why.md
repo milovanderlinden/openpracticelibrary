@@ -94,7 +94,8 @@ Red Hat used the [Open Decision Framework](https://github.com/red-hat-people-tea
 
 Check out these great links which can help you dive a little deeper into running the Start With Why practice with your team, customers or stakeholders.
 
-{{ youtube(id="u4ZoJKF_VuA", title="https://www.youtube.com/watch?v=u4ZoJKF_VuA") }}
+{{ <youtube id="u4ZoJKF_VuA" title="https://www.youtube.com/watch?v=u4ZoJKF_VuA" /> }}
+
 - [https://simonsinek.com/find-your-why/](https://simonsinek.com/find-your-why/)
 - [https://en.wikipedia.org/wiki/Start_With_Why](https://en.wikipedia.org/wiki/Start_With_Why)
 - ["Drive: The Surprising Truth About What Motivates Us"](https://en.wikipedia.org/wiki/Drive:_The_Surprising_Truth_About_What_Motivates_Us)

@@ -113,7 +113,8 @@ In an unsafe team, members compete with each other to achieve their individual g
 We all bring our unique experiences, skills and knowledge to the teams that we’re in, but may not always feel safe to share these. Psychologically safe teams ensure that members are valued for being their true selves, and therefore provide space for each individual to maximise their potential from and share their unique skills and talents. If we do not utilise all the talents of the individuals on our teams, we are missing out on valuable opportunities for delivery and innovation.
 
 ## Media
-{{ youtube(id="U_35pAviSnI") }}
+{{ <youtube id="U_35pAviSnI" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Measuring Psychological Safety practice with your team, customers or stakeholders.

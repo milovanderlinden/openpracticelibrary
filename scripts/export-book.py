@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import shutil
@@ -37,17 +38,16 @@ PAGE_DIR = CONTENT / "page"
 AUTHORS_DIR = ROOT / "data" / "authors"
 IMAGES_SRC = ROOT / "static" / "images"
 
-YOUTUBE_SHORTCODE = re.compile(
-    r"\{\{\s*youtube\s*\(\s*id\s*=\s*[\"']([^\"']+)[\"']"
-    r"(?:\s*,\s*title\s*=\s*[\"']([^\"']*)[\"'])?\s*\)\s*\}\}",
+YOUTUBE_COMPONENT = re.compile(
+    r"\{\{\s*<youtube\s+id=\"([^\"]+)\"(?:\s+title=\"([^\"]*)\")?\s*/>\s*\}\}",
     re.IGNORECASE,
 )
 CONTENT_CIRCLE = re.compile(
-    r"\{\{\s*content_circle\s*\(([^)]*)\)\s*\}\}",
+    r"\{\{\s*<content_circle\b(.*?)/>\s*\}\}",
     re.IGNORECASE,
 )
 CIRCLE_GRID = re.compile(
-    r"\{\{\s*circle_grid_(?:open|close)\s*(?:\([^)]*\))?\s*\}\}",
+    r"\{%\s*</?circle_grid\b[^%]*%\}",
     re.IGNORECASE,
 )
 MARKDOWN_LINK = re.compile(r"\[([^\]]*)\]\(([^)]+)\)")
@@ -244,15 +244,15 @@ class BookExporter:
         video_id = match.group(1)
         url = f"https://www.youtube.com/watch?v={video_id}"
         ref_id = self.registry.register(url)
-        title = match.group(2)
+        title = html.unescape(match.group(2) or "")
         label = title if title else "Watch video"
         return f"{label}{self.registry.ref_mark(ref_id)}"
 
-    def _parse_shortcode_args(self, raw: str) -> dict[str, str]:
-        return dict(re.findall(r'(\w+)="([^"]*)"', raw))
+    def _parse_component_args(self, raw: str) -> dict[str, str]:
+        return {k: html.unescape(v) for k, v in re.findall(r'(\w+)="([^"]*)"', raw)}
 
     def _transform_content_circle(self, match: re.Match[str]) -> str:
-        args = self._parse_shortcode_args(match.group(1))
+        args = self._parse_component_args(match.group(1))
         parts: list[str] = []
         if args.get("title"):
             parts.append(f"### {args['title']}")
@@ -388,7 +388,7 @@ class BookExporter:
 
     def _transform_body(self, body: str) -> str:
         text = body
-        text = YOUTUBE_SHORTCODE.sub(self._transform_youtube, text)
+        text = YOUTUBE_COMPONENT.sub(self._transform_youtube, text)
         text = CIRCLE_GRID.sub("", text)
         text = CONTENT_CIRCLE.sub(self._transform_content_circle, text)
         text = MARKDOWN_IMAGE.sub(self._transform_image, text)

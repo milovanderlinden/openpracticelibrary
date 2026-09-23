@@ -39,7 +39,8 @@ C#, Scala, Javascript
 * [Stryker](https://stryker-mutator.io/)
 
 ## Media
-{{ youtube(id="Ua97prXLohk") }}
+{{ <youtube id="Ua97prXLohk" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Mutation Testing practice with your team, customers or stakeholders.

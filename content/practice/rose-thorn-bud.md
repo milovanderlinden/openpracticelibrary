@@ -54,9 +54,9 @@ Now that we're on the same page with our terms, let's talk about how to facilita
 </ol>
 
 ## Media
-{{ youtube(id="h9IgcCDAQRw") }}
+{{ <youtube id="h9IgcCDAQRw" /> }}
 
-{{ youtube(id="pWM40XWatsU") }}
+{{ <youtube id="pWM40XWatsU" /> }}
 
 ![](/images/rose%20thorn%20bud.png)
 

@@ -43,7 +43,8 @@ Build these key characteristics into your approach and you'll no longer be afrai
 
 ![](/images/disagree-and-commit.png)
 
-{{ youtube(id="RYGuUHYGdUU") }}
+{{ <youtube id="RYGuUHYGdUU" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Disagree and Commit practice with your team, customers or stakeholders.

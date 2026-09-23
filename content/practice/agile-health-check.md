@@ -42,7 +42,8 @@ Place this on a 1 to 10 scale and get individuals in the team to dot vote on whe
 
 ![](/images/1-3P4Nod5YtA9zLz-8f-UFnw.png)
 
-{{ youtube(id="X1vCSdqKA_k") }}
+{{ <youtube id="X1vCSdqKA_k" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Agile Health Check practice with your team, customers or stakeholders.

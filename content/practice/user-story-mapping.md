@@ -69,7 +69,8 @@ User Story Mapping is an evolution of the traditional Agile backlog, made popula
 * Typically done in the Options part of the Open Practice Library
 
 ## Media
-{{ youtube(id="So_nQ7zdyQs") }}
+{{ <youtube id="So_nQ7zdyQs" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the User Story Mapping & Value Slicing practice with your team, customers or stakeholders.

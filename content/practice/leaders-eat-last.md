@@ -38,7 +38,8 @@ Based on Simon Sinek's book "Leaders Eat Last: Why Some Teams Pull Together and 
 [Interview with Simon Sinek](https://www.quickbase.com/blog/why-leaders-should-always-eat-last-simon-sinek-interview)
 
 ## Media
-{{ youtube(id="ReRcHdeUG9Y") }}
+{{ <youtube id="ReRcHdeUG9Y" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Leaders Eat Last practice with your team, customers or stakeholders.

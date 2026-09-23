@@ -28,4 +28,4 @@ extra:
 
 ### Further Information
 
-{{ youtube(id="502ILHjX9EE", title='Henrik Kniberg&#39;s "Product Ownership in a Nutshell"') }}
+{{ <youtube id="502ILHjX9EE" title="Henrik Kniberg&#39;s &quot;Product Ownership in a Nutshell&quot;" /> }}

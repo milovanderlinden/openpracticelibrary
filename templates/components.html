@@ -1,17 +1,23 @@
-{% macro localize_path(path) %}
-{{ path | safe }}
-{% endmacro %}
+{#- Tera components, available in every template and in markdown content without importing. -#}
 
-{% macro mobius_gradient(tag) %}
+{% component localize_path(path) %}{{ path | safe }}{% endcomponent localize_path %}
+
+{% component tag_path(tag) %}{{ <localize_path path={"/tags/" ~ tag ~ "/"} /> }}{% endcomponent tag_path %}
+
+{% component author_path(slug) %}{{ <localize_path path={"/authors/" ~ slug ~ "/"} /> }}{% endcomponent author_path %}
+
+{% component tag_label(tag) %}{{ tag | replace(from="-", to=" ") }}{% endcomponent tag_label %}
+
+{% component mobius_gradient(tag) %}
 {%- if tag == "foundation" -%}bg-hero-gradient-1
 {%- elif tag == "discovery" -%}bg-hero-gradient-2
 {%- elif tag == "options" -%}bg-hero-gradient-3
 {%- elif tag == "delivery" -%}bg-hero-gradient-4
 {%- else -%}bg-hero-gradient-grey
 {%- endif -%}
-{% endmacro %}
+{% endcomponent mobius_gradient %}
 
-{% macro mobius_btn_class(tag, selected) %}
+{% component mobius_btn_class(tag, selected) %}
 {%- if selected -%}
 {%- if tag == "foundation" -%}btn-mobius-foundation
 {%- elif tag == "discovery" -%}btn-mobius-discover
@@ -21,17 +27,18 @@
 {%- endif -%}
 {%- else -%}btn-grey-outline
 {%- endif -%}
-{% endmacro %}
+{% endcomponent mobius_btn_class %}
 
-{% macro fix_mobius_label(tag) %}
-{%- if tag == "discovery" -%}discover
-{%- elif tag == "options" -%}decide
-{%- elif tag == "delivery" -%}deliver
-{%- else -%}{{ tag }}
+{% component fix_mobius_label(tag, upper=false) %}
+{%- if tag == "discovery" -%}{%- set label = "discover" -%}
+{%- elif tag == "options" -%}{%- set label = "decide" -%}
+{%- elif tag == "delivery" -%}{%- set label = "deliver" -%}
+{%- else -%}{%- set label = tag -%}
 {%- endif -%}
-{% endmacro %}
+{{ label | upper if upper else label }}
+{%- endcomponent fix_mobius_label %}
 
-{% macro mobius_icon(tag, class="h-4 w-4 shrink-0") %}
+{% component mobius_icon(tag, class="h-4 w-4 shrink-0") %}
 {%- set normalized = tag | lower -%}
 {%- if normalized == "all" -%}
 <svg class="{{ class }}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.6 6.62c-1.44 0-2.8.56-3.77 1.53L12 10.66 10.48 12h.01L7.8 14.39c-.64.64-1.49.99-2.4.99-1.87 0-3.39-1.51-3.39-3.38S3.53 8.62 5.4 8.62c.91 0 1.76.35 2.44 1.03l1.13 1 1.51-1.34L9.22 8.2C8.2 7.18 6.84 6.62 5.4 6.62 2.42 6.62 0 9.04 0 12s2.42 5.38 5.4 5.38c1.44 0 2.8-.56 3.77-1.53L12 13.34 13.52 12h-.01l2.69-2.39c.64-.64 1.49-.99 2.4-.99 1.87 0 3.39 1.51 3.39 3.38s-1.52 3.38-3.39 3.38c-.91 0-1.76-.35-2.44-1.03l-1.13-1-1.51 1.34 1.14 1.12c1.02 1.01 2.38 1.57 3.82 1.57 2.98 0 5.4-2.42 5.4-5.38s-2.42-5.38-5.4-5.38z"/></svg>
@@ -44,41 +51,37 @@
 {%- elif normalized == "delivery" -%}
 <svg class="{{ class }}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.48-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
 {%- endif -%}
-{% endmacro %}
+{% endcomponent mobius_icon %}
 
-{% macro is_mobius_tag(tag) %}
-{%- set normalized = tag | lower -%}
-{%- if normalized == "foundation" or normalized == "discovery" or normalized == "options" or normalized == "delivery" -%}1{%- else -%}0{%- endif -%}
-{% endmacro %}
+{#- Used from markdown content (formerly shortcodes). -#}
 
-{% macro tag_label(tag) %}
-{{ tag | replace(from="-", to=" ") }}
-{% endmacro %}
+{#- Kept on one line so an embed directly under a list item stays inside that item. -#}
+{% component youtube(id, title="YouTube video", list="") -%}
+<div class="media-embed aspect-video my-4 overflow-hidden rounded-lg shadow"><iframe class="h-full w-full border-0" src="https://www.youtube.com/embed/{{ id }}{% if list %}?list={{ list }}{% endif %}" title="{{ title | replace(from='"', to='&quot;') }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+{%- endcomponent youtube %}
 
-{% macro tag_path(tag) %}
-{{ self::localize_path(path="/tags/" ~ tag ~ "/") }}
-{% endmacro %}
-
-{% macro author_path(slug) %}
-{{ self::localize_path(path="/authors/" ~ slug ~ "/") }}
-{% endmacro %}
-
-{% macro current_lang() %}
-{{ lang | default(value=section.lang) | default(value=config.default_language) }}
-{% endmacro %}
-
-{% macro internalize_link(url) %}
-{%- if "openpracticelibrary.com" in url -%}
-{%- if "openpracticelibrary.com/" in url -%}
-{{ url | split(pat="openpracticelibrary.com") | last | split(pat="#") | first | safe }}
-{%- else -%}
-/
+{% component content_circle(img="", title="", stat="", label="", text="") %}
+<div class="content-circle">
+{%- if img -%}
+<img src="{{ img | safe }}" alt="{{ title | safe }}">
 {%- endif -%}
-{%- else -%}
-{{ url | safe }}
+{%- if title -%}
+<h3>{{ title }}</h3>
 {%- endif -%}
-{% endmacro %}
+{%- if stat -%}
+<span class="text-4xl font-bold text-primary">{{ stat }}</span>
+{%- endif -%}
+{%- if label -%}
+<span>{{ label }}</span>
+{%- endif -%}
+{%- if text -%}
+<p class="text-sm">{{ text }}</p>
+{%- endif -%}
+</div>
+{% endcomponent content_circle %}
 
-{% macro is_internal_link(url) %}
-{%- if url is starting_with("/") and not url is starting_with("//") -%}1{%- elif "openpracticelibrary.com" in url -%}1{%- else -%}0{%- endif -%}
-{% endmacro %}
+{% component circle_grid(cols="3", spacing="my-8") %}
+<div class="{{ spacing }} grid gap-6 md:grid-cols-{{ cols }}">
+{{ body }}
+</div>
+{% endcomponent circle_grid %}

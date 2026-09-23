@@ -1,19 +1,17 @@
 {% extends "page.html" %}
-{% import "macros.html" as m %}
-
 {% block title %}{{ page.title }} | {{ config.title }}{% endblock title %}
 {% block description %}{{ page.extra.subtitle | default(value="") }}{% endblock description %}
 
 {% block og_image %}
 {%- set hero_image = page.extra.jumbotron | default(value=page.extra.icon) -%}
 {%- if hero_image -%}
-{%- if hero_image is starting_with("http") -%}
+{%- if hero_image is starting_with(pat="http") -%}
 {{ hero_image | safe }}
 {%- else -%}
 {{ get_url(path=hero_image | trim_start(pat="/")) | safe }}
 {%- endif -%}
 {%- else -%}
-{%- if config.extra.default_og_image is starting_with("http") -%}
+{%- if config.extra.default_og_image is starting_with(pat="http") -%}
 {{ config.extra.default_og_image }}
 {%- else -%}
 {{ get_url(path=config.extra.default_og_image | trim_start(pat="/")) | safe }}
@@ -26,7 +24,7 @@
 {% set hero_image = page.extra.jumbotron | default(value=page.extra.icon) %}
 
 {%- if hero_image -%}
-{%- if hero_image is starting_with("http") -%}
+{%- if hero_image is starting_with(pat="http") -%}
 {%- set hero_image_url = hero_image -%}
 {%- else -%}
 {%- set hero_image_url = get_url(path=hero_image | trim_start(pat="/")) -%}
@@ -40,13 +38,13 @@
         class="h-56 w-full object-cover sm:h-72 md:h-full md:min-h-[24rem]"
       >
     </figure>
-    <div class="practice-hero__content {{ m::mobius_gradient(tag=tag) }} flex flex-col justify-center px-6 py-8 text-white md:w-1/2 md:px-10 md:py-10">
+    <div class="practice-hero__content {{ <mobius_gradient tag={tag} /> }} flex flex-col justify-center px-6 py-8 text-white md:w-1/2 md:px-10 md:py-10">
       {% include "partials/practice-hero-content.html" %}
     </div>
   </div>
 </section>
 {%- else -%}
-<section class="{{ m::mobius_gradient(tag=tag) }} py-12 text-white">
+<section class="{{ <mobius_gradient tag={tag} /> }} py-12 text-white">
   <div class="content-width">
     {% include "partials/practice-hero-content.html" %}
   </div>

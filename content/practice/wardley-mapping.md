@@ -53,13 +53,14 @@ They can be used as an ad-hoc tool by the facilitator to quickly gain insights i
 Wardley Mapping is licensed by courtesy of Simon Wardley under a [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) license.
 
 ## Media
-{{ youtube(id="-jCFVhnf2HE") }}
+{{ <youtube id="-jCFVhnf2HE" /> }}
 
-{{ youtube(id="9jvMiq4CZJ0") }}
+{{ <youtube id="9jvMiq4CZJ0" /> }}
 
-{{ youtube(id="ya9UPuZ3-1c") }}
+{{ <youtube id="ya9UPuZ3-1c" /> }}
 
-{{ youtube(id="nhkAnsLixBw") }}
+{{ <youtube id="nhkAnsLixBw" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Wardley Mapping practice with your team, customers or stakeholders.

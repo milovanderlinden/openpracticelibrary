@@ -53,5 +53,5 @@ Typical activities for managing flow are:
 Check out these great links which can help you dive a little deeper into running the Manage Flow practice with your team, customers or stakeholders.
 
 - [Article on agile42](https://www.agile42.com/en/blog/2015/04/09/managing-flow/)
-{{ youtube(id="SFMlu87MkYI", title="Example projects (video)") }}
+  {{ <youtube id="SFMlu87MkYI" title="Example projects (video)" /> }}
 - ["SnowDay2_04"](https://www.flickr.com/photos/33549575@N04/4345634020)

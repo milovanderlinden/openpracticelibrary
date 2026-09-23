@@ -91,9 +91,10 @@ This way, on the day of your presentation, even if you have a last minute logist
 
 ![](/images/SF_LightningTalks_edited.png)
 
-{{ youtube(id="aCHyrkPCol8") }}
+{{ <youtube id="aCHyrkPCol8" /> }}
 
-{{ youtube(id="OALMiiNu2qM") }}
+{{ <youtube id="OALMiiNu2qM" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Lightning Talks practice with your team, customers or stakeholders.

@@ -48,9 +48,10 @@ Round 3: Finally, you bring up the “Yes, and…” approach. People need to bu
 F﻿rom [Fearless Culture](https://www.fearlessculture.design/blog-posts/yes-and-improv)
 
 ## Media
-{{ youtube(id="KA447nZpVzs") }}
+{{ <youtube id="KA447nZpVzs" /> }}
 
-{{ youtube(id="DcJHuqiFO2g") }}
+{{ <youtube id="DcJHuqiFO2g" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Yes! And... practice with your team, customers or stakeholders.

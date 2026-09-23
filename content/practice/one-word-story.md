@@ -40,7 +40,8 @@ Possible Variations:
 * For very advanced setups you could further limit the choices by prohibiting words with a letter.
 
 ## Media
-{{ youtube(id="5qZKnPmqD84") }}
+{{ <youtube id="5qZKnPmqD84" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the One-word story practice with your team, customers or stakeholders.

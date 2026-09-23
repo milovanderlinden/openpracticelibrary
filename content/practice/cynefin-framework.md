@@ -56,6 +56,6 @@ The Cynefin Framework is a sense-making model that categorizes situations into f
 Check out these great links which can help you dive a little deeper into running the Cynefin Framework practice with your team, customers or stakeholders.
 
 - [The Cynefin Framework](https://thecynefin.co/about-us/about-cynefin-framework/)
-{{ youtube(id="ogtpxA6brGo", title="The Cynefin Framework - A Leader's Framework for Decision Making and Action.") }}
+  {{ <youtube id="ogtpxA6brGo" title="The Cynefin Framework - A Leader's Framework for Decision Making and Action." /> }}
 - [Cynefin Wiki](https://cynefin.io/)
 - [An Introduction to the Cynefin Model](https://www.scrum.org/resources/introduction-cynefin-model)

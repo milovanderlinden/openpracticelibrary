@@ -67,13 +67,13 @@ The approach used for Visual thinking was the following:
 ![Building the layout with consistency](/images/screenshot-2021-04-27-at-11.09.20.png)
 
 ## Media
-{{ youtube(id="5FpKuJSCbx0") }}
+{{ <youtube id="5FpKuJSCbx0" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Double Diamond practice with your team, customers or stakeholders.
 
-{{ youtube(id="_kR7Gw0vVLE", title='"Visual Doing" Book presentation by Willemien Brand, with Double diamond adaptation for visual thinking') }}
+{{ <youtube id="_kR7Gw0vVLE" title="&quot;Visual Doing&quot; Book presentation by Willemien Brand, with Double diamond adaptation for visual thinking" /> }}
 
 - [Dan Nessler - Design Thinking from scratch](https://medium.com/user-experience-design-1/how-to-solve-problems-applying-a-uxdesign-designthinking-hcd-or-any-design-process-from-scratch-v2-aa16e2dd550b)
 - [UK Design Council](https://www.designcouncil.org.uk/our-resources/the-double-diamond/)

@@ -68,9 +68,10 @@ Consider writing these notes on a whiteboard.
 
 ![](/images/img_20190402_114951.jpg)
 
-{{ youtube(id="cn81m-2wXqw") }}
+{{ <youtube id="cn81m-2wXqw" /> }}
 
-{{ youtube(id="U8X3fIj8pdI") }}
+{{ <youtube id="U8X3fIj8pdI" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Lean UX Workshop practice with your team, customers or stakeholders.

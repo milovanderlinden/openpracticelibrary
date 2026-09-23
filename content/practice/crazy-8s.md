@@ -53,7 +53,8 @@ After the team presents ideas, you can run a [dot-voting exercise](http://www.fu
 
 ![](/images/crazy-8s-1.jpg)
 
-{{ youtube(id="yz4g87XapQ0") }}
+{{ <youtube id="yz4g87XapQ0" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Crazy 8s practice with your team, customers or stakeholders.

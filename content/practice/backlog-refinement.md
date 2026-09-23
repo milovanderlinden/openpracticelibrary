@@ -70,7 +70,8 @@ extra:
 **Want to get better with Backlog Refinement remotely? [Here's a game to help you and your team practice it](https://www.tastycupcakes.org/2015/05/weekend-escape/) 💻 🙏**
 
 ## Media
-{{ youtube(id="WuTF6Rng8Vk") }}
+{{ <youtube id="WuTF6Rng8Vk" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Backlog Refinement practice with your team, customers or stakeholders.

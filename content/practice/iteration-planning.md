@@ -82,7 +82,7 @@ extra:
 * Take regular breaks.
 
 ## Media
-{{ youtube(id="6fnuuGQItCU") }}
+{{ <youtube id="6fnuuGQItCU" /> }}
 
 ![](/images/Sprint-Backlog-01.png)
 

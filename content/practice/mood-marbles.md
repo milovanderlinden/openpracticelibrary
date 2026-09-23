@@ -59,7 +59,7 @@ Providing an anonymous means for team members to communicate how they're feeling
 * Run a quick [Team Retro](/practice/retrospectives/) to tease out possible issues that may have contributed to yellow and red marbles.
 
 ## Media
-{{ youtube(id="dtcKaVoKj2A") }}
+{{ <youtube id="dtcKaVoKj2A" /> }}
 
 ![](/images/Mood%20Marbles%20Template.png)
 

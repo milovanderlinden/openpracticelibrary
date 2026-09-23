@@ -1,8 +1,6 @@
 {% extends "base.html" %}
-{% import "macros.html" as m %}
-
 {% block body %}
-{% set current_lang = lang | default(value=section.lang) | default(value=config.default_language) %}
+{% set current_lang = lang or section?.lang or config.default_language %}
 {% set i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
 {% include "partials/header.html" %}
 <div class="flex min-h-screen flex-col overflow-x-hidden">

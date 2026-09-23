@@ -104,9 +104,10 @@ Repetition is a great way to learn, it is ideal to do another session in a week 
 Bytesize Sessions can be used for continuous learning. It’s also possible to set long running goals, for example Bytesize Architecture Sessions can be used to create a Target Architecture or help enable inter-team communication for a complicated piece of work.
 
 ## Media
-{{ youtube(id="SIIiNLoPDFA") }}
+{{ <youtube id="SIIiNLoPDFA" /> }}
 
-{{ youtube(id="guZphWx5Clk") }}
+{{ <youtube id="guZphWx5Clk" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Bytesize Architecture Sessions practice with your team, customers or stakeholders.

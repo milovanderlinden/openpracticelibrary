@@ -76,7 +76,7 @@ Code Reviews types can be separated into 3, regarding to how long it takes and r
 As it can be seen from the image, apart from doing a side-by-side programming in pairs, the highest efficient code review technique is opening "pull requests", which is a very efficient technique actively used by git providers like GitHub, GitLab, etc.
 
 ## Media
-{{ youtube(id="1Ge__2Yx_XQ") }}
+{{ <youtube id="1Ge__2Yx_XQ" /> }}
 
 ![](/images/code-review.png)
 

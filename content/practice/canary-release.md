@@ -55,7 +55,8 @@ Feature toggles are an enabling practice, which allows for Canary Releases to be
 
 ![](/images/julia-craice-974133-unsplash.jpg)
 
-{{ youtube(id="FT2O-qLj9Hc") }}
+{{ <youtube id="FT2O-qLj9Hc" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Canary Release practice with your team, customers or stakeholders.

@@ -66,7 +66,7 @@ or
 Remember, just because there is dissent, doesn't mean there is a problem or that certain people must have their way. Use the 'Disagree and Commit' practice to arrive at the best decision for the group, and allow the them to move forward as one to deliver with purpose and passion.
 
 ## Media
-{{ youtube(id="UrUZb_lGqPM") }}
+{{ <youtube id="UrUZb_lGqPM" /> }}
 
 ## Links we love
 

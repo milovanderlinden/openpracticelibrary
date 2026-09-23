@@ -51,17 +51,19 @@ extra:
 * People tend to talk more for socialisation and for status updates, for this reason leave 5 minutes more at the end for these aspects that can be more relevant being distributed * Consider that the team may be distributed across multiple time zones so agree a time that is cognisant if this. * Collectively create a list of topics that need to be discussed after the standup, adding to a blockers board or in the parking lot.
 ### Further materials
 A [Daily Standup music alert playlist](https://www.youtube.com/playlist?list=PLnqlDDtSH2A7jzZiYPMHy2HjjjdV3rhNM&jct=ykj79fMNekbkUwePDbdsjY2QXKaeag) on YouTube
-{{ youtube(id="GzQjGhD5tSU", title="IBM Daily Stand up") }}
+{{ <youtube id="GzQjGhD5tSU" title="IBM Daily Stand up" /> }}
+
 ## Media
 
 ![](/images/dsu.jpg)
 
-{{ youtube(id="JSFfyse_EXM") }}
+{{ <youtube id="JSFfyse_EXM" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Daily Standup practice with your team, customers or stakeholders.
 
 - [Daily Standup music alert playlist](https://www.youtube.com/playlist?list=PLnqlDDtSH2A7jzZiYPMHy2HjjjdV3rhNM&jct=ykj79fMNekbkUwePDbdsjY2QXKaeag)
-{{ youtube(id="GzQjGhD5tSU", title="IBM Daily Stand up") }}
+  {{ <youtube id="GzQjGhD5tSU" title="IBM Daily Stand up" /> }}
 - [Remote Facilitation Tips](/blog/facilitation-tips-for-remote-sessions/)
-{{ youtube(id="TOIccUxlqF0", title="Scrum With Kanban | Walk The Board On Daily Scrum from Agile State of Mind") }}
+  {{ <youtube id="TOIccUxlqF0" title="Scrum With Kanban | Walk The Board On Daily Scrum from Agile State of Mind" /> }}

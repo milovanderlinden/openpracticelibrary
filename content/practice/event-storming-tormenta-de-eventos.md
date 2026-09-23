@@ -8,7 +8,6 @@ extra:
   authors:
   - maggieperera
   - sdstolworthy
-  tags: null
   mobiusTag: discovery
   icon: /images/final_event-storming.png
   time: 4+ hours

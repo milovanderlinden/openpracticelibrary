@@ -94,7 +94,8 @@ There are lots of different formats retrospectives can take (see the references 
 **Want to run this practice remotely? See the Mural Template below! 💻🙏**
 
 ## Media
-{{ youtube(id="DOByIy9I8rc") }}
+{{ <youtube id="DOByIy9I8rc" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Retrospectives practice with your team, customers or stakeholders.

@@ -7,7 +7,6 @@ extra:
   subtitle: Surface risks and issues, identify metrics, and define the impact of strategy execution before it starts.
   authors:
   - aspanner
-  tags: null
   mobiusTag: discovery
   icon: /images/dominatingforces.png
   people: 3+

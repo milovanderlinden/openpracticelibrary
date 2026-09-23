@@ -118,7 +118,7 @@ Event Storming is a rapid, interactive approach to business process discovery an
   **Want to run this practice remotely? [Here’s some help](https://app.mural.co/template/5cf73c69-1709-4c8f-b2d4-d9dcc7142694/f1708695-c17b-4f38-a301-fcb25da81afa) to jump start your session 💻🙏**
 
 ## Media
-{{ youtube(id="N8fxzeZh4Kc") }}
+{{ <youtube id="N8fxzeZh4Kc" /> }}
 
 ![](/images/eventstorm.jpeg)
 
@@ -131,7 +131,7 @@ Check out these great links which can help you dive a little deeper into running
 - [Alberto Brandolini's Original Blog](http://ziobrando.blogspot.com/2013/11/introducing-event-storming.html)
 - [Aggregates as Defined by Martin Fowler](https://martinfowler.com/bliki/DDD_Aggregate.html)
 - [Event Storming with Patrick Carney](https://anchor.fm/openpracticelibrary/embed/episodes/Event-Storming-w-Patrick-Carney-eamad6/a-a1e5659)
-{{ youtube(id="m6h_ppEDPrU", title="Red Hat Summit 2017 Session") }}
+  {{ <youtube id="m6h_ppEDPrU" title="Red Hat Summit 2017 Session" /> }}
 - [Blog Explaining How Event Storming, DDD and Reactive Systems Relate](https://blog.redelastic.com/corporate-arts-crafts-modelling-reactive-systems-with-event-storming-73c6236f5dd7)
 - [Vaughn Vernon's Domain Driven Design Distilled (Chapter 7)](https://www.amazon.com/Domain-Driven-Design-Distilled-Vaughn-Vernon/dp/0134434420)
 - [Journey Mapping by Design Kit](http://www.designkit.org/methods/63)
@@ -141,7 +141,7 @@ Check out these great links which can help you dive a little deeper into running
 - [4x6 Sticky Notes](https://www.amazon.com/Post-Sticky-Janeiro-Collection-4621-SSAU/dp/B001UXFT70)
 - [3x3 Sticky Notes](https://www.amazon.com/dp/B01N1UE0JY?psc=1)
 - [Site for training and deeper knowledge on event storming](http://eventstorming.com/)
-{{ youtube(id="1i6QYvYhlYQ", title="Alberto Brandolini's 50,000 Orange Stickies Later from Explore DDD 2017") }}
+  {{ <youtube id="1i6QYvYhlYQ" title="Alberto Brandolini's 50,000 Orange Stickies Later from Explore DDD 2017" /> }}
 - [Using 'Event Storming Practice' @ Heritage Bank (Red Hat Open Innovation Labs)](https://www.linkedin.com/pulse/using-event-storming-practice-heritage-bank-sandra-arps/)
 - [A Facilitator's Recipe for Event Storming](https://medium.com/@springdo/a-facilitators-recipe-for-event-storming-941dcb38db0d)
 - [Remote Facilitation Tips](/blog/facilitation-tips-for-remote-sessions/)

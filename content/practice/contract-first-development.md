@@ -56,7 +56,8 @@ In case of asynchronous interactions, very typical in Event-Driven Architectures
 
 ![](/images/async-api-spec.png)
 
-{{ youtube(id="zQncznMLrt4") }}
+{{ <youtube id="zQncznMLrt4" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Contract-First Development practice with your team, customers or stakeholders.

@@ -217,9 +217,9 @@ We recommend [Meeting Owl cameras](https://www.owllabs.com/) for 360-degree vide
 * Wellness room / quiet space for anyone that needs it
 
 ## Media
-{{ youtube(id="j_Y2Gwaj7Gs") }}
+{{ <youtube id="j_Y2Gwaj7Gs" /> }}
 
-{{ youtube(id="VcPjOjPGa_g") }}
+{{ <youtube id="VcPjOjPGa_g" /> }}
 
 ![](/images/20180207_191343.jpg)
 
@@ -237,7 +237,7 @@ Check out these great links which can help you dive a little deeper into running
 - [Meeting Owl cameras](https://www.owllabs.com/)
 - [Make Space - Recommended Stanford d.school book](https://dschool.stanford.edu/resources/make-space-excerpts)
 - [RedMonk article on Labs spaces](https://redmonk.com/jgovernor/2017/05/18/innovate-disrupt-lab-space-cluster/)
-{{ youtube(id="VcPjOjPGa_g", title="Video of London Open Innovation Labs space") }}
+  {{ <youtube id="VcPjOjPGa_g" title="Video of London Open Innovation Labs space" /> }}
 - [Blog post about logo and design of Boston space](https://openstudio.redhat.com/open-innovation-labs-wall-graphic/)
-{{ youtube(id="j_Y2Gwaj7Gs", title="Boston Red Hat Open Innovation Labs office tour") }}
+  {{ <youtube id="j_Y2Gwaj7Gs" title="Boston Red Hat Open Innovation Labs office tour" /> }}
 - [Facebook live tour of Boston Open Innovation Labs facility](https://www.facebook.com/RedHatInc/videos/10155135021225330/)

@@ -51,7 +51,8 @@ Mood Boards are a great way to find inspiration for your product. They can be us
 
 ![](/images/Mood%20Board2.png)
 
-{{ youtube(id="CBCAAvKtpCI") }}
+{{ <youtube id="CBCAAvKtpCI" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Mood Board practice with your team, customers or stakeholders.

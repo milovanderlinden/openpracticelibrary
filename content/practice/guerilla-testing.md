@@ -128,11 +128,12 @@ extra:
 Finally, thank the participants for their time and, if necessary, provide incentives.
 
 ## Media
-{{ youtube(id="0YL0xoSmyZI") }}
+{{ <youtube id="0YL0xoSmyZI" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Guerilla Testing practice with your team, customers or stakeholders.
 
 - [What is guerrilla testing and how do you use it?](https://www.userzoom.com/ux-library/what-is-guerrilla-testing-and-how-do-you-use-it/)
 - [Guerrilla Usability Testing: How To Introduce It In Your Next UX Project](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)
-{{ youtube(id="0YL0xoSmyZI", title="Guerilla Testing with Usability Cafe") }}
+  {{ <youtube id="0YL0xoSmyZI" title="Guerilla Testing with Usability Cafe" /> }}

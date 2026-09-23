@@ -108,9 +108,9 @@ Be sure everyone is aware of commands to move multiple sticky-notes in a large m
 * [Start At The End](/practice/start-at-the-end/) is another practice which leads to the same outputs. Compared to Start At The End, Impact Mapping produces a higher fidelity understanding of the domain, but at the cost of increased complexity for facilitation. Generally speaking, Impact Mapping is the better fit when building products or services, and Start At The End is a better fit when discussing organizational change or other generally nebulous efforts.
 
 ## Media
-{{ youtube(id="pmSS69Dh71Q") }}
+{{ <youtube id="pmSS69Dh71Q" /> }}
 
-{{ youtube(id="N8fxzeZh4Kc") }}
+{{ <youtube id="N8fxzeZh4Kc" /> }}
 
 ![](/images/Impact%20Mapping.jpeg)
 
@@ -123,7 +123,7 @@ Check out these great links which can help you dive a little deeper into running
 - [Gojko Adzic's Original Book](https://www.impactmapping.org/book.html)
 - [Coggle](https://coggle.it)
 - [Double Diamond design model](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)
-{{ youtube(id="pmSS69Dh71Q", title="Short Video Introduction to Impact Mapping") }}
+  {{ <youtube id="pmSS69Dh71Q" title="Short Video Introduction to Impact Mapping" /> }}
 - [Impact Mapping Organization](https://www.impactmapping.org/)
 - [Gojko's Facilitation Games](https://github.com/impactmapping/open-impact-mapping-workshop/tree/master/facilitation-games)
 - [Using Impact Mapping to foster innovation](https://opensource.com/open-organization/17/6/experiment-impact-mapping)

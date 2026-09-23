@@ -21,7 +21,9 @@ def parse_frontmatter(text: str) -> dict:
         return {}
 
     raw = match.group(1)
-    if text.startswith("---") and yaml is not None:
+    if text.startswith("---"):
+        if yaml is None:
+            raise SystemExit("PyYAML is required to parse YAML front matter: run via `uv run` or `pip install pyyaml`")
         return yaml.safe_load(raw) or {}
 
     data: dict = {}

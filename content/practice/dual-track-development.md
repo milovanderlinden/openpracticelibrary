@@ -63,7 +63,7 @@ Check out these great links which can help you dive a little deeper into running
 - [Lynn Miller - Case Study of Customer Input For a Successful Product](https://research.cs.vt.edu/ns/cs5724papers/miller.agile.pdf)
 - [Jeff Patton - Dual Track Development](https://www.jpattonassociates.com/dual-track-development)
 - [David Denham - Dual Track Agile: the secret sauce to outcome-based development](https://medium.com/@daviddenham07/dual-track-agile-the-secret-sauce-to-outcome-based-development-601f6003ea73)
-{{ youtube(id="hnUkccjFo9Q", title="Thinking more product: Moving from Scrum to dual-track Agile - Suzanna Haworth") }}
-{{ youtube(id="gtCNERX5GAE", title="Marty Cagan explains Dual Track Scrum") }}
-{{ youtube(id="JP7Wf87roMM", title="Design best practices in Dual-track Scrum") }}
+  {{ <youtube id="hnUkccjFo9Q" title="Thinking more product: Moving from Scrum to dual-track Agile - Suzanna Haworth" /> }}
+  {{ <youtube id="gtCNERX5GAE" title="Marty Cagan explains Dual Track Scrum" /> }}
+  {{ <youtube id="JP7Wf87roMM" title="Design best practices in Dual-track Scrum" /> }}
 - [What is Dual-Track Agile? From Product Board](https://www.productboard.com/glossary/dual-track-agile/)

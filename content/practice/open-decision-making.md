@@ -65,7 +65,7 @@ You believe that talent is not a fixed quality and that you're born with a certa
 You can use Open Decision Framework (ODF) to practise open decision making. Check out the links section for more.
 
 ## Media
-{{ youtube(id="H43MfMGeV2c") }}
+{{ <youtube id="H43MfMGeV2c" /> }}
 
 ![](/images/updated-open-leadership-mindset-4-.png)
 

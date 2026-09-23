@@ -35,7 +35,7 @@ To build resiliency and reliability for the automation of code deployment, thus 
 Practice on a cadence (1-3 weeks) in order to catch all the bugs! Keep repeating until all the bugs are caught! It gets easier each time, and everyone on the team should practice it for a shared understanding.
 
 ## Media
-{{ youtube(id="qGCt-fc8GNE") }}
+{{ <youtube id="qGCt-fc8GNE" /> }}
 
 ![](/images/axel-ahoi-hjeesk4ksds-unsplash.jpg)
 

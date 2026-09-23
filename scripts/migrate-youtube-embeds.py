@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replace YouTube iframe embed blocks with the youtube shortcode."""
+"""Replace YouTube iframe embed blocks with the youtube component."""
 
 import html
 import re
@@ -17,15 +17,12 @@ EMBED_BLOCK = re.compile(
 )
 
 
-def to_shortcode(video_id: str, title: str) -> str:
+def to_component(video_id: str, title: str) -> str:
     title = html.unescape(title).strip()
     if not title or title == "YouTube video":
-        return f'{{{{ youtube(id="{video_id}") }}}}'
-    if '"' in title:
-        escaped = title.replace("'", "&#39;")
-        return f"{{{{ youtube(id=\"{video_id}\", title='{escaped}') }}}}"
-    escaped = title.replace('"', '\\"')
-    return f'{{{{ youtube(id="{video_id}", title="{escaped}") }}}}'
+        return f'{{{{ <youtube id="{video_id}" /> }}}}'
+    escaped = title.replace('"', "&quot;")
+    return f'{{{{ <youtube id="{video_id}" title="{escaped}" /> }}}}'
 
 
 def migrate_text(text: str) -> tuple[str, int]:
@@ -34,7 +31,7 @@ def migrate_text(text: str) -> tuple[str, int]:
     def replace(match: re.Match[str]) -> str:
         nonlocal count
         count += 1
-        return to_shortcode(match.group(1), match.group(2))
+        return to_component(match.group(1), match.group(2))
 
     return EMBED_BLOCK.sub(replace, text), count
 
@@ -48,13 +45,13 @@ def main() -> None:
         updated, count = migrate_text(original)
         if count:
             updated = re.sub(
-                r"(\{\{ youtube\([^)]*\) \}\})(\{\{ youtube)",
+                r"(\{\{ <youtube [^}]*/> \}\})(\{\{ <youtube)",
                 r"\1\n\n\2",
                 updated,
             )
-            while re.search(r"(\{\{ youtube\([^)]*\) \}\})(\{\{ youtube)", updated):
+            while re.search(r"(\{\{ <youtube [^}]*/> \}\})(\{\{ <youtube)", updated):
                 updated = re.sub(
-                    r"(\{\{ youtube\([^)]*\) \}\})(\{\{ youtube)",
+                    r"(\{\{ <youtube [^}]*/> \}\})(\{\{ <youtube)",
                     r"\1\n\n\2",
                     updated,
                 )

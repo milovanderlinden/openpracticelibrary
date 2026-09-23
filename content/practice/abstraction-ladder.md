@@ -61,7 +61,7 @@ Taking time to explore a given problem statement can help you reframe the statem
 </ol>
 
 ## Media
-{{ youtube(id="1gOt5ggmQVQ") }}
+{{ <youtube id="1gOt5ggmQVQ" /> }}
 
 ![](/images/1-kY6LkR83TppZyJKTg1tMnw.jpeg)
 

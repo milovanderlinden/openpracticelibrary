@@ -7,7 +7,6 @@ extra:
   subtitle: Organisational culture bears a predictive relationship with safety and performance
   authors:
   - tom-geraghty
-  tags: null
   mobiusTag: foundation
   icon: /images/meghan-lamle-rupbbdebcfs-unsplash.jpg
   participants: []
@@ -89,7 +88,8 @@ Avoid setting score improvement as a goal - be conscious that [GoodHart's Law](h
 If you have a large enough organisation, or enough data over time, you could try applying data science practices to identify outliers in the data that can indicate particular areas of concern, for particular teams, or disruptive events that correlate with a dip in scores.
 
 ## Media
-{{ youtube(id="MyaCp_oI4K4") }}
+{{ <youtube id="MyaCp_oI4K4" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Westrums Cultural Typology Assessment practice with your team, customers or stakeholders.

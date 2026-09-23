@@ -78,7 +78,7 @@ MBPM documents a current state map, and then designs a future state map for subs
 MBPM can be paired with [Value Stream Mapping](/practice/vsm-and-mbpm/). Used together, a MBPM visually details an implementation-level segment of the strategy-level value stream map. One or more Metrics-Based Process Maps may align to segments within the higher-level map.
 
 ## Media
-{{ youtube(id="g1XSbEwR3bU") }}
+{{ <youtube id="g1XSbEwR3bU" /> }}
 
 ![](/images/mbpm2.jpg)
 
@@ -95,4 +95,4 @@ Check out these great links which can help you dive a little deeper into running
 - [Slides - Metrics Based Process Mapping by Karen Martin](https://www.slideshare.net/KarenMartinGroup/metrics-based-process-mapping)
 - [Slides - Value Stream Mapping & Process Mapping - When You Opt For Each by Karen Martin](https://www.slideshare.net/KarenMartinGroup/vsmmbpmwhenyouoptforeach)
 - [Metrics-Based Process Mapping by Karen Martin & Mike Osterling](https://tkmg.com/books/metrics-based-process-mapping/)
-{{ youtube(id="D43Ou4sDU5s", title="MBPM Excel tool demo") }}
+  {{ <youtube id="D43Ou4sDU5s" title="MBPM Excel tool demo" /> }}

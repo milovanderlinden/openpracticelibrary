@@ -7,7 +7,6 @@ extra:
   subtitle: Quantitative testing of two alternative designs to learn which better leads to a specific goal
   authors:
   - valyonchev
-  tags: null
   mobiusTag: options
   icon: /images/abtestingoriginal.png
   participants:
@@ -51,7 +50,8 @@ The team should take care with regards to:
 
 ![](/images/https___b2bquotes.com_sn_uploads_ab-testing.png)
 
-{{ youtube(id="zFMgpxG-chM") }}
+{{ <youtube id="zFMgpxG-chM" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Split Testing - A/B Testing practice with your team, customers or stakeholders.

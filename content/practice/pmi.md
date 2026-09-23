@@ -48,6 +48,6 @@ Check out these great links which can help you dive a little deeper into running
 
 - [Plus Minus Interesting Strategy](https://www.virtuallibrary.info/pmi-plus-minus-interesting-strategy.html)
 - [How To Use the PMI Technique to Think Better](http://sourcesofinsight.com/avoid-the-intelligence-trap/)
-{{ youtube(id="M8eg2JTDjCM", title="Creativity Technique: Plus, Minus, Interesting") }}
-{{ youtube(id="D4YUk2io5-4", title="Plus ..Minus ..Interesting - Dubai Water & Electricity Innovation Toolkit") }}
+  {{ <youtube id="M8eg2JTDjCM" title="Creativity Technique: Plus, Minus, Interesting" /> }}
+  {{ <youtube id="D4YUk2io5-4" title="Plus ..Minus ..Interesting - Dubai Water & Electricity Innovation Toolkit" /> }}
 - [Miroverse - PMI Peace Retro Template](https://miro.com/miroverse/pmi-peace-retro-template/)

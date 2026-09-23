@@ -92,7 +92,7 @@ The worksheets will be used to include in research analysis activities.
 
 ![](/images/aeiou_worksheet.jpg)
 
-{{ youtube(id="Uvvd6pcNX84") }}
+{{ <youtube id="Uvvd6pcNX84" /> }}
 
 ![](/images/maxresdefault.jpg)
 

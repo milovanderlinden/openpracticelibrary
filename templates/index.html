@@ -1,16 +1,14 @@
 {% extends "page.html" %}
-{% import "macros.html" as m %}
-
 {% block content %}
 <div class="w-full px-4 py-8">
   <div class="md:hidden">
     {% include "partials/mobius-hero.html" %}
   </div>
 
-  {% set page_extra = section.extra | default(value=page.extra) %}
+  {% set page_extra = section?.extra or page?.extra %}
   {% set selected = page_extra.selected_tag | default(value="all") %}
-  {% if selected != "all" and m::is_mobius_tag(tag=selected) != "1" %}
-  <h2 class="mt-6 text-2xl font-semibold capitalize text-neutral-900 dark:text-neutral-100">{{ m::tag_label(tag=selected) }}</h2>
+  {% if selected != "all" and selected | lower not in ["foundation", "discovery", "options", "delivery"] %}
+  <h2 class="mt-6 text-2xl font-semibold capitalize text-neutral-900 dark:text-neutral-100">{{ <tag_label tag={selected} /> }}</h2>
   {% endif %}
 
   <div class="my-8">
@@ -24,8 +22,8 @@
 {% endblock content %}
 
 {% block scripts %}
-{% set page_extra = section.extra | default(value=page.extra) %}
-{% set current_lang = lang | default(value=config.default_language) %}
+{% set page_extra = section?.extra or page?.extra %}
+{% set current_lang = lang or config.default_language %}
 {% set search_i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
 <script src="{{ get_url(path='js/search.js') | safe }}" defer></script>
 <script>

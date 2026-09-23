@@ -11,7 +11,11 @@ if [ ! -d node_modules ]; then
   npm install
 fi
 
-python3 scripts/generate-search-index.py
+if command -v uv >/dev/null 2>&1; then
+  uv run python scripts/generate-search-index.py
+else
+  python3 scripts/generate-search-index.py
+fi
 rm -rf authors i18n practice_areas.toml
 cp -r data/authors authors
 cp -r data/i18n i18n

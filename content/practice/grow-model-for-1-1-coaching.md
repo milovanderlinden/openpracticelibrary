@@ -54,7 +54,8 @@ Remember as Coach you must be skilled at the following :
 
 ![](/images/Grow-Sales-Coaching-Model.jpg)
 
-{{ youtube(id="_TMM0lhukBg") }}
+{{ <youtube id="_TMM0lhukBg" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the GROW Model for 1-2-1 Coaching practice with your team, customers or stakeholders.

@@ -38,7 +38,7 @@ If one makes sure to only work on one task and then on the next one doesn't get 
 * Review WIP Limit at the end of the sprint and adjust if needed
 
 ## Media
-{{ youtube(id="SFMlu87MkYI") }}
+{{ <youtube id="SFMlu87MkYI" /> }}
 
 ![](/images/valves.jpg)
 
@@ -47,5 +47,5 @@ If one makes sure to only work on one task and then on the next one doesn't get 
 Check out these great links which can help you dive a little deeper into running the Limit Work in Progress practice with your team, customers or stakeholders.
 
 - [Kanban WIP Limits](https://kanbantool.com/kanban-wip-limits)
-{{ youtube(id="SFMlu87MkYI", title="Example projects (video)") }}
+  {{ <youtube id="SFMlu87MkYI" title="Example projects (video)" /> }}
 - ["Pipes, Valves and Gauges"](http://www.flickr.com/photos/65534354@N00/4872229081)

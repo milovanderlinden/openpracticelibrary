@@ -117,6 +117,7 @@ Happy storytelling!
 
 Check out these great links which can help you dive a little deeper into running the Storytelling Framework practice with your team, customers or stakeholders.
 
-{{ youtube(id="oP3c1h8v2ZQ", title="Shapes of stories, by Kurt Vonnegut") }}
+{{ <youtube id="oP3c1h8v2ZQ" title="Shapes of stories, by Kurt Vonnegut" /> }}
+
 - [6 ways to make stories stick & spread](https://www.linkedin.com/pulse/6-ways-make-stories-sticky-spread-story-framework-devin-marks/)
 - [Recommended read: Made to stick, by Chip & Dan Heath](https://en.wikipedia.org/wiki/Made_to_Stick)

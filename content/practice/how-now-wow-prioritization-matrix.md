@@ -70,4 +70,4 @@ Check out these great links which can help you dive a little deeper into running
 - [How-Now-Wow - Gamestorming](https://gamestorming.com/how-now-wow-matrix/)
 - [Impact Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/)
 - [How-Now-Wow](https://www.boardofinnovation.com/tools/awesome-idea-selector/)
-{{ youtube(id="Wwz1ucHafqA", title="Creative Thinking - How Now Wow Framework") }}
+  {{ <youtube id="Wwz1ucHafqA" title="Creative Thinking - How Now Wow Framework" /> }}

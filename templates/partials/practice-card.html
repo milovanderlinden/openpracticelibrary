@@ -1,9 +1,6 @@
-{% import "macros.html" as m %}
-
 {% set tag = practice.extra.mobiusTag | default(value="foundation") | lower %}
-{% set mobius_label = m::fix_mobius_label(tag=tag) %}
 {% set icon = practice.extra.icon | default(value="/images/opl-logo.png") %}
-{% if icon is starting_with("http") %}
+{% if icon is starting_with(pat="http") %}
 {% set icon_url = icon %}
 {% else %}
 {% set icon_url = get_url(path=icon | trim_start(pat="/")) %}
@@ -14,7 +11,7 @@
     <div class="practice-card__media practice-card__media--{{ tag }}">
       <img src="{{ icon_url | safe }}" alt="{{ practice.title }}" class="h-48 w-full object-cover">
       <div class="practice-card__media-icon practice-card__media-icon--{{ tag }}" aria-hidden="true">
-        {{ m::mobius_icon(tag=tag, class="h-5 w-5") }}
+        {{ <mobius_icon tag={tag} class="h-5 w-5" /> }}
       </div>
     </div>
     <div class="practice-card__body">
@@ -33,11 +30,11 @@
   </a>
   <footer class="practice-card__footer">
     <div class="flex flex-wrap items-center gap-2">
-      <a href="{{ m::tag_path(tag=tag) }}" class="practice-card__badge practice-card__badge--{{ tag }}">{{ mobius_label | upper }}</a>
+      <a href="{{ <tag_path tag={tag} /> }}" class="practice-card__badge practice-card__badge--{{ tag }}">{{ <fix_mobius_label tag={tag} upper={true} /> }}</a>
       {% if practice.extra.tags %}
         {% for regular_tag in practice.extra.tags %}
           {% if regular_tag %}
-          <a href="{{ m::tag_path(tag=regular_tag) }}" class="practice-card__tag">{{ m::tag_label(tag=regular_tag) }}</a>
+          <a href="{{ <tag_path tag={regular_tag} /> }}" class="practice-card__tag">{{ <tag_label tag={regular_tag} /> }}</a>
           {% endif %}
         {% endfor %}
       {% endif %}

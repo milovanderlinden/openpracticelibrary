@@ -1,12 +1,11 @@
 {% extends "page.html" %}
-{% import "macros.html" as m %}
-{% set current_lang = lang | default(value=config.default_language) %}
-{% set i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
 
 {% block title %}{{ page.title }} | {{ config.title }}{% endblock title %}
 {% block description %}Practices contributed by {{ page.title }}{% endblock description %}
 
 {% block content %}
+{% set current_lang = lang or config.default_language %}
+{% set i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
 {% set author_slug = page.extra.author | lower %}
 {% set author = load_data(path="authors/" ~ author_slug ~ ".json") %}
 {% set practice_section = get_section(path="practice/_index.md", lang=lang) %}

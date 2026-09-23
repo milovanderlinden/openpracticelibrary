@@ -55,13 +55,14 @@ This practice is a proven activity for lightly challenging peoples' mental barri
 * Have the team run with the next steps and follow up at a later date (1-2 weeks) to check in on progress
 
 ## Media
-{{ youtube(id="1EL1bove_bs") }}
+{{ <youtube id="1EL1bove_bs" /> }}
 
 ![](/images/What%20if%20template.png)
 
 ![](/images/What%20if%20example.png)
 
-{{ youtube(id="_8MwiGYzlyg") }}
+{{ <youtube id="_8MwiGYzlyg" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the What If... practice with your team, customers or stakeholders.

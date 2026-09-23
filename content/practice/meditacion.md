@@ -11,7 +11,6 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/meditation.jpeg
-  difficulty: null
   participants: []
 ---
 

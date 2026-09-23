@@ -52,7 +52,7 @@ Domain Storytelling is versatile and can facilitation adapted for the purpose, f
 While listening, the moderator records the domain stories using a pictographic language, so domain experts can see immediately if the moderator understands their story correctly. The moderator guides the domain experts by asking questions, for example *who* – *does what* – *with what* – *why*.
 
 ## Media
-{{ youtube(id="63ck9AjH9O8") }}
+{{ <youtube id="63ck9AjH9O8" /> }}
 
 ![](/images/domain%20storytelling.png)
 

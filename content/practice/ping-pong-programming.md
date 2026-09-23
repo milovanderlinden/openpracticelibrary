@@ -11,7 +11,6 @@ extra:
   perspectives: []
   icon: /images/ping-pong-programming-tile.png
   people: 2+
-  difficulty: null
   participants: []
   tags:
   - culture

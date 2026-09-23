@@ -1,9 +1,7 @@
-{% import "macros.html" as m %}
-
-{% set page_extra = section.extra | default(value=page.extra) %}
+{% set page_extra = section?.extra or page?.extra %}
 {% set selected = page_extra.selected_tag | default(value="all") %}
-{% set prefix = m::localize_path(path="") %}
-{% set current_lang = lang | default(value=section.lang) | default(value=config.default_language) %}
+{% set prefix %}{{ <localize_path path="" /> }}{% endset %}
+{% set current_lang = lang or section?.lang or config.default_language %}
 {% set content_key = "mobius" %}
 {% if selected == "foundation" %}{% set content_key = "foundation" %}{% endif %}
 {% if selected == "discovery" %}{% set content_key = "discovery" %}{% endif %}

@@ -40,7 +40,8 @@ Auto scaling is an implementation of the dynamic scaling feature of cloud comput
 
 ![](/images/auto-scaling-1.png)
 
-{{ youtube(id="RoQ-ZjzABFY") }}
+{{ <youtube id="RoQ-ZjzABFY" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Autoscaling practice with your team, customers or stakeholders.

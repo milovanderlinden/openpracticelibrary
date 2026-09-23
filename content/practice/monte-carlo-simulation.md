@@ -110,7 +110,8 @@ Communicate the findings of the Monte Carlo simulation to project stakeholders. 
 
 ![](/images/monte-carlo.webp)
 
-{{ youtube(id="F507_UiCOyU") }}
+{{ <youtube id="F507_UiCOyU" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Monte Carlo Simulation practice with your team, customers or stakeholders.

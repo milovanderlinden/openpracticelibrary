@@ -8,7 +8,6 @@ extra:
   authors:
   - ckavili
   - kattekrab
-  tags: null
   mobiusTag: discovery
   icon: /images/screenshot-2024-02-04-at-23.16.28.png
   time: 30 min
@@ -46,7 +45,7 @@ Additionally, it cultivates team spirit as members share their ambitions, aspira
 
 ![](/images/screenshot-2024-02-04-at-23.16.28.png)
 
-{{ youtube(id="zjXxUginAEM") }}
+{{ <youtube id="zjXxUginAEM" /> }}
 
 ![](/images/hopes-and-fears.png)
 

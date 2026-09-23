@@ -30,13 +30,15 @@ Open Practice Library is built with [Zola](https://www.getzola.org/) and [Tailwi
 ### Quick start
 
 1. [Install Node.js 18+](https://nodejs.org/en/download/) (Node 20 recommended; see Netlify CI).
-2. [Install Zola](https://www.getzola.org/documentation/getting-started/installation/) (or let the build script download it on Netlify).
+2. [Install Zola](https://www.getzola.org/documentation/getting-started/installation/) 0.23.5 (or let the build script download it on Netlify).
 3. Check out this repo.
 4. Run `npm install` in the repo root (optional; only needed if you change Tailwind styles).
 5. Run `npm run build` to build the site to `public/`.
 6. Run `npm run serve` and open http://127.0.0.1:1111
 
-(Zola is auto-downloaded to `.bin/` on first build if not installed system-wide.)
+(Zola 0.23.5 is auto-downloaded to `.bin/` on first build if a system-wide install is missing or a different version. The version is pinned in `scripts/ensure-zola.sh`.)
+
+Practice embeds (YouTube videos, content circles) are [Tera components](https://keats.github.io/tera/#components) defined in `templates/components.html`, used in markdown like `{{ <youtube id="VIDEO_ID" title="Title" /> }}`. Any other `{{`, `{%` or `{#` in content is treated as Tera syntax, so wrap literal examples in `{% raw %}...{% endraw %}`.
 
 ### Content workflow
 

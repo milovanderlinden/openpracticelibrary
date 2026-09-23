@@ -7,7 +7,6 @@ extra:
   subtitle: Connecting with colleagues in a deep and meaningful way
   authors:
   - acammies
-  tags: null
   mobiusTag: foundation
   icon: /images/manual-3684460_1280.jpg
   people: '1'

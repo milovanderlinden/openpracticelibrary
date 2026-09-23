@@ -68,4 +68,4 @@ Typically the content needs to be tailored to the specifics of your one-pager
 
 Check out these great links which can help you dive a little deeper into running the One-Pager practice with your team, customers or stakeholders.
 
-{{ youtube(id="pUpiglUen1k", title="John Cutler - Great One Pagers") }}
+{{ <youtube id="pUpiglUen1k" title="John Cutler - Great One Pagers" /> }}

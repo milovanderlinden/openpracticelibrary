@@ -71,7 +71,7 @@ Prepare the team by letting them know this activity seeks to gain empathy for th
 * Give your empathy map a name! Similar to a persona it is easier to make a human connection when a name is added
 
 ## Media
-{{ youtube(id="N8fxzeZh4Kc") }}
+{{ <youtube id="N8fxzeZh4Kc" /> }}
 
 ![](/images/empathymap-brainstorm.jpg)
 

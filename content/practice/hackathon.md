@@ -8,7 +8,6 @@ extra:
   authors:
   - nick-woods
   - marthachittendenmilton
-  tags: null
   mobiusTag: discovery
   icon: /images/problem-3303396_1920.png
   people: '8+ '
@@ -98,6 +97,6 @@ One of the key suggested elements to a hackathon event is the Lean Coffee. This 
 The other practices that have been included in the suggested agenda work as great complimentary pieces to the overall search for team discovery. The Miro template demonstrates how each practice works together to build an engaging team event.
 
 ## Media
-{{ youtube(id="LlqqM1a1GQI") }}
+{{ <youtube id="LlqqM1a1GQI" /> }}
 
 ![](/images/3ca7cd5c60f428d2993940cf9506748d.png)

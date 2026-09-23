@@ -48,11 +48,12 @@ With the labels and projects in place, add in your CI/CD tooling to the namespac
 With all the compenents in place, create your pipeline. Draw the stages and add the lower level details ie the steps. This lower level detail is probable more helpful for the techie team, but it provides a great oportunity for the team to share this detail with the designers, product owners and anyone else who is interested! Add these pieces to the key and tell the story of code moving from source through builds and into an environment!
 
 ## Media
-{{ youtube(id="qXb1naW0zdY") }}
+{{ <youtube id="qXb1naW0zdY" /> }}
 
 ![](/images/big-pic.png)
 
-{{ youtube(id="8fDkmnshIJg") }}
+{{ <youtube id="8fDkmnshIJg" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the The Big Picture practice with your team, customers or stakeholders.

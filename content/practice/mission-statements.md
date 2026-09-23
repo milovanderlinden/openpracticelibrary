@@ -85,4 +85,4 @@ https://www.youtube.com/watch?app=desktop&v=zoFKzLf6qSU
 
 Check out these great links which can help you dive a little deeper into running the Mission Statements practice with your team, customers or stakeholders.
 
-{{ youtube(id="LJhG3HZ7b4o", title='Fast Company & Dan Heath&#39;s "How to Write a Mission Statement That Doesn&#39;t Suck"') }}
+{{ <youtube id="LJhG3HZ7b4o" title="Fast Company & Dan Heath&#39;s &quot;How to Write a Mission Statement That Doesn&#39;t Suck&quot;" /> }}

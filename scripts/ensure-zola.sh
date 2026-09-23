@@ -1,16 +1,21 @@
 #!/usr/bin/env bash
-# Resolve Zola binary: use system install, or download to .bin/
+# Resolve Zola binary: use a system or .bin/ install of the pinned version, or download it to .bin/
 
-ZOLA_VERSION="0.19.2"
+ZOLA_VERSION="0.23.5"
 ZOLA_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/.bin"
 ZOLA_BIN="$ZOLA_DIR/zola"
 
-if command -v zola >/dev/null 2>&1; then
+zola_version_matches() {
+  [ "$("$1" --version 2>/dev/null)" = "zola $ZOLA_VERSION" ]
+}
+
+if command -v zola >/dev/null 2>&1 && zola_version_matches zola; then
   ZOLA="zola"
-elif [ -x "$ZOLA_BIN" ]; then
+elif [ -x "$ZOLA_BIN" ] && zola_version_matches "$ZOLA_BIN"; then
   ZOLA="$ZOLA_BIN"
 else
   mkdir -p "$ZOLA_DIR"
+  rm -f "$ZOLA_BIN"
   ARCH="$(uname -m)"
   case "$ARCH" in
     x86_64) ZOLA_ARCH="x86_64-unknown-linux-gnu" ;;

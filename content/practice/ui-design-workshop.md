@@ -92,7 +92,8 @@ Instead of merging the designs in steps 6-8, ask the team to dot vote on element
 
 ![](/images/ui-donal.png)
 
-{{ youtube(id="54Ce8j-SXyg") }}
+{{ <youtube id="54Ce8j-SXyg" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the UI Design Workshop practice with your team, customers or stakeholders.

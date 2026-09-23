@@ -1,12 +1,10 @@
-{% import "macros.html" as m %}
-
-{% set page_extra = section.extra | default(value=page.extra) %}
+{% set page_extra = section?.extra or page?.extra %}
 {% set selected = page_extra.selected_tag | default(value="all") %}
 
 <nav class="mobius-section__filters" aria-label="{{ i18n.mobius_section_title }}">
-  <a href="{{ m::localize_path(path='/') }}" class="{{ m::mobius_btn_class(tag='all', selected=(selected == 'all')) }}" data-testid="all-button">{{ m::mobius_icon(tag='all') }} {{ i18n.mobius_all }}</a>
-  <a href="{{ m::localize_path(path='/tags/foundation/') }}" class="{{ m::mobius_btn_class(tag='foundation', selected=(selected == 'foundation')) }}" data-testid="foundation-button">{{ m::mobius_icon(tag='foundation') }} {{ i18n.mobius_foundation }}</a>
-  <a href="{{ m::localize_path(path='/tags/discovery/') }}" class="{{ m::mobius_btn_class(tag='discovery', selected=(selected == 'discovery')) }}" data-testid="discovery-button">{{ m::mobius_icon(tag='discovery') }} {{ i18n.mobius_discover }}</a>
-  <a href="{{ m::localize_path(path='/tags/options/') }}" class="{{ m::mobius_btn_class(tag='options', selected=(selected == 'options')) }}" data-testid="options-button">{{ m::mobius_icon(tag='options') }} {{ i18n.mobius_decide }}</a>
-  <a href="{{ m::localize_path(path='/tags/delivery/') }}" class="{{ m::mobius_btn_class(tag='delivery', selected=(selected == 'delivery')) }}" data-testid="delivery-button">{{ m::mobius_icon(tag='delivery') }} {{ i18n.mobius_deliver }}</a>
+  <a href="{{ <localize_path path="/" /> }}" class="{{ <mobius_btn_class tag="all" selected={(selected == 'all')} /> }}" data-testid="all-button">{{ <mobius_icon tag="all" /> }} {{ i18n.mobius_all }}</a>
+  <a href="{{ <localize_path path="/tags/foundation/" /> }}" class="{{ <mobius_btn_class tag="foundation" selected={(selected == 'foundation')} /> }}" data-testid="foundation-button">{{ <mobius_icon tag="foundation" /> }} {{ i18n.mobius_foundation }}</a>
+  <a href="{{ <localize_path path="/tags/discovery/" /> }}" class="{{ <mobius_btn_class tag="discovery" selected={(selected == 'discovery')} /> }}" data-testid="discovery-button">{{ <mobius_icon tag="discovery" /> }} {{ i18n.mobius_discover }}</a>
+  <a href="{{ <localize_path path="/tags/options/" /> }}" class="{{ <mobius_btn_class tag="options" selected={(selected == 'options')} /> }}" data-testid="options-button">{{ <mobius_icon tag="options" /> }} {{ i18n.mobius_decide }}</a>
+  <a href="{{ <localize_path path="/tags/delivery/" /> }}" class="{{ <mobius_btn_class tag="delivery" selected={(selected == 'delivery')} /> }}" data-testid="delivery-button">{{ <mobius_icon tag="delivery" /> }} {{ i18n.mobius_deliver }}</a>
 </nav>

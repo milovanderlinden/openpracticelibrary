@@ -55,5 +55,5 @@ Burndown charts provide real data about a team's velocity and provides a mechani
 Check out these great links which can help you dive a little deeper into running the Burndown practice with your team, customers or stakeholders.
 
 - [Realtime Retrospective](/practice/realtime-retrospective/)
-{{ youtube(id="HV76WzqpSI0", title="Jeff Sutherland's background to the Burndown Chart") }}
+  {{ <youtube id="HV76WzqpSI0" title="Jeff Sutherland's background to the Burndown Chart" /> }}
 - [JIRA Burndown Charts](https://www.atlassian.com/agile/tutorials/burndown-charts)
