@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: opl
+  labels:
+    app: opl
+spec:
+  type: ClusterIP
+  selector:
+    app: opl
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http

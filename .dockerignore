@@ -1,5 +1,6 @@
 .git
 .github
+/deploy
 .bin
 .venv
 node_modules

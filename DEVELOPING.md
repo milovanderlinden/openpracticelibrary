@@ -46,6 +46,15 @@ You only need Zola and Python with PyYAML. Put the `zola` binary in `.bin/` (or 
 
 Links in the site contain no host name, so a new address only needs a change in the ingress or proxy.
 
+### Kubernetes
+
+`deploy/k8s` has a Kustomize base and a `dev` overlay; `deploy/argocd/application.yaml` deploys that overlay with Argo CD.
+
+1. Build the image, tag it and push it to the registry named in `deploy/k8s/overlays/dev/kustomization.yaml`.
+2. Set that tag as `newTag` in the same file and push the change; Argo CD does the rest. Without Argo CD: `kubectl apply -k deploy/k8s/overlays/dev`.
+
+The address is set in `deploy/k8s/overlays/dev/ingress.yaml`. Local videos need an extra volume on `/videos`.
+
 ### Images
 
 `uv run python scripts/optimize-images.py` converts new images in `static/images/` to small WebP files without metadata and updates the references to them. Run it after adding images.
