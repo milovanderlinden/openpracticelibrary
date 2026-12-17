@@ -1,0 +1,13 @@
+# Project, repository, cluster and namespaces are set in the overlay
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: openpracticelibrary
+spec:
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=false
+      - ServerSideApply=true

@@ -2,7 +2,6 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: openpracticelibrary
-  namespace: argocd
 spec:
   project: default
   source:
@@ -11,11 +10,5 @@ spec:
     path: deploy/k8s/overlays/dev
   destination:
     server: https://kubernetes.default.svc
+    # Same as namespace in deploy/k8s/overlays/dev/kustomization.yaml
     namespace: openpracticelibrary
-  syncPolicy:
-    automated:
-      prune: true
-      selfHeal: true
-    syncOptions:
-      - CreateNamespace=false
-      - ServerSideApply=true

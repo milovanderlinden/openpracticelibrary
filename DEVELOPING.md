@@ -48,10 +48,10 @@ Links in the site contain no host name, so a new address only needs a change in 
 
 ### Kubernetes
 
-`deploy/k8s` has a Kustomize base and a `dev` overlay; `deploy/argocd/application.yaml` deploys that overlay with Argo CD.
+`deploy/k8s` (the site) and `deploy/argocd` (the Argo CD application) each have a Kustomize base and a `dev` overlay. Everything that differs per environment is in the overlays only: namespaces, registry, image version, address, repository and cluster. For another environment, copy both `overlays/dev` folders and change the values, including `path` in `patch-application.yaml`.
 
 1. Build the image, tag it and push it to the registry named in `deploy/k8s/overlays/dev/kustomization.yaml`.
-2. Set that tag as `newTag` in the same file and push the change; Argo CD does the rest. Without Argo CD: `kubectl apply -k deploy/k8s/overlays/dev`.
+2. Set that tag as `newTag` in the same file and push the change; Argo CD does the rest. Register the application once with `kubectl apply -k deploy/argocd/overlays/dev`. Without Argo CD: `kubectl apply -k deploy/k8s/overlays/dev`.
 
 The address is set in `deploy/k8s/overlays/dev/ingress.yaml`. Local videos need an extra volume on `/videos`.
 
