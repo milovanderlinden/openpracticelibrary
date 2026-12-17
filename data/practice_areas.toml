@@ -1,0 +1,36 @@
+# Maps legacy `area` front-matter slugs to human-readable labels and related tags.
+
+["delivery-deliver"]
+label = "Delivery · Deliver"
+mobius = "delivery"
+tags = []
+
+["delivery-measure-and-learn"]
+label = "Delivery · Measure and learn"
+mobius = "delivery"
+tags = ["measure", "learn"]
+
+["discovery-loop-outcomes"]
+label = "Discovery · Outcomes"
+mobius = "discovery"
+tags = ["value"]
+
+["discovery-loop-why"]
+label = "Discovery · Why"
+mobius = "discovery"
+tags = ["validate"]
+
+["foundation-culture-and-collaboration"]
+label = "Foundation · Culture and collaboration"
+mobius = "foundation"
+tags = ["culture", "methods"]
+
+["foundation-technical"]
+label = "Foundation · Technical"
+mobius = "foundation"
+tags = []
+
+["options"]
+label = "Options"
+mobius = "options"
+tags = ["ideate", "insight"]

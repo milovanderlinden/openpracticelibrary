@@ -102,7 +102,7 @@ module.exports = {
         "hero-gradient-brand":
           "linear-gradient(135deg, #272c8c 0%, #5d55bd 100%)",
         "hero-gradient-grey":
-          "linear-gradient(135deg, #bdbdbd 0%, #eeeeee 100%)",
+          "linear-gradient(135deg, #404040 0%, #737373 100%)",
       },
       zIndex: {
         drawer: "1200",

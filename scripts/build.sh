@@ -21,4 +21,5 @@ cp -r data/authors authors
 cp -r data/i18n i18n
 cp data/practice_areas.toml practice_areas.toml
 npm run build:css
-"$ZOLA" build
+# ZOLA_BASE_URL overrides config.toml's base_url, e.g. for a local Docker image.
+"$ZOLA" build ${ZOLA_BASE_URL:+--base-url "$ZOLA_BASE_URL"}

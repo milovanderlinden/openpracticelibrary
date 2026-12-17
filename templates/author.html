@@ -33,7 +33,8 @@
       <div>
         <dt class="text-xs uppercase tracking-wide opacity-70">{{ i18n.author_website }}</dt>
         <dd class="mt-0.5 font-medium">
-          <a href="{{ author.website | safe }}" class="text-white underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">{{ author.website }}</a>
+          {% set website_href = author.website if author.website is starting_with(pat="http://") or author.website is starting_with(pat="https://") else "https://" ~ author.website %}
+          <a href="{{ website_href | safe }}" class="text-white underline-offset-2 hover:underline" target="_blank" rel="noopener noreferrer">{{ author.website | replace(from="https://", to="") | replace(from="http://", to="") | trim_end(pat="/") }}</a>
         </dd>
       </div>
       {% endif %}

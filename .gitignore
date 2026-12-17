@@ -13,9 +13,9 @@ static/images/scaled
 public/
 
 # Copied from data/ during build (see scripts/build.sh)
-authors/
-i18n/
-practice_areas.toml
+/authors/
+/i18n/
+/practice_areas.toml
 
 # Zola binary (downloaded by scripts/ensure-zola.sh if not installed)
 .bin/

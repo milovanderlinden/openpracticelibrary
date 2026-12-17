@@ -1,0 +1,62 @@
+nav_practices = "Practices"
+nav_view_library = "View Library"
+nav_learn_more = "Learn More"
+nav_add_practice = "Add a Practice"
+nav_community = "Community"
+nav_about_us = "About Us"
+nav_blog = "Blog"
+nav_contributing = "Contributing"
+nav_podcast = "Our Podcast"
+nav_feedback = "Send Feedback"
+theme_use_dark = "Switch to dark theme"
+theme_use_light = "Switch to light theme"
+
+mobius_all = "All"
+mobius_foundation = "Foundation"
+mobius_discovery = "Discovery"
+mobius_options = "Options"
+mobius_delivery = "Delivery"
+mobius_discover = "Discover"
+mobius_decide = "Decide"
+mobius_deliver = "Deliver"
+
+mobius_section_title = "About the Mobius Loop"
+mobius_toggle_label = "Toggle Mobius Loop section"
+
+search_placeholder = "Search a practice"
+
+practice_meta_area = "Library loop area"
+practice_meta_people = "People required"
+practice_meta_time = "Time"
+practice_meta_difficulty = "Facilitation difficulty"
+practice_meta_participants = "Expected participants"
+
+author_page_description = "Practices contributed by"
+author_practices_heading = "Contributed practices"
+author_location = "Location"
+author_github = "GitHub"
+author_website = "Website"
+
+footer_powered_by = "powered by"
+footer_connect = "Connect with our Community:"
+footer_labs_alt = "Open Innovation Labs Logo"
+footer_license_prefix = "Except where noted, content on this site is licensed under a"
+footer_license_name = "Creative Commons Attribution 4.0"
+footer_license_suffix = "International license. This site is graciously hosted by"
+footer_netlify = "Netlify"
+
+footer_social_podcast = "Open Practice Library Podcast"
+footer_social_github = "Open Practice Library on GitHub"
+footer_social_email = "Email Open Practice Library"
+footer_social_linkedin = "Open Practice Library on LinkedIn"
+footer_social_store = "Open Practice Library Store"
+footer_social_opencollective = "Support Open Practice Library on Open Collective"
+
+not_found_title = "404: Page Not Found"
+not_found_go_back = "Head on Back"
+not_found_go_home = "Go Home"
+not_found_messages = [
+  "In the middle of an Options Pivot, sorry!",
+  "Still trying to figure out this user flow!",
+  "Looks like we forgot about the \"WHAT\" here!",
+]

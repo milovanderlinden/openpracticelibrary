@@ -1,0 +1,14 @@
+.git
+.github
+.bin
+.venv
+node_modules
+public
+book/output
+static/images/scaled
+# Regenerated from data/ by scripts/build.sh
+/authors
+/i18n
+/practice_areas.toml
+**/__pycache__
+.env*
