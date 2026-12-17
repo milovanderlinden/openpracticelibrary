@@ -1,4 +1,6 @@
-base_url = "https://openpracticelibrary.com"
+# No host name, so the same build works at any address. Set ZOLA_BASE_URL when building for a
+# public site, where feeds, the sitemap and link previews need full addresses.
+base_url = "/"
 default_language = "en"
 title = "Open Practice Library"
 description = "Practices that empower teams to collaborate and deliver iteratively"
@@ -12,5 +14,7 @@ feed_filenames = ["atom.xml"]
 theme = "material-theme-ocean"
 
 [extra]
+# The house style is light only; true brings back the dark theme and its switch
+dark_mode = false
 default_og_image = "/images/opl-logo.png"
 mobius_tags = ["all", "foundation", "discovery", "options", "delivery"]

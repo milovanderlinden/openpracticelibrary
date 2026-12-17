@@ -3,16 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <script>
-    (function () {
-      var stored = localStorage.getItem("opl-theme");
-      var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      if (stored === "dark" || (!stored && prefersDark)) {
-        document.documentElement.classList.add("dark");
-      }
-    })();
-  </script>
+  <meta name="color-scheme" content="{% if config.extra.dark_mode %}light dark{% else %}light{% endif %}">
+  {% if config.extra.dark_mode %}
+  <script src="{{ get_url(path='js/theme-init.js') | safe }}"></script>
+  {% endif %}
   <title>{% block title %}{{ config.title }}{% endblock title %}</title>
   <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
   <meta property="og:title" content="{% block og_title %}{{ config.title }}{% endblock og_title %}">
@@ -29,11 +23,11 @@
   {% set current_lang = lang or section?.lang or config.default_language %}
   {% set i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
   {% block body %}{% endblock body %}
-  <script src="{{ get_url(path='js/theme.js') | safe }}"></script>
+  {% if config.extra.dark_mode %}<script src="{{ get_url(path='js/theme.js') | safe }}"></script>{% endif %}
   <script src="{{ get_url(path='js/nav.js') | safe }}" defer></script>
   <script src="{{ get_url(path='js/mobius-toggle.js') | safe }}" defer></script>
   <script src="{{ get_url(path='js/links.js') | safe }}" defer></script>
-  <script src="{{ get_url(path='js/embed-videos.js') | safe }}" defer></script>
+  <script src="{{ get_url(path='js/videos.js') | safe }}" defer></script>
   <script src="{{ get_url(path='js/media-grid.js') | safe }}" defer></script>
   {% block scripts %}{% endblock scripts %}
 </body>

@@ -8,7 +8,7 @@
   <img src="{{ get_url(path='images/whiteboarding.png') | safe }}" alt="Living Sticky Notes" class="my-8 max-w-4xl">
   <h2 class="text-2xl font-bold">{{ i18n.not_found_title }}</h2>
   <div class="mt-6 flex gap-4">
-    <button type="button" class="btn-primary" onclick="history.back()">{{ i18n.not_found_go_back }}</button>
+    <button type="button" class="btn-primary" data-go-back>{{ i18n.not_found_go_back }}</button>
     <a href="/" class="btn-primary">{{ i18n.not_found_go_home }}</a>
   </div>
 </section>

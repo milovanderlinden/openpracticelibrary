@@ -3,7 +3,8 @@
   command = "./scripts/build.sh"
 
 [build.environment]
-  NODE_VERSION = "20"
+  ZOLA_BASE_URL = "https://openpracticelibrary.com"
+  NODE_VERSION = "24"
 
 [context.deploy-preview]
   command = "./scripts/build.sh"

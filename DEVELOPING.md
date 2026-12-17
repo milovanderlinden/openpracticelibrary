@@ -29,16 +29,39 @@ Open Practice Library is built with [Zola](https://www.getzola.org/) and [Tailwi
 
 ### Quick start
 
-1. [Install Node.js 18+](https://nodejs.org/en/download/) (Node 20 recommended; see Netlify CI).
-2. [Install Zola](https://www.getzola.org/documentation/getting-started/installation/) 0.23.5 (or let the build script download it on Netlify).
+1. [Install Node.js 22+](https://nodejs.org/en/download/) (Node 24 recommended; see Netlify CI).
+2. [Install Zola](https://www.getzola.org/documentation/getting-started/installation/) 0.23.6 (or let the build script download it on Netlify).
 3. Check out this repo.
 4. Run `npm install` in the repo root (optional; only needed if you change Tailwind styles).
 5. Run `npm run build` to build the site to `public/`.
 6. Run `npm run serve` and open http://127.0.0.1:1111
 
-(Zola 0.23.5 is auto-downloaded to `.bin/` on first build if a system-wide install is missing or a different version. The version is pinned in `scripts/ensure-zola.sh`.)
+(Zola 0.23.6 is auto-downloaded to `.bin/` on first build if a system-wide install is missing or a different version. The version is pinned in `scripts/ensure-zola.sh`.)
 
 Practice embeds (YouTube videos, content circles) are [Tera components](https://keats.github.io/tera/#components) defined in `templates/components.html`, used in markdown like `{{ <youtube id="VIDEO_ID" title="Title" /> }}`. Any other `{{`, `{%` or `{#` in content is treated as Tera syntax, so wrap literal examples in `{% raw %}...{% endraw %}`.
+
+### Without internet access
+
+You only need Zola and Python with PyYAML. Put the `zola` binary in `.bin/` (or use `ZOLA_URL` to download it from an internal mirror) and run `SKIP_CSS=1 ./scripts/build.sh`. Then build the image with `docker/Dockerfile.prebuilt`, with an internal nginx image as `NGINX_IMAGE`.
+
+Links in the site contain no host name, so a new address only needs a change in the ingress or proxy.
+
+### Images
+
+`uv run python scripts/optimize-images.py` converts new images in `static/images/` to small WebP files without metadata and updates the references to them. Run it after adding images.
+
+### Videos
+
+A video is shown as a card with its title, channel and duration, so pages also work without internet access. If a local copy is registered, the page plays that instead.
+
+- After adding a `<youtube>` component, run `python3 scripts/update-videos.py` to add the details to `data/videos.json` (needs [yt-dlp](https://github.com/yt-dlp/yt-dlp) and internet access).
+- Most videos have the standard YouTube license, so a local copy needs permission from the maker. Record it in `data/videos.json` as `"permission": "who, when"`.
+- Put local copies in a folder outside this repo as `<id>.mp4` (H.264) with optional captions in `<id>.<language>.vtt`, and register them with `python3 scripts/update-videos.py --videos DIR`.
+- Serve that folder at `/videos`, for example `docker run -v DIR:/videos:ro ...`.
+
+### House style
+
+Colors and font are set in `tailwind.config.js`. The dark theme is off; `dark_mode` in `config.toml` turns it on.
 
 ### Content workflow
 

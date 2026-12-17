@@ -16,28 +16,19 @@
       {% set search_input_id = "practice-search" %}
       {% include "partials/practice-search-input.html" %}
     </div>
-    <div id="practice-grid" class="my-8 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-testid="practice-grid"></div>
+    <div
+      id="practice-grid"
+      data-tag="{{ selected }}"
+      data-index-url="{{ get_url(path='search-index.json') | safe }}"
+      data-label-foundation="{{ i18n.mobius_foundation }}"
+      data-label-discovery="{{ i18n.mobius_discover }}"
+      data-label-options="{{ i18n.mobius_decide }}"
+      data-label-delivery="{{ i18n.mobius_deliver }}"
+      class="my-8 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-testid="practice-grid"></div>
   </div>
 </div>
 {% endblock content %}
 
 {% block scripts %}
-{% set page_extra = section?.extra or page?.extra %}
-{% set current_lang = lang or config.default_language %}
-{% set search_i18n = load_data(path="i18n/" ~ current_lang ~ ".toml") %}
 <script src="{{ get_url(path='js/search.js') | safe }}" defer></script>
-<script>
-  window.OPL_SEARCH = {
-    lang: "{{ current_lang }}",
-    tag: "{{ page_extra.selected_tag | default(value='all') }}",
-    indexUrl: "{{ get_url(path='search-index.json') | safe }}",
-    mobiusLabels: {
-      foundation: "{{ search_i18n.mobius_foundation }}",
-      discovery: "{{ search_i18n.mobius_discover }}",
-      options: "{{ search_i18n.mobius_decide }}",
-      delivery: "{{ search_i18n.mobius_deliver }}"
-    },
-    mobiusTags: ["foundation", "discovery", "options", "delivery"]
-  };
-</script>
 {% endblock scripts %}

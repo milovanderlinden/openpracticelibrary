@@ -8,17 +8,17 @@
   }
 
   body {
-    @apply bg-neutral-50 font-sans text-base text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+    @apply bg-white font-sans text-base text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
   }
 
   a {
-    @apply text-primary hover:text-primary-light dark:text-primary-light dark:hover:text-white;
+    @apply text-secondary hover:text-secondary-dark dark:text-secondary-light dark:hover:text-white;
   }
 }
 
 @layer components {
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium no-underline transition;
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium no-underline transition;
   }
 
   .btn-primary {
@@ -74,15 +74,15 @@
   }
 
   .prose-opl h2 {
-    @apply mb-4 mt-8 text-2xl font-semibold dark:text-neutral-100;
+    @apply mb-4 mt-8 text-2xl font-bold text-primary dark:text-neutral-100;
   }
 
   .prose-opl h3 {
-    @apply mb-3 mt-6 text-xl font-semibold dark:text-neutral-100;
+    @apply mb-3 mt-6 text-xl font-bold text-primary dark:text-neutral-100;
   }
 
   .prose-opl h4 {
-    @apply mb-2 mt-4 text-lg font-semibold dark:text-neutral-100;
+    @apply mb-2 mt-4 text-lg font-bold text-primary dark:text-neutral-100;
   }
 
   .prose-opl blockquote {
@@ -107,9 +107,47 @@
     @apply mb-4 grid grid-cols-1 items-start gap-4 md:grid-cols-2;
   }
 
-  .prose-opl__media-grid .media-embed,
+  .prose-opl__media-grid .video-card,
+  .prose-opl__media-grid .video-local,
   .prose-opl__media-grid img {
     @apply my-0 w-full;
+  }
+
+  .video-local {
+    @apply my-4;
+  }
+
+  .video-local video {
+    @apply aspect-video w-full rounded-[10px] bg-neutral-900;
+  }
+
+  .video-local figcaption {
+    @apply mt-2 text-sm;
+  }
+
+  .video-card {
+    @apply my-4 flex items-start gap-4 rounded-[10px] border border-neutral-200 bg-white p-4 dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .video-local[hidden],
+  .video-card[hidden] {
+    @apply hidden;
+  }
+
+  .video-card__icon {
+    @apply h-10 w-10 shrink-0 text-primary dark:text-primary-light;
+  }
+
+  .video-card__body {
+    @apply flex min-w-0 flex-col gap-1 text-sm;
+  }
+
+  .video-card__title {
+    @apply break-words text-base font-semibold;
+  }
+
+  .video-card__meta {
+    @apply text-neutral-600 dark:text-neutral-400;
   }
 
   .prose-opl ul {
@@ -240,7 +278,7 @@
   }
 
   .practice-card {
-    @apply flex h-full flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg dark:bg-neutral-900 dark:shadow-neutral-950/50;
+    @apply flex h-full flex-col overflow-hidden rounded-[10px] border border-neutral-200 bg-white shadow-sm transition hover:shadow-md dark:border-neutral-700 dark:bg-neutral-900;
   }
 
   .practice-card > a {
@@ -276,7 +314,7 @@
   }
 
   .practice-card__title {
-    @apply text-lg font-semibold text-neutral-900 dark:text-neutral-100;
+    @apply text-lg font-bold text-secondary dark:text-neutral-100;
   }
 
   .practice-card__subtitle {
@@ -349,7 +387,7 @@
   }
 
   .mobius-info-card__content.prose-opl h1 {
-    @apply mb-2 mt-0 text-lg font-semibold text-neutral-900 dark:text-neutral-100;
+    @apply mb-2 mt-0 text-lg font-bold text-primary dark:text-neutral-100;
   }
 
   .mobius-info-card__content.prose-opl p {
@@ -655,7 +693,12 @@
   }
 
   .site-header__link {
-    @apply shrink-0 whitespace-nowrap rounded px-3 py-2 text-sm font-medium text-neutral-700 no-underline transition hover:bg-neutral-100 hover:text-primary dark:text-neutral-200 dark:hover:bg-neutral-800 dark:hover:text-primary-light;
+    @apply shrink-0 whitespace-nowrap px-3.5 py-1.5 text-sm font-semibold text-neutral-600 no-underline transition hover:text-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800 dark:hover:text-primary-light;
+  }
+
+  .site-header__link[aria-current="page"],
+  .site-header__mobile-link[aria-current="page"] {
+    @apply bg-primary text-white hover:bg-primary hover:text-white;
   }
 
   .site-header__divider {

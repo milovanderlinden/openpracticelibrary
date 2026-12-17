@@ -166,13 +166,13 @@ The online lego modeling platform [mecabricks.com](https://www.mecabricks.com/) 
 
 ![](/images/ProductCon_LegoLabs_03.png)
 
-![](/images/1601421518473-2W585GR9N7J44INP3UJJ)
+![](/images/1601421518473-2W585GR9N7J44INP3UJJ.png)
 
 ![](/images/ProductCon_LegoLabs_07.png)
 
 ![](/images/ProductCon_LegoLabs_09.png)
 
-![](/images/1601421602773-VFM20NHOCKFYWR3N7MDY)
+![](/images/1601421602773-VFM20NHOCKFYWR3N7MDY.png)
 
 ![](/images/ProductCon_LegoLabs_016.png)
 

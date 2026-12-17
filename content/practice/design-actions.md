@@ -55,5 +55,3 @@ Similar to a traditional retro - this is an opportunity to take a break, ideate 
 ## Media
 
 ![](/images/Design%20Retro%20Active%20Example.png)
-
-![](/images/1_3lr97ldn)

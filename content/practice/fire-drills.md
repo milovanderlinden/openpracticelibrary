@@ -47,13 +47,13 @@ The Game Moderator is an expert in the field of Cloud with the ability and creat
 
 For both Game Council and Game Moderator roles only one person is needed at a minimum, however two is recommended.\
 \
-i﻿mage: by oksmith, [Teaching Emergency Preparedness](https://openclipart.org/detail/284487/teaching-emergency-preparedness), Open ClipArt
+i﻿mage: by oksmith, [Teaching Emergency Preparedness](https://openclipart.org/detail/284487.png/teaching-emergency-preparedness), Open ClipArt
 
 ## Media
 
 ![](/images/OPL-firedrills-template.png)
 
-![](/images/284487)
+![](/images/284487.png)
 
 ## Links we love
 

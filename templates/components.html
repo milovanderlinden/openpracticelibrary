@@ -55,9 +55,33 @@
 
 {#- Used from markdown content (formerly shortcodes). -#}
 
-{#- Kept on one line so an embed directly under a list item stays inside that item. -#}
-{% component youtube(id, title="YouTube video", list="") -%}
-<div class="media-embed aspect-video my-4 overflow-hidden rounded-lg shadow"><iframe class="h-full w-full border-0" src="https://www.youtube.com/embed/{{ id }}{% if list %}?list={{ list }}{% endif %}" title="{{ title | replace(from='"', to='&quot;') }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+{#- A video from the local copy in /videos, or else a card that says what the video is.
+    Details come from data/videos.json, see scripts/update-videos.py.
+    No line breaks in the output, so a video directly under a list item stays inside that item. -#}
+{% component youtube(id, title="", list="") -%}
+{%- set videos = load_data(path="data/videos.json") -%}
+{%- set video = videos[id] | default(value=false) -%}
+{%- set available = true -%}
+{%- if video and not video.available -%}{%- set available = false -%}{%- endif -%}
+{%- set name = title -%}
+{%- if video and video.title -%}{%- set name = video.title -%}{%- endif -%}
+{%- if not name -%}{%- set name = "Video" -%}{%- endif -%}
+{%- set local = false -%}
+{%- if video and video.local -%}{%- set local = true -%}{%- endif -%}
+{%- if local -%}
+{%- set base = "/videos/" ~ id -%}
+<figure class="video-local" data-local-video><video controls preload="metadata" src="{{ base }}.mp4" aria-label="{{ name }}">
+{%- for language in video.local.captions -%}<track kind="captions" srclang="{{ language }}" label="{{ language }}" src="{{ base }}.{{ language }}.vtt">{%- endfor -%}
+</video><figcaption>{{ name }} <span class="video-card__meta">{{ video.channel }} · {{ video.license }}</span></figcaption></figure>
+{%- endif -%}
+<div class="video-card"{% if local %} hidden{% endif %}><svg class="video-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9v6l5-3z"/></svg><div class="video-card__body"><span class="video-card__title">{{ name }}</span>
+{%- if available -%}
+{%- if video -%}<span class="video-card__meta">{{ video.channel }}{% if video.duration %} · {{ video.duration }}{% endif %}</span>{%- endif -%}
+<a href="https://www.youtube.com/watch?v={{ id }}{% if list %}&amp;list={{ list }}{% endif %}" target="_blank" rel="noopener noreferrer">Watch on YouTube (requires internet)</a>
+{%- else -%}
+<span class="video-card__meta">This video is no longer available on YouTube.</span>
+{%- endif -%}
+</div></div>
 {%- endcomponent youtube %}
 
 {% component content_circle(img="", title="", stat="", label="", text="") %}

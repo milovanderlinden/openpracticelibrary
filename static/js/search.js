@@ -1,28 +1,26 @@
+const MOBIUS_TAGS = ["foundation", "discovery", "options", "delivery"];
+
 function normalize(text) {
   return text.toLowerCase().trim();
 }
 
+/** Makes text from the content safe to put in HTML, including in attributes. */
+function escapeHtml(value) {
+  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+  return String(value ?? "").replace(/[&<>"']/g, (char) => entities[char]);
+}
+
 function mobiusLabel(tag) {
-  const labels = window.OPL_SEARCH?.mobiusLabels || {};
-  return labels[tag] || tag;
+  const name = `label${tag.charAt(0).toUpperCase()}${tag.slice(1)}`;
+  return document.getElementById("practice-grid")?.dataset[name] || tag;
 }
 
 function tagPath(tag) {
-  return `/tags/${tag}/`;
+  return `/tags/${encodeURIComponent(tag)}/`;
 }
 
 function tagLabel(tag) {
   return tag.replace(/-/g, " ");
-}
-
-function isMobiusTag(tag) {
-  const mobiusTags = window.OPL_SEARCH?.mobiusTags || [
-    "foundation",
-    "discovery",
-    "options",
-    "delivery",
-  ];
-  return mobiusTags.includes(tag);
 }
 
 const MOBIUS_ICON_PATHS = {
@@ -44,38 +42,40 @@ function mobiusIconSvg(tag, className = "h-4 w-4 shrink-0") {
 
 function cardMetaHtml(practice) {
   const items = [];
-  if (practice.people) items.push(`<span>${practice.people} people</span>`);
-  if (practice.time) items.push(`<span>${practice.time}</span>`);
+  if (practice.people) items.push(`<span>${escapeHtml(practice.people)} people</span>`);
+  if (practice.time) items.push(`<span>${escapeHtml(practice.time)}</span>`);
   if (practice.difficulty) {
-    items.push(`<span class="capitalize">${practice.difficulty}</span>`);
+    items.push(`<span class="capitalize">${escapeHtml(practice.difficulty)}</span>`);
   }
   if (!items.length) return "";
   return `<p class="practice-card__meta">${items.join(" · ")}</p>`;
 }
 
 function cardHtml(practice) {
-  const tag = (practice.mobiusTag || "foundation").toLowerCase();
-  const label = mobiusLabel(tag);
+  const mobiusTag = (practice.mobiusTag || "").toLowerCase();
+  const tag = MOBIUS_TAGS.includes(mobiusTag) ? mobiusTag : "foundation";
+  const title = escapeHtml(practice.title);
+  const label = escapeHtml(mobiusLabel(tag));
   const regularTags = (practice.tags || []).filter(Boolean);
   const tagLinks = regularTags
     .map(
       (regularTag) =>
-        `<a href="${tagPath(regularTag)}" class="practice-card__tag">${tagLabel(regularTag)}</a>`
+        `<a href="${tagPath(regularTag)}" class="practice-card__tag">${escapeHtml(tagLabel(regularTag))}</a>`
     )
     .join("");
 
   return `
     <article class="practice-card" data-testid="practicecard" data-mobius-tag="${tag}">
-      <a href="${practice.path}" class="block no-underline" data-testid="${practice.slug}">
+      <a href="${escapeHtml(practice.path)}" class="block no-underline" data-testid="${escapeHtml(practice.slug)}">
         <div class="practice-card__media practice-card__media--${tag}">
-          <img src="${practice.icon || "/images/opl-logo.png"}" alt="${practice.title}" class="h-48 w-full object-cover">
+          <img src="${escapeHtml(practice.icon || "/images/opl-logo.png")}" alt="${title}" class="h-48 w-full object-cover">
           <div class="practice-card__media-icon practice-card__media-icon--${tag}" aria-hidden="true">
             ${mobiusIconSvg(tag, "h-5 w-5")}
           </div>
         </div>
         <div class="practice-card__body">
-          <h3 class="practice-card__title" data-testid="practicetitle">${practice.title}</h3>
-          <p class="practice-card__subtitle">${practice.subtitle || ""}</p>
+          <h3 class="practice-card__title" data-testid="practicetitle">${title}</h3>
+          <p class="practice-card__subtitle">${escapeHtml(practice.subtitle)}</p>
           ${cardMetaHtml(practice)}
         </div>
       </a>
@@ -91,15 +91,15 @@ function cardHtml(practice) {
 async function initSearch() {
   const grid = document.getElementById("practice-grid");
   const inputs = Array.from(document.querySelectorAll("[data-practice-search]"));
-  if (!grid || !inputs.length || !window.OPL_SEARCH) return;
+  if (!grid || !inputs.length) return;
 
-  const response = await fetch(window.OPL_SEARCH.indexUrl);
+  const response = await fetch(grid.dataset.indexUrl);
   const data = await response.json();
   let practices = data.practices;
 
-  const tag = window.OPL_SEARCH.tag;
+  const tag = grid.dataset.tag;
   if (tag && tag !== "all") {
-    if (isMobiusTag(tag)) {
+    if (MOBIUS_TAGS.includes(tag)) {
       practices = practices.filter((p) => (p.mobiusTag || "").toLowerCase() === tag);
     } else {
       practices = practices.filter((p) =>

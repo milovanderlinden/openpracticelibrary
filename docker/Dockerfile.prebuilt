@@ -1,0 +1,23 @@
+# Serves a site that was already built in public/, for places without internet access.
+#
+#   SKIP_CSS=1 ./scripts/build.sh
+#   docker build -f docker/Dockerfile.prebuilt --build-arg NGINX_IMAGE=... -t openpracticelibrary .
+
+ARG NGINX_IMAGE=nginx:1.30-alpine-slim
+FROM ${NGINX_IMAGE}
+
+ARG NGINX_UID=101
+
+# Everything runs as a non-root user on port 8080. The packages in the image are often behind on
+# security fixes; without a package mirror the upgrade is skipped.
+USER root
+RUN if command -v apk >/dev/null; then apk upgrade --no-cache || echo "WARNING: packages not upgraded"; fi \
+    && sed -i -e '/^user /d' -e 's#^pid .*#pid /tmp/nginx.pid;#' /etc/nginx/nginx.conf \
+    && mkdir -p /var/cache/nginx \
+    && chown -R ${NGINX_UID}:${NGINX_UID} /var/cache/nginx
+USER ${NGINX_UID}
+
+COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+COPY public /usr/share/nginx/html
+
+EXPOSE 8080

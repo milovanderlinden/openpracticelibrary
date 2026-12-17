@@ -59,15 +59,29 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        // House style
         primary: {
-          DEFAULT: "#272c8c",
-          dark: "#00075e",
-          light: "#5d55bd",
+          DEFAULT: "#154273",
+          dark: "#0e2d4e",
+          light: "#4a90c9",
         },
         secondary: {
-          DEFAULT: "#6535cc",
-          dark: "#29009a",
-          light: "#9b63ff",
+          DEFAULT: "#007bc7",
+          dark: "#005f9b",
+          light: "#4da6dc",
+        },
+        neutral: {
+          50: "#f5f7f9",
+          100: "#eaeef2",
+          200: "#d5dbe3",
+          300: "#bcc5d0",
+          400: "#8c98a7",
+          500: "#667283",
+          600: "#5b6777",
+          700: "#404b5a",
+          800: "#2a3442",
+          900: "#1c2430",
+          950: "#0f151d",
         },
         mobiusFoundation: {
           DEFAULT: "#a54ccf",
@@ -100,9 +114,12 @@ module.exports = {
         "hero-gradient-4":
           "linear-gradient(135deg, #76b82a 0%, #91c655 100%)",
         "hero-gradient-brand":
-          "linear-gradient(135deg, #272c8c 0%, #5d55bd 100%)",
+          "linear-gradient(135deg, #154273 0%, #1d5a94 100%)",
         "hero-gradient-grey":
           "linear-gradient(135deg, #404040 0%, #737373 100%)",
+      },
+      fontFamily: {
+        sans: ["ROSans", "system-ui", "sans-serif"],
       },
       zIndex: {
         drawer: "1200",

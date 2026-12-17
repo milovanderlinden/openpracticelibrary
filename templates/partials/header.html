@@ -1,3 +1,4 @@
+{% set here = current_path | default(value="/") %}
 <header class="site-header" data-testid="drawer">
   <div class="site-header__inner">
     <a href="{{ <localize_path path="/" /> }}" class="site-header__logo shrink-0">
@@ -5,17 +6,17 @@
     </a>
 
     <nav class="site-header__nav hidden md:flex" data-testid="drawerPractices" aria-label="Main navigation">
-      <a href="{{ <localize_path path="/" /> }}" class="site-header__link">{{ i18n.nav_view_library }}</a>
-      <a href="{{ <localize_path path="/learn/" /> }}" class="site-header__link" data-testid="SeeEverything">{{ i18n.nav_learn_more }}</a>
+      <a href="{{ <localize_path path="/" /> }}" class="site-header__link"{% if here == "/" or here is starting_with(pat="/practice/") or here is starting_with(pat="/tags/") %} aria-current="page"{% endif %}>{{ i18n.nav_view_library }}</a>
+      <a href="{{ <localize_path path="/learn/" /> }}" class="site-header__link"{% if here is starting_with(pat="/learn/") %} aria-current="page"{% endif %} data-testid="SeeEverything">{{ i18n.nav_learn_more }}</a>
       <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="site-header__link">{{ i18n.nav_add_practice }}</a>
       <span class="site-header__divider" aria-hidden="true"></span>
-      <a href="{{ <localize_path path="/about/" /> }}" class="site-header__link" data-testid="LearnAboutUs">{{ i18n.nav_about_us }}</a>
-      <a href="{{ <localize_path path="/blog/" /> }}" class="site-header__link">{{ i18n.nav_blog }}</a>
+      <a href="{{ <localize_path path="/about/" /> }}" class="site-header__link"{% if here is starting_with(pat="/about/") %} aria-current="page"{% endif %} data-testid="LearnAboutUs">{{ i18n.nav_about_us }}</a>
+      <a href="{{ <localize_path path="/blog/" /> }}" class="site-header__link"{% if here is starting_with(pat="/blog/") %} aria-current="page"{% endif %}>{{ i18n.nav_blog }}</a>
       <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="site-header__link">{{ i18n.nav_contributing }}</a>
     </nav>
 
     <div class="site-header__actions flex items-center gap-1">
-      {% include "partials/theme-toggle.html" %}
+      {% if config.extra.dark_mode %}{% include "partials/theme-toggle.html" %}{% endif %}
       <button
         type="button"
         class="site-header__menu-btn md:hidden"
@@ -62,17 +63,19 @@
   <div id="mobile-nav" class="site-header__mobile hidden md:hidden" aria-hidden="true">
     <nav class="px-4 py-4" aria-label="Mobile navigation">
       <p class="site-header__mobile-heading">{{ i18n.nav_practices }}</p>
-      <a href="{{ <localize_path path="/" /> }}" class="site-header__mobile-link">{{ i18n.nav_view_library }}</a>
-      <a href="{{ <localize_path path="/learn/" /> }}" class="site-header__mobile-link">{{ i18n.nav_learn_more }}</a>
+      <a href="{{ <localize_path path="/" /> }}" class="site-header__mobile-link"{% if here == "/" or here is starting_with(pat="/practice/") or here is starting_with(pat="/tags/") %} aria-current="page"{% endif %}>{{ i18n.nav_view_library }}</a>
+      <a href="{{ <localize_path path="/learn/" /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/learn/") %} aria-current="page"{% endif %}>{{ i18n.nav_learn_more }}</a>
       <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="site-header__mobile-link">{{ i18n.nav_add_practice }}</a>
       <hr class="site-header__mobile-divider">
       <p class="site-header__mobile-heading">{{ i18n.nav_community }}</p>
-      <a href="{{ <localize_path path="/about/" /> }}" class="site-header__mobile-link">{{ i18n.nav_about_us }}</a>
-      <a href="{{ <localize_path path="/blog/" /> }}" class="site-header__mobile-link">{{ i18n.nav_blog }}</a>
+      <a href="{{ <localize_path path="/about/" /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/about/") %} aria-current="page"{% endif %}>{{ i18n.nav_about_us }}</a>
+      <a href="{{ <localize_path path="/blog/" /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/blog/") %} aria-current="page"{% endif %}>{{ i18n.nav_blog }}</a>
       <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="site-header__mobile-link">{{ i18n.nav_contributing }}</a>
+      {% if config.extra.dark_mode %}
       <div class="mt-4 flex items-center gap-2 border-t border-neutral-200 pt-4 dark:border-neutral-700 site-header__mobile-theme">
         {% include "partials/theme-toggle.html" %}
       </div>
+      {% endif %}
     </nav>
   </div>
 </header>

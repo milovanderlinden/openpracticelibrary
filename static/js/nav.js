@@ -1,4 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
+  document.querySelector("[data-go-back]")?.addEventListener("click", () => history.back());
+
   const toggleBtn = document.querySelector("[data-mobile-nav-toggle]");
   const mobileNav = document.getElementById("mobile-nav");
   const iconOpen = toggleBtn?.querySelector(".site-header__menu-icon-open");

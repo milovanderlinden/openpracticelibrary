@@ -79,7 +79,7 @@ This approach is good for a small number of executives/leaders.
 
 ## Media
 
-https://www.youtube.com/watch?app=desktop&v=zoFKzLf6qSU
+{{ <youtube id="zoFKzLf6qSU" /> }}
 
 ## Links we love
 
