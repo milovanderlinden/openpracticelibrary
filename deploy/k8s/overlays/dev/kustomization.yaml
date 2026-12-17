@@ -6,6 +6,10 @@ namespace: openpracticelibrary
 resources:
   - ../../base
   - ingress.yaml
+  - videos-pvc.yaml
+
+patches:
+  - path: patch-videos.yaml
 
 images:
   - name: openpracticelibrary

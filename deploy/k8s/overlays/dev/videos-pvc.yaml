@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: opl-videos
+spec:
+  accessModes:
+    - ReadWriteOnce # Use ReadWriteMany if the storage supports it
+  resources:
+    requests:
+      storage: 5Gi

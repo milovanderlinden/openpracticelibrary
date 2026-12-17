@@ -1,0 +1,19 @@
+# Local copies of videos, see "Videos" in DEVELOPING.md
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: opl
+spec:
+  template:
+    spec:
+      securityContext:
+        fsGroup: 101 # Lets the nginx user write to the volume when videos are uploaded
+      containers:
+        - name: opl
+          volumeMounts:
+            - name: videos
+              mountPath: /videos
+      volumes:
+        - name: videos
+          persistentVolumeClaim:
+            claimName: opl-videos

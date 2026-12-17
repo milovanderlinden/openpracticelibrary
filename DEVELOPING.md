@@ -53,7 +53,7 @@ Links in the site contain no host name, so a new address only needs a change in 
 1. Build the image, tag it and push it to the registry named in `deploy/k8s/overlays/dev/kustomization.yaml`.
 2. Set that tag as `newTag` in the same file and push the change; Argo CD does the rest. Register the application once with `kubectl apply -k deploy/argocd/overlays/dev`. Without Argo CD: `kubectl apply -k deploy/k8s/overlays/dev`.
 
-The address is set in `deploy/k8s/overlays/dev/ingress.yaml`. Local videos need an extra volume on `/videos`.
+The address is set in `deploy/k8s/overlays/dev/ingress.yaml`. Local videos are on the volume `opl-videos`; see [Videos](#videos).
 
 ### Images
 
@@ -67,6 +67,7 @@ A video is shown as a card with its title, channel and duration, so pages also w
 - Most videos have the standard YouTube license, so a local copy needs permission from the maker. Record it in `data/videos.json` as `"permission": "who, when"`.
 - Put local copies in a folder outside this repo as `<id>.mp4` (H.264) with optional captions in `<id>.<language>.vtt`, and register them with `python3 scripts/update-videos.py --videos DIR`.
 - Serve that folder at `/videos`, for example `docker run -v DIR:/videos:ro ...`.
+- On Kubernetes, build and deploy the image with the changed `data/videos.json`, then copy the files to the volume from inside that folder: `tar cf - * | kubectl -n NAMESPACE exec -i deploy/opl -- tar xmf - -C /videos`. They stay there when the image is updated. Without a file, the page shows the card.
 
 ### House style
 
