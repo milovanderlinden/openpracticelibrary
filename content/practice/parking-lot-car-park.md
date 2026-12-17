@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/parking-lot-example2.png
+  icon: /images/parking-lot-example2.webp
   participants:
   - everybody
   area: foundation-culture-and-collaboration
@@ -56,9 +56,9 @@ Many groups of people getting together tend to go off-topic or the purpose of th
 
 ## Media
 
-![](/images/screen-shot-2019-09-05-at-45524-pm.png)
+![](/images/screen-shot-2019-09-05-at-45524-pm.webp)
 
-![](/images/parking-lot-example.png)
+![](/images/parking-lot-example.webp)
 
 ## Links we love
 

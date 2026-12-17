@@ -8,7 +8,7 @@ extra:
   authors:
   - sebw
   mobiusTag: delivery
-  icon: /images/chaos-engineering.png
+  icon: /images/chaos-engineering.webp
   participants: []
 ---
 
@@ -46,7 +46,7 @@ In case of disruption the application needs to be improved to withstand the spec
 
 ## Media
 
-![](/images/chaos-engineering.png)
+![](/images/chaos-engineering.webp)
 
 ## Links we love
 

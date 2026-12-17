@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/icebreakers_original.png
+  icon: /images/icebreakers_original.webp
   difficulty: easy
   participants: []
 ---
@@ -43,11 +43,11 @@ Most of these Ice Breakers can be delivered in on-site or remote workshops.
 
 ## Media
 
-![](/images/ice-breakers-agile-faces.png)
+![](/images/ice-breakers-agile-faces.webp)
 
-![](/images/ice-breakers-animals.png)
+![](/images/ice-breakers-animals.webp)
 
-![](/images/ice-breaker-world-map.png)
+![](/images/ice-breaker-world-map.webp)
 
 ## Links we love
 

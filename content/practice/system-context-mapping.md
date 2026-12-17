@@ -10,7 +10,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/screenshot-2025-10-02-at-14.43.59.png
+  icon: /images/screenshot-2025-10-02-at-14.43.59.webp
   participants: []
 ---
 
@@ -72,7 +72,7 @@ As an exercise to get familiar with the technology, the following has worked for
 
 ## Media
 
-![](/images/opl-sysconmap.jpeg)
+![](/images/opl-sysconmap.webp)
 
 ## Links we love
 

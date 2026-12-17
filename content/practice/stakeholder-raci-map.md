@@ -9,7 +9,7 @@ extra:
   - debimoura
   - andrecataldo
   mobiusTag: discovery
-  icon: /images/logo-raci.png
+  icon: /images/logo-raci.webp
   difficulty: easy
   participants: []
 ---

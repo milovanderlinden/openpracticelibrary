@@ -9,7 +9,7 @@ extra:
   - kattekrab
   tags: []
   mobiusTag: delivery
-  icon: /images/screenshot-2025-06-17-at-2.27.47-pm.png
+  icon: /images/screenshot-2025-06-17-at-2.27.47-pm.webp
   difficulty: easy
   participants:
   - The Team
@@ -36,11 +36,11 @@ The idea is to focus most on the interesting points, rather than dwell on the po
 
 ## Media
 
-![](/images/pmi-peace-retro.png)
+![](/images/pmi-peace-retro.webp)
 
-![](/images/Plus%20Minus%20Interesting.png)
+![](/images/Plus%20Minus%20Interesting.webp)
 
-![](/images/PMI2.gif)
+![](/images/PMI2.webp)
 
 ## Links we love
 

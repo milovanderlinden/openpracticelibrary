@@ -11,7 +11,7 @@ extra:
   - validate
   - value
   mobiusTag: discovery
-  icon: /images/stakeholdermapping.png
+  icon: /images/stakeholdermapping.webp
   participants: []
 ---
 
@@ -43,9 +43,9 @@ S﻿takeholder Mapping helps us identify the following.
 
 ## Media
 
-![](/images/stakeholdermapping.png)
+![](/images/stakeholdermapping.webp)
 
-![](/images/stakeholdermapexample.png)
+![](/images/stakeholdermapexample.webp)
 
 ## Links we love
 

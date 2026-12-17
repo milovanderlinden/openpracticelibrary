@@ -10,7 +10,7 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/wsjf_original.png
+  icon: /images/wsjf_original.webp
   difficulty: moderate
   participants: []
 ---
@@ -53,4 +53,4 @@ Once you have the Cost of Delay and Job Size, you're ready to calculate the Weig
 
 ## Media
 
-![](/images/wsjf-template.jpg)
+![](/images/wsjf-template.webp)

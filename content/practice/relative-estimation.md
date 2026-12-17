@@ -16,7 +16,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/relativesizing_original.png
+  icon: /images/relativesizing_original.webp
   difficulty: moderate
   participants:
   - Facilitators
@@ -50,7 +50,7 @@ extra:
 
 Let's say for example you were asked to estimate how difficult it is to eat the fruit below?
 
-![](/images/apple.jpg)
+![](/images/apple.webp)
 
 <ol>
 <li>If we were using story points the first challenge here would be identifying the 1-pointer. Let's say that is the grape.</li>
@@ -75,7 +75,7 @@ An example:
 * Assuming yes - 'Okay is it bigger than the 8 pointer? Or is it roughly the same size'
 * Assuming no - 'Okay so we'll say its a 5 pointer then'
 
-![](/images/sizing.jpg)
+![](/images/sizing.webp)
 
 ## Tips for remote working
 
@@ -88,11 +88,11 @@ If items contain unknown factors which make it difficult to do the relative sizi
 
 ## Media
 
-![](/images/sizing.jpg)
+![](/images/sizing.webp)
 
-![](/images/Relative%20Sizing.jpeg)
+![](/images/Relative%20Sizing.webp)
 
-![](/images/apple.jpg)
+![](/images/apple.webp)
 
 ## Links we love
 

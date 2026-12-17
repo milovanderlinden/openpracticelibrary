@@ -14,7 +14,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/eventstorming_original.png
+  icon: /images/eventstorming_original.webp
   participants:
   - Facilitator
   - Product Owner
@@ -24,7 +24,7 @@ extra:
   - Testers
   - Security
   - Operations / Infrastructure
-  jumbotron: /images/eventstorm.jpeg
+  jumbotron: /images/eventstorm.webp
   area: discovery-loop-outcomes
   people: 5+
   time: ~6 Hours not including breaks
@@ -120,9 +120,9 @@ Event Storming is a rapid, interactive approach to business process discovery an
 ## Media
 {{ <youtube id="N8fxzeZh4Kc" /> }}
 
-![](/images/eventstorm.jpeg)
+![](/images/eventstorm.webp)
 
-![](/images/eventstorm-key.jpg)
+![](/images/eventstorm-key.webp)
 
 ## Links we love
 

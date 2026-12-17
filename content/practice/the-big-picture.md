@@ -9,11 +9,11 @@ extra:
   - springdo
   - joishika
   mobiusTag: discovery
-  icon: /images/big-pic.png
+  icon: /images/big-pic.webp
   participants:
   - The Dev Team
   - The PO & Designers
-  jumbotron: /images/big-pic.png
+  jumbotron: /images/big-pic.webp
   area: foundation-technical
   people: 3+
   time: 60mins
@@ -50,7 +50,7 @@ With all the compenents in place, create your pipeline. Draw the stages and add 
 ## Media
 {{ <youtube id="qXb1naW0zdY" /> }}
 
-![](/images/big-pic.png)
+![](/images/big-pic.webp)
 
 {{ <youtube id="8fDkmnshIJg" /> }}
 

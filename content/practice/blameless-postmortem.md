@@ -10,7 +10,7 @@ extra:
   tags:
   - learn
   mobiusTag: delivery
-  icon: /images/markus-winkler-afw1hht0nss-unsplash.jpg
+  icon: /images/markus-winkler-afw1hht0nss-unsplash.webp
   participants: []
 ---
 
@@ -55,9 +55,9 @@ The meeting should be closed when all participants consider the incident to be e
 
 ## Media
 
-![](/images/IC-Blameless-Post-Mortems-Five-Whys.png)
+![](/images/IC-Blameless-Post-Mortems-Five-Whys.webp)
 
-![](/images/IC-Blameless-Post-Mortems-Best-Practices-Infographic.png)
+![](/images/IC-Blameless-Post-Mortems-Best-Practices-Infographic.webp)
 
 ## Links we love
 

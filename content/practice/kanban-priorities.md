@@ -10,7 +10,7 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/kanban-board.png
+  icon: /images/kanban-board.webp
   participants: []
 ---
 
@@ -35,4 +35,4 @@ Priorities of tasks can be changed daily with team meetings or finished tasks in
 
 ## Media
 
-![](/images/kanban%20color%20code.png)
+![](/images/kanban%20color%20code.webp)

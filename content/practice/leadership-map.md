@@ -11,7 +11,7 @@ extra:
   - culture
   - methods
   mobiusTag: foundation
-  icon: /images/annie-spratt-kzo9xqmo_ta-unsplash.jpg
+  icon: /images/annie-spratt-kzo9xqmo_ta-unsplash.webp
   participants: []
 ---
 
@@ -45,7 +45,7 @@ Phase 3 launches your improvement system through asynchronous backlog developmen
 
 ## Media
 
-![](/images/OPL-RemoteAF-LeadershipMap.png)
+![](/images/OPL-RemoteAF-LeadershipMap.webp)
 
 ## Links we love
 

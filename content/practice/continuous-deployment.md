@@ -11,7 +11,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/continuousdeployment_original.png
+  icon: /images/continuousdeployment_original.webp
   people: 1+
   difficulty: moderate
   participants:
@@ -38,7 +38,7 @@ Continuous Deployment also needs a good level of monitoring of the application. 
 
 ## Media
 
-![](/images/continuous%20deployment.png)
+![](/images/continuous%20deployment.webp)
 
 ## Links we love
 

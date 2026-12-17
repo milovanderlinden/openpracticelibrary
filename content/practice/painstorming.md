@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/painstorming.png
+  icon: /images/painstorming.webp
   time: 30m
   participants: []
 ---

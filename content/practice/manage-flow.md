@@ -10,12 +10,12 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/pullstuckcar.jpg
+  icon: /images/pullstuckcar.webp
   difficulty: moderate
   participants:
   - Product Owner
   - Team
-  jumbotron: /images/pullstuckcar.jpg
+  jumbotron: /images/pullstuckcar.webp
   area: foundation-culture-and-collaboration
   people: 2+
 ---
@@ -44,9 +44,9 @@ Typical activities for managing flow are:
 
 ## Media
 
-![](/images/9-2.png)
+![](/images/9-2.webp)
 
-![](/images/Drag-and-Drop.png)
+![](/images/Drag-and-Drop.webp)
 
 ## Links we love
 

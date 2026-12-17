@@ -10,7 +10,7 @@ extra:
   tags:
   - measure
   mobiusTag: delivery
-  icon: /images/dd8b1513-5617-49c4-b80f-f26b00691124.jpeg
+  icon: /images/dd8b1513-5617-49c4-b80f-f26b00691124.webp
   time: 30-60 minutes
   difficulty: easy
   participants:
@@ -123,7 +123,7 @@ Before ending the retrospective, ask for volunteers to own next steps. For any f
 
 ## Media
 
-![](/images/Modal-Article3.jpg)
+![](/images/Modal-Article3.webp)
 
 {{ <youtube id="HuR0ISFhz4g" /> }}
 

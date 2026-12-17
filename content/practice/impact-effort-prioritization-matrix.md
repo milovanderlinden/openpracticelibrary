@@ -9,7 +9,7 @@ extra:
   - valyonchev
   tags: []
   mobiusTag: options
-  icon: /images/impacteffortoriginal.png
+  icon: /images/impacteffortoriginal.webp
   participants:
   - Product Owner/Product Manager
   - UXD
@@ -33,7 +33,7 @@ This is a decision-making / prioritization practice for selection of ideas (feat
 * Things to avoid - Low Impact / Low Effort
 * Bad ideas - Low Impact / High Effort
 
-![Impact & Effort Prioritization Matrix](/images/impact-effort.jpg)
+![Impact & Effort Prioritization Matrix](/images/impact-effort.webp)
 
 ## Why Do
 
@@ -59,7 +59,7 @@ Once prioritised these ideas & hypothesis may lead to:
 
 ## Media
 
-![](/images/impact-effort.jpg)
+![](/images/impact-effort.webp)
 
 ## Links we love
 

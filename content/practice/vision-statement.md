@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/graphic-for-opl-vision-statement.png
+  icon: /images/graphic-for-opl-vision-statement.webp
   people: 2+
   time: 1-3 hours
   difficulty: moderate

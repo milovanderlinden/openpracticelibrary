@@ -13,7 +13,7 @@ extra:
   - valyonchev
   tags:
   - learn
-  icon: /images/cohort-analysis.jpg
+  icon: /images/cohort-analysis.webp
   area: delivery-measure-and-learn
   time: 2-4 hours
   people: 2+
@@ -51,7 +51,7 @@ The cohort analysis helps the team understand the impact of product/feature chan
 
 ## Media
 
-![](/images/cohort-analysis.jpg)
+![](/images/cohort-analysis.webp)
 
 ## Links we love
 

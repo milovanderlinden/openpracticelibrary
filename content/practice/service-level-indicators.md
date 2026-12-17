@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/slaslosli_original.png
+  icon: /images/slaslosli_original.webp
   participants: []
 ---
 
@@ -81,7 +81,7 @@ Then the team defines the SLIs as follow:
 
 Next is to decide the best place to collect data for the SLIs. It is important to select the point closest to the user. The team decides where to collect data and creates a dashboard to display that to reflect their service quality.
 
-![example dashboard for request rate](/images/sli_exampleboard.png)
+![example dashboard for request rate](/images/sli_exampleboard.webp)
 
 ## Links we love
 

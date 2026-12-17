@@ -8,7 +8,7 @@ extra:
   authors:
   - daveesra
   mobiusTag: delivery
-  icon: /images/istockphoto-1330287885-612x612.jpg
+  icon: /images/istockphoto-1330287885-612x612.webp
   participants: []
 ---
 
@@ -50,4 +50,4 @@ Finally, reviewing is not enough — we need to update our risk management artif
 
 ## Media
 
-![](/images/untitled.png)
+![](/images/untitled.webp)

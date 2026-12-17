@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/nonfunctionalreqs_original.png
+  icon: /images/nonfunctionalreqs_original.webp
   participants: []
   area: discovery-loop-outcomes
   people: 2+
@@ -26,7 +26,7 @@ The Non-Functional Requirements Map is a tool to capture and articulate the non-
 
 Non-functional requirements are broken down into areas represented by each segment on the canvas which are examined and populated in turn as a group.
 
-![Non-Functional Requirements Map](/images/non-functional-requirements-map.jpg)
+![Non-Functional Requirements Map](/images/non-functional-requirements-map.webp)
 
 Findings and learnings from other [Discovery practices](/#discovery-loop-outcomes) can be input into this practice if appropriate.
 
@@ -56,4 +56,4 @@ You should follow the general guidance in [Facilitation Tips for Remote Sessions
 
 ## Media
 
-![](/images/non-functional-requirements-map.jpg)
+![](/images/non-functional-requirements-map.webp)

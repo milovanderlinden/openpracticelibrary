@@ -12,7 +12,7 @@ extra:
   - validate
   - ideate
   mobiusTag: discovery
-  icon: /images/domain-storytelling.png
+  icon: /images/domain-storytelling.webp
   participants:
   - moderator
   - domain experts
@@ -54,7 +54,7 @@ While listening, the moderator records the domain stories using a pictographic l
 ## Media
 {{ <youtube id="63ck9AjH9O8" /> }}
 
-![](/images/domain%20storytelling.png)
+![](/images/domain%20storytelling.webp)
 
 ## Links we love
 

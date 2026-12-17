@@ -11,7 +11,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/pasted-image-0.png
+  icon: /images/pasted-image-0.webp
   participants: []
 ---
 
@@ -62,9 +62,9 @@ The approach used for Visual thinking was the following:
    3. A second on a long brown paper (with sticky notes and pencil), deciding the size & type of the support
    4. The last on thick paper on the final board (120 cm x 240cm)
 
-![Sketching the flow](/images/the-flow.png)
+![Sketching the flow](/images/the-flow.webp)
 
-![Building the layout with consistency](/images/screenshot-2021-04-27-at-11.09.20.png)
+![Building the layout with consistency](/images/screenshot-2021-04-27-at-11.09.20.webp)
 
 ## Media
 {{ <youtube id="5FpKuJSCbx0" /> }}

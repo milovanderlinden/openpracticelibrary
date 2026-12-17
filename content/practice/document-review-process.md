@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: delivery
-  icon: /images/doc-review-process.png
+  icon: /images/doc-review-process.webp
   people: 3+
   time: 2 weeks
   difficulty: moderate
@@ -46,4 +46,4 @@ If reviews are numerous and need to be sped up, time for the review sessions can
 
 ## Media
 
-![](/images/documents_review_process_image.drawio.png)
+![](/images/documents_review_process_image.drawio.webp)

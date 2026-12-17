@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/screenshot-2023-09-05-at-6.33.08-am.png
+  icon: /images/screenshot-2023-09-05-at-6.33.08-am.webp
   people: 3 or more. The meeting moderator may be one of the participants (i.e., may draw a concept map as well).
   time: 5 minutes to draw concept maps, 10-30 minutes to compare depending on team size and how similar/different they are.
   difficulty: easy
@@ -37,4 +37,4 @@ This exercise is particularly useful for new team members at the end of their se
 
 ## Media
 
-![](/images/screenshot-2023-09-05-at-6.33.08-am.png)
+![](/images/screenshot-2023-09-05-at-6.33.08-am.webp)

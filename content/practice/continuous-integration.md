@@ -16,7 +16,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/continuousintegration_original.png
+  icon: /images/continuousintegration_original.webp
   difficulty: moderate
   participants:
   - Team Members
@@ -43,7 +43,7 @@ The tests and build steps are typically run in an automation server such as  [Je
 
 ## Media
 
-![](/images/continuous-integration-1.png)
+![](/images/continuous-integration-1.webp)
 
 ## Links we love
 

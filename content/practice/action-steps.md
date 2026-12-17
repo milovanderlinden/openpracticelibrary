@@ -10,7 +10,7 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/actionsteps-miro-template.png
+  icon: /images/actionsteps-miro-template.webp
   people: 3 or more
   time: 10 - 40 mins
   difficulty: easy
@@ -35,7 +35,7 @@ This is a quick and easy practice to get people to think about what they will do
 
 It's also a great way to finish a workshop.
 
-![Whiteboard covered with sticky notes, and hand drawn feet with "Action Steps" written at the top](/images/ActionSteps.jpg)
+![Whiteboard covered with sticky notes, and hand drawn feet with "Action Steps" written at the top](/images/ActionSteps.webp)
 
 ## How To
 
@@ -56,9 +56,9 @@ Action Steps can be a useful practice to include at the end of a Retrospective, 
 
 ## Media
 
-![](/images/ActionSteps.jpg)
+![](/images/ActionSteps.webp)
 
-![](/images/sate-actionsteps.jpg)
+![](/images/sate-actionsteps.webp)
 
 ## Links we love
 

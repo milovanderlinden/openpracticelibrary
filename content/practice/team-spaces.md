@@ -12,10 +12,10 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/teamworkspaces_original.png
+  icon: /images/teamworkspaces_original.webp
   participants:
   - The team
-  jumbotron: /images/20180207_191343.jpg
+  jumbotron: /images/20180207_191343.webp
   area: foundation-culture-and-collaboration
   people: 1+
   time: 4 weeks (lead time), 1 day (setup)
@@ -221,13 +221,13 @@ We recommend [Meeting Owl cameras](https://www.owllabs.com/) for 360-degree vide
 
 {{ <youtube id="VcPjOjPGa_g" /> }}
 
-![](/images/20180207_191343.jpg)
+![](/images/20180207_191343.webp)
 
-![](/images/Team%20Workspaces%202.png)
+![](/images/Team%20Workspaces%202.webp)
 
-![](/images/Team%20Workspaces%203.jpg)
+![](/images/Team%20Workspaces%203.webp)
 
-![](/images/Team%20Workspaces%201.png)
+![](/images/Team%20Workspaces%201.webp)
 
 ## Links we love
 

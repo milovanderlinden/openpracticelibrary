@@ -13,7 +13,7 @@ extra:
   - value
   - culture
   mobiusTag: discovery
-  icon: /images/where-to-start.jpeg
+  icon: /images/where-to-start.webp
   people: 5+
   time: 1+
   difficulty: moderate
@@ -64,14 +64,14 @@ Practices such as [Priority Slides](/practice/priority-sliders/) can be used to 
 
 ## Media
 
-![](/images/Where_to_Start_ghRqvjX1A.jpeg)
+![](/images/Where_to_Start_ghRqvjX1A.webp)
 
-![](/images/all_Axx0FRUr2.png)
+![](/images/all_Axx0FRUr2.webp)
 
-![](/images/how_is_your_operation_9Aa6Ye3TO.png)
+![](/images/how_is_your_operation_9Aa6Ye3TO.webp)
 
-![](/images/pain_points_and_desires_rNws_mvQs.png)
+![](/images/pain_points_and_desires_rNws_mvQs.webp)
 
-![](/images/strategy_d7AKkm2f0.png)
+![](/images/strategy_d7AKkm2f0.webp)
 
-![](/images/priorization_7jU585MJc.png)
+![](/images/priorization_7jU585MJc.webp)

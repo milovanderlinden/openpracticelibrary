@@ -59,7 +59,7 @@ def main() -> None:
         title = fm.get("title") or slug
         subtitle = extra.get("subtitle", "")
         mobius_tag = extra.get("mobiusTag", "")
-        icon = extra.get("icon") or "/images/opl-logo.png"
+        icon = extra.get("icon") or "/images/opl-logo.webp"
         tags = [
             str(tag).strip().lower()
             for tag in (extra.get("tags") or [])

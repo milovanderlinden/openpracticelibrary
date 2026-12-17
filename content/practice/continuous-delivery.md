@@ -12,7 +12,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/continuousdelivery_original.png
+  icon: /images/continuousdelivery_original.webp
   participants:
   - Team members
   area: foundation-technical
@@ -40,7 +40,7 @@ This practice typically requires automation that is run on a server such as [Jen
 
 ## Media
 
-![](/images/continuous%20delivery.png)
+![](/images/continuous%20delivery.webp)
 
 ## Links we love
 

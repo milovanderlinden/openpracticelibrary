@@ -13,7 +13,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/testautomation_original.png
+  icon: /images/testautomation_original.webp
   people: 1+
   difficulty: moderate
   participants:
@@ -56,11 +56,11 @@ T﻿ools such as [SonarQube](https://www.sonarsource.com/products/sonarqube/), [
 
 ## Media
 
-![](/images/test%20automation.jpg)
+![](/images/test%20automation.webp)
 
-![](/images/testing-pyramid.png)
+![](/images/testing-pyramid.webp)
 
-![](/images/measuring-test.png)
+![](/images/measuring-test.webp)
 
 ## Links we love
 

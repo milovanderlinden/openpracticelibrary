@@ -14,7 +14,7 @@ extra:
   tags:
   - methods
   mobiusTag: delivery
-  icon: /images/showcaseoriginal.png
+  icon: /images/showcaseoriginal.webp
   difficulty: easy
   participants:
   - Product Owner
@@ -73,7 +73,7 @@ extra:
 
 ## Media
 
-![](/images/Showcase.png)
+![](/images/Showcase.webp)
 
 ## Links we love
 

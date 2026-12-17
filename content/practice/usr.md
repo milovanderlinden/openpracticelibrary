@@ -10,8 +10,8 @@ extra:
   - kelaird
   tags:
   - culture
-  icon: /images/usr-small.png
-  jumbotron: /images/USR.JPG
+  icon: /images/usr-small.webp
+  jumbotron: /images/USR.webp
   area: foundation-culture-and-collaboration
   people: 4+
   perspectives: []
@@ -56,4 +56,4 @@ At the end of the meeting/workshop the points are added up, deducted and the per
 
 ## Media
 
-![](/images/C836DD76-8A98-4C60-ABB9-7B22A1236BFD_1_105_c.jpeg)
+![](/images/C836DD76-8A98-4C60-ABB9-7B22A1236BFD_1_105_c.webp)

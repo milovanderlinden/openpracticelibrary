@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/yes-and.jpeg
+  icon: /images/yes-and.webp
   participants:
   - The Team
   area: foundation-culture-and-collaboration

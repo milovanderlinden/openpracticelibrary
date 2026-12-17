@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/rose-chart-example.png
+  icon: /images/rose-chart-example.webp
   people: 1 - 100+
   time: 30 min
   difficulty: easy
@@ -42,16 +42,16 @@ Steps:
 
 ## Media
 
-![](/images/Rose%20Chart%20Example.png)
+![](/images/Rose%20Chart%20Example.webp)
 
-![](/images/Rose%20Chart%20Blank.png)
+![](/images/Rose%20Chart%20Blank.webp)
 
-![](/images/Rose%20Chart%20Example.png)
+![](/images/Rose%20Chart%20Example.webp)
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Rose Chart practice with your team, customers or stakeholders.
 
 - [Slideshare Rose Chart Template Deck](https://www.slideshare.net/JerryBecker/rose-chart-template)
-- [Rose Chart Template PNG](/images/Rose Chart Blank.png)
+- [Rose Chart Template PNG](/images/Rose Chart Blank.webp)
 - [Vizzlo's Online Rose Chart application](https://vizzlo.com/create/nightingales-rose-chart)

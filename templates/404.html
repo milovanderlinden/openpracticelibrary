@@ -5,7 +5,7 @@
 {% set messages = i18n.not_found_messages %}
 <section class="flex min-h-screen flex-col items-center justify-center bg-hero-gradient-2 px-4 text-center text-white">
   <h1 class="text-3xl font-bold">{{ messages | first }}</h1>
-  <img src="{{ get_url(path='images/whiteboarding.png') | safe }}" alt="Living Sticky Notes" class="my-8 max-w-4xl">
+  <img src="{{ get_url(path='images/whiteboarding.webp') | safe }}" alt="Living Sticky Notes" class="my-8 max-w-4xl">
   <h2 class="text-2xl font-bold">{{ i18n.not_found_title }}</h2>
   <div class="mt-6 flex gap-4">
     <button type="button" class="btn-primary" data-go-back>{{ i18n.not_found_go_back }}</button>

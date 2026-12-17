@@ -8,13 +8,13 @@ extra:
   authors:
   - valyonchev
   mobiusTag: options
-  icon: /images/abtestingoriginal.png
+  icon: /images/abtestingoriginal.webp
   participants:
   - Product Owner
   - Data Scientist
   - UX Designer
   - DevOps Team
-  jumbotron: /images/ab-testing.jpg
+  jumbotron: /images/ab-testing.webp
   area: delivery-measure-and-learn
   people: 2+
   time: Several days
@@ -46,9 +46,9 @@ The team should take care with regards to:
 
 ## Media
 
-![](/images/Airline-AB-testing-in-action.jpg)
+![](/images/Airline-AB-testing-in-action.webp)
 
-![](/images/https___b2bquotes.com_sn_uploads_ab-testing.png)
+![](/images/https___b2bquotes.com_sn_uploads_ab-testing.webp)
 
 {{ <youtube id="zFMgpxG-chM" /> }}
 

@@ -8,7 +8,7 @@ extra:
   authors:
   - acammies
   mobiusTag: foundation
-  icon: /images/manual-3684460_1280.jpg
+  icon: /images/manual-3684460_1280.webp
   people: '1'
   difficulty: easy
   participants: []
@@ -44,7 +44,7 @@ Encouraging one or two people in your team(s) to spend 5 minutes putting somethi
 
 ## Media
 
-![](/images/personalusermanual1.png)
+![](/images/personalusermanual1.webp)
 
 ## Links we love
 

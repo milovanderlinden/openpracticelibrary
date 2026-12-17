@@ -14,7 +14,7 @@ extra:
   - mvmaestri
   tags: []
   mobiusTag: delivery
-  icon: /images/sprintplanningoriginal.png
+  icon: /images/sprintplanningoriginal.webp
   participants:
   - Scrum Master
   - Development Team
@@ -84,7 +84,7 @@ extra:
 ## Media
 {{ <youtube id="6fnuuGQItCU" /> }}
 
-![](/images/Sprint-Backlog-01.png)
+![](/images/Sprint-Backlog-01.webp)
 
 ## Links we love
 

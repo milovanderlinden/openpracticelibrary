@@ -11,7 +11,7 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/valueslicingoriginal.png
+  icon: /images/valueslicingoriginal.webp
   area: discovery-loop-outcomes
   perspectives:
   - facilitation-tips-for-remote-sessions

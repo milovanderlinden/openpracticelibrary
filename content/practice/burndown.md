@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/burndown_original.png
+  icon: /images/burndown_original.webp
   difficulty: moderate
   participants:
   - Facilitator (such as a ScrumMaster)
@@ -48,7 +48,7 @@ Burndown charts provide real data about a team's velocity and provides a mechani
 
 ## Media
 
-![](/images/burndown.png)
+![](/images/burndown.webp)
 
 ## Links we love
 

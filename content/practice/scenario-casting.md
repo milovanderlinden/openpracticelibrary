@@ -11,7 +11,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/opl-scenariocasting-historic-maritime-map.png
+  icon: /images/opl-scenariocasting-historic-maritime-map.webp
   people: 1+
   time: 30 min
   difficulty: easy

@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/observability_original.png
+  icon: /images/observability_original.webp
   participants: []
 ---
 
@@ -51,7 +51,7 @@ It doesn’t mean that these are going to be the only sources of information, bu
 
 ## Media
 
-![](/images/image7.png)
+![](/images/image7.webp)
 
 ## Links we love
 

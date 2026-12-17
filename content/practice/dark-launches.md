@@ -11,11 +11,11 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/darklaunchesoriginal.png
+  icon: /images/darklaunchesoriginal.webp
   participants:
   - Product Owner
   - DevOps Team
-  jumbotron: /images/ben-white-178537-unsplash.jpg
+  jumbotron: /images/ben-white-178537-unsplash.webp
   area: delivery-measure-and-learn
   people: 2+
   time: 2-10 weeks
@@ -61,7 +61,7 @@ After you’ve gone live, monitor the behavioral changes of your application and
 
 ## Media
 
-![](/images/dark%20launches%202.jpg)
+![](/images/dark%20launches%202.webp)
 
 ## Links we love
 

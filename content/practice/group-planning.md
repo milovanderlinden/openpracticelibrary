@@ -11,7 +11,7 @@ extra:
   - methods
   - measure
   mobiusTag: foundation
-  icon: /images/geojango-maps-z8ugb80_46w-unsplash.jpg
+  icon: /images/geojango-maps-z8ugb80_46w-unsplash.webp
   participants: []
 ---
 
@@ -96,7 +96,7 @@ This is a flexible, rolling short-cycle process integrated into a team’s regul
 
 ## Media
 
-![](/images/OPL-remoteaf-groupplan.png)
+![](/images/OPL-remoteaf-groupplan.webp)
 
 ## Links we love
 

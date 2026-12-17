@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/meditation.jpeg
+  icon: /images/meditation.webp
   participants: []
 ---
 
@@ -154,9 +154,9 @@ Funciona bastante bien de forma remota, todos los micrófonos deberán estar sil
 
 ## Media
 
-![](/images/meditation.jpg)
+![](/images/meditation-jpg.webp)
 
-![](/images/virtual-meditation.png)
+![](/images/virtual-meditation.webp)
 
 ## Links we love
 

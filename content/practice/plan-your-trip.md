@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/woodland-trail-1229089.jpg
+  icon: /images/woodland-trail-1229089.webp
   time: 10 minutes
   difficulty: easy
   participants:
@@ -49,4 +49,4 @@ These exercises and discussions aim to get the team thinking about the appropria
 
 ## Media
 
-![](/images/5JRLM5D7BZGW5G6X2ZK7LLUQBA.jpg)
+![](/images/5JRLM5D7BZGW5G6X2ZK7LLUQBA.webp)

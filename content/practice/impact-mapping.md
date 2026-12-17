@@ -13,7 +13,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/impact-mapping.jpeg
+  icon: /images/impact-mapping.webp
   participants:
   - Facilitator
   - Product Owner
@@ -112,9 +112,9 @@ Be sure everyone is aware of commands to move multiple sticky-notes in a large m
 
 {{ <youtube id="N8fxzeZh4Kc" /> }}
 
-![](/images/Impact%20Mapping.jpeg)
+![](/images/Impact%20Mapping.webp)
 
-![](/images/impact-mapping-questions.jpg)
+![](/images/impact-mapping-questions.webp)
 
 ## Links we love
 

@@ -10,7 +10,7 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/monte-carlo.jpeg
+  icon: /images/monte-carlo-jpeg.webp
   people: 2+
   difficulty: hard
   participants:

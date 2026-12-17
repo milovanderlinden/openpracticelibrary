@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: discovery
-  icon: /images/silhouette-looking-to-the-future.jpg
+  icon: /images/silhouette-looking-to-the-future.webp
   time: '4 min. '
   difficulty: easy
   participants:

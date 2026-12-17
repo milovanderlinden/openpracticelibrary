@@ -10,7 +10,7 @@ extra:
   - mtakane
   - eliseelk
   mobiusTag: options
-  icon: /images/11678089443_16a61b0fec_c.jpg
+  icon: /images/11678089443_16a61b0fec_c.webp
   people: 3+
   participants: []
 ---
@@ -68,7 +68,7 @@ Dot Voting is a versatile and inclusive method for decision-making and prioritis
 
 ## Media
 
-![](/images/11678089443_16a61b0fec_b.jpg)
+![](/images/11678089443_16a61b0fec_b.webp)
 
 ## Links we love
 

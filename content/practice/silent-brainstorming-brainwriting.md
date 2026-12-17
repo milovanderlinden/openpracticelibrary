@@ -11,7 +11,7 @@ extra:
   - validate
   - value
   mobiusTag: discovery
-  icon: /images/silentbrainwriting-openpracticelibrary.jpg
+  icon: /images/silentbrainwriting-openpracticelibrary.webp
   people: 2+
   difficulty: easy
   participants: []
@@ -51,9 +51,9 @@ This practice is a foundation practice to others such as 10-for-10, lightning de
 
 ## Media
 
-![](/images/brain-writing.png)
+![](/images/brain-writing.webp)
 
-![](/images/brainwriting1.jpg)
+![](/images/brainwriting1.webp)
 
 ## Links we love
 

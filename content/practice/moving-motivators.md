@@ -10,10 +10,10 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/2018-09-28-08.04.09.jpg
+  icon: /images/2018-09-28-08.04.09.webp
   participants:
   - The Team
-  jumbotron: /images/2018-09-28-08.04.09.jpg
+  jumbotron: /images/2018-09-28-08.04.09.webp
   area: foundation-culture-and-collaboration
   people: 1+
   time: 30 minutes
@@ -50,9 +50,9 @@ The practice helps the team members to understand different perspectives.
 
 ## Media
 
-![](/images/moving%20motivators.png)
+![](/images/moving%20motivators.webp)
 
-![](/images/2018-09-28-08.04.09.jpg)
+![](/images/2018-09-28-08.04.09.webp)
 
 ## Links we love
 

@@ -8,7 +8,7 @@ extra:
   authors:
   - tom-geraghty
   mobiusTag: foundation
-  icon: /images/meghan-lamle-rupbbdebcfs-unsplash.jpg
+  icon: /images/meghan-lamle-rupbbdebcfs-unsplash.webp
   participants: []
 ---
 

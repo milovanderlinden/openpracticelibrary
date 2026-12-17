@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/world-coffee.jpeg
+  icon: /images/world-coffee.webp
   time: 'Minimun Time 90 mins Standard Time: 2.5 to 4 Hours (rounds of 20-30 minutes each)'
   difficulty: hard
   participants:

@@ -11,7 +11,7 @@ extra:
   tags:
   - measure
   mobiusTag: delivery
-  icon: /images/auto-scaling-1.png
+  icon: /images/auto-scaling-1.webp
   participants: []
   area: foundation-technical
 ---
@@ -38,7 +38,7 @@ Auto scaling is an implementation of the dynamic scaling feature of cloud comput
 
 ## Media
 
-![](/images/auto-scaling-1.png)
+![](/images/auto-scaling-1.webp)
 
 {{ <youtube id="RoQ-ZjzABFY" /> }}
 

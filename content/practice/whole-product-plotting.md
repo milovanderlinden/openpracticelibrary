@@ -14,7 +14,7 @@ extra:
   - valyonchev
   tags:
   - ideate
-  icon: /images/whole-product.jpg
+  icon: /images/whole-product.webp
   area: discovery-loop-why
   time: 60 min
   people: 2+
@@ -45,7 +45,7 @@ A visual approach for scoping the most important features of a product/service. 
 
 ## Media
 
-![](/images/whole-product.jpg)
+![](/images/whole-product.webp)
 
 ## Links we love
 

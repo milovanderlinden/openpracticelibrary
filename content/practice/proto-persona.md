@@ -10,7 +10,7 @@ extra:
   - sdstolworthy
   tags: []
   mobiusTag: discovery
-  icon: /images/persona1.png
+  icon: /images/persona1.webp
   participants:
   - UX Designer
   - The Product Owner
@@ -67,7 +67,7 @@ Creating this ad-hoc persona allows product teams to begin designing and buildin
 
 ## Media
 
-![](/images/Proto%20Persona.png)
+![](/images/Proto%20Persona.webp)
 
 {{ <youtube id="rG-_N38Ho2Y" /> }}
 

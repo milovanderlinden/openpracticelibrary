@@ -8,7 +8,7 @@ extra:
   authors:
   - rmarting
   mobiusTag: delivery
-  icon: /images/scrum.png
+  icon: /images/scrum.webp
   difficulty: moderate
   participants: []
 ---
@@ -61,9 +61,9 @@ The workflow of Scrum starts with a prioritization of the Product Backlog during
 
 ## Media
 
-![](/images/scrum.png)
+![](/images/scrum.webp)
 
-![](/images/sprint-board.png)
+![](/images/sprint-board.webp)
 
 ## Links we love
 

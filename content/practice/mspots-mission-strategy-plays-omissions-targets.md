@@ -8,7 +8,7 @@ extra:
   authors:
   - ellie-hill
   mobiusTag: discovery
-  icon: /images/ricardo-arce-cy_tckr5bek-unsplash.jpg
+  icon: /images/ricardo-arce-cy_tckr5bek-unsplash.webp
   participants: []
 ---
 
@@ -58,7 +58,7 @@ The five items cascade down, each informing the next one below it:
 
 5﻿. Targets: Measurable and realistic means to hold everyone accountable 
 
-![MSPOT Framework](/images/untitled.png)
+![MSPOT Framework](/images/untitled.webp)
 
 ## Links we love
 

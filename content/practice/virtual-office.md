@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/virtual-office_cover.jpg
+  icon: /images/virtual-office_cover.webp
   difficulty: easy
   participants: []
 ---
@@ -85,16 +85,16 @@ As such, it is especially valuable when you come together with your future team 
 
 ## Media
 
-![](/images/Virtual-Office_1.jpg)
+![](/images/Virtual-Office_1.webp)
 
-![](/images/Virtual-Office_3.jpg)
+![](/images/Virtual-Office_3.webp)
 
-![](/images/Virtual-Office_4.jpg)
+![](/images/Virtual-Office_4.webp)
 
-![](/images/Virtual-Office_5.jpg)
+![](/images/Virtual-Office_5.webp)
 
-![](/images/Virtual-Office_6.jpg)
+![](/images/Virtual-Office_6.webp)
 
-![](/images/Virtual_Office_2.jpg)
+![](/images/Virtual_Office_2.webp)
 
-![](/images/Virtual-Office_7.jpg)
+![](/images/Virtual-Office_7.webp)

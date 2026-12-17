@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/dor.jpg
+  icon: /images/dor.webp
   participants:
   - Product Owner
   - The Team
@@ -67,7 +67,7 @@ Whilst Definitions of Ready should be specific to the teams using them, it helps
 
 ## Media
 
-![](/images/dor.jpg)
+![](/images/dor.webp)
 
 ## Links we love
 

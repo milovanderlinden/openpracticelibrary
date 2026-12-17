@@ -11,7 +11,7 @@ extra:
   - validate
   - value
   mobiusTag: discovery
-  icon: /images/motivationmapping.png
+  icon: /images/motivationmapping.webp
   participants: []
 ---
 
@@ -50,9 +50,9 @@ Motivation Mapping uses a simple canvas to organize the following
 
 ## Media
 
-![](/images/motivationmapping.png)
+![](/images/motivationmapping.webp)
 
-![](/images/motivationmapexample.png)
+![](/images/motivationmapexample.webp)
 
 ## Links we love
 

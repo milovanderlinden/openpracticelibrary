@@ -12,8 +12,8 @@ extra:
   - rhdojun
   tags:
   - culture
-  icon: /images/valves.jpg
-  jumbotron: /images/valves.jpg
+  icon: /images/valves.webp
+  jumbotron: /images/valves.webp
   area: foundation-culture-and-collaboration
   time: '0'
   people: '1'
@@ -40,7 +40,7 @@ If one makes sure to only work on one task and then on the next one doesn't get 
 ## Media
 {{ <youtube id="SFMlu87MkYI" /> }}
 
-![](/images/valves.jpg)
+![](/images/valves.webp)
 
 ## Links we love
 

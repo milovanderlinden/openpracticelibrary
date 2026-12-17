@@ -8,7 +8,7 @@ extra:
   authors:
   - infosec812
   mobiusTag: options
-  icon: /images/swot_wikimedia.png
+  icon: /images/swot_wikimedia.webp
   difficulty: moderate
   participants: []
 ---
@@ -85,7 +85,7 @@ I﻿t helps to work out if something is an internal or external factor, so ask y
 
 ## Media
 
-![](/images/swot_wikimedia.png)
+![](/images/swot_wikimedia.webp)
 
 ## Links we love
 

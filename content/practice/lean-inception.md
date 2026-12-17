@@ -10,12 +10,12 @@ extra:
   - fabiopereira
   tags: []
   mobiusTag: options
-  icon: /images/book-training-lean-inception.jpg
+  icon: /images/book-training-lean-inception.webp
   participants:
   - Business representatives
   - UX representatives
   - and the team
-  jumbotron: /images/book-training-lean-inception.jpg
+  jumbotron: /images/book-training-lean-inception.webp
   area: options
   people: 7+
   time: 5 days
@@ -41,9 +41,9 @@ The Lean Inception consists in a series of activities, usually scheduled in a we
 
 ## Media
 
-![](/images/leraninception-agenda.jpg)
+![](/images/leraninception-agenda.webp)
 
-![](/images/Lean%20Inception.jpg)
+![](/images/Lean%20Inception.webp)
 
 ## Links we love
 

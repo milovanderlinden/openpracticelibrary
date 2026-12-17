@@ -12,8 +12,8 @@ extra:
   area: discovery-loop-why
   tags:
   - insights
-  icon: /images/empathymap-brainstorm.jpg
-  jumbotron: /images/empathymap-brainstorm.jpg
+  icon: /images/empathymap-brainstorm.webp
+  jumbotron: /images/empathymap-brainstorm.webp
   jumbotronAlt: Empathy Map Brainstorm
   people: 2+
   time: 30 minutes
@@ -73,9 +73,9 @@ Prepare the team by letting them know this activity seeks to gain empathy for th
 ## Media
 {{ <youtube id="N8fxzeZh4Kc" /> }}
 
-![](/images/empathymap-brainstorm.jpg)
+![](/images/empathymap-brainstorm.webp)
 
-![](/images/empathy%20mapping.png)
+![](/images/empathy%20mapping.webp)
 
 ## Links we love
 

@@ -11,8 +11,8 @@ extra:
   - jonasfrydal
   tags:
   - culture
-  icon: /images/img_4285.jpg
-  jumbotron: /images/img_4285.jpg
+  icon: /images/img_4285.webp
+  jumbotron: /images/img_4285.webp
   area: foundation-culture-and-collaboration
   time: 30 min
   people: 1+
@@ -43,4 +43,4 @@ All feedback that's not directed to a specific person but to the product, way of
 
 ## Media
 
-![](/images/img_4285.jpg)
+![](/images/img_4285.webp)

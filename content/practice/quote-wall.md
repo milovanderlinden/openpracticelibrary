@@ -9,8 +9,8 @@ extra:
   - pcarney8
   area: foundation-culture-and-collaboration
   perspectives: []
-  icon: /images/post-it-notes-1284667_1920.jpg
-  jumbotron: /images/post-it-notes-1284667_1920.jpg
+  icon: /images/post-it-notes-1284667_1920.webp
+  jumbotron: /images/post-it-notes-1284667_1920.webp
   people: 2+
   time: Ad Hoc
   difficulty: easy
@@ -35,10 +35,10 @@ Create a board with the title "The Quote Wall" and capture people's quotes with 
 
 ## Media
 
-![](/images/quote%20wall%203.JPG)
+![](/images/quote%20wall%203.webp)
 
-![](/images/quote%20wall%202.jpg)
+![](/images/quote%20wall%202.webp)
 
-![](/images/Quote%20wall.JPG)
+![](/images/Quote%20wall.webp)
 
-![](/images/post-it-notes-1284667_1920.jpg)
+![](/images/post-it-notes-1284667_1920.webp)

@@ -10,7 +10,7 @@ extra:
   - kattekrab
   tags: []
   mobiusTag: options
-  icon: /images/hownowwoworiginal.png
+  icon: /images/hownowwoworiginal.webp
   participants:
   - Product Owner/Manager
   - UXD
@@ -31,7 +31,7 @@ How-Now-Wow is a prioritisation matrix / idea selection tool, which is often com
 
 It compares and plot ideas on a 2x2 matrix by comparing the idea’s difficulty to implement with its novelty/originality.
 
-![How Now Wow Matrix](/images/how-now-wow-holycow.jpg)
+![How Now Wow Matrix](/images/how-now-wow-holycow.webp)
 
 ## Why Do
 
@@ -61,7 +61,7 @@ Finally review the grid to choose what to do next:
 
 ## Media
 
-![](/images/how-now-wow-holycow.jpg)
+![](/images/how-now-wow-holycow.webp)
 
 ## Links we love
 

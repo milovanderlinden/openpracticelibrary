@@ -12,7 +12,7 @@ extra:
   - culture
   - methods
   mobiusTag: foundation
-  icon: /images/fposter-small-wall_texture-product-750x1000.u5.jpg
+  icon: /images/fposter-small-wall_texture-product-750x1000.u5.webp
   time: 2+
   difficulty: easy
   participants:
@@ -78,7 +78,7 @@ You can use this nice tool for your team/organization: <https://dastergon.github
 
 Instruction: <https://dastergon.github.io/wheel-of-misfortune/instructions.html>
 
-![Game](/images/screenshot-from-2021-08-03-12-53-35.png)
+![Game](/images/screenshot-from-2021-08-03-12-53-35.webp)
 
 Most importantly, **have fun**!
 

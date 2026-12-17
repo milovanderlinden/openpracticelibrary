@@ -16,7 +16,7 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/screenshot_2022-02-16_10-41-33.png
+  icon: /images/screenshot_2022-02-16_10-41-33.webp
   people: 1+
   time: 15 minutes or more, as required to flesh out all the components of the diagram
   difficulty: moderate
@@ -34,7 +34,7 @@ The components of a system diagram are:
 * One or more **Subsystems**
 * One or more **Feedback Loops**
 
-![A picture of an example system diagram depicting a vending machine for train tickets](/images/system-diagram.png)
+![A picture of an example system diagram depicting a vending machine for train tickets](/images/system-diagram.webp)
 
 ## Why Do
 
@@ -88,4 +88,4 @@ Identifying and describing all the components of a System Diagram should enable 
 
 ## Media
 
-![](/images/system-diagram.png)
+![](/images/system-diagram.webp)

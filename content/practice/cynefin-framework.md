@@ -11,7 +11,7 @@ extra:
   tags:
   - validate
   mobiusTag: options
-  icon: /images/cynefin18feb2021.png
+  icon: /images/cynefin18feb2021.webp
   people: 2+
   difficulty: moderate
   participants: []

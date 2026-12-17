@@ -10,7 +10,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/example_ecosystem.jpg
+  icon: /images/example_ecosystem.webp
   participants: []
 ---
 
@@ -239,9 +239,9 @@ Establish a catalogue of assumptions, aggressively test them to sharpen your str
 
 ## Media
 
-![](/images/OPL-remoteAF-strateguydesign.png)
+![](/images/OPL-remoteAF-strateguydesign.webp)
 
-![](/images/example_ecosystem.jpg)
+![](/images/example_ecosystem.webp)
 
 ## Links we love
 

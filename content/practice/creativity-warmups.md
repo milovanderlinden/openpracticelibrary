@@ -10,7 +10,7 @@ extra:
   tags:
   - ideate
   mobiusTag: options
-  icon: /images/creativity-warmups.png
+  icon: /images/creativity-warmups.webp
   people: 1-100+
   time: 10-30 min
   difficulty: easy
@@ -50,11 +50,11 @@ Now that you have your team creatively warmed up, try rolling right into an idea
 
 ## Media
 
-![](/images/Creativity%20Warmups.png)
+![](/images/Creativity%20Warmups.webp)
 
-![](/images/Creativity%20Warmups%202.jpeg)
+![](/images/Creativity%20Warmups%202.webp)
 
-![](/images/07f0c30bcf688b0582fcbe72956283fd.png)
+![](/images/07f0c30bcf688b0582fcbe72956283fd.webp)
 
 ## Links we love
 

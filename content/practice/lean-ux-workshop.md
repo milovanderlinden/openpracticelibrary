@@ -12,12 +12,12 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/img_20190402_114951.jpg
+  icon: /images/img_20190402_114951.webp
   participants:
   - Developers
   - Designers
   - Product Owners
-  jumbotron: /images/img_20190402_114951.jpg
+  jumbotron: /images/img_20190402_114951.webp
   area: discovery-loop-why
   people: 3 per group
   time: 1 hour
@@ -66,7 +66,7 @@ Consider writing these notes on a whiteboard.
 
 ## Media
 
-![](/images/img_20190402_114951.jpg)
+![](/images/img_20190402_114951.webp)
 
 {{ <youtube id="cn81m-2wXqw" /> }}
 

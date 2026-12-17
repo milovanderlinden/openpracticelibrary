@@ -12,7 +12,7 @@ extra:
   tags:
   - ideate
   mobiusTag: options
-  icon: /images/designsprintoriginal.png
+  icon: /images/designsprintoriginal.webp
   participants:
   - Facilitator
   - Co-Facilitator
@@ -21,7 +21,7 @@ extra:
   - Sales Manager / Customer Representative
   - UX/UI Designer
   - Marketing
-  jumbotron: /images/img_20181219_140828.jpg
+  jumbotron: /images/img_20181219_140828.webp
   area: options
   people: 4-7+
   time: 5 Days
@@ -67,11 +67,11 @@ The best is to try different variations and judge which one works for what conte
 ## Media
 {{ <youtube id="K2vSQPh6MCE" /> }}
 
-![](/images/img_20181219_140828.jpg)
+![](/images/img_20181219_140828.webp)
 
-![](/images/Design%20Sprint.jpeg)
+![](/images/Design%20Sprint.webp)
 
-![](/images/Virtual_design_sprint_at_Wikimedia_Foundation_illustration.png)
+![](/images/Virtual_design_sprint_at_Wikimedia_Foundation_illustration.webp)
 
 ## Links we love
 

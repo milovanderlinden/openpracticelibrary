@@ -8,7 +8,7 @@ extra:
   authors:
   - rmarting
   mobiusTag: delivery
-  icon: /images/kanbanoriginal.png
+  icon: /images/kanbanoriginal.webp
   people: 4+
   difficulty: moderate
   participants:
@@ -76,7 +76,7 @@ These metrics are connected by the Little's Law: **Cycle Time = WIP / Throughput
 
 ## Media
 
-![](/images/Simple-kanban-board-.jpg)
+![](/images/Simple-kanban-board-.webp)
 
 ## Links we love
 

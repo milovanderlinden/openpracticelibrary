@@ -10,7 +10,7 @@ extra:
   tags:
   - learn
   mobiusTag: delivery
-  icon: /images/code-review.png
+  icon: /images/code-review.webp
   people: 2+
   time: 10-60 mins
   difficulty: easy
@@ -69,7 +69,7 @@ Code Reviews types can be separated into 3, regarding to how long it takes and r
 
 [Mob Programming](/practice/mob-programming/), [Pair Programming](/practice/pair-programming/) -or sub-methods like [Ping-Pong Programming](/practice/ping-pong-programming/)- can be counted as code review techniques, since all of them provide the benefits of the code review and suit well code review's definition. The only difference is you are sitting side-by-side with the reviewer when you are doing "Pair Programming" and your code is reviewed as you write it. That's why, the efficiency levels are different, and can be queued from the highest efficient to lowest efficient as follows:
 
-![](/images/code_review_efficency.png)
+![](/images/code_review_efficency.webp)
 
 *[from "10 Faulty Behaviors of Code Review"](https://speakerdeck.com/lemiorhan/10-faulty-behaviors-of-code-review?slide=7)*
 
@@ -78,9 +78,9 @@ As it can be seen from the image, apart from doing a side-by-side programming in
 ## Media
 {{ <youtube id="1Ge__2Yx_XQ" /> }}
 
-![](/images/code-review.png)
+![](/images/code-review.webp)
 
-![](/images/code_review_efficency.png)
+![](/images/code_review_efficency.webp)
 
 ## Links we love
 

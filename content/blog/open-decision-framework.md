@@ -7,7 +7,7 @@ extra:
   subtitle: Learn about Open Decision Frame-work for Open Decision Making
   authors:
   - shabnoorshah
-  jumbotron: /images/odf_badge_mojo-sidebar_horizontal-red.jpg
+  jumbotron: /images/odf_badge_mojo-sidebar_horizontal-red.webp
 ---
 
 ## What is it?

@@ -11,7 +11,7 @@ extra:
   - ideate
   - insight
   mobiusTag: options
-  icon: /images/img_5175.jpg
+  icon: /images/img_5175.webp
   participants: []
 ---
 
@@ -41,7 +41,7 @@ Build these key characteristics into your approach and you'll no longer be afrai
 
 ## Media
 
-![](/images/disagree-and-commit.png)
+![](/images/disagree-and-commit.webp)
 
 {{ <youtube id="RYGuUHYGdUU" /> }}
 

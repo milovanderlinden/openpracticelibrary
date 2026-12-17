@@ -12,7 +12,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/screenshot-2023-07-25-at-13.19.36.png
+  icon: /images/screenshot-2023-07-25-at-13.19.36.webp
   people: 2+
   time: 30-90 mins (depends on the team size)
   difficulty: hard

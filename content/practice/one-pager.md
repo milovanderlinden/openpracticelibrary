@@ -11,7 +11,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/onepager.png
+  icon: /images/onepager.webp
   people: The Team needed to deliver the initiative/project/product or at least representatives of all capabilities required
   time: Creating a one-pager typically takes 1-2 hours, depending on complexity. Should be continuously updated as long as the initiative is ongoing.
   difficulty: moderate
@@ -62,7 +62,7 @@ Typically the content needs to be tailored to the specifics of your one-pager
 
 ## Media
 
-![](/images/onepager.png)
+![](/images/onepager.webp)
 
 ## Links we love
 

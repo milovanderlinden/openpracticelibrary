@@ -11,7 +11,7 @@ extra:
   - value
   - methods
   mobiusTag: discovery
-  icon: /images/moscow_matrix.png
+  icon: /images/moscow_matrix.webp
   people: The number of people participating in a MoSCoW session can vary based on the complexity of the project, the number of stakeholders, and the level of detail required in the prioritization process.
   time: 60 mins
   difficulty: moderate

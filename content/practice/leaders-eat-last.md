@@ -11,10 +11,10 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/jehyun-sung-486247-unsplash.jpg
+  icon: /images/jehyun-sung-486247-unsplash.webp
   participants:
   - Leaders
-  jumbotron: /images/jehyun-sung-486247-unsplash.jpg
+  jumbotron: /images/jehyun-sung-486247-unsplash.webp
   area: foundation-culture-and-collaboration
   people: '1'
   time: N/A

@@ -10,7 +10,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/abstraction-ladder-example.jpeg
+  icon: /images/abstraction-ladder-example.webp
   people: 1-6
   time: 30-60 min
   difficulty: easy
@@ -63,9 +63,9 @@ Taking time to explore a given problem statement can help you reframe the statem
 ## Media
 {{ <youtube id="1gOt5ggmQVQ" /> }}
 
-![](/images/1-kY6LkR83TppZyJKTg1tMnw.jpeg)
+![](/images/1-kY6LkR83TppZyJKTg1tMnw.webp)
 
-![](/images/0-WWZkgUrui1QzkE8N.jpg)
+![](/images/0-WWZkgUrui1QzkE8N.webp)
 
 ## Links we love
 

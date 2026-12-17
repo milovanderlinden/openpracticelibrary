@@ -13,7 +13,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/fist-of-five-voting-method.jpg
+  icon: /images/fist-of-five-voting-method.webp
   difficulty: easy
   participants:
   - Anybody
@@ -100,7 +100,7 @@ A variation on the **vote and move forward** approach is to pre-announce a cutof
 
 ## Media
 
-![](/images/fist-of-five-voting-method.jpg)
+![](/images/fist-of-five-voting-method.webp)
 
 ## Links we love
 

@@ -12,8 +12,8 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/visualizationofwork_original.png
-  jumbotron: /images/visualisation-of-work.png
+  icon: /images/visualizationofwork_original.webp
+  jumbotron: /images/visualisation-of-work.webp
   area: foundation-culture-and-collaboration
 ---
 
@@ -31,7 +31,7 @@ Visualising work helps facilitate a transparent and open way of working. It help
 
 Where important information is constantly accessible and visible to people, both speed and accuracy of their work can improve with reduced wastage from having to search for information. It is also more likely that the information is accurate because people are continuously being reminded of it.
 
-![Visualisation of Work](/images/visualisation-of-work2.png)
+![Visualisation of Work](/images/visualisation-of-work2.webp)
 
 ## How To
 
@@ -86,9 +86,9 @@ Practices we use that result in information radiators which we use to visualise 
 
 ## Media
 
-![](/images/visualisation-of-work.png)
+![](/images/visualisation-of-work.webp)
 
-![](/images/visualisation-of-work2.png)
+![](/images/visualisation-of-work2.webp)
 
 ## Links we love
 

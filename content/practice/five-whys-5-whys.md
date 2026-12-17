@@ -51,7 +51,7 @@ To use the 5 Whys:
 
 ## Media
 
-![](/images/5whys.png)
+![](/images/5whys.webp)
 
 ## Links we love
 

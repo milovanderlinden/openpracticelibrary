@@ -11,7 +11,7 @@ extra:
   - methods
   - culture
   mobiusTag: foundation
-  icon: /images/nikhil-mitra-gsscjrdr5y4-unsplash.jpg
+  icon: /images/nikhil-mitra-gsscjrdr5y4-unsplash.webp
   participants: []
 ---
 
@@ -105,7 +105,7 @@ By following this structured approach, groups can launch effectively, sustain al
 
 ## Media
 
-![](/images/OPL-RemoteAF-GroupLaunch.png)
+![](/images/OPL-RemoteAF-GroupLaunch.webp)
 
 ## Links we love
 

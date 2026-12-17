@@ -10,7 +10,7 @@ extra:
   tags:
   - measure
   mobiusTag: delivery
-  icon: /images/guerrillatestingoriginal.png
+  icon: /images/guerrillatestingoriginal.webp
   people: 3+
   time: 10- 20 minutes
   difficulty: easy
@@ -121,7 +121,7 @@ extra:
 
  3 - Not completed, some problem
 
-![Guerrilla Testing, Usability Testing](/images/screenshot-2021-03-23-at-15.44.58.png)
+![Guerrilla Testing, Usability Testing](/images/screenshot-2021-03-23-at-15.44.58.webp)
 
 **9. Thank and incentivize participants:**
 

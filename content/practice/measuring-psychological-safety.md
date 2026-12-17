@@ -8,7 +8,7 @@ extra:
   authors:
   - tom-geraghty
   mobiusTag: foundation
-  icon: /images/stagedive.jpg
+  icon: /images/stagedive.webp
   people: 1+
   difficulty: moderate
   participants:

@@ -10,14 +10,14 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/pic-students-working-on-project.jpg
+  icon: /images/pic-students-working-on-project.webp
   difficulty: moderate
   participants:
   - The team
   - relevant stakeholders
   - impacted teams and individuals
   - SMEs
-  jumbotron: /images/pic-students-working-on-project.jpg
+  jumbotron: /images/pic-students-working-on-project.webp
   area: foundation-culture-and-collaboration
   time: Depends on the size of an initiative, objective or decision to be taken.
 ---
@@ -26,7 +26,7 @@ extra:
 
 Open leadership is a blend of mindsets, behaviors, and practices that enable people to thrive and contribute in an open organization.
 
-![The Open Leadership Mindset: How open leaders think, on our best days; Inclusive, Opt-in, Growtg, Enterprise. Default to Open. Open is a better wat\\y.](/images/updated-open-leadership-mindset-4-.png)
+![The Open Leadership Mindset: How open leaders think, on our best days; Inclusive, Opt-in, Growtg, Enterprise. Default to Open. Open is a better wat\\y.](/images/updated-open-leadership-mindset-4-.webp)
 
 Leadership is not a position. The opportunity to lead is open to everyone. The role a person holds in the organization provides expression and amplification of their leadership behaviors, for good or for bad.
 
@@ -67,7 +67,7 @@ You can use Open Decision Framework (ODF) to practise open decision making. Chec
 ## Media
 {{ <youtube id="H43MfMGeV2c" /> }}
 
-![](/images/updated-open-leadership-mindset-4-.png)
+![](/images/updated-open-leadership-mindset-4-.webp)
 
 ## Links we love
 

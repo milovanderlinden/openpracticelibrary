@@ -14,7 +14,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/mobprogramming_original.png
+  icon: /images/mobprogramming_original.webp
   participants:
   - Development Team
   area: foundation-culture-and-collaboration
@@ -62,7 +62,7 @@ The whole team then implement the feature together by talking through the develo
 
 {{ <youtube id="SHOVVnRB4h0" /> }}
 
-![](/images/mob%20programming.jpg)
+![](/images/mob%20programming.webp)
 
 ## Links we love
 

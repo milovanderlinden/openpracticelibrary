@@ -10,10 +10,10 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/decision-jam-small.png
+  icon: /images/decision-jam-small.webp
   participants:
   - Anyone!
-  jumbotron: /images/LDJ 2.jpeg
+  jumbotron: /images/LDJ 2.webp
   area: discovery-loop-why
   people: 4-100+
   time: 60 - 90 min
@@ -57,7 +57,7 @@ Check out the step-by-step video from the creator of the Lightning Decision Jam 
 
 {{ <youtube id="w9MvYDaA1Bk" /> }}
 
-![](/images/LDJ%202.jpeg)
+![](/images/LDJ%202.webp)
 
 ## Links we love
 

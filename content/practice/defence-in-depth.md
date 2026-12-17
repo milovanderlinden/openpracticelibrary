@@ -8,7 +8,7 @@ extra:
   authors:
   - attacus
   mobiusTag: foundation
-  icon: /images/julia-joppien-g51k-d_klte-unsplash.jpg
+  icon: /images/julia-joppien-g51k-d_klte-unsplash.webp
   participants: []
 ---
 
@@ -41,7 +41,7 @@ Considerations may include (but are not in any way limited to):
 
 ## Media
 
-![](/images/ProactiveProtection_CircleChart.jpg)
+![](/images/ProactiveProtection_CircleChart.webp)
 
 ## Links we love
 

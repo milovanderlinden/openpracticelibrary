@@ -8,7 +8,7 @@ extra:
   authors:
   - ellie-hill
   mobiusTag: discovery
-  icon: /images/diego-ph-fiq0tet6llw-unsplash.jpg
+  icon: /images/diego-ph-fiq0tet6llw-unsplash.webp
   participants: []
 ---
 
@@ -38,7 +38,7 @@ The process of V2MOMs: The leadership team creates V2MOM for the company, and th
   * **Obstacles:** Challenges you need to overcome to achieve the goal
   * **Measures:** Measurable results indicating progress toward the goal
 
-![](/images/untitled-1-.png)
+![](/images/untitled-1-.webp)
 
 ## Links we love
 

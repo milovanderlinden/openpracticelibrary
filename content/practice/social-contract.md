@@ -17,12 +17,12 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/socialcontract_original.png
+  icon: /images/socialcontract_original.webp
   participants:
   - Facilitator
   - Team Members
   - Stakeholders
-  jumbotron: /images/social-contract.jpg
+  jumbotron: /images/social-contract.webp
   area: foundation-culture-and-collaboration
   people: 3+
   time: 10 minutes
@@ -125,7 +125,7 @@ Avoid building a social contract that encourages antagonistic, command-and-contr
 
 {{ <youtube id="o1le81ZgVLk" /> }}
 
-![](/images/social-contract.jpg)
+![](/images/social-contract.webp)
 
 ## Links we love
 

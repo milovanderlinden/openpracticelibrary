@@ -14,7 +14,7 @@ extra:
   - aspanner
   tags:
   - value
-  icon: /images/lean-canvas.png
+  icon: /images/lean-canvas.webp
   area: discovery-loop-why
   time: 1hr +
   people: 1+
@@ -114,17 +114,17 @@ The UX Strategy Guide provides a 12-step list of requirements, including metrics
 
 Arielle McMahon has kindly contributed this guide to the Open Practice Library.
 
-[UX Strategy Guide Template](/images/ux-strategy-template.jpg)
+[UX Strategy Guide Template](/images/ux-strategy-template.webp)
 #### Business Model Canvas
 The business model canvas is a variation that focuses on the development of new, improving existing or understanding the current business model. In a time where existing business models are disrupted this is a vital exercise. It adds the dimension of Key Partners, Key Activities, Customer Relationships, Customer Segments to the canvas.
 
 ## Media
 
-![](/images/Lean%20Canvas.png)
+![](/images/Lean%20Canvas.webp)
 
-![](/images/lean-canvas-small.png)
+![](/images/lean-canvas-small.webp)
 
-![](/images/ux-strategy-template.jpg)
+![](/images/ux-strategy-template.webp)
 
 ## Links we love
 
@@ -136,4 +136,4 @@ Check out these great links which can help you dive a little deeper into running
 - [Lean UX canvas by Jeff Gothelf](https://www.jeffgothelf.com/blog/leanuxcanvas/)
 - [Lean UX Canvas Template from Jeff Gothelf](https://www.jeffgothelf.com/wp-content/uploads/2016/12/LeanUX_canvas_v4.pdf)
 - [UX Strategy Blueprint](https://experiencinginformation.com/2014/08/12/ux-strategy-blueprint/)
-- [Open Practice Library's UX Strategy Template](/images/ux-strategy-template.jpg)
+- [Open Practice Library's UX Strategy Template](/images/ux-strategy-template.webp)

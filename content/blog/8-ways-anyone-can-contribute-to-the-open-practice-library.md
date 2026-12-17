@@ -7,7 +7,7 @@ extra:
   subtitle: Contributing to the Open Practice Library is a fun way to participate in a global community of practitioners who are all willing to share their knowledge and improve their own ways of working.
   authors:
   - kattekrab
-  jumbotron: /images/books_read_list_stack_study.png
+  jumbotron: /images/books_read_list_stack_study.webp
   jumbotronAlt: Stack of books for reading - image by opensource.com
 ---
 
@@ -41,31 +41,31 @@ That takes you to the login page of the content management system (CMS). The Lib
 
 Select **Login with Netlify Identity**.
 
-![Login with Netlify Identity](/images/2_login-netlify.png)
+![Login with Netlify Identity](/images/2_login-netlify.webp)
 
 (Donna Benjamin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
 
 Then click **Continue with GitHub** account.
 
-![Continue with Github](/images/3_continue-github.png)
+![Continue with Github](/images/3_continue-github.webp)
 
 (Donna Benjamin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
 
 Next, log in with your GitHub details, or create an account (it's free).
 
-![Log in with Github details](/images/4_github_details.png)
+![Log in with Github details](/images/4_github_details.webp)
 
 (Donna Benjamin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
 
 Once logged in, select **New Practice**, which takes you to the form to add a practice to the collection.
 
-![Select New Practice](/images/5_new-practice.gif)
+![Select New Practice](/images/5_new-practice.webp)
 
 (Donna Benjamin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
 
 Once you've drafted the new practice, you also need to add your name and GitHub username to the CMS for display on the **Practice** page. Select **Author** from the **Quick add** menu, or choose **Author** from the **Collections** menu, and then select **New Author**.
 
-![Select New Author](/images/6_select-new-author.gif)
+![Select New Author](/images/6_select-new-author.webp)
 
 (Donna Benjamin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
 
@@ -73,11 +73,11 @@ Once you've drafted the new practice, you also need to add your name and GitHub 
 
 Click the **Improve this Practice** button and find the **links we love section**. Post the URL, add a description, and select the category (for example, Video, blog).
 
-![Improve this Practice button](/images/7_improve-this-practice.png)
+![Improve this Practice button](/images/7_improve-this-practice.webp)
 
 You can search for the practice you want to improve, for example, "Affinity Mapping."
 
-![Search for practice](/images/8_search-for-practice.png)
+![Search for practice](/images/8_search-for-practice.webp)
 
 Then click on the practice name to open the edit page.
 

@@ -10,12 +10,12 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/opp-solution-tree.jpg
+  icon: /images/opp-solution-tree.webp
   participants:
   - Product Manager/Owner
   - Tech Lead
   - Design Lead
-  jumbotron: /images/opp-solution-tree.jpg
+  jumbotron: /images/opp-solution-tree.webp
   area: discovery-loop-outcomes
   people: 3+
   time: 30-90 min
@@ -28,7 +28,7 @@ extra:
 
 An Opportunity Solution Tree is a visual aid that can help you find the best place to focus your team’s energies, whilst ensuring you consider enough opportunities. Created by [Teresa Torres](https://www.producttalk.org/opportunity-solution-tree/), Opportunity Solution Trees bring transparency to the process and get the whole team to buy into the decisions being made and the solutions being tested. Here's an example:
 
-![](/images/opp-solution-tree.jpg)
+![](/images/opp-solution-tree.webp)
 
 ## Why Do
 
@@ -36,7 +36,7 @@ This practice is a great way to ensure a product team is taking the time to prio
 
 An Opportunity Solution Tree can be used at any point in the product lifecycle, from the beginning of a green field product to introducing it as means to drive iterative development of a mature product. When used to visualize the work being done in a product team's regular rhythm, it might look something like this:
 
-![](/images/ost-scale.png)
+![](/images/ost-scale.webp)
 
 ## How To
 
@@ -60,9 +60,9 @@ An Opportunity Solution Tree can be used at any point in the product lifecycle, 
 
 ## Media
 
-![](/images/opp-solution-tree.jpg)
+![](/images/opp-solution-tree.webp)
 
-![](/images/ost-scale.png)
+![](/images/ost-scale.webp)
 
 ## Links we love
 

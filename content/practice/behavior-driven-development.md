@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/bdd.png
+  icon: /images/bdd.webp
   difficulty: moderate
   participants:
   - Product_Owner
@@ -51,9 +51,9 @@ This process could be summarized as:
 
 ## Media
 
-![](/images/bdd.png)
+![](/images/bdd.webp)
 
-![](/images/example-mapping.jpg)
+![](/images/example-mapping.webp)
 
 ## Links we love
 

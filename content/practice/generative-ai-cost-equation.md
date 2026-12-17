@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/genai-cost-ecuation.png
+  icon: /images/genai-cost-ecuation.webp
   people: 2+
   difficulty: moderate
   participants: []

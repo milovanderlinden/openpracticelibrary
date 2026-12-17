@@ -10,13 +10,13 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/hmw.jpg
+  icon: /images/hmw.webp
   participants:
   - Product Owner/Manager
   - UXD
   - team members
   - stakeholders and even real customers
-  jumbotron: /images/hmw.jpg
+  jumbotron: /images/hmw.webp
   area: discovery-loop-outcomes
   people: 2+
   time: 30-60 min
@@ -53,7 +53,7 @@ You need a challenge, a Point of View and a set of relevant questions starting w
 * Change a status quo
 * Break PoV into pieces
 
-![HMW](/images/hmw.jpg)
+![HMW](/images/hmw.webp)
 
 ## How To
 
@@ -70,7 +70,7 @@ It can easily “plug” and enhance many other practices, especially when you s
 ## Media
 {{ <youtube id="N8fxzeZh4Kc" /> }}
 
-![](/images/hmw.jpg)
+![](/images/hmw.webp)
 
 ## Links we love
 

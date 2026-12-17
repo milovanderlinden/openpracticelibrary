@@ -9,8 +9,8 @@ extra:
   - pcarney8
   area: foundation-culture-and-collaboration
   perspectives: []
-  icon: /images/abstract-art-artist-820673.jpg
-  jumbotron: /images/abstract-art-artist-820673.jpg
+  icon: /images/abstract-art-artist-820673.webp
+  jumbotron: /images/abstract-art-artist-820673.webp
   people: 2+
   time: Ad Hoc
   difficulty: easy
@@ -35,4 +35,4 @@ Create a board with the title "The Art Gallery" and capture people's doodles wit
 
 ## Media
 
-![](/images/abstract-art-artist-820673.jpg)
+![](/images/abstract-art-artist-820673.webp)

@@ -10,7 +10,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/hand-writing-definition-smart-goal-setting-notebook.jpg
+  icon: /images/hand-writing-definition-smart-goal-setting-notebook.webp
   participants: []
 ---
 

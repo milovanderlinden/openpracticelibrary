@@ -10,7 +10,7 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/6dimensions.png
+  icon: /images/6dimensions.webp
   participants:
   - Everyone available for a discovery session with relevant insight to share. eg
   - sponsor
@@ -171,4 +171,4 @@ Credit to [David Worthington](https://www.linkedin.com/in/david-worthington-2b65
 
 ## Media
 
-![](/images/6dimensions.png)
+![](/images/6dimensions.webp)

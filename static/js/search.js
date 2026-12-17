@@ -68,7 +68,7 @@ function cardHtml(practice) {
     <article class="practice-card" data-testid="practicecard" data-mobius-tag="${tag}">
       <a href="${escapeHtml(practice.path)}" class="block no-underline" data-testid="${escapeHtml(practice.slug)}">
         <div class="practice-card__media practice-card__media--${tag}">
-          <img src="${escapeHtml(practice.icon || "/images/opl-logo.png")}" alt="${title}" class="h-48 w-full object-cover">
+          <img src="${escapeHtml(practice.icon || "/images/opl-logo.webp")}" alt="${title}" class="h-48 w-full object-cover">
           <div class="practice-card__media-icon practice-card__media-icon--${tag}" aria-hidden="true">
             ${mobiusIconSvg(tag, "h-5 w-5")}
           </div>

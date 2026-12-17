@@ -12,8 +12,8 @@ extra:
   - zenigata
   tags:
   - methods
-  icon: /images/axel-ahoi-hjeesk4ksds-unsplash.jpg
-  jumbotron: /images/axel-ahoi-hjeesk4ksds-unsplash.jpg
+  icon: /images/axel-ahoi-hjeesk4ksds-unsplash.webp
+  jumbotron: /images/axel-ahoi-hjeesk4ksds-unsplash.webp
   area: foundation-technical
   people: 1+
   perspectives: []
@@ -37,7 +37,7 @@ Practice on a cadence (1-3 weeks) in order to catch all the bugs! Keep repeating
 ## Media
 {{ <youtube id="qGCt-fc8GNE" /> }}
 
-![](/images/axel-ahoi-hjeesk4ksds-unsplash.jpg)
+![](/images/axel-ahoi-hjeesk4ksds-unsplash.webp)
 
 ## Links we love
 

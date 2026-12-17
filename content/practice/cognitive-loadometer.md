@@ -12,7 +12,7 @@ extra:
   - culture
   - insight
   mobiusTag: options
-  icon: /images/cognitive-loadometer-thumb-opl.png
+  icon: /images/cognitive-loadometer-thumb-opl.webp
   difficulty: easy
   participants: []
 ---
@@ -59,9 +59,9 @@ This tool has been built on top of Google Forms and it is extremely simple and e
 
 ## Media
 
-![](/images/cogload2.png)
+![](/images/cogload2.webp)
 
-![](/images/cogload1.png)
+![](/images/cogload1.webp)
 
 ## Links we love
 

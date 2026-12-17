@@ -9,7 +9,7 @@ extra:
   - ckavili
   - kattekrab
   mobiusTag: discovery
-  icon: /images/screenshot-2024-02-04-at-23.16.28.png
+  icon: /images/screenshot-2024-02-04-at-23.16.28.webp
   time: 30 min
   difficulty: easy
   participants:
@@ -43,11 +43,11 @@ Additionally, it cultivates team spirit as members share their ambitions, aspira
 
 ## Media
 
-![](/images/screenshot-2024-02-04-at-23.16.28.png)
+![](/images/screenshot-2024-02-04-at-23.16.28.webp)
 
 {{ <youtube id="zjXxUginAEM" /> }}
 
-![](/images/hopes-and-fears.png)
+![](/images/hopes-and-fears.webp)
 
 ## Links we love
 

@@ -17,7 +17,7 @@ extra:
   - ideate
   perspectives:
   - product-ownership
-  icon: /images/design-the-box.jpg
+  icon: /images/design-the-box.webp
   people: 2+
   time: 30-60 min
   difficulty: easy
@@ -47,7 +47,7 @@ In different formats you may either start with a blank box or provide carton to 
 
 ## Media
 
-![](/images/design-the-box-300x195-1.jpg)
+![](/images/design-the-box-300x195-1.webp)
 
 ## Links we love
 

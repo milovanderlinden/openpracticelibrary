@@ -9,7 +9,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/1-2-4-all.jpg",
+      "icon": "/images/1-2-4-all.webp",
       "people": "8+",
       "time": "15 - 30 minutes",
       "difficulty": "easy"
@@ -23,7 +23,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/10-for-10-by-aj-smart-1-.jpg",
+      "icon": "/images/10-for-10-by-aj-smart-1-.webp",
       "people": "Min. 2",
       "time": "10min",
       "difficulty": "easy"
@@ -52,7 +52,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/person-pencil.jpeg"
+      "icon": "/images/person-pencil.webp"
     },
     {
       "title": "4Ls Retrospective",
@@ -63,7 +63,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/dd8b1513-5617-49c4-b80f-f26b00691124.jpeg",
+      "icon": "/images/dd8b1513-5617-49c4-b80f-f26b00691124.webp",
       "time": "30-60 minutes",
       "difficulty": "easy"
     },
@@ -78,7 +78,7 @@
         "value",
         "insight"
       ],
-      "icon": "/images/screenshot-2021-04-13-at-12.33.22.png",
+      "icon": "/images/screenshot-2021-04-13-at-12.33.22.webp",
       "time": "Quick pass = 30 minutes, fully completed and validated = several hours",
       "difficulty": "moderate"
     },
@@ -91,7 +91,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/6dimensions.png",
+      "icon": "/images/6dimensions.webp",
       "people": "4+",
       "time": "1 hour",
       "difficulty": "moderate"
@@ -105,7 +105,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/abstraction-ladder-example.jpeg",
+      "icon": "/images/abstraction-ladder-example.webp",
       "people": "1-6",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -119,7 +119,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/actionsteps-miro-template.png",
+      "icon": "/images/actionsteps-miro-template.webp",
       "people": "3 or more",
       "time": "10 - 40 mins",
       "difficulty": "easy"
@@ -133,7 +133,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/aeiou-empathy-map.png",
+      "icon": "/images/aeiou-empathy-map.webp",
       "people": "2+",
       "time": "1+ Hours",
       "difficulty": "easy"
@@ -147,7 +147,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/am4.jpg",
+      "icon": "/images/am4.webp",
       "people": "3+",
       "time": "5-90 min",
       "difficulty": "moderate"
@@ -159,7 +159,7 @@
       "path": "/practice/agile-agenda/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/agile_agenda.png",
+      "icon": "/images/agile_agenda.webp",
       "people": "2+",
       "time": "10 minutes",
       "difficulty": "easy"
@@ -174,7 +174,7 @@
         "measure",
         "learn"
       ],
-      "icon": "/images/health-check-sliders.jpg",
+      "icon": "/images/health-check-sliders.webp",
       "people": "5-9",
       "time": "1 hour",
       "difficulty": "easy"
@@ -188,7 +188,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/alternative-worlds.png",
+      "icon": "/images/alternative-worlds.webp",
       "people": "1-10+",
       "time": "15-60 min",
       "difficulty": "easy"
@@ -202,7 +202,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/decisions-1.jpg",
+      "icon": "/images/decisions-1.webp",
       "people": "2+",
       "difficulty": "easy"
     },
@@ -215,7 +215,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/auto-scaling-1.png"
+      "icon": "/images/auto-scaling-1.webp"
     },
     {
       "title": "Backcasting / Pre-mortem (Premortem)",
@@ -226,7 +226,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/pre-mortem.jpg",
+      "icon": "/images/pre-mortem.webp",
       "people": "3+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -238,7 +238,7 @@
       "path": "/practice/backlog-refinement/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/productbacklogrefinementoriginal.png",
+      "icon": "/images/productbacklogrefinementoriginal.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "moderate"
@@ -252,7 +252,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/bdd.png",
+      "icon": "/images/bdd.webp",
       "difficulty": "moderate"
     },
     {
@@ -262,7 +262,7 @@
       "path": "/practice/bhags-big-hairy-audacious-goals/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/group-333.png"
+      "icon": "/images/group-333.webp"
     },
     {
       "title": "Blameless Postmortem",
@@ -273,7 +273,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/markus-winkler-afw1hht0nss-unsplash.jpg"
+      "icon": "/images/markus-winkler-afw1hht0nss-unsplash.webp"
     },
     {
       "title": "Blue Green Deployments",
@@ -282,7 +282,7 @@
       "path": "/practice/blue-green-deployments/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/bluegreendeployments-deliver.png",
+      "icon": "/images/bluegreendeployments-deliver.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "moderate"
@@ -296,7 +296,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/1.png",
+      "icon": "/images/1.webp",
       "time": "1h30/2h",
       "difficulty": "easy"
     },
@@ -309,7 +309,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/burndown_original.png",
+      "icon": "/images/burndown_original.webp",
       "people": "2+",
       "time": "5-10 minutes",
       "difficulty": "moderate"
@@ -323,7 +323,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/dall-e-2024-01-17-11.39.57-a-realistic-and-detailed-burnup-chart-used-in-project-management.-the-chart-should-include-a-horizontal-axis-labeled-time-and-a-vertical-axis-labele.png",
+      "icon": "/images/dall-e-2024-01-17-11.39.57-a-realistic-and-detailed-burnup-chart-used-in-project-management.-the-chart-should-include-a-horizontal-axis-labeled-time-and-a-vertical-axis-labele.webp",
       "difficulty": "moderate"
     },
     {
@@ -335,7 +335,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/img_0713-3.jpg",
+      "icon": "/images/img_0713-3.webp",
       "people": "1-2",
       "time": "60 Mins",
       "difficulty": "moderate"
@@ -349,7 +349,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/bytesize-infographic.png",
+      "icon": "/images/bytesize-infographic.webp",
       "people": "2 to 10",
       "time": "45 to 90 minutes",
       "difficulty": "easy"
@@ -365,7 +365,7 @@
         "culture",
         "learn"
       ],
-      "icon": "/images/opl-c4-overview.png",
+      "icon": "/images/opl-c4-overview.webp",
       "people": "3+",
       "time": "Initially, 2 hours",
       "difficulty": "easy"
@@ -379,7 +379,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/canaryreleaseoriginal.png",
+      "icon": "/images/canaryreleaseoriginal.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "moderate"
@@ -393,7 +393,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/candy-or-swag.png",
+      "icon": "/images/candy-or-swag.webp",
       "people": "8+",
       "time": "30min",
       "difficulty": "easy"
@@ -407,7 +407,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/fail-wall.jpg",
+      "icon": "/images/fail-wall.webp",
       "people": "2+",
       "time": "1 hour 30 mins (product inception), 5 mins per share throughout with continuous reflection",
       "difficulty": "easy"
@@ -421,7 +421,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/change-agenda-cover.png",
+      "icon": "/images/change-agenda-cover.webp",
       "people": "1 or more",
       "time": "2-4 hours, if the overarching strategic vision, corporate goal, or engagement destination is defined",
       "difficulty": "moderate"
@@ -433,7 +433,7 @@
       "path": "/practice/chaos-engineering/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/chaos-engineering.png"
+      "icon": "/images/chaos-engineering.webp"
     },
     {
       "title": "Chase the State",
@@ -444,7 +444,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/chase-the-state.jpg",
+      "icon": "/images/chase-the-state.webp",
       "people": "1-9 people",
       "time": "30-60 mins",
       "difficulty": "moderate"
@@ -458,7 +458,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/checkinclock-openpracticelibrary-kattekrab.png",
+      "icon": "/images/checkinclock-openpracticelibrary-kattekrab.webp",
       "people": "2+",
       "time": "5-10 minutes",
       "difficulty": "easy"
@@ -472,7 +472,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/code-review.png",
+      "icon": "/images/code-review.webp",
       "people": "2+",
       "time": "10-60 mins",
       "difficulty": "easy"
@@ -487,7 +487,7 @@
         "culture",
         "insight"
       ],
-      "icon": "/images/cognitive-loadometer-thumb-opl.png",
+      "icon": "/images/cognitive-loadometer-thumb-opl.webp",
       "difficulty": "easy"
     },
     {
@@ -501,7 +501,7 @@
         "learn",
         "value"
       ],
-      "icon": "/images/inclusive.jpeg",
+      "icon": "/images/inclusive.webp",
       "difficulty": "moderate"
     },
     {
@@ -513,7 +513,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/cohort-analysis.jpg",
+      "icon": "/images/cohort-analysis.webp",
       "people": "2+",
       "time": "2-4 hours",
       "difficulty": "moderate"
@@ -541,7 +541,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/screenshot-2023-09-05-at-6.33.08-am.png",
+      "icon": "/images/screenshot-2023-09-05-at-6.33.08-am.webp",
       "people": "3 or more. The meeting moderator may be one of the participants (i.e., may draw a concept map as well).",
       "time": "5 minutes to draw concept maps, 10-30 minutes to compare depending on team size and how similar/different they are.",
       "difficulty": "easy"
@@ -555,7 +555,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/fist-of-five-voting-method.jpg",
+      "icon": "/images/fist-of-five-voting-method.webp",
       "people": "2+",
       "time": "1 minute",
       "difficulty": "easy"
@@ -567,7 +567,7 @@
       "path": "/practice/containers/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/containers.png",
+      "icon": "/images/containers-png.webp",
       "people": "1",
       "time": "Ongoing",
       "difficulty": "moderate"
@@ -581,7 +581,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/continuousdelivery_original.png",
+      "icon": "/images/continuousdelivery_original.webp",
       "people": "1+",
       "time": "Minutes",
       "difficulty": "moderate"
@@ -595,7 +595,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/continuousdeployment_original.png",
+      "icon": "/images/continuousdeployment_original.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -608,7 +608,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/continuousintegration_original.png",
+      "icon": "/images/continuousintegration_original.webp",
       "people": "1+",
       "time": "Minutes",
       "difficulty": "moderate"
@@ -620,7 +620,7 @@
       "path": "/practice/contract-first-development/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/contract-first-api-development.png",
+      "icon": "/images/contract-first-api-development.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "moderate"
@@ -634,7 +634,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/crazy-8s-1.jpg",
+      "icon": "/images/crazy-8s-1.webp",
       "people": "3+",
       "time": "30 min",
       "difficulty": "easy"
@@ -648,7 +648,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/creativity-warmups.png",
+      "icon": "/images/creativity-warmups.webp",
       "people": "1-100+",
       "time": "10-30 min",
       "difficulty": "easy"
@@ -662,7 +662,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/cynefin18feb2021.png",
+      "icon": "/images/cynefin18feb2021.webp",
       "people": "2+",
       "difficulty": "moderate"
     },
@@ -675,7 +675,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/dailystanduporiginal.png",
+      "icon": "/images/dailystanduporiginal.webp",
       "people": "2+",
       "time": "15 minutes",
       "difficulty": "moderate"
@@ -689,7 +689,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/darklaunchesoriginal.png",
+      "icon": "/images/darklaunchesoriginal.webp",
       "people": "2+",
       "time": "2-10 weeks",
       "difficulty": "moderate"
@@ -703,7 +703,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/decision-jam-small.png",
+      "icon": "/images/decision-jam-small.webp",
       "people": "4-100+",
       "time": "60 - 90 min",
       "difficulty": "moderate"
@@ -715,7 +715,7 @@
       "path": "/practice/defence-in-depth/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/julia-joppien-g51k-d_klte-unsplash.jpg"
+      "icon": "/images/julia-joppien-g51k-d_klte-unsplash.webp"
     },
     {
       "title": "Definition of Done",
@@ -726,7 +726,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/definitionofdone_original.png",
+      "icon": "/images/definitionofdone_original.webp",
       "people": "2+",
       "time": "15 minutes",
       "difficulty": "easy"
@@ -740,7 +740,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/dor.jpg",
+      "icon": "/images/dor.webp",
       "people": "2+",
       "time": "15 minutes",
       "difficulty": "easy"
@@ -754,7 +754,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/design-retro-active.jpeg",
+      "icon": "/images/design-retro-active.webp",
       "people": "5+",
       "time": "1 hour",
       "difficulty": "hard"
@@ -766,7 +766,7 @@
       "path": "/practice/design-of-experiments/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/designofexperimentsoriginal.png",
+      "icon": "/images/designofexperimentsoriginal.webp",
       "people": "2+",
       "time": "60+ min",
       "difficulty": "hard"
@@ -780,7 +780,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/designsprintoriginal.png",
+      "icon": "/images/designsprintoriginal.webp",
       "people": "4-7+",
       "time": "5 Days",
       "difficulty": "hard"
@@ -794,7 +794,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/design-the-box.jpg",
+      "icon": "/images/design-the-box.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -809,7 +809,7 @@
         "ideate",
         "insight"
       ],
-      "icon": "/images/img_5175.jpg"
+      "icon": "/images/img_5175.webp"
     },
     {
       "title": "Dissent Cards",
@@ -821,7 +821,7 @@
         "ideate",
         "insight"
       ],
-      "icon": "/images/potatoes-1585060_1920.jpg",
+      "icon": "/images/potatoes-1585060_1920.webp",
       "people": "3+",
       "difficulty": "moderate"
     },
@@ -834,7 +834,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/treat-docs-like-code.png",
+      "icon": "/images/treat-docs-like-code.webp",
       "people": "1+",
       "difficulty": "easy"
     },
@@ -847,7 +847,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/doc-review-process.png",
+      "icon": "/images/doc-review-process.webp",
       "people": "3+",
       "time": "2 weeks",
       "difficulty": "moderate"
@@ -862,7 +862,7 @@
         "validate",
         "ideate"
       ],
-      "icon": "/images/domain-storytelling.png",
+      "icon": "/images/domain-storytelling.webp",
       "people": "2-20",
       "time": "10-30 min per Domain Story",
       "difficulty": "moderate"
@@ -874,7 +874,7 @@
       "path": "/practice/dominating-forces/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/dominatingforces.png",
+      "icon": "/images/dominatingforces.webp",
       "people": "3+",
       "time": "2 hrs",
       "difficulty": "hard"
@@ -886,7 +886,7 @@
       "path": "/practice/dot-voting/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/11678089443_16a61b0fec_c.jpg",
+      "icon": "/images/11678089443_16a61b0fec_c.webp",
       "people": "3+"
     },
     {
@@ -898,7 +898,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/pasted-image-0.png"
+      "icon": "/images/pasted-image-0.webp"
     },
     {
       "title": "Dual Track Delivery",
@@ -910,7 +910,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/img_1863.jpg",
+      "icon": "/images/img_1863.webp",
       "difficulty": "hard"
     },
     {
@@ -936,7 +936,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/elephantintheroom.jpeg",
+      "icon": "/images/elephantintheroom.webp",
       "people": "2+",
       "difficulty": "easy"
     },
@@ -947,7 +947,7 @@
       "path": "/practice/emerging-architecture/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/emergingarchitecture_original.png"
+      "icon": "/images/emergingarchitecture_original.webp"
     },
     {
       "title": "Emotional Journey",
@@ -959,7 +959,7 @@
         "value",
         "validate"
       ],
-      "icon": "/images/jordi-s-board-journey-map-1-1-.jpg",
+      "icon": "/images/jordi-s-board-journey-map-1-1-.webp",
       "people": "2+",
       "time": "1+ hours",
       "difficulty": "easy"
@@ -973,7 +973,7 @@
       "tags": [
         "insights"
       ],
-      "icon": "/images/empathymap-brainstorm.jpg",
+      "icon": "/images/empathymap-brainstorm.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "easy"
@@ -985,7 +985,7 @@
       "path": "/practice/establish-shared-principles/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/establish-shared-principles.jpg",
+      "icon": "/images/establish-shared-principles.webp",
       "people": "1+",
       "time": "1 hour+",
       "difficulty": "hard"
@@ -999,7 +999,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/evals.jpg",
+      "icon": "/images/evals.webp",
       "people": "2+",
       "difficulty": "moderate"
     },
@@ -1012,7 +1012,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/Event Modeling Tutorial - New frame.jpg",
+      "icon": "/images/Event Modeling Tutorial - New frame.webp",
       "people": "1+",
       "time": "1 afternoon",
       "difficulty": "easy"
@@ -1024,7 +1024,7 @@
       "path": "/practice/event-storming-tormenta-de-eventos/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/final_event-storming.png",
+      "icon": "/images/final_event-storming.webp",
       "time": "4+ hours",
       "difficulty": "hard"
     },
@@ -1037,7 +1037,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/eventstorming_original.png",
+      "icon": "/images/eventstorming_original.webp",
       "people": "5+",
       "time": "~6 Hours not including breaks",
       "difficulty": "hard"
@@ -1051,7 +1051,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/everything-as-code.jpeg"
+      "icon": "/images/everything-as-code.webp"
     },
     {
       "title": "Example Mapping",
@@ -1060,7 +1060,7 @@
       "path": "/practice/example-mapping/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/example-mapping-2-.png",
+      "icon": "/images/example-mapping-2-.webp",
       "people": "2+",
       "time": "up to 30 minutes per story",
       "difficulty": "easy"
@@ -1072,7 +1072,7 @@
       "path": "/practice/expand-and-contract-pattern/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/expand-contract-pattern.jpg"
+      "icon": "/images/expand-contract-pattern.webp"
     },
     {
       "title": "Experience Mapping for Agile",
@@ -1083,7 +1083,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/customer_experience_journey_map_graphic.png",
+      "icon": "/images/customer_experience_journey_map_graphic.webp",
       "difficulty": "moderate"
     },
     {
@@ -1097,7 +1097,7 @@
         "measure",
         "learn"
       ],
-      "icon": "/images/experiment-canvas.jpeg",
+      "icon": "/images/experiment-canvas.webp",
       "people": "1-25",
       "time": "1hr",
       "difficulty": "moderate"
@@ -1109,7 +1109,7 @@
       "path": "/practice/feature-toggles/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/featureflagoriginal.png",
+      "icon": "/images/featureflagoriginal.webp",
       "people": "1+",
       "time": "1+ hours",
       "difficulty": "moderate"
@@ -1121,7 +1121,7 @@
       "path": "/practice/fire-drills/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/emergency-prep-openclipart.png",
+      "icon": "/images/emergency-prep-openclipart.webp",
       "people": "5+ (2 Persons to facilitate and at least a team of 3+ to experience the Fire Drill.)",
       "time": "3 days (minimum)",
       "difficulty": "hard"
@@ -1148,7 +1148,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/fly-on-the-wall.jpeg",
+      "icon": "/images/fly-on-the-wall.webp",
       "people": "4+",
       "time": "15-45 minutes",
       "difficulty": "easy"
@@ -1162,7 +1162,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/force-field.jpg",
+      "icon": "/images/force-field.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -1177,7 +1177,7 @@
         "culture",
         "validate"
       ],
-      "icon": "/images/screenshot-2021-09-30-at-15.23.12.png",
+      "icon": "/images/screenshot-2021-09-30-at-15.23.12.webp",
       "people": "2+"
     },
     {
@@ -1187,7 +1187,7 @@
       "path": "/practice/funnel-analysis/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/funnel-analysis.jpg",
+      "icon": "/images/funnel-analysis.webp",
       "people": "2+",
       "time": "2-10 days",
       "difficulty": "moderate"
@@ -1201,7 +1201,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/silhouette-looking-to-the-future.jpg",
+      "icon": "/images/silhouette-looking-to-the-future.webp",
       "time": "4 min. ",
       "difficulty": "easy"
     },
@@ -1214,7 +1214,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/gems.jpeg",
+      "icon": "/images/gems.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -1227,7 +1227,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/genai-cost-ecuation.png",
+      "icon": "/images/genai-cost-ecuation.webp",
       "people": "2+",
       "difficulty": "moderate"
     },
@@ -1240,7 +1240,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/screenshot-2021-04-21-at-01.01.49.png"
+      "icon": "/images/screenshot-2021-04-21-at-01.01.49.webp"
     },
     {
       "title": "Group Launch Facilitation",
@@ -1252,7 +1252,7 @@
         "methods",
         "culture"
       ],
-      "icon": "/images/nikhil-mitra-gsscjrdr5y4-unsplash.jpg"
+      "icon": "/images/nikhil-mitra-gsscjrdr5y4-unsplash.webp"
     },
     {
       "title": "Group Planning",
@@ -1264,7 +1264,7 @@
         "methods",
         "measure"
       ],
-      "icon": "/images/geojango-maps-z8ugb80_46w-unsplash.jpg"
+      "icon": "/images/geojango-maps-z8ugb80_46w-unsplash.webp"
     },
     {
       "title": "GROW Model for 1-2-1 Coaching",
@@ -1275,7 +1275,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/40453-5-grow-free-transparent-image-hq.jpeg",
+      "icon": "/images/40453-5-grow-free-transparent-image-hq.webp",
       "people": "2 ",
       "time": "30-45-60 mins",
       "difficulty": "moderate"
@@ -1289,7 +1289,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/guerrillatestingoriginal.png",
+      "icon": "/images/guerrillatestingoriginal.webp",
       "people": "3+",
       "time": "10- 20 minutes",
       "difficulty": "easy"
@@ -1301,7 +1301,7 @@
       "path": "/practice/hackathon/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/problem-3303396_1920.png",
+      "icon": "/images/problem-3303396_1920.webp",
       "people": "8+ ",
       "time": "At least one day",
       "difficulty": "easy"
@@ -1315,7 +1315,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/hello-world.png",
+      "icon": "/images/hello-world.webp",
       "people": "minimum 2 peers",
       "time": "20-30 min",
       "difficulty": "easy"
@@ -1329,7 +1329,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/heuristic-evaluation.png",
+      "icon": "/images/heuristic-evaluation.webp",
       "people": "2",
       "time": "30 minutes",
       "difficulty": "moderate"
@@ -1343,7 +1343,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/hmw.jpg",
+      "icon": "/images/hmw.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "moderate"
@@ -1355,7 +1355,7 @@
       "path": "/practice/hopes-and-fears/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/screenshot-2024-02-04-at-23.16.28.png",
+      "icon": "/images/screenshot-2024-02-04-at-23.16.28.webp",
       "time": "30 min",
       "difficulty": "easy"
     },
@@ -1366,7 +1366,7 @@
       "path": "/practice/how-now-wow-prioritization-matrix/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/hownowwoworiginal.png",
+      "icon": "/images/hownowwoworiginal.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -1381,7 +1381,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/human-in-the-loop.jpg",
+      "icon": "/images/human-in-the-loop.webp",
       "people": "2+",
       "time": "ongoing",
       "difficulty": "moderate"
@@ -1395,7 +1395,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/i-have-a-dream-open-innovation-labs.jpg",
+      "icon": "/images/i-have-a-dream-open-innovation-labs.webp",
       "people": "2+",
       "time": "10-20min",
       "difficulty": "easy"
@@ -1409,7 +1409,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/icebreakers_original.png",
+      "icon": "/images/icebreakers_original.webp",
       "difficulty": "easy"
     },
     {
@@ -1421,7 +1421,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/gemini_generated_image_93ayif93ayif93ay.jpeg",
+      "icon": "/images/gemini_generated_image_93ayif93ayif93ay.webp",
       "people": "4to30",
       "time": "60 to 75 mins",
       "difficulty": "moderate"
@@ -1433,7 +1433,7 @@
       "path": "/practice/impact-effort-prioritization-matrix/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/impacteffortoriginal.png",
+      "icon": "/images/impacteffortoriginal.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -1447,7 +1447,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/impact-mapping.jpeg",
+      "icon": "/images/impact-mapping.webp",
       "people": "2+",
       "time": "2-4 hours of prep to establish a goal or problem statement before the session. This is important, or your session will go sideways! optionally - 2 hours before the session to create an outline of the Impact Map based on your current understanding, as a way to introduce the subject to participants ~4 Hours to facilitate the session, not including breaks Facilitate in small sessions @ around 60-90 minutes each Session can be done on different days For the executive level session format, see the Impact Mapping book1:",
       "difficulty": "moderate"
@@ -1459,7 +1459,7 @@
       "path": "/practice/independent-service-heuristics-ish/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/opl-tt-ish2.png",
+      "icon": "/images/opl-tt-ish2.webp",
       "people": "2+",
       "time": "1-2 hours",
       "difficulty": "easy"
@@ -1473,7 +1473,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/innersource-for-dummies.jpeg",
+      "icon": "/images/innersource-for-dummies.webp",
       "people": "2+"
     },
     {
@@ -1486,7 +1486,7 @@
         "ideate",
         "methods"
       ],
-      "icon": "/images/collins-lesulie-qph6b7une1k-unsplash.jpg"
+      "icon": "/images/collins-lesulie-qph6b7une1k-unsplash.webp"
     },
     {
       "title": "Is \u2013 Is not \u2013 Does \u2013 Does not",
@@ -1497,7 +1497,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/image.png",
+      "icon": "/images/image.webp",
       "people": "1+",
       "time": "60 mins",
       "difficulty": "easy"
@@ -1509,7 +1509,7 @@
       "path": "/practice/iteration-planning/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/sprintplanningoriginal.png",
+      "icon": "/images/sprintplanningoriginal.webp",
       "people": "3+",
       "time": "1-2 hours",
       "difficulty": "moderate"
@@ -1534,7 +1534,7 @@
       "path": "/practice/kanban-picture/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/kanban-picture-english.png"
+      "icon": "/images/kanban-picture-english.webp"
     },
     {
       "title": "Kanban Priorities",
@@ -1545,7 +1545,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/kanban-board.png"
+      "icon": "/images/kanban-board.webp"
     },
     {
       "title": "Kanban",
@@ -1554,7 +1554,7 @@
       "path": "/practice/kanban/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/kanbanoriginal.png",
+      "icon": "/images/kanbanoriginal.webp",
       "people": "4+",
       "difficulty": "moderate"
     },
@@ -1567,7 +1567,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/kano.jpg",
+      "icon": "/images/kano.webp",
       "people": "2+",
       "time": "60 min",
       "difficulty": "easy"
@@ -1581,7 +1581,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/knowledge-sharing-openpracticelibrary.png",
+      "icon": "/images/knowledge-sharing-openpracticelibrary.webp",
       "people": "This practice is effective to team sizes of 4 or more",
       "time": "15 minutes"
     },
@@ -1594,7 +1594,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/jehyun-sung-486247-unsplash.jpg",
+      "icon": "/images/jehyun-sung-486247-unsplash.webp",
       "people": "1",
       "time": "N/A"
     },
@@ -1607,7 +1607,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/nasa-dcgbraqmtqa-unsplash.jpg"
+      "icon": "/images/nasa-dcgbraqmtqa-unsplash.webp"
     },
     {
       "title": "Leadership Map",
@@ -1619,7 +1619,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/annie-spratt-kzo9xqmo_ta-unsplash.jpg"
+      "icon": "/images/annie-spratt-kzo9xqmo_ta-unsplash.webp"
     },
     {
       "title": "Lean Canvas",
@@ -1630,7 +1630,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/lean-canvas.png",
+      "icon": "/images/lean-canvas.webp",
       "people": "1+",
       "time": "1hr +",
       "difficulty": "moderate"
@@ -1644,7 +1644,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/lean-coffee-2.jpg",
+      "icon": "/images/lean-coffee-2.webp",
       "time": "30+ min",
       "difficulty": "easy"
     },
@@ -1655,7 +1655,7 @@
       "path": "/practice/lean-inception/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/book-training-lean-inception.jpg",
+      "icon": "/images/book-training-lean-inception.webp",
       "people": "7+",
       "time": "5 days",
       "difficulty": "moderate"
@@ -1669,7 +1669,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/img_20190402_114951.jpg",
+      "icon": "/images/img_20190402_114951.webp",
       "people": "3 per group",
       "time": "1 hour",
       "difficulty": "moderate"
@@ -1683,7 +1683,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/lean-value-tree-2.jpg",
+      "icon": "/images/lean-value-tree-2.webp",
       "people": "4+",
       "time": "1hr+",
       "difficulty": "moderate"
@@ -1699,7 +1699,7 @@
         "culture",
         "learn"
       ],
-      "icon": "/images/productcon_legolabs_010.png",
+      "icon": "/images/productcon_legolabs_010.webp",
       "time": "90-120 min",
       "difficulty": "moderate"
     },
@@ -1714,7 +1714,7 @@
         "learn",
         "insight"
       ],
-      "icon": "/images/lightning-talks.png",
+      "icon": "/images/lightning-talks.webp",
       "people": "2+",
       "time": "minimum 5 mins, can be up to 90 minutes for a Lightning talk event",
       "difficulty": "easy"
@@ -1728,7 +1728,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/valves.jpg",
+      "icon": "/images/valves.webp",
       "people": "1",
       "time": "0",
       "difficulty": "moderate"
@@ -1742,7 +1742,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/pullstuckcar.jpg",
+      "icon": "/images/pullstuckcar.webp",
       "people": "2+",
       "difficulty": "moderate"
     },
@@ -1753,7 +1753,7 @@
       "path": "/practice/mbos-management-by-objective/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/mbos.jpeg"
+      "icon": "/images/mbos.webp"
     },
     {
       "title": "Means to End",
@@ -1762,7 +1762,7 @@
       "path": "/practice/means-to-end/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/means2end.png",
+      "icon": "/images/means2end.webp",
       "difficulty": "hard"
     },
     {
@@ -1772,7 +1772,7 @@
       "path": "/practice/measuring-psychological-safety/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/stagedive.jpg",
+      "icon": "/images/stagedive.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -1785,7 +1785,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/meditation.jpeg"
+      "icon": "/images/meditation.webp"
     },
     {
       "title": "Meditation",
@@ -1796,7 +1796,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/meditation.jpg",
+      "icon": "/images/meditation-jpg.webp",
       "people": "2+",
       "time": "15 minutes ",
       "difficulty": "easy"
@@ -1811,7 +1811,7 @@
         "methods",
         "culture"
       ],
-      "icon": "/images/mentorship-kick-off-open-pattern-mentorship-agreement.jpg",
+      "icon": "/images/mentorship-kick-off-open-pattern-mentorship-agreement.webp",
       "people": "2+",
       "difficulty": "easy"
     },
@@ -1824,7 +1824,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/mbpm_original.png",
+      "icon": "/images/mbpm_original.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "easy"
@@ -1836,7 +1836,7 @@
       "path": "/practice/minimum-viable-product-mvp/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/mvp.jpg"
+      "icon": "/images/mvp.webp"
     },
     {
       "title": "Mission Statements",
@@ -1847,7 +1847,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/graphic-for-opl-mission-statement.png",
+      "icon": "/images/graphic-for-opl-mission-statement.webp",
       "people": "2+ ",
       "time": "2-4 hours",
       "difficulty": "moderate"
@@ -1861,7 +1861,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/mobprogramming_original.png",
+      "icon": "/images/mobprogramming_original.webp",
       "people": "3+",
       "time": "Varies",
       "difficulty": "easy"
@@ -1875,7 +1875,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/monte-carlo.jpeg",
+      "icon": "/images/monte-carlo-jpeg.webp",
       "people": "2+",
       "difficulty": "hard"
     },
@@ -1888,7 +1888,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/mood-board.png",
+      "icon": "/images/mood-board.webp",
       "people": "1-10",
       "time": "1 hour",
       "difficulty": "easy"
@@ -1902,7 +1902,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/mood-marbles.jpeg",
+      "icon": "/images/mood-marbles.webp",
       "people": "2-100+",
       "time": "Ongoing",
       "difficulty": "easy"
@@ -1917,7 +1917,7 @@
         "value",
         "methods"
       ],
-      "icon": "/images/moscow_matrix.png",
+      "icon": "/images/moscow_matrix.webp",
       "people": "The number of people participating in a MoSCoW session can vary based on the complexity of the project, the number of stakeholders, and the level of detail required in the prioritization process.",
       "time": "60 mins",
       "difficulty": "moderate"
@@ -1932,7 +1932,7 @@
         "validate",
         "value"
       ],
-      "icon": "/images/motivationmapping.png"
+      "icon": "/images/motivationmapping.webp"
     },
     {
       "title": "Moving Motivators",
@@ -1943,7 +1943,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/2018-09-28-08.04.09.jpg",
+      "icon": "/images/2018-09-28-08.04.09.webp",
       "people": "1+",
       "time": "30 minutes",
       "difficulty": "easy"
@@ -1955,7 +1955,7 @@
       "path": "/practice/mspots-mission-strategy-plays-omissions-targets/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/ricardo-arce-cy_tckr5bek-unsplash.jpg"
+      "icon": "/images/ricardo-arce-cy_tckr5bek-unsplash.webp"
     },
     {
       "title": "Mutation Testing",
@@ -1964,7 +1964,7 @@
       "path": "/practice/mutation-testing/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/mutation-testing.png"
+      "icon": "/images/mutation-testing.webp"
     },
     {
       "title": "NCTs (Narrative, Commitment, Task)",
@@ -1973,7 +1973,7 @@
       "path": "/practice/ncts-narrative-commitment-task/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/kelly-sikkema-1_rzl8bgbm-unsplash.jpg"
+      "icon": "/images/kelly-sikkema-1_rzl8bgbm-unsplash.webp"
     },
     {
       "title": "Network Mapping",
@@ -1984,7 +1984,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/networkmapping_original.png",
+      "icon": "/images/networkmapping_original.webp",
       "people": "4+",
       "time": "15min",
       "difficulty": "easy"
@@ -1998,7 +1998,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/cover-story.png",
+      "icon": "/images/cover-story.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -2012,7 +2012,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/niko-niko-calendar.jpg",
+      "icon": "/images/niko-niko-calendar.webp",
       "people": "3+",
       "time": "5 minutes per day",
       "difficulty": "easy"
@@ -2026,7 +2026,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/nonfunctionalreqs_original.png",
+      "icon": "/images/nonfunctionalreqs_original.webp",
       "people": "2+",
       "time": "30 mins - 2 hours depending on the complexity of the system under consideration",
       "difficulty": "moderate"
@@ -2040,7 +2040,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/northstar-dcp8.2.png",
+      "icon": "/images/northstar-dcp8.2.webp",
       "difficulty": "hard"
     },
     {
@@ -2054,7 +2054,7 @@
         "measure",
         "culture"
       ],
-      "icon": "/images/okr-triangle-1-.png",
+      "icon": "/images/okr-triangle-1-.webp",
       "people": "1+",
       "time": "Typically 3 months cycles, that run back-to-back",
       "difficulty": "hard"
@@ -2068,7 +2068,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/observability_original.png"
+      "icon": "/images/observability_original.webp"
     },
     {
       "title": "Offboarding",
@@ -2079,7 +2079,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/axel-ahoi-hjeesk4ksds-unsplash.jpg",
+      "icon": "/images/axel-ahoi-hjeesk4ksds-unsplash.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -2092,7 +2092,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/one-minute-mindfulness.png",
+      "icon": "/images/one-minute-mindfulness.webp",
       "time": "1 minute",
       "difficulty": "easy"
     },
@@ -2105,7 +2105,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/onepager.png",
+      "icon": "/images/onepager.webp",
       "people": "The Team needed to deliver the initiative/project/product or at least representatives of all capabilities required",
       "time": "Creating a one-pager typically takes 1-2 hours, depending on complexity. Should be continuously updated as long as the initiative is ongoing.",
       "difficulty": "moderate"
@@ -2132,7 +2132,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/odf.png"
+      "icon": "/images/odf.webp"
     },
     {
       "title": "Open Leadership Mindset",
@@ -2143,7 +2143,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/pic-students-working-on-project.jpg",
+      "icon": "/images/pic-students-working-on-project.webp",
       "time": "Depends on the size of an initiative, objective or decision to be taken.",
       "difficulty": "moderate"
     },
@@ -2156,7 +2156,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/screenshot-2023-07-25-at-14.32.05.png",
+      "icon": "/images/screenshot-2023-07-25-at-14.32.05.webp",
       "people": "2",
       "time": "25mins+",
       "difficulty": "easy"
@@ -2170,7 +2170,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/opp-solution-tree.jpg",
+      "icon": "/images/opp-solution-tree.webp",
       "people": "3+",
       "time": "30-90 min",
       "difficulty": "easy"
@@ -2184,7 +2184,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/speam-activities.jpg"
+      "icon": "/images/speam-activities.webp"
     },
     {
       "title": "Outcome Mapping",
@@ -2197,7 +2197,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/outcome-map.png",
+      "icon": "/images/outcome-map.webp",
       "people": "2+",
       "time": "2 hours to start, further iterations can be 30-90 mins",
       "difficulty": "moderate"
@@ -2211,7 +2211,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/painstorming.png",
+      "icon": "/images/painstorming.webp",
       "time": "30m"
     },
     {
@@ -2224,7 +2224,7 @@
         "methods",
         "culture"
       ],
-      "icon": "/images/pairprogramming_original.png",
+      "icon": "/images/pairprogramming_original.webp",
       "people": "2",
       "difficulty": "easy"
     },
@@ -2237,7 +2237,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/parking-lot-example2.png",
+      "icon": "/images/parking-lot-example2.webp",
       "people": "2+",
       "time": "varies",
       "difficulty": "easy"
@@ -2249,7 +2249,7 @@
       "path": "/practice/personal-user-manuals/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/manual-3684460_1280.jpg",
+      "icon": "/images/manual-3684460_1280.webp",
       "people": "1",
       "difficulty": "easy"
     },
@@ -2262,7 +2262,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/pestel.jpg",
+      "icon": "/images/pestel.webp",
       "difficulty": "moderate"
     },
     {
@@ -2274,7 +2274,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/pickplaypassicon.png",
+      "icon": "/images/pickplaypassicon.webp",
       "people": "2+",
       "difficulty": "easy"
     },
@@ -2287,7 +2287,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/ping-pong-programming-tile.png",
+      "icon": "/images/ping-pong-programming-tile.webp",
       "people": "2+"
     },
     {
@@ -2299,7 +2299,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/woodland-trail-1229089.jpg",
+      "icon": "/images/woodland-trail-1229089.webp",
       "time": "10 minutes",
       "difficulty": "easy"
     },
@@ -2310,7 +2310,7 @@
       "path": "/practice/pmi/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/screenshot-2025-06-17-at-2.27.47-pm.png",
+      "icon": "/images/screenshot-2025-06-17-at-2.27.47-pm.webp",
       "people": "1+",
       "time": "30 mins",
       "difficulty": "easy"
@@ -2324,7 +2324,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/prioritysliders_original.png",
+      "icon": "/images/prioritysliders_original.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "moderate"
@@ -2336,7 +2336,7 @@
       "path": "/practice/proto-persona/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/persona1.png",
+      "icon": "/images/persona1.webp",
       "people": "2+",
       "time": "30 min - 1 hour depends on the complexity",
       "difficulty": "easy"
@@ -2352,7 +2352,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/p2p-worksheet-liberating-structures.jpeg",
+      "icon": "/images/p2p-worksheet-liberating-structures.webp",
       "people": "2+",
       "difficulty": "moderate"
     },
@@ -2365,7 +2365,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/post-it-notes-1284667_1920.jpg",
+      "icon": "/images/post-it-notes-1284667_1920.webp",
       "people": "2+",
       "time": "Ad Hoc",
       "difficulty": "easy"
@@ -2379,7 +2379,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/steps.jpg",
+      "icon": "/images/steps.webp",
       "people": "5+",
       "time": "20 Minutes",
       "difficulty": "easy"
@@ -2395,7 +2395,7 @@
         "measure",
         "insight"
       ],
-      "icon": "/images/simplified-value-stream-map.png",
+      "icon": "/images/simplified-value-stream-map.webp",
       "people": "<12",
       "time": "2 hours for the first time, subsequent mappings can be 90mins or less",
       "difficulty": "moderate"
@@ -2409,7 +2409,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/realtimeretro_original.png",
+      "icon": "/images/realtimeretro_original.webp",
       "people": "2+",
       "time": "one week",
       "difficulty": "easy"
@@ -2423,7 +2423,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/relativesizing_original.png",
+      "icon": "/images/relativesizing_original.webp",
       "people": "2+",
       "time": "Varies",
       "difficulty": "moderate"
@@ -2438,7 +2438,7 @@
         "validate",
         "value"
       ],
-      "icon": "/images/remoteaf-backlog-filter.png",
+      "icon": "/images/remoteaf-backlog-filter.webp",
       "difficulty": "easy"
     },
     {
@@ -2448,7 +2448,7 @@
       "path": "/practice/retrospectives/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/retrooriginal.png"
+      "icon": "/images/retrooriginal.webp"
     },
     {
       "title": "Risk Management",
@@ -2459,7 +2459,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/img_1606.jpg",
+      "icon": "/images/img_1606.webp",
       "people": "2+",
       "time": "60 min",
       "difficulty": "easy"
@@ -2471,7 +2471,7 @@
       "path": "/practice/risk-radar-monitoring-and-controlling-risks/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/istockphoto-1330287885-612x612.jpg"
+      "icon": "/images/istockphoto-1330287885-612x612.webp"
     },
     {
       "title": "ROAM Boards",
@@ -2482,7 +2482,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/arboretum.jpg",
+      "icon": "/images/arboretum.webp",
       "time": "30-60 minutes",
       "difficulty": "moderate"
     },
@@ -2495,7 +2495,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/rose-chart-example.png",
+      "icon": "/images/rose-chart-example.webp",
       "people": "1 - 100+",
       "time": "30 min",
       "difficulty": "easy"
@@ -2510,7 +2510,7 @@
         "insight",
         "measure"
       ],
-      "icon": "/images/rose-thorn-bud.png",
+      "icon": "/images/rose-thorn-bud.webp",
       "people": "2-20",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -2524,7 +2524,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/opl-scenariocasting-historic-maritime-map.png",
+      "icon": "/images/opl-scenariocasting-historic-maritime-map.webp",
       "people": "1+",
       "time": "30 min",
       "difficulty": "easy"
@@ -2536,7 +2536,7 @@
       "path": "/practice/scrum/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/scrum.png",
+      "icon": "/images/scrum.webp",
       "difficulty": "moderate"
     },
     {
@@ -2548,7 +2548,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/glenn-carstens-peters-rlw-uc03gwc-unsplash.jpg"
+      "icon": "/images/glenn-carstens-peters-rlw-uc03gwc-unsplash.webp"
     },
     {
       "title": "Service Blueprint",
@@ -2559,7 +2559,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/service_design_blueprint.png",
+      "icon": "/images/service_design_blueprint.webp",
       "people": "3+",
       "time": "4+ Hours",
       "difficulty": "moderate"
@@ -2573,7 +2573,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/slaslosli_original.png"
+      "icon": "/images/slaslosli_original.webp"
     },
     {
       "title": "Seven So-Whats",
@@ -2584,7 +2584,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/7sowhats..jpg",
+      "icon": "/images/7sowhats..webp",
       "people": "1+",
       "time": "30 minutes",
       "difficulty": "easy"
@@ -2598,7 +2598,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/showcaseoriginal.png",
+      "icon": "/images/showcaseoriginal.webp",
       "people": "2+",
       "time": "1 hour",
       "difficulty": "easy"
@@ -2613,7 +2613,7 @@
         "validate",
         "value"
       ],
-      "icon": "/images/silentbrainwriting-openpracticelibrary.jpg",
+      "icon": "/images/silentbrainwriting-openpracticelibrary.webp",
       "people": "2+",
       "difficulty": "easy"
     },
@@ -2626,7 +2626,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/hand-writing-definition-smart-goal-setting-notebook.jpg"
+      "icon": "/images/hand-writing-definition-smart-goal-setting-notebook.webp"
     },
     {
       "title": "Social Contract",
@@ -2637,7 +2637,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/socialcontract_original.png",
+      "icon": "/images/socialcontract_original.webp",
       "people": "3+",
       "time": "10 minutes",
       "difficulty": "moderate"
@@ -2651,7 +2651,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/wall-of-ideas.jpeg",
+      "icon": "/images/wall-of-ideas.webp",
       "people": "2+",
       "time": "Constant",
       "difficulty": "easy"
@@ -2663,7 +2663,7 @@
       "path": "/practice/split-testing-a-b-testing/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/abtestingoriginal.png",
+      "icon": "/images/abtestingoriginal.webp",
       "people": "2+",
       "time": "Several days",
       "difficulty": "moderate"
@@ -2677,7 +2677,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/steve-harvey-702421-unsplash.jpg",
+      "icon": "/images/steve-harvey-702421-unsplash.webp",
       "time": "2-12 weeks",
       "difficulty": "hard"
     },
@@ -2690,7 +2690,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/dfinegood-stacey-matrix-3-scaled-e1590521113869.jpg",
+      "icon": "/images/dfinegood-stacey-matrix-3-scaled-e1590521113869.webp",
       "people": "2+",
       "time": "1",
       "difficulty": "moderate"
@@ -2702,7 +2702,7 @@
       "path": "/practice/stakeholder-map/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/stakeholder-map-1.jpg",
+      "icon": "/images/stakeholder-map-1.webp",
       "people": "2+",
       "time": "~1h of preparation to identify the attendees and prepare the canvas before the session. ~1 Hours to facilitate the session",
       "difficulty": "moderate"
@@ -2717,7 +2717,7 @@
         "validate",
         "value"
       ],
-      "icon": "/images/stakeholdermapping.png"
+      "icon": "/images/stakeholdermapping.webp"
     },
     {
       "title": "Stakeholder RACI Map",
@@ -2726,7 +2726,7 @@
       "path": "/practice/stakeholder-raci-map/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/logo-raci.png",
+      "icon": "/images/logo-raci.webp",
       "difficulty": "easy"
     },
     {
@@ -2736,7 +2736,7 @@
       "path": "/practice/stakeholders-interview/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/screenshot-2021-02-05-at-16.11.47.png"
+      "icon": "/images/screenshot-2021-02-05-at-16.11.47.webp"
     },
     {
       "title": "Start At The End",
@@ -2745,7 +2745,7 @@
       "path": "/practice/start-at-the-end/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/all-icons_-start-end.png",
+      "icon": "/images/all-icons_-start-end.webp",
       "people": "3+",
       "time": "30 - 60 mins",
       "difficulty": "moderate"
@@ -2759,7 +2759,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/golden-circle.png",
+      "icon": "/images/golden-circle-png.webp",
       "people": "1+",
       "time": "1 day to 1 year",
       "difficulty": "moderate"
@@ -2773,7 +2773,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/stoptheworld_original.png"
+      "icon": "/images/stoptheworld_original.webp"
     },
     {
       "title": "Story Kick-offs",
@@ -2782,7 +2782,7 @@
       "path": "/practice/story-kick-offs/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/story-kickoff.jpeg",
+      "icon": "/images/story-kickoff.webp",
       "people": "3+",
       "time": "1-20 minutes",
       "difficulty": "moderate"
@@ -2794,7 +2794,7 @@
       "path": "/practice/story-repointing/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/sizing_cards.jpg",
+      "icon": "/images/sizing_cards.webp",
       "people": "3+",
       "time": "1-3 min per Story",
       "difficulty": "easy"
@@ -2808,7 +2808,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/fireplace-storytelling.jpg"
+      "icon": "/images/fireplace-storytelling.webp"
     },
     {
       "title": "Strategic Pre-Mortem",
@@ -2819,7 +2819,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/griffin-quinn-pw49mq_0u8-unsplash.jpg"
+      "icon": "/images/griffin-quinn-pw49mq_0u8-unsplash.webp"
     },
     {
       "title": "Strategy Design",
@@ -2830,7 +2830,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/example_ecosystem.jpg"
+      "icon": "/images/example_ecosystem.webp"
     },
     {
       "title": "SWOT Analysis",
@@ -2839,7 +2839,7 @@
       "path": "/practice/swot-analysis-strengths-weaknesses-opportunities-threats/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/swot_wikimedia.png",
+      "icon": "/images/swot_wikimedia.webp",
       "difficulty": "moderate"
     },
     {
@@ -2851,7 +2851,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/screenshot-2025-10-02-at-14.43.59.png"
+      "icon": "/images/screenshot-2025-10-02-at-14.43.59.webp"
     },
     {
       "title": "System Diagram",
@@ -2862,7 +2862,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/screenshot_2022-02-16_10-41-33.png",
+      "icon": "/images/screenshot_2022-02-16_10-41-33.webp",
       "people": "1+",
       "time": "15 minutes or more, as required to flesh out all the components of the diagram",
       "difficulty": "moderate"
@@ -2878,7 +2878,7 @@
         "ideate",
         "value"
       ],
-      "icon": "/images/20220216_180527.jpg",
+      "icon": "/images/20220216_180527.webp",
       "people": "3+",
       "time": "Quick Vote (arm gestures, scale 0-2) < 5 minutes, larger solution spaces  >= 30 minutes",
       "difficulty": "moderate"
@@ -2892,7 +2892,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/t2r2.jpg",
+      "icon": "/images/t2r2.webp",
       "people": "3+",
       "difficulty": "moderate"
     },
@@ -2905,7 +2905,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/targetoutcomes_original.png",
+      "icon": "/images/targetoutcomes_original.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "moderate"
@@ -2920,7 +2920,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/team-canvas.png",
+      "icon": "/images/team-canvas.webp",
       "time": "1.5 Hours",
       "difficulty": "moderate"
     },
@@ -2933,7 +2933,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/people-2569234_1280.jpg",
+      "icon": "/images/people-2569234_1280.webp",
       "people": "2",
       "time": "30mins + (depends on the team size)",
       "difficulty": "moderate"
@@ -2947,7 +2947,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/teamidentity_original.png",
+      "icon": "/images/teamidentity_original.webp",
       "difficulty": "easy"
     },
     {
@@ -2959,7 +2959,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/teamsentiment_original.png"
+      "icon": "/images/teamsentiment_original.webp"
     },
     {
       "title": "Team Workspaces",
@@ -2970,7 +2970,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/teamworkspaces_original.png",
+      "icon": "/images/teamworkspaces_original.webp",
       "people": "1+",
       "time": "4 weeks (lead time), 1 day (setup)",
       "difficulty": "moderate"
@@ -2984,7 +2984,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/screenshot-2023-07-25-at-13.19.36.png",
+      "icon": "/images/screenshot-2023-07-25-at-13.19.36.webp",
       "people": "2+",
       "time": "30-90 mins (depends on the team size)",
       "difficulty": "hard"
@@ -2998,7 +2998,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/screen-shot-2021-09-20-at-2.46.35-pm.png",
+      "icon": "/images/screen-shot-2021-09-20-at-2.46.35-pm.webp",
       "time": "30 mins",
       "difficulty": "easy"
     },
@@ -3012,7 +3012,7 @@
         "value",
         "methods"
       ],
-      "icon": "/images/Tech debt Radar.jpg"
+      "icon": "/images/Tech debt Radar.webp"
     },
     {
       "title": "Test Automation",
@@ -3023,7 +3023,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/testautomation_original.png",
+      "icon": "/images/testautomation_original.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -3036,7 +3036,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/testdrivendevelopment_original.png",
+      "icon": "/images/testdrivendevelopment_original.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -3049,7 +3049,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/abstract-art-artist-820673.jpg",
+      "icon": "/images/abstract-art-artist-820673.webp",
       "people": "2+",
       "time": "Ad Hoc",
       "difficulty": "easy"
@@ -3061,7 +3061,7 @@
       "path": "/practice/the-big-picture/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/big-pic.png",
+      "icon": "/images/big-pic.webp",
       "people": "3+",
       "time": "60mins",
       "difficulty": "easy"
@@ -3073,7 +3073,7 @@
       "path": "/practice/the-flow-engineering-game/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/opl-flow-eng-game2.png",
+      "icon": "/images/opl-flow-eng-game2.webp",
       "time": "30 mins",
       "difficulty": "easy"
     },
@@ -3086,7 +3086,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/2018-09-25-09.18.25.jpg",
+      "icon": "/images/2018-09-25-09.18.25.webp",
       "people": "1+",
       "time": "30 min",
       "difficulty": "moderate"
@@ -3100,7 +3100,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/rice-scoring-method-2x-1024x536.jpg",
+      "icon": "/images/rice-scoring-method-2x-1024x536.webp",
       "people": "2+"
     },
     {
@@ -3112,7 +3112,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/three-contract-management-bottlenecks-eliminated-by-automation.png",
+      "icon": "/images/three-contract-management-bottlenecks-eliminated-by-automation.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -3125,7 +3125,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/data-flow-diagram-elements.png",
+      "icon": "/images/data-flow-diagram-elements.webp",
       "difficulty": "moderate"
     },
     {
@@ -3137,7 +3137,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/img_4285.jpg",
+      "icon": "/images/img_4285.webp",
       "people": "1+",
       "time": "30 min",
       "difficulty": "easy"
@@ -3152,7 +3152,7 @@
         "culture",
         "learn"
       ],
-      "icon": "/images/ubiquitous_language_galaxy_stable_difussion.jpeg",
+      "icon": "/images/ubiquitous_language_galaxy_stable_difussion.webp",
       "difficulty": "easy"
     },
     {
@@ -3162,7 +3162,7 @@
       "path": "/practice/ui-design-workshop/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/ui-donal.png",
+      "icon": "/images/ui-donal.webp",
       "people": "2+",
       "time": "30 min - 1 hour",
       "difficulty": "moderate"
@@ -3176,7 +3176,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/usabilitytestingoriginal-honourilaria.png",
+      "icon": "/images/usabilitytestingoriginal-honourilaria.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "moderate"
@@ -3190,7 +3190,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/screenshot-2023-11-27-at-3.23.30-pm.png",
+      "icon": "/images/screenshot-2023-11-27-at-3.23.30-pm.webp",
       "difficulty": "moderate"
     },
     {
@@ -3202,7 +3202,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/valueslicingoriginal.png"
+      "icon": "/images/valueslicingoriginal.webp"
     },
     {
       "title": "Unicorn, Skunk, Rat (USR)",
@@ -3213,7 +3213,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/usr-small.png",
+      "icon": "/images/usr-small.webp",
       "people": "4+",
       "difficulty": "easy"
     },
@@ -3224,7 +3224,7 @@
       "path": "/practice/v2moms-vision-values-methods-obstacles-measures/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/diego-ph-fiq0tet6llw-unsplash.jpg"
+      "icon": "/images/diego-ph-fiq0tet6llw-unsplash.webp"
     },
     {
       "title": "Virtual Obeya Design Studio",
@@ -3235,7 +3235,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/jan-jakub-nanista-uhyrjkpsshk-unsplash.jpg"
+      "icon": "/images/jan-jakub-nanista-uhyrjkpsshk-unsplash.webp"
     },
     {
       "title": "Virtual Office",
@@ -3246,7 +3246,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/virtual-office_cover.jpg",
+      "icon": "/images/virtual-office_cover.webp",
       "difficulty": "easy"
     },
     {
@@ -3258,7 +3258,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/graphic-for-opl-vision-statement.png",
+      "icon": "/images/graphic-for-opl-vision-statement.webp",
       "people": "2+",
       "time": "1-3 hours",
       "difficulty": "moderate"
@@ -3272,7 +3272,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/visualizationofwork_original.png"
+      "icon": "/images/visualizationofwork_original.webp"
     },
     {
       "title": "Value Stream Mapping",
@@ -3283,7 +3283,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/vsm.jpg",
+      "icon": "/images/vsm.webp",
       "people": "<10",
       "time": "2 - 3 Days",
       "difficulty": "hard"
@@ -3297,7 +3297,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/johncutler-vue-miro.png"
+      "icon": "/images/johncutler-vue-miro.webp"
     },
     {
       "title": "Wardley Mapping",
@@ -3310,7 +3310,7 @@
         "insight",
         "learn"
       ],
-      "icon": "/images/wardleymap.jpg",
+      "icon": "/images/wardleymap.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
@@ -3323,7 +3323,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/wsjf_original.png",
+      "icon": "/images/wsjf_original.webp",
       "difficulty": "moderate"
     },
     {
@@ -3333,7 +3333,7 @@
       "path": "/practice/westrums-cultural-typology-assessment/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/meghan-lamle-rupbbdebcfs-unsplash.jpg"
+      "icon": "/images/meghan-lamle-rupbbdebcfs-unsplash.webp"
     },
     {
       "title": "What If...",
@@ -3344,7 +3344,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/what-if-template.png",
+      "icon": "/images/what-if-template.webp",
       "people": "1-20",
       "time": "15-60 min",
       "difficulty": "easy"
@@ -3360,7 +3360,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/fposter-small-wall_texture-product-750x1000.u5.jpg",
+      "icon": "/images/fposter-small-wall_texture-product-750x1000.u5.webp",
       "time": "2+",
       "difficulty": "easy"
     },
@@ -3375,7 +3375,7 @@
         "value",
         "culture"
       ],
-      "icon": "/images/where-to-start.jpeg",
+      "icon": "/images/where-to-start.webp",
       "people": "5+",
       "time": "1+",
       "difficulty": "moderate"
@@ -3389,7 +3389,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/whole-product.jpg",
+      "icon": "/images/whole-product.webp",
       "people": "2+",
       "time": "60 min",
       "difficulty": "easy"
@@ -3405,7 +3405,7 @@
         "insight",
         "learn"
       ],
-      "icon": "/images/screenshot-2023-07-25-at-12.27.46.png",
+      "icon": "/images/screenshot-2023-07-25-at-12.27.46.webp",
       "people": "2+",
       "time": "Depends on the group size but we recommend 30-40 mins including wholesome meaningful discussions",
       "difficulty": "moderate"
@@ -3419,7 +3419,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/world-coffee.jpeg",
+      "icon": "/images/world-coffee.webp",
       "time": "Minimun Time 90 mins Standard Time: 2.5 to 4 Hours (rounds of 20-30 minutes each)",
       "difficulty": "hard"
     },
@@ -3432,7 +3432,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/yes-and.jpeg",
+      "icon": "/images/yes-and.webp",
       "people": "4+",
       "time": "1-2 hours",
       "difficulty": "easy"

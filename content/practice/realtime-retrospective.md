@@ -11,11 +11,11 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/realtimeretro_original.png
+  icon: /images/realtimeretro_original.webp
   participants:
   - The Team
   - Facilitator
-  jumbotron: /images/example-realtime-retro.jpg
+  jumbotron: /images/example-realtime-retro.webp
   area: foundation-culture-and-collaboration
   people: 2+
   time: one week
@@ -80,7 +80,7 @@ The Realtime Retrospective technique was created by Emily Webber. This is a grea
 
 * Draw a Happy Face above the line, a Sad Face below the line, and a Surprised Face along the line (this represents the type of feedback that you wish to receive – Positive, Negative, Surprised).
 
-![Realtime Retrospective Setup](/images/realtime-retro-prep.jpg)
+![Realtime Retrospective Setup](/images/realtime-retro-prep.webp)
 
 #### Step 1
 
@@ -104,7 +104,7 @@ Cycle back constantly to review your feedback and make appropriate improvements 
 
 ## Media
 
-![](/images/realtime-retro-prep.jpg)
+![](/images/realtime-retro-prep.webp)
 
 ## Links we love
 

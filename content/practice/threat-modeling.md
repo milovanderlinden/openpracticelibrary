@@ -11,7 +11,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/data-flow-diagram-elements.png
+  icon: /images/data-flow-diagram-elements.webp
   difficulty: moderate
   participants: []
 ---
@@ -74,7 +74,7 @@ Threat modeling by individual feature or component instead of creating a single 
 
 ## Media
 
-![](/images/data-flow-diagram-elements.png)
+![](/images/data-flow-diagram-elements.webp)
 
 ## Links we love
 

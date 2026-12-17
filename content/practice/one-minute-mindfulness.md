@@ -11,8 +11,8 @@ extra:
   - airgidfaolchu
   tags:
   - culture
-  icon: /images/one-minute-mindfulness.png
-  jumbotron: /images/one-minute-mindfulness.png
+  icon: /images/one-minute-mindfulness.webp
+  jumbotron: /images/one-minute-mindfulness.webp
   area: foundation-culture-and-collaboration
   time: 1 minute
   perspectives: []
@@ -41,7 +41,7 @@ Agile software development can be exacting, and stressed people tend to share th
 
 ## Media
 
-![](/images/one-minute-mindfulness.png)
+![](/images/one-minute-mindfulness.webp)
 
 ## Links we love
 

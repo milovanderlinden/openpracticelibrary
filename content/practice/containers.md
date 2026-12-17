@@ -10,7 +10,7 @@ extra:
   - zenigata
   tags: []
   mobiusTag: foundation
-  icon: /images/containers.png
+  icon: /images/containers-png.webp
   difficulty: moderate
   participants:
   - Developers
@@ -40,7 +40,7 @@ These processes are isolated using the tried and tested mechanisms of Linux Name
 
 ## Media
 
-![](/images/containers.jpg)
+![](/images/containers.webp)
 
 ## Links we love
 

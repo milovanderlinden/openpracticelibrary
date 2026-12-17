@@ -13,7 +13,7 @@ extra:
   - ideate
   - value
   mobiusTag: foundation
-  icon: /images/20220216_180527.jpg
+  icon: /images/20220216_180527.webp
   participants:
   - The group/team
   area: foundation-culture-and-collaboration
@@ -129,7 +129,7 @@ For the process to work, it is important that the participants understand it wel
 
 ## Media
 
-![](/images/Systemic%20Consensus%202.jpg)
+![](/images/Systemic%20Consensus%202.webp)
 
 ## Links we love
 

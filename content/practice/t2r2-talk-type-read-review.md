@@ -10,9 +10,9 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/t2r2.jpg
+  icon: /images/t2r2.webp
   participants: []
-  jumbotron: /images/t2r2.jpg
+  jumbotron: /images/t2r2.webp
   area: foundation-culture-and-collaboration
   people: 3+
   perspectives:
@@ -47,7 +47,7 @@ T2R2 adapts the Talk-Type-Read-Review etiquette developed by John Findlay intend
 
 ## Media
 
-![](/images/t2r2.jpg)
+![](/images/t2r2.webp)
 
 ## Links we love
 

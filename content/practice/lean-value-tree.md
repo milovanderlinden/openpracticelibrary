@@ -13,7 +13,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/lean-value-tree-2.jpg
+  icon: /images/lean-value-tree-2.webp
   participants:
   - Product Owners
   - The Team
@@ -40,7 +40,7 @@ The LVT follows a Top-Down framework: **Vision** > **Strategic Goals** > **Bets*
 A company's vision is broken down into a number of strategic goals, which are then defined into a number of bets, out of which value streams and initiatives with specific, targeted outcomes drive achievement from the bottom up.
 
 
-![Lean Value Tree](/images/lean-value-tree-2.jpg)
+![Lean Value Tree](/images/lean-value-tree-2.webp)
 
 ### Goals
 
@@ -74,7 +74,7 @@ Further recommended reading: *EDGE: Value-driven Digital Transformation* by Jim 
 
 ## Media
 
-![](/images/Lean%20Value%20Tree%202.jpg)
+![](/images/Lean%20Value%20Tree%202.webp)
 
 ## Links we love
 

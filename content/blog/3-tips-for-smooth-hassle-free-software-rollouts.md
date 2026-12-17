@@ -7,7 +7,7 @@ extra:
   subtitle: Ensure your next rollout is a success
   authors:
   - cherylcwellness
-  jumbotron: /images/blog1.jpeg
+  jumbotron: /images/blog1.webp
   jumbotronAlt: Two people are sitting together in front of a laptop and a large screen, doing pair programming.
 ---
 

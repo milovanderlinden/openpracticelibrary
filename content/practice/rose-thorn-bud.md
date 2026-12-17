@@ -11,7 +11,7 @@ extra:
   - insight
   - measure
   mobiusTag: delivery
-  icon: /images/rose-thorn-bud.png
+  icon: /images/rose-thorn-bud.webp
   people: 2-20
   time: 30-60 min
   difficulty: easy
@@ -58,7 +58,7 @@ Now that we're on the same page with our terms, let's talk about how to facilita
 
 {{ <youtube id="pWM40XWatsU" /> }}
 
-![](/images/rose%20thorn%20bud.png)
+![](/images/rose%20thorn%20bud.webp)
 
 ## Links we love
 

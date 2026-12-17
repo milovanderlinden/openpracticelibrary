@@ -9,13 +9,13 @@ extra:
   - valyonchev
   tags: []
   mobiusTag: options
-  icon: /images/designofexperimentsoriginal.png
+  icon: /images/designofexperimentsoriginal.webp
   participants:
   - Product Manager/Product Owner
   - UXD
   - team members
   - business people
-  jumbotron: /images/design-of-eperiments.jpg
+  jumbotron: /images/design-of-eperiments.webp
   area: options
   people: 2+
   time: 60+ min
@@ -90,9 +90,9 @@ Often you may have a set of experiments go through a sequence of Rapid Prototypi
 
 ## Media
 
-![](/images/design-of-eperiments.jpg)
+![](/images/design-of-eperiments.webp)
 
-![](/images/Experiment%20Canvas.png)
+![](/images/Experiment%20Canvas-png.webp)
 
 ## Links we love
 

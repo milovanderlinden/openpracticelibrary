@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/change-agenda-cover.png
+  icon: /images/change-agenda-cover.webp
   people: 1 or more
   time: 2-4 hours, if the overarching strategic vision, corporate goal, or engagement destination is defined
   difficulty: moderate
@@ -64,6 +64,6 @@ Facilitation Tips:
 * A walking cafe approach can also be employed to get input from all participants on each change agenda entry before final readout.
 * The change dimensions can be classified into perspectives that can be used in a strategy map practice.
 
-![](/images/change-agenda-example.png)
+![](/images/change-agenda-example.webp)
 
 This an example of a completed change agenda for a retailer that was migrating an Order History application from on-premise facility to Cloud provider.

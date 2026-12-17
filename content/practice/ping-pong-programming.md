@@ -9,7 +9,7 @@ extra:
   - mabulgu
   area: foundation-culture-and-collaboration
   perspectives: []
-  icon: /images/ping-pong-programming-tile.png
+  icon: /images/ping-pong-programming-tile.webp
   people: 2+
   participants: []
   tags:
@@ -21,7 +21,7 @@ extra:
 
 Ping-Pong Programming (aka. Ping-Pong Pair Programming) is a kind of [Pair Programming](/practice/pair-programming/) that TDD ([Test Driven Development](/practice/test-driven-development/)) is included while in practice. In other words, it is a combination of Pair Programming and TDD.
 
-![](/images/ping-pong-programming.png)
+![](/images/ping-pong-programming.webp)
 
 ## Why Do
 
@@ -69,9 +69,9 @@ Ping-Pong programming can also be done in a group which is a form of [Mob Progra
 
 ## Media
 
-![](/images/ping-pong-programming.png)
+![](/images/ping-pong-programming.webp)
 
-![](/images/Ping%20Pong%20Programming.png)
+![](/images/Ping%20Pong%20Programming.webp)
 
 ## Links we love
 

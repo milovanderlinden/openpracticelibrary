@@ -11,7 +11,7 @@ extra:
   - culture
   - methods
   mobiusTag: foundation
-  icon: /images/human-in-the-loop.jpg
+  icon: /images/human-in-the-loop.webp
   people: 2+
   time: ongoing
   difficulty: moderate
@@ -94,7 +94,7 @@ Human-in-the-Loop (HITL) is a design pattern in which people remain actively
 
 ## Media
 
-![](/images/a-computer-can-never-be-held-accountable.jpg)
+![](/images/a-computer-can-never-be-held-accountable.webp)
 
 ## Links we love
 

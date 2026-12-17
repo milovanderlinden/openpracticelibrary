@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/jan-jakub-nanista-uhyrjkpsshk-unsplash.jpg
+  icon: /images/jan-jakub-nanista-uhyrjkpsshk-unsplash.webp
   participants: []
 ---
 
@@ -107,7 +107,7 @@ The goal is to facilitate timely, fact-based decision-making, strategic alignmen
 
 ## Media
 
-![](/images/OPL_VirtualObeya.png)
+![](/images/OPL_VirtualObeya.webp)
 
 ## Links we love
 

@@ -10,7 +10,7 @@ extra:
   tags:
   - measure
   mobiusTag: delivery
-  icon: /images/dall-e-2024-01-17-11.39.57-a-realistic-and-detailed-burnup-chart-used-in-project-management.-the-chart-should-include-a-horizontal-axis-labeled-time-and-a-vertical-axis-labele.png
+  icon: /images/dall-e-2024-01-17-11.39.57-a-realistic-and-detailed-burnup-chart-used-in-project-management.-the-chart-should-include-a-horizontal-axis-labeled-time-and-a-vertical-axis-labele.webp
   difficulty: moderate
   participants:
   - Theteam

@@ -8,7 +8,7 @@ extra:
   authors:
   - stevepereira
   mobiusTag: discovery
-  icon: /images/opl-flow-eng-game2.png
+  icon: /images/opl-flow-eng-game2.webp
   time: 30 mins
   difficulty: easy
   participants: []
@@ -78,10 +78,10 @@ The game is a **quick, effective introduction** to rapid Value Stream Mapping. B
 
 ## Media
 
-![](/images/OPL-flow-eng-game4.png)
+![](/images/OPL-flow-eng-game4.webp)
 
-![](/images/OPL-flow-eng-game3.png)
+![](/images/OPL-flow-eng-game3.webp)
 
-![](/images/OPL-flow-eng-game5.png)
+![](/images/OPL-flow-eng-game5.webp)
 
-![](/images/OPL-flow-eng-game1.jpeg)
+![](/images/OPL-flow-eng-game1.webp)

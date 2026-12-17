@@ -10,7 +10,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/pestel.jpg
+  icon: /images/pestel.webp
   difficulty: moderate
   participants:
   - Stakeholders; Architecture; Product Roles; The Team

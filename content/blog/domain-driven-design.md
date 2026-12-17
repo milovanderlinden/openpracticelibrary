@@ -8,7 +8,7 @@ extra:
   authors:
   - sherl0cks
   - rdebeasi
-  jumbotron: /images/kandinsky.jpg
+  jumbotron: /images/kandinsky.webp
 ---
 
 ## What is it?

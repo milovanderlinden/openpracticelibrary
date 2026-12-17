@@ -12,7 +12,7 @@ extra:
   - measure
   - insight
   mobiusTag: foundation
-  icon: /images/simplified-value-stream-map.png
+  icon: /images/simplified-value-stream-map.webp
   people: <12
   time: 2 hours for the first time, subsequent mappings can be 90mins or less
   difficulty: moderate
@@ -55,7 +55,7 @@ The process consists of **five distinct stages**.
 
 You cannot map everything. This step focuses the team on the specific sequence of work most relevant to your Target Outcome - what you aim to achieve. 
 
-![Stream selection](/images/screenshot-2026-02-05-at-3.08.01-pm.png)
+![Stream selection](/images/screenshot-2026-02-05-at-3.08.01-pm.webp)
 
 \
 \
@@ -70,9 +70,9 @@ You cannot map everything. This step focuses the team on the specific sequence o
 
 This visualizes the work. The goal is to capture the reality of what actually happens, not what *should* happen. Write out a short title for each activity in the flow on individual post-its, and lay them out in a complete, end-to-end representation of the flow of work.
 
-![Activity layout](/images/screenshot-2026-02-05-at-3.07.44-pm.png)
+![Activity layout](/images/screenshot-2026-02-05-at-3.07.44-pm.webp)
 
-![](/images/screenshot-2026-02-05-at-3.09.24-pm.png)
+![](/images/screenshot-2026-02-05-at-3.09.24-pm.webp)
 
 \
 \
@@ -86,7 +86,7 @@ This visualizes the work. The goal is to capture the reality of what actually ha
 
 This adds the dimension of *flow* to the map, revealing where time is actually spent versus where value is created. Capture **Two Key Metrics:** Focus primarily on **Cycle Time** (the start-to-finish time for each activity) and **Wait Time** (queue time/delays/waiting). 
 
-![Add timing](/images/screenshot-2026-02-05-at-3.10.31-pm.png)
+![Add timing](/images/screenshot-2026-02-05-at-3.10.31-pm.webp)
 
 \
 \
@@ -108,7 +108,7 @@ Time isn't the only cost. This step layers on additional context needed to under
 
 The ultimate goal of the map is to find the *primary* bottleneck. This focus prevents efforts that make conditions worse by overloading an already constrained activity, and avoids distraction and excess work in progress.
 
-![](/images/screenshot-2026-02-05-at-3.14.20-pm.png)
+![](/images/screenshot-2026-02-05-at-3.14.20-pm.webp)
 
 \
 \

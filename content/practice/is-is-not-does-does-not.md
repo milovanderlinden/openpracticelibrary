@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/image.png
+  icon: /images/image.webp
   people: 1+
   time: 60 mins
   difficulty: easy
@@ -100,13 +100,13 @@ This method helps in breaking down complex or ambiguous scenarios into more mana
 
 ## Media
 
-![](/images/dall-e-2024-01-23-10.52.43-a-flip-chart-divided-into-four-sections-labeled-is-is-not-does-and-does-not-.-each-section-is-filled-with-colorful-sticky-notes-containing-.png)
+![](/images/dall-e-2024-01-23-10.52.43-a-flip-chart-divided-into-four-sections-labeled-is-is-not-does-and-does-not-.-each-section-is-filled-with-colorful-sticky-notes-containing-.webp)
 
-![](/images/is-isnot-does-doesnot.jpg)
+![](/images/is-isnot-does-doesnot.webp)
 
-![](/images/captura-de-tela-2024-01-23-a-s-11.02.08-am.png)
+![](/images/captura-de-tela-2024-01-23-a-s-11.02.08-am.webp)
 
-![](/images/FunRetro_IsIsnotDoesDoesNot-e1607560574640-871x1024.png)
+![](/images/FunRetro_IsIsnotDoesDoesNot-e1607560574640-871x1024.webp)
 
 ## Links we love
 

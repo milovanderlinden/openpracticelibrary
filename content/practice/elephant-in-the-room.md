@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/elephantintheroom.jpeg
+  icon: /images/elephantintheroom.webp
   people: 2+
   difficulty: easy
   participants:
@@ -81,7 +81,7 @@ By implementing the "Elephant in the Room" practice, organizations can create a 
 
 ## Media
 
-![](/images/elephantintheroom2.jpeg)
+![](/images/elephantintheroom2.webp)
 
 ## Links we love
 

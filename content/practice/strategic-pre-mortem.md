@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/griffin-quinn-pw49mq_0u8-unsplash.jpg
+  icon: /images/griffin-quinn-pw49mq_0u8-unsplash.webp
   participants: []
 ---
 
@@ -82,7 +82,7 @@ The objective of a strategic pre-mortem is to proactively identify potential ris
 
 ## Media
 
-![](/images/OPL-remoteaf-strategic-pre-mortem.png)
+![](/images/OPL-remoteaf-strategic-pre-mortem.webp)
 
 ## Links we love
 

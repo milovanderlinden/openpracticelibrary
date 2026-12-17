@@ -12,7 +12,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/definitionofdone_original.png
+  icon: /images/definitionofdone_original.webp
   participants:
   - The Team
   area: foundation-culture-and-collaboration
@@ -44,7 +44,7 @@ extra:
 
 ## Media
 
-![](/images/DoD.JPG)
+![](/images/DoD.webp)
 
 ## Links we love
 

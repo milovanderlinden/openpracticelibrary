@@ -17,7 +17,7 @@ extra:
   - methods
   - culture
   mobiusTag: foundation
-  icon: /images/pairprogramming_original.png
+  icon: /images/pairprogramming_original.webp
   people: '2'
   participants:
   - The Team
@@ -71,9 +71,9 @@ It is not for:
 
 ## Media
 
-![](/images/driver_navigator.png)
+![](/images/driver_navigator.webp)
 
-![](/images/asynchronous-reviews.jpg)
+![](/images/asynchronous-reviews.webp)
 
 ## Links we love
 

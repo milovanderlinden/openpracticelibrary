@@ -10,7 +10,7 @@ extra:
   tags:
   - ideate
   mobiusTag: options
-  icon: /images/what-if-template.png
+  icon: /images/what-if-template.webp
   people: 1-20
   time: 15-60 min
   difficulty: easy
@@ -57,9 +57,9 @@ This practice is a proven activity for lightly challenging peoples' mental barri
 ## Media
 {{ <youtube id="1EL1bove_bs" /> }}
 
-![](/images/What%20if%20template.png)
+![](/images/What%20if%20template.webp)
 
-![](/images/What%20if%20example.png)
+![](/images/What%20if%20example.webp)
 
 {{ <youtube id="_8MwiGYzlyg" /> }}
 

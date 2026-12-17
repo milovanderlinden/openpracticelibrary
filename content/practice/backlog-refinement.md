@@ -16,7 +16,7 @@ extra:
   - cverna
   tags: []
   mobiusTag: options
-  icon: /images/productbacklogrefinementoriginal.png
+  icon: /images/productbacklogrefinementoriginal.webp
   participants:
   - Product Owner
   - Team Members

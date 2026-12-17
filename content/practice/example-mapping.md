@@ -10,7 +10,7 @@ extra:
   area: options
   tags: []
   perspectives: []
-  icon: /images/example-mapping-2-.png
+  icon: /images/example-mapping-2-.webp
   people: 2+
   time: up to 30 minutes per story
   difficulty: easy
@@ -50,7 +50,7 @@ When there are enough examples that everyone is comfortable with what is being a
 
 ## Media
 
-![](/images/example-mapping-2-.png)
+![](/images/example-mapping-2-.webp)
 
 {{ <youtube id="VwvrGfWmG_U" /> }}
 

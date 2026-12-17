@@ -12,7 +12,7 @@ extra:
   - measure
   - learn
   mobiusTag: options
-  icon: /images/experiment-canvas.jpeg
+  icon: /images/experiment-canvas.webp
   people: 1-25
   time: 1hr
   difficulty: moderate
@@ -148,9 +148,9 @@ W﻿hat are our roles & responsibilities?
 
 ## Media
 
-![](/images/Experiment%20Canvas.jpeg)
+![](/images/Experiment%20Canvas.webp)
 
-![](/images/Experiment%20Canvas.png)
+![](/images/Experiment%20Canvas-png.webp)
 
 ## Links we love
 

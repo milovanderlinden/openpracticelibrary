@@ -7,7 +7,7 @@ extra:
   subtitle: 'RED HAT MULTIPLIER: Practice open leadership behaviors that create and reinforce our unique culture.'
   authors:
   - shabnoorshah
-  jumbotron: /images/josh-calabrese-236920-unsplash.jpg
+  jumbotron: /images/josh-calabrese-236920-unsplash.webp
   jumbotronAlt: 'Photo by Josh Calabrese on Unsplash : https://unsplash.com/search/photos/power'
 ---
 

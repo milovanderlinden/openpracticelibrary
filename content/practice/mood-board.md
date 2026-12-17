@@ -11,7 +11,7 @@ extra:
   tags:
   - ideate
   mobiusTag: options
-  icon: /images/mood-board.png
+  icon: /images/mood-board.webp
   people: 1-10
   time: 1 hour
   difficulty: easy
@@ -45,11 +45,11 @@ Mood Boards are a great way to find inspiration for your product. They can be us
 
 ## Media
 
-![](/images/Mood%20Board.png)
+![](/images/Mood%20Board.webp)
 
-![](/images/Mood%20Board%203.png)
+![](/images/Mood%20Board%203.webp)
 
-![](/images/Mood%20Board2.png)
+![](/images/Mood%20Board2.webp)
 
 {{ <youtube id="CBCAAvKtpCI" /> }}
 

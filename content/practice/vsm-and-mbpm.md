@@ -15,12 +15,12 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/vsm.jpg
+  icon: /images/vsm.webp
   participants:
   - BAs
   - Directors
   - Architects and the Team
-  jumbotron: /images/mbpm2.jpg
+  jumbotron: /images/mbpm2.webp
   area: discovery-loop-why
   people: <10
   time: 2 - 3 Days
@@ -63,7 +63,7 @@ VSM pairs particularly well with the [Metrics-Based Process Mapping](/practice/m
 
 ## Media
 
-![](/images/vsm.jpg)
+![](/images/vsm.webp)
 
 ## Links we love
 

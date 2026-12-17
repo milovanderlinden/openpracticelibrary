@@ -11,10 +11,10 @@ extra:
   - measure
   - learn
   mobiusTag: delivery
-  icon: /images/health-check-sliders.jpg
+  icon: /images/health-check-sliders.webp
   participants:
   - The Team
-  jumbotron: /images/health-check-sliders.jpg
+  jumbotron: /images/health-check-sliders.webp
   area: delivery-measure-and-learn
   people: 5-9
   time: 1 hour
@@ -40,7 +40,7 @@ Place this on a 1 to 10 scale and get individuals in the team to dot vote on whe
 
 ## Media
 
-![](/images/1-3P4Nod5YtA9zLz-8f-UFnw.png)
+![](/images/1-3P4Nod5YtA9zLz-8f-UFnw.webp)
 
 {{ <youtube id="X1vCSdqKA_k" /> }}
 

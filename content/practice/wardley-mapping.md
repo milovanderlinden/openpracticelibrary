@@ -12,7 +12,7 @@ extra:
   - insight
   - learn
   mobiusTag: discovery
-  icon: /images/wardleymap.jpg
+  icon: /images/wardleymap.webp
   people: 1+
   difficulty: moderate
   participants: []

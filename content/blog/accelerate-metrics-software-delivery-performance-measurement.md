@@ -7,7 +7,7 @@ extra:
   subtitle: Measurements that demonstrate software delivery capability
   authors:
   - tom-geraghty
-  jumbotron: /images/1_wro4ylkc8rnayiikowgudq.png
+  jumbotron: /images/1_wro4ylkc8rnayiikowgudq.webp
 ---
 
 ## What are the Accelerate Metrics?

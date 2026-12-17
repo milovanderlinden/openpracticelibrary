@@ -14,7 +14,7 @@ extra:
   - valyonchev
   tags:
   - ideate
-  icon: /images/cover-story.png
+  icon: /images/cover-story.webp
   area: discovery-loop-outcomes
   time: 30-60 min
   people: 2+
@@ -80,9 +80,9 @@ It can provide interesting input for Value Proposition and Lean Canvas.
 
 ## Media
 
-![](/images/Cover%20Story.png)
+![](/images/Cover%20Story.webp)
 
-![](/images/Cover%20Story%202.png)
+![](/images/Cover%20Story%202.webp)
 
 ## Links we love
 

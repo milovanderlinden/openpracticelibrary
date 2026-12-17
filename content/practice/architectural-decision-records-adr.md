@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/decisions-1.jpg
+  icon: /images/decisions-1.webp
   people: 2+
   difficulty: easy
   participants:

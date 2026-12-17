@@ -8,7 +8,7 @@ extra:
   authors:
   - ellie-hill
   mobiusTag: discovery
-  icon: /images/kelly-sikkema-1_rzl8bgbm-unsplash.jpg
+  icon: /images/kelly-sikkema-1_rzl8bgbm-unsplash.webp
   participants: []
 ---
 

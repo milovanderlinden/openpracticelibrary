@@ -10,10 +10,10 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/networkmapping_original.png
+  icon: /images/networkmapping_original.webp
   participants:
   - The Team
-  jumbotron: /images/network-mapping.jpg
+  jumbotron: /images/network-mapping.webp
   area: foundation-culture-and-collaboration
   people: 4+
   time: 15min
@@ -46,11 +46,11 @@ Certainly can come back and do this again if the teams or organization is very l
 
 ## Media
 
-![](/images/network-mapping.jpg)
+![](/images/network-mapping.webp)
 
-![](/images/Network%20Map.png)
+![](/images/Network%20Map.webp)
 
-![](/images/network-mapping-pair.jpg)
+![](/images/network-mapping-pair.webp)
 
 ## Links we love
 

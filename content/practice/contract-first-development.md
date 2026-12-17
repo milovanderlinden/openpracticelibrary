@@ -11,10 +11,10 @@ extra:
   - rmarting
   tags: []
   mobiusTag: delivery
-  icon: /images/contract-first-api-development.png
+  icon: /images/contract-first-api-development.webp
   participants:
   - DevOps Team
-  jumbotron: /images/contract-first-api-development.png
+  jumbotron: /images/contract-first-api-development.webp
   area: delivery-deliver
   people: 2+
   time: 2+ hours
@@ -52,9 +52,9 @@ In case of asynchronous interactions, very typical in Event-Driven Architectures
 
 ## Media
 
-![](/images/contract-first-api-development.png)
+![](/images/contract-first-api-development.webp)
 
-![](/images/async-api-spec.png)
+![](/images/async-api-spec.webp)
 
 {{ <youtube id="zQncznMLrt4" /> }}
 

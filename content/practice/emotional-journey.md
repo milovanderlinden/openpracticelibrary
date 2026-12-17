@@ -12,7 +12,7 @@ extra:
   - value
   - validate
   mobiusTag: discovery
-  icon: /images/jordi-s-board-journey-map-1-1-.jpg
+  icon: /images/jordi-s-board-journey-map-1-1-.webp
   people: 2+
   time: 1+ hours
   difficulty: easy
@@ -58,7 +58,7 @@ The Emotional Journey is usually used asan **add-on to a User Journey Map or [Se
 * Imagine future service experience
 * Reflect customers needs and expectations while your business changes
 
-  ![EmotionalJourneyMap](/images/jordi-s-board-journey-map-1-1-.jpg)
+  ![EmotionalJourneyMap](/images/jordi-s-board-journey-map-1-1-.webp)
 
 ## How To
 
@@ -80,16 +80,16 @@ The Emotional Journey is usually used asan **add-on to a User Journey Map or [Se
 * Adding an horizontal line in the middle of the Emotional Journey will help you to see faster where the opportunity is.
 * It’s recommended to have one Emotional Journey per user. In case you’re using it for a [Service Blueprint](/practice/service-blueprint/) where different actors are involved then you can use the same space to represent the Emotional Journey for each of them. If this is the case, remember to use dissimilar colours to represent the different actors. (See the following example)
 
-  ![EmotionalJourneyServiceBlueprint](/images/service-blueprint-frame-6-1-.jpg)
+  ![EmotionalJourneyServiceBlueprint](/images/service-blueprint-frame-6-1-.webp)
 * Having the User Story/Scenario, the [Persona](/practice/proto-persona/) and his/her goal near the board helps to have a clear and common understanding of what the Emotional Journey is representing.
 * Emotional Journey can be used as a metric to compare As-is with To-be or Ideal User Journey experiences
 * It can also be used as a low fidelity experience prototype to test with users.
 
 ## Media
 
-![](/images/51824897407_04571b0233_k.jpg)
+![](/images/51824897407_04571b0233_k.webp)
 
-![](/images/51824909717_93ad5ad0b6_k.jpg)
+![](/images/51824909717_93ad5ad0b6_k.webp)
 
 ## Links we love
 

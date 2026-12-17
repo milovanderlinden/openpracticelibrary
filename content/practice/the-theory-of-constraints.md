@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/three-contract-management-bottlenecks-eliminated-by-automation.png
+  icon: /images/three-contract-management-bottlenecks-eliminated-by-automation.webp
   people: 1+
   difficulty: moderate
   participants: []

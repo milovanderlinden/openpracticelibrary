@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/niko-niko-calendar.jpg
+  icon: /images/niko-niko-calendar.webp
   people: 3+
   time: 5 minutes per day
   difficulty: easy
@@ -71,9 +71,9 @@ The goal is to understand how happy and motivated your team is on a daily basis.
 
 ## Media
 
-![](/images/calendario_niko-niko_16-dic-1-.png)
+![](/images/calendario_niko-niko_16-dic-1-.webp)
 
-![](/images/niko-niko-calendar.jpg)
+![](/images/niko-niko-calendar.webp)
 
 ## Links we love
 

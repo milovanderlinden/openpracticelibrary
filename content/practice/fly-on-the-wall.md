@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/fly-on-the-wall.jpeg
+  icon: /images/fly-on-the-wall.webp
   people: 4+
   time: 15-45 minutes
   difficulty: easy
@@ -40,9 +40,9 @@ This is a time boxed exercise.
 
 ## Media
 
-![](/images/fly-on-wall.jpg)
+![](/images/fly-on-wall.webp)
 
-![](/images/fly-on-the-wall_by_stevepj2009-flickr-CC2BY.jpg)
+![](/images/fly-on-the-wall_by_stevepj2009-flickr-CC2BY.webp)
 
 ## Links we love
 

@@ -12,7 +12,7 @@ extra:
   - culture
   perspectives:
   - product-ownership
-  icon: /images/force-field.jpg
+  icon: /images/force-field.webp
   jumbotronAlt: Force Field Maps
   people: 2+
   time: 30-60 min
@@ -30,7 +30,7 @@ This is a method coming from the field of Social Science and developed by Kurt L
 
 Dave Gray has introduced a map (Force Field Map), which provides an excellent canvas for having a conversation with all participants in front of a flipchart or whiteboard.
 
-![Force Field Analysis Canvas](/images/force-field.jpg)
+![Force Field Analysis Canvas](/images/force-field.webp)
 
 ## Why Do
 
@@ -60,9 +60,9 @@ Dave Gray has introduced a map (Force Field Map), which provides an excellent ca
 
 ## Media
 
-![](/images/force-field.jpg)
+![](/images/force-field.webp)
 
-![](/images/ForceField-300x237.png)
+![](/images/ForceField-300x237.webp)
 
 ## Links we love
 

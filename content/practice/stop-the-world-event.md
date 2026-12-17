@@ -11,7 +11,7 @@ extra:
   - culture
   mobiusTag: foundation
   area: foundation-culture-and-collaboration
-  icon: /images/stoptheworld_original.png
+  icon: /images/stoptheworld_original.webp
 ---
 
 ## What Is
@@ -57,9 +57,9 @@ A "Stop the World" event is when somebody on the Team identifies that the engage
 
 ## Media
 
-![](/images/stop%20the%20world.jpg)
+![](/images/stop%20the%20world.webp)
 
-![](/images/stop%20the%20world%202.jpeg)
+![](/images/stop%20the%20world%202.webp)
 
 ## Links we love
 

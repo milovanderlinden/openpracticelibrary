@@ -16,5 +16,5 @@ theme = "material-theme-ocean"
 [extra]
 # The house style is light only; true brings back the dark theme and its switch
 dark_mode = false
-default_og_image = "/images/opl-logo.png"
+default_og_image = "/images/opl-logo.webp"
 mobius_tags = ["all", "foundation", "discovery", "options", "delivery"]

@@ -11,7 +11,7 @@ extra:
   - culture
   - methods
   mobiusTag: delivery
-  icon: /images/img_1863.jpg
+  icon: /images/img_1863.webp
   people: ''
   difficulty: hard
   participants:
@@ -54,7 +54,7 @@ The key benefits include:
 
 ## Media
 
-![](/images/1-RZwZuZwI4Sq4n54j0cuYwA.png)
+![](/images/1-RZwZuZwI4Sq4n54j0cuYwA.webp)
 
 ## Links we love
 

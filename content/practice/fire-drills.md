@@ -9,7 +9,7 @@ extra:
   - joriscram
   - zeidh
   mobiusTag: foundation
-  icon: /images/emergency-prep-openclipart.png
+  icon: /images/emergency-prep-openclipart.webp
   people: 5+ (2 Persons to facilitate and at least a team of 3+ to experience the Fire Drill.)
   time: 3 days (minimum)
   difficulty: hard
@@ -51,9 +51,9 @@ i﻿mage: by oksmith, [Teaching Emergency Preparedness](https://openclipart.org/
 
 ## Media
 
-![](/images/OPL-firedrills-template.png)
+![](/images/OPL-firedrills-template.webp)
 
-![](/images/284487.png)
+![](/images/284487.webp)
 
 ## Links we love
 

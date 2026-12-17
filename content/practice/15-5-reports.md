@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/person-pencil.jpeg
+  icon: /images/person-pencil.webp
   participants: []
 ---
 
@@ -72,7 +72,7 @@ Some great ideas come out of this question, especially if you ask it often. Be s
 
 ## Media
 
-![](/images/person-pencil.jpg)
+![](/images/person-pencil-jpg.webp)
 
 ## Links we love
 

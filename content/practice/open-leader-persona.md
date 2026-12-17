@@ -13,7 +13,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/screenshot-2023-07-25-at-14.32.05.png
+  icon: /images/screenshot-2023-07-25-at-14.32.05.webp
   people: '2'
   time: 25mins+
   difficulty: easy

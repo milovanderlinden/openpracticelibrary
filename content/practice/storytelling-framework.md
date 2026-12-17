@@ -11,7 +11,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/fireplace-storytelling.jpg
+  icon: /images/fireplace-storytelling.webp
   participants: []
 ---
 
@@ -63,9 +63,9 @@ Tip: keep your data short, or you risk losing your audience in the data, and you
 * What are the challenges or **obstacles** that you face?
 * What **story** or experience can you share that supports your message? It can be professional or personal.
 
-![](/images/CmyFL_3vaPs80ykxLpp-hClYbe7eum-GD8ahchikSXf6ujTStATp686CnNBLSbgVGxbK0HNkeeSXTrEMdEwmLQr9NIKU0BJ-RW1aW-tvs5yKjD6_q5pVrg_ol9x5Y4YpX8TyxZm22UxHh8qZZrH4GYw.png)
+![](/images/CmyFL_3vaPs80ykxLpp-hClYbe7eum-GD8ahchikSXf6ujTStATp686CnNBLSbgVGxbK0HNkeeSXTrEMdEwmLQr9NIKU0BJ-RW1aW-tvs5yKjD6_q5pVrg_ol9x5Y4YpX8TyxZm22UxHh8qZZrH4GYw.webp)
 
-![](/images/SSDMBooniM257EEF83GsTd_0GpIVJ3iw4zK9N-TclDCj_Z7M4sH9XMwWuZNhOfe3_ul-SBaAgEDdFAjwQM_UEhL_A9vZd74hPKsmAVh0M5fXNcp1Zs6tZygqZTFNpxjMBZfb4RocUf619e7bCDAWEFY.jpg)
+![](/images/SSDMBooniM257EEF83GsTd_0GpIVJ3iw4zK9N-TclDCj_Z7M4sH9XMwWuZNhOfe3_ul-SBaAgEDdFAjwQM_UEhL_A9vZd74hPKsmAVh0M5fXNcp1Zs6tZygqZTFNpxjMBZfb4RocUf619e7bCDAWEFY.webp)
 
 **Step 2: Design your telling**
 
@@ -75,7 +75,7 @@ Pay attention to opening and closing sections, those are very memorable ones. Ea
 
 You can then add in each section the answers you provided in step 1.
 
-![](/images/9rv3N5lSnJdo2jcpZja4-o1xVX3x-AqiKswgkm0H8QvFlFCge8v-sY5t_bmb_rK7iGWBWO-hZZkOT7cIjYC7BOyhIYBHiY1h5T_lClBJOWtft2_A1nq9cJCXOk1BqcU5TS87KmWJqU85SfKA1IcArlE.jpg)
+![](/images/9rv3N5lSnJdo2jcpZja4-o1xVX3x-AqiKswgkm0H8QvFlFCge8v-sY5t_bmb_rK7iGWBWO-hZZkOT7cIjYC7BOyhIYBHiY1h5T_lClBJOWtft2_A1nq9cJCXOk1BqcU5TS87KmWJqU85SfKA1IcArlE.webp)
 
 **Step 3: Reflect the emotions**
 
@@ -87,7 +87,7 @@ Ideally, you have multiple emotions along the way! Otherwise, it will be flat an
 
 Keep in mind: only if your audience feels emotion will they care, and only if they care will they remember. Aiming for a specific emotional journey, and adjusting the tone of your content to that emotion, will be key to the success of your communication.
 
-![](/images/314---RSgGxMXyWYxcWSLltzIhuzXDV-p8d49DIdH9CPrh2XRsI8jzNk-2uE4i1sw0tYOQh7wxyZn9N6zHRQxpqGIkWUX3-b0JYoQtZCnyxEF_AZ3Aa7nH3e-otaBKyqam7Dq24qlJWkYxGKpE3fWow.png)
+![](/images/314---RSgGxMXyWYxcWSLltzIhuzXDV-p8d49DIdH9CPrh2XRsI8jzNk-2uE4i1sw0tYOQh7wxyZn9N6zHRQxpqGIkWUX3-b0JYoQtZCnyxEF_AZ3Aa7nH3e-otaBKyqam7Dq24qlJWkYxGKpE3fWow.webp)
 
 **Step 4: Make it tangible**
 
@@ -95,9 +95,9 @@ If you plan to use images to illustrate your story, now is the time to reflect a
 
 Those images can be very useful to guide the development of slides or videos. For example, are you going to use illustrations, or photographs? Minimalist icons, or black & white nature panoramas? This step can help you to decide which consistent look you want, and integrate it into the format you will use.
 
-![](/images/3P1SKJswWA31Wpqu3IesroeMRZh4IejmuA7NPfZfejAPp_FiHlrY94IZBcrTyyOcTr9F8Cd51CgoCvyLWdulPZJXQ7u-nqzI2C2wQgod1eVKnj7ZbdYoaPI3sVMJO4aIMP7n2I-D90bXqUVtaG8P-Ug.png)
+![](/images/3P1SKJswWA31Wpqu3IesroeMRZh4IejmuA7NPfZfejAPp_FiHlrY94IZBcrTyyOcTr9F8Cd51CgoCvyLWdulPZJXQ7u-nqzI2C2wQgod1eVKnj7ZbdYoaPI3sVMJO4aIMP7n2I-D90bXqUVtaG8P-Ug.webp)
 
-![](/images/HjISaWhSey1GTEVKQI1JBTgh4tpv6LzLPiFSA2zqIse3PWc0wlOUX17BWz-juDHaylu_fijcNrANXQomo-Cz0dwfQM3htaao5ky1EOta_pgRp53aasBnEcfxNOPX3VyzIvKJdhrPIA2dRApkDQUHfEg.jpg)
+![](/images/HjISaWhSey1GTEVKQI1JBTgh4tpv6LzLPiFSA2zqIse3PWc0wlOUX17BWz-juDHaylu_fijcNrANXQomo-Cz0dwfQM3htaao5ky1EOta_pgRp53aasBnEcfxNOPX3VyzIvKJdhrPIA2dRApkDQUHfEg.webp)
 
 **Closing**
 
@@ -107,7 +107,7 @@ Considerations: Which medium best brings your story to life? Which way are peopl
 
 This will guide the final format of your communication, and how you will be sending it out.
 
-![](/images/h0AGhCda48ehI2OezgglwP9pwXeSFVAIoiEyEQIaT2cDEWP8D9Lv-59D9bZKQIbXIZQ6QeX1ib0d43rBPTs3bjYTfzEmK1ZG3PD3W1RuhuuSgKRN2GM2-0Z2Bxxf6NFBvj2YRgf9EjXxmosyRkaaEtI.jpg)
+![](/images/h0AGhCda48ehI2OezgglwP9pwXeSFVAIoiEyEQIaT2cDEWP8D9Lv-59D9bZKQIbXIZQ6QeX1ib0d43rBPTs3bjYTfzEmK1ZG3PD3W1RuhuuSgKRN2GM2-0Z2Bxxf6NFBvj2YRgf9EjXxmosyRkaaEtI.webp)
 
 Once that decision is made, convert your content into the format you have decided on, and your story is ready to go out!
 

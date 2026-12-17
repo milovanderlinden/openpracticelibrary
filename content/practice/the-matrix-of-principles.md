@@ -8,8 +8,8 @@ extra:
   authors:
   - alexismonville
   area: foundation-culture-and-collaboration
-  icon: /images/2018-09-25-09.18.25.jpg
-  jumbotron: /images/2018-09-25-09.18.25.jpg
+  icon: /images/2018-09-25-09.18.25.webp
+  jumbotron: /images/2018-09-25-09.18.25.webp
   jumbotronAlt: 2x2 Matrix
   people: 1+
   time: 30 min
@@ -49,7 +49,7 @@ You can use the tool as a self-reflection one. As a facilitator, it is useful to
 
 ## Media
 
-![](/images/2018-09-25-09.18.25.jpg)
+![](/images/2018-09-25-09.18.25.webp)
 
 ## Links we love
 

@@ -7,7 +7,7 @@ extra:
   subtitle: Borrowing a page from the world of cricket and applying some of the winning strategies to software development.
   authors:
   - anand-viswanath-t
-  jumbotron: /images/stumps.png
+  jumbotron: /images/stumps.webp
   comparisonTable: true
 ---
 

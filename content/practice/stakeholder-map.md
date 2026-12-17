@@ -10,7 +10,7 @@ extra:
   - jonathanjohnston
   tags: []
   mobiusTag: discovery
-  icon: /images/stakeholder-map-1.jpg
+  icon: /images/stakeholder-map-1.webp
   participants:
   - Facilitator
   - Key Actors
@@ -105,11 +105,11 @@ If there is not a Product Owner, look for a Project Manager or more generically 
 
 ## Media
 
-![](/images/stakeholder-map-3.png)
+![](/images/stakeholder-map-3.webp)
 
-![](/images/stakeholder-map-1.jpg)
+![](/images/stakeholder-map-1.webp)
 
-![](/images/stakeholder-map-2.jpg)
+![](/images/stakeholder-map-2.webp)
 
 ## Links we love
 

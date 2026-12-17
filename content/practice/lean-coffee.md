@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/lean-coffee-2.jpg
+  icon: /images/lean-coffee-2.webp
   difficulty: easy
   participants:
   - Open to anyone
@@ -59,7 +59,7 @@ extra:
 
 ## Media
 
-![](/images/lean-coffee-2.jpg)
+![](/images/lean-coffee-2.webp)
 
 ## Links we love
 

@@ -12,7 +12,7 @@ extra:
   - learn
   - insight
   mobiusTag: delivery
-  icon: /images/lightning-talks.png
+  icon: /images/lightning-talks.webp
   people: 2+
   time: minimum 5 mins, can be up to 90 minutes for a Lightning talk event
   difficulty: easy
@@ -89,7 +89,7 @@ This way, on the day of your presentation, even if you have a last minute logist
 
 ## Media
 
-![](/images/SF_LightningTalks_edited.png)
+![](/images/SF_LightningTalks_edited.webp)
 
 {{ <youtube id="aCHyrkPCol8" /> }}
 

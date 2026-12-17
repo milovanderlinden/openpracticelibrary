@@ -9,7 +9,7 @@ extra:
   - tenfourty
   tags: []
   mobiusTag: foundation
-  icon: /images/establish-shared-principles.jpg
+  icon: /images/establish-shared-principles.webp
   participants:
   - The Organisation
   area: discovery-loop-outcomes
@@ -49,7 +49,7 @@ Examples of shared principles in organizations:
 
 ## Media
 
-![](/images/Establish%20Shared%20Principles.jpg)
+![](/images/Establish%20Shared%20Principles.webp)
 
 ![](/images/purpose-values-principles-practices.svg)
 

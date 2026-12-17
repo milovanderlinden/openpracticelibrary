@@ -8,7 +8,7 @@ extra:
   authors:
   - sebw
   mobiusTag: foundation
-  icon: /images/mutation-testing.png
+  icon: /images/mutation-testing.webp
   participants: []
 ---
 

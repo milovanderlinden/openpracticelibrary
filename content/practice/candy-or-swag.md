@@ -10,10 +10,10 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/candy-or-swag.png
+  icon: /images/candy-or-swag.webp
   participants:
   - The Team
-  jumbotron: /images/candy-or-swag.png
+  jumbotron: /images/candy-or-swag.webp
   area: foundation-culture-and-collaboration
   people: 8+
   time: 30min
@@ -55,7 +55,7 @@ First, explain the rules of the game:
 <li>Here's how we determine who gets what:</li>
 </ol>
 
-![3 Scenarios 1. Everyone choose candy = everyone gets candy, no-one gets swag, everyone wins a little. 2. Only 1 chooses Swag, everyone else gets candy, everyone wins a little, one wins a lot. 3 More than 1 choose swag? no-one gets candy, no-one gets swag, everyone loses.](/images/OPL-candy-or-swag-table.png)
+![3 Scenarios 1. Everyone choose candy = everyone gets candy, no-one gets swag, everyone wins a little. 2. Only 1 chooses Swag, everyone else gets candy, everyone wins a little, one wins a lot. 3 More than 1 choose swag? no-one gets candy, no-one gets swag, everyone loses.](/images/OPL-candy-or-swag-table.webp)
 
 NOTE:  For larger groups, you may want to increase the number of allowable Swag choosers per round.  See the slide set referenced below for recommended guidelines.
 
@@ -85,7 +85,7 @@ Finally, distribute swag to everyone who hasn't already received it.
 
 ## Media
 
-![](/images/candy-or-swag.png)
+![](/images/candy-or-swag.webp)
 
 ## Links we love
 

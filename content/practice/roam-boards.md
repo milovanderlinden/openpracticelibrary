@@ -11,7 +11,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/arboretum.jpg
+  icon: /images/arboretum.webp
   time: 30-60 minutes
   difficulty: moderate
   participants:
@@ -77,7 +77,7 @@ Lastly, the team should now have a way to keep up with the risks on a weekly or 
 
 ## Media
 
-![](/images/ROAM_Analysis.png)
+![](/images/ROAM_Analysis.webp)
 
 ## Links we love
 

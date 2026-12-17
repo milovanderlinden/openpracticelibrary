@@ -16,7 +16,7 @@ extra:
   tags:
   - learn
   mobiusTag: delivery
-  icon: /images/dailystanduporiginal.png
+  icon: /images/dailystanduporiginal.webp
   difficulty: moderate
   participants:
   - Product Owner
@@ -55,7 +55,7 @@ A [Daily Standup music alert playlist](https://www.youtube.com/playlist?list=PLn
 
 ## Media
 
-![](/images/dsu.jpg)
+![](/images/dsu.webp)
 
 {{ <youtube id="JSFfyse_EXM" /> }}
 

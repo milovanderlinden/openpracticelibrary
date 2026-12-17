@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/screenshot-2021-04-21-at-01.01.49.png
+  icon: /images/screenshot-2021-04-21-at-01.01.49.webp
   participants: []
 ---
 
@@ -47,7 +47,7 @@ In the Cloud Native world, Continuous Delivery is the practice where every commi
 
 As a team, you should discuss and agree on what you mean by GitOps in practice. Define the structure of Git repositories and where to store which configuration files. Then have the right tool in place for your needs. Of course, there are multiple ways to set repositories. Here is a high-level example flow for a CI/CD pipeline utilizing one configuration repository and a separate source code repository:
 
-![GitOps Approach with Helm and Argo CD](/images/helm-argo-cd-page-1.png)
+![GitOps Approach with Helm and Argo CD](/images/helm-argo-cd-page-1.webp)
 
 
 

@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/dfinegood-stacey-matrix-3-scaled-e1590521113869.jpg
+  icon: /images/dfinegood-stacey-matrix-3-scaled-e1590521113869.webp
   people: 2+
   time: '1'
   difficulty: moderate

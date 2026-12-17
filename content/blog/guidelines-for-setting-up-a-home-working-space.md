@@ -8,7 +8,7 @@ extra:
   authors:
   - dsunwar
   - mvmaestri
-  jumbotron: /images/1280px-home_sweet_studio.jpg
+  jumbotron: /images/1280px-home_sweet_studio.webp
 ---
 
 ## Introduction:

@@ -11,7 +11,7 @@ extra:
   - value
   - methods
   mobiusTag: delivery
-  icon: /images/Tech debt Radar.jpg
+  icon: /images/Tech debt Radar.webp
   participants: []
   area: delivery-measure-and-learn
   perspectives: []
@@ -35,9 +35,9 @@ See below for further information.
 
 ## Media
 
-![](/images/technical-debt-cycle.png)
+![](/images/technical-debt-cycle.webp)
 
-![](/images/tech-debt-radar.jpg)
+![](/images/tech-debt-radar.webp)
 
 ## Links we love
 

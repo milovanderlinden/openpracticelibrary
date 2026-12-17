@@ -11,7 +11,7 @@ extra:
   - validate
   - value
   mobiusTag: discovery
-  icon: /images/remoteaf-backlog-filter.png
+  icon: /images/remoteaf-backlog-filter.webp
   difficulty: easy
   participants: []
 ---
@@ -64,7 +64,7 @@ Common signals for using the remote:af backlog filter are;
 
 ## Media
 
-![](/images/remoteaf-backlog-filter.png)
+![](/images/remoteaf-backlog-filter.webp)
 
 ## Links we love
 

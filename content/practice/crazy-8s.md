@@ -10,12 +10,12 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/crazy-8s-1.jpg
+  icon: /images/crazy-8s-1.webp
   participants:
   - Product Manager/Owner
   - Tech Lead
   - Design Lead
-  jumbotron: /images/crazy-8s-1.jpg
+  jumbotron: /images/crazy-8s-1.webp
   area: discovery-loop-outcomes
   people: 3+
   time: 30 min
@@ -51,7 +51,7 @@ After the team presents ideas, you can run a [dot-voting exercise](http://www.fu
 
 ## Media
 
-![](/images/crazy-8s-1.jpg)
+![](/images/crazy-8s-1.webp)
 
 {{ <youtube id="yz4g87XapQ0" /> }}
 

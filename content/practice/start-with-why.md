@@ -11,7 +11,7 @@ extra:
   - tenfourty
   tags:
   - insight
-  icon: /images/golden-circle.png
+  icon: /images/golden-circle-png.webp
   jumbotron: /images/golden-circle.webp
   area: discovery-loop-why
   time: 1 day to 1 year
@@ -88,7 +88,7 @@ Red Hat used the [Open Decision Framework](https://github.com/red-hat-people-tea
 
 ## Media
 
-![](/images/golden-circle.png)
+![](/images/golden-circle-png.webp)
 
 ## Links we love
 

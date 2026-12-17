@@ -11,7 +11,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/testdrivendevelopment_original.png
+  icon: /images/testdrivendevelopment_original.webp
   people: 1+
   difficulty: moderate
   participants:
@@ -41,7 +41,7 @@ Test Driven Development (TDD) is a software development process that relies on t
 
 ## Media
 
-![](/images/51041898047_fb088b41a9_4k.jpg)
+![](/images/51041898047_fb088b41a9_4k.webp)
 
 ## Links we love
 

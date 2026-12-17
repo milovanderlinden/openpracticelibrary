@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/pickplaypassicon.png
+  icon: /images/pickplaypassicon.webp
   people: 2+
   difficulty: easy
   participants: []
@@ -62,11 +62,11 @@ RUN
 
 ## Media
 
-![](/images/PickImg1.png)
+![](/images/PickImg1.webp)
 
-![](/images/PlayImg1.png)
+![](/images/PlayImg1.webp)
 
-![](/images/PassImg1.png)
+![](/images/PassImg1.webp)
 
 ## Links we love
 

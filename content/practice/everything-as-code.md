@@ -11,7 +11,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/everything-as-code.jpeg
+  icon: /images/everything-as-code.webp
   people: ''
   participants: []
   area: foundation-technical
@@ -42,7 +42,7 @@ Everything as Code includes system design, also stored as code. In old world IT,
 
 ## Media
 
-![](/images/everything%20as%20code.jpeg)
+![](/images/everything%20as%20code.webp)
 
 ## Links we love
 

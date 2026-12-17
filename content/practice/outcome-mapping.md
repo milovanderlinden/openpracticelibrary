@@ -12,7 +12,7 @@ extra:
   - culture
   - methods
   mobiusTag: discovery
-  icon: /images/outcome-map.png
+  icon: /images/outcome-map.webp
   people: 2+
   time: 2 hours to start, further iterations can be 30-90 mins
   difficulty: moderate
@@ -47,9 +47,9 @@ F﻿ill in items across 5 types: **Goals, Pains, Questions, Ideas, and Context**
 
 U﻿se **Affinity Mapping** to capture associations around common themes
 
-![Outcome discovery categories](/images/screenshot-2026-02-05-at-1.56.58-pm.png)
+![Outcome discovery categories](/images/screenshot-2026-02-05-at-1.56.58-pm.webp)
 
-![Affinity mapping](/images/screenshot-2026-02-05-at-1.57.07-pm.png)
+![Affinity mapping](/images/screenshot-2026-02-05-at-1.57.07-pm.webp)
 
 \
 \
@@ -99,7 +99,7 @@ U﻿se **Affinity Mapping** to capture associations around common themes
 * **Next Workshop:** Explicitly schedule the **[Current State Value Stream Mapping](/practice/rapid-value-stream-mapping/)** session as a next step.
 * **Assign Owners:** Every sticky note in this column must have a name attached to it.
 
-![](/images/screenshot-2026-02-05-at-1.57.19-pm.png)
+![](/images/screenshot-2026-02-05-at-1.57.19-pm.webp)
 
 ## Media
 

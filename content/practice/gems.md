@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/gems.jpeg
+  icon: /images/gems.webp
   people: 1+
   difficulty: moderate
   participants: []
@@ -83,7 +83,7 @@ GEMs evolve at the speed of the experiments and provide a way of holding teams t
 
 ## Media
 
-![](/images/GEMs-300x205.png)
+![](/images/GEMs-300x205.webp)
 
 ## Links we love
 

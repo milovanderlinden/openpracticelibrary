@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/img_1606.jpg
+  icon: /images/img_1606.webp
   difficulty: easy
   participants:
   - Iteration Manager + Product Owner + Team
@@ -45,7 +45,7 @@ It will reduce the likelihood of the event to happen and reduce the magnitude of
 
 ## Media
 
-![](/images/img_1606.jpg)
+![](/images/img_1606.webp)
 
 ## Links we love
 

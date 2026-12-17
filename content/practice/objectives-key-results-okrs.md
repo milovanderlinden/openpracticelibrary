@@ -12,7 +12,7 @@ extra:
   - measure
   - culture
   mobiusTag: discovery
-  icon: /images/okr-triangle-1-.png
+  icon: /images/okr-triangle-1-.webp
   people: 1+
   time: Typically 3 months cycles, that run back-to-back
   difficulty: hard
@@ -102,7 +102,7 @@ N﻿B - OKRs are simple but hard. Consider getting support from someone in your 
 
 ## Media
 
-![](/images/Stellafai%20KR%20rules.png)
+![](/images/Stellafai%20KR%20rules.webp)
 
 ## Links we love
 

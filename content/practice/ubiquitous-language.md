@@ -11,7 +11,7 @@ extra:
   - culture
   - learn
   mobiusTag: foundation
-  icon: /images/ubiquitous_language_galaxy_stable_difussion.jpeg
+  icon: /images/ubiquitous_language_galaxy_stable_difussion.webp
   difficulty: easy
   participants:
   - Team

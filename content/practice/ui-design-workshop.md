@@ -12,8 +12,8 @@ extra:
   - rileyi
   - pcarney8
   tags: []
-  icon: /images/ui-donal.png
-  jumbotron: /images/ui-donal.png
+  icon: /images/ui-donal.webp
+  jumbotron: /images/ui-donal.webp
   area: delivery-deliver
   time: 30 min - 1 hour
   people: 2+
@@ -90,7 +90,7 @@ Instead of merging the designs in steps 6-8, ask the team to dot vote on element
 
 ## Media
 
-![](/images/ui-donal.png)
+![](/images/ui-donal.webp)
 
 {{ <youtube id="54Ce8j-SXyg" /> }}
 

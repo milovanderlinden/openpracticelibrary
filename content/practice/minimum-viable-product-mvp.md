@@ -9,7 +9,7 @@ extra:
   - dappleyard93
   tags: []
   mobiusTag: options
-  icon: /images/mvp.jpg
+  icon: /images/mvp.webp
   participants: []
   area: options
   perspectives: []
@@ -58,9 +58,9 @@ Now that you’ve weighed the strategic elements above and settled on the limite
 
 ## Media
 
-![](/images/MVP2.png)
+![](/images/MVP2.webp)
 
-![](/images/mvp.jpg)
+![](/images/mvp.webp)
 
 ## Links we love
 

@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/customer_experience_journey_map_graphic.png
+  icon: /images/customer_experience_journey_map_graphic.webp
   time: ''
   difficulty: moderate
   participants:
@@ -68,6 +68,6 @@ As with most things in Agile, focusing on what information is most important is 
 
 ## Media
 
-![](/images/customer_experience_journey_map_graphic.png)
+![](/images/customer_experience_journey_map_graphic.webp)
 
-![](/images/1-ZsUu8nEGbxRCMaHE6fDanQ.png)
+![](/images/1-ZsUu8nEGbxRCMaHE6fDanQ.webp)

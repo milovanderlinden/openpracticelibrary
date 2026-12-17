@@ -16,8 +16,8 @@ extra:
   - validate
   perspectives:
   - product-ownership
-  icon: /images/aeiou-empathy-map.png
-  jumbotron: /images/aeiou_worksheet_crop.jpg
+  icon: /images/aeiou-empathy-map.webp
+  jumbotron: /images/aeiou_worksheet_crop.webp
   jumbotronAlt: AEIOU Framework
   people: 2+
   time: 1+ Hours
@@ -28,7 +28,7 @@ extra:
 ## What Is
 
 [TheDesignExchange.org](https://thedesignexchange.org) put together a really great video quickly describing the AEIOU Observation Framework in less than one minute, so please take a look by clicking the image below:
-[![AEIOU, The Design Exchange Video](/images/maxresdefault.jpg)](https://www.youtube.com/watch?v=Uvvd6pcNX84)
+[![AEIOU, The Design Exchange Video](/images/maxresdefault.webp)](https://www.youtube.com/watch?v=Uvvd6pcNX84)
 That video says it all but for reference AEIOU stands for:
 > **A - Activities**
 
@@ -63,9 +63,9 @@ AEIOU is a starting point for research efforts, the above category definitions c
 ## How to conduct a contextual inquiry using AEIOU?
 AEIOU provides a template for observing contextual inquiries and collecting qualitative data. Simply use the framework to create a worksheet which can be taken in the field for researchers to utilize. It will help gather observational data in addition to other ethnographic methods such as audio, photos and video.
 The worksheet design can be a simple word processing document with added space to take notes in each section, or organized with columns similar to a spreadsheet like this example:
-![AEIOU Column Worksheet](/images/aeiou_worksheet.jpg)
+![AEIOU Column Worksheet](/images/aeiou_worksheet.webp)
 The worksheet can also be designed in a fun way like this empathy map example:
-![AEIOU Empathy Map https://www.creatlr.com/template/1knjaTEkdFHvtBOLr8DAx/aeiou-empathy-map/](/images/aeiou-empathy-map.png)
+![AEIOU Empathy Map https://www.creatlr.com/template/1knjaTEkdFHvtBOLr8DAx/aeiou-empathy-map/](/images/aeiou-empathy-map.webp)
 ## How to use AEIOU as a methodology?
 While AEIOU was not necessarily created to inform methodology it can also provide a guideline for conducting user research.
 Sometimes with exploratory studies that have lengthy technically specific discussion guides, the data collection is often broad and later analysis will define the categories of information. In this case, AEIOU can be used as a method for aligning a team upon the heuristic observation strategy and planning research data collection.
@@ -88,13 +88,13 @@ The worksheets will be used to include in research analysis activities.
 
 ## Media
 
-![](/images/aeiou-empathy-map.png)
+![](/images/aeiou-empathy-map.webp)
 
-![](/images/aeiou_worksheet.jpg)
+![](/images/aeiou_worksheet.webp)
 
 {{ <youtube id="Uvvd6pcNX84" /> }}
 
-![](/images/maxresdefault.jpg)
+![](/images/maxresdefault.webp)
 
 ## Links we love
 

@@ -10,10 +10,10 @@ extra:
   tags:
   - validate
   mobiusTag: delivery
-  icon: /images/usabilitytestingoriginal-honourilaria.png
+  icon: /images/usabilitytestingoriginal-honourilaria.webp
   participants:
   - The Team
-  jumbotron: /images/user-testing-val.png
+  jumbotron: /images/user-testing-val.webp
   area: delivery-measure-and-learn
   people: 2+
   time: 30 minutes
@@ -57,7 +57,7 @@ A usability test can be run on an existing product, a prototype, or even a compe
 ## Media
 {{ <youtube id="MPKLHDKzHQM" /> }}
 
-![](/images/user-testing-val.png)
+![](/images/user-testing-val.webp)
 
 ## Links we love
 

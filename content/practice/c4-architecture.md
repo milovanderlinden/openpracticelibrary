@@ -12,7 +12,7 @@ extra:
   - culture
   - learn
   mobiusTag: foundation
-  icon: /images/opl-c4-overview.png
+  icon: /images/opl-c4-overview.webp
   people: 3+
   time: Initially, 2 hours
   difficulty: easy
@@ -45,13 +45,13 @@ C4 Diagrams should be refined and iterated on during each options pivot and as p
 
 ## Media
 
-![](/images/SystemContext.png)
+![](/images/SystemContext.webp)
 
-![](/images/containers.png)
+![](/images/containers-png.webp)
 
-![](/images/Components.png)
+![](/images/Components.webp)
 
-![](/images/MainframeBankingSystemFacade.png)
+![](/images/MainframeBankingSystemFacade.webp)
 
 ## Links we love
 

@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/innersource-for-dummies.jpeg
+  icon: /images/innersource-for-dummies.webp
   people: 2+
   participants: []
 ---
@@ -45,7 +45,7 @@ F﻿or more patterns, on how to practice InnerSource see <https://patterns.inner
 
 ## Media
 
-![](/images/innersource-circle.png)
+![](/images/innersource-circle.webp)
 
 ## Links we love
 

@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/40453-5-grow-free-transparent-image-hq.jpeg
+  icon: /images/40453-5-grow-free-transparent-image-hq.webp
   participants:
   - Any individual who wants to change
   - 'or improve: personal and professional performance and effectiveness'
@@ -52,7 +52,7 @@ Remember as Coach you must be skilled at the following :
 
 ## Media
 
-![](/images/Grow-Sales-Coaching-Model.jpg)
+![](/images/Grow-Sales-Coaching-Model.webp)
 
 {{ <youtube id="_TMM0lhukBg" /> }}
 

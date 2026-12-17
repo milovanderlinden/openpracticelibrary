@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/nasa-dcgbraqmtqa-unsplash.jpg
+  icon: /images/nasa-dcgbraqmtqa-unsplash.webp
   participants: []
 ---
 
@@ -107,7 +107,7 @@ To align leadership teams, shift focus from operational tasks to strategic leade
 
 ## Media
 
-![](/images/OPL-leadership-launch.png)
+![](/images/OPL-leadership-launch.webp)
 
 ## Links we love
 

@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/fail-wall.jpg
+  icon: /images/fail-wall.webp
   time: 1 hour 30 mins (product inception), 5 mins per share throughout with continuous reflection
   difficulty: easy
   participants:
@@ -19,7 +19,7 @@ extra:
   - Team Members
   - Sponsors
   - Users
-  jumbotron: /images/fail-wall.jpg
+  jumbotron: /images/fail-wall.webp
   area: foundation-culture-and-collaboration
   people: 2+
   jumbotronAlt: fail-wall
@@ -43,4 +43,4 @@ If and when new failures are identified throughout the product development, they
 
 ## Media
 
-![](/images/fail-wall.jpg)
+![](/images/fail-wall.webp)

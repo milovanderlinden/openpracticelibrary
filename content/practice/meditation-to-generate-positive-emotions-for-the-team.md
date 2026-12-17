@@ -10,10 +10,10 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/meditation.jpg
+  icon: /images/meditation-jpg.webp
   participants:
   - The team
-  jumbotron: /images/virtual-meditation.png
+  jumbotron: /images/virtual-meditation.webp
   area: foundation-culture-and-collaboration
   people: 2+
   time: '15 minutes '
@@ -98,9 +98,9 @@ Works quite well remotely, be sure to mute all microphones and ask participants 
 
 ## Media
 
-![](/images/meditation.jpg)
+![](/images/meditation-jpg.webp)
 
-![](/images/virtual-meditation.png)
+![](/images/virtual-meditation.webp)
 
 ## Links we love
 

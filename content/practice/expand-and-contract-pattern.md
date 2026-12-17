@@ -9,9 +9,9 @@ extra:
   - gsampaio-rh
   area: delivery-deliver
   perspectives: []
-  jumbotron: /images/expand-contract-pattern.jpg
+  jumbotron: /images/expand-contract-pattern.webp
   participants: []
   mobiusTag: delivery
-  icon: /images/expand-contract-pattern.jpg
+  icon: /images/expand-contract-pattern.webp
 ---
 

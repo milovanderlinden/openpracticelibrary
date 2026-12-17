@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: delivery
-  icon: /images/treat-docs-like-code.png
+  icon: /images/treat-docs-like-code.webp
   people: 1+
   difficulty: easy
   participants: []
@@ -80,7 +80,7 @@ Use developer tools, and process, to create and deliver content. Specifically:
 
 ## Media
 
-![](/images/docs-as-code-flow.png)
+![](/images/docs-as-code-flow.webp)
 
 ## Links we love
 

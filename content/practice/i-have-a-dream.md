@@ -13,8 +13,8 @@ extra:
   tags:
   - culture
   perspectives: []
-  icon: /images/i-have-a-dream-open-innovation-labs.jpg
-  jumbotron: /images/i-have-a-dream-open-innovation-labs-wide.jpg
+  icon: /images/i-have-a-dream-open-innovation-labs.webp
+  jumbotron: /images/i-have-a-dream-open-innovation-labs-wide.webp
   jumbotronAlt: I Have a Dream one example
   people: 2+
   time: 10-20min
@@ -63,9 +63,9 @@ On January 21, 2019, a team got together in Atlanta-Georgia in the US for a week
 
 ## Media
 
-![](/images/i-have-a-dream-open-innovation-labs.jpg)
+![](/images/i-have-a-dream-open-innovation-labs.webp)
 
-![](/images/i-have-a-dream-open-innovation-labs-wide.jpg)
+![](/images/i-have-a-dream-open-innovation-labs-wide.webp)
 
 ## Links we love
 

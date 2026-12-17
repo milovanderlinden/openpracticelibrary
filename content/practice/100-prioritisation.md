@@ -51,6 +51,6 @@ P﻿rioritising is hard. This is a method that helps everyone be heard, but also
 
 ## Media
 
-![](/images/100-prioritise-1.jpeg)
+![](/images/100-prioritise-1.webp)
 
-![](/images/100-prioritise-2.jpeg)
+![](/images/100-prioritise-2.webp)

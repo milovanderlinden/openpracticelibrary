@@ -12,7 +12,7 @@ extra:
   area: delivery-measure-and-learn
   tags: []
   perspectives: []
-  icon: /images/sizing_cards.jpg
+  icon: /images/sizing_cards.webp
   jumbotronAlt: Image of a Story RePointing Grid
   people: 3+
   time: 1-3 min per Story
@@ -91,7 +91,7 @@ Story RePointing helps to keep teams conscious about their pointing decisions, a
 <li>Record in Excel and use it to track accuracy over time as below</li>
 </ol>
 
-![Excel Estimation Tracker Example](/images/estmation-tracker.jpg)
+![Excel Estimation Tracker Example](/images/estmation-tracker.webp)
 
 ## Thoughts:
 
@@ -103,4 +103,4 @@ Story RePointing helps to keep teams conscious about their pointing decisions, a
 
 ## Media
 
-![](/images/story_repointing1.jpg)
+![](/images/story_repointing1.webp)

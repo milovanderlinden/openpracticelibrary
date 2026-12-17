@@ -11,7 +11,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/mbpm_original.png
+  icon: /images/mbpm_original.webp
   people: 2+
   difficulty: easy
   participants:
@@ -19,7 +19,7 @@ extra:
   - 'Domain experts: BA'
   - architect
   - implementers
-  jumbotron: /images/mbpm-delta-air4-cluster-vm-provisioning.png
+  jumbotron: /images/mbpm-delta-air4-cluster-vm-provisioning.webp
   area: discovery-loop-why
   time: 2+ hours
   perspectives: []
@@ -80,13 +80,13 @@ MBPM can be paired with [Value Stream Mapping](/practice/vsm-and-mbpm/). Used to
 ## Media
 {{ <youtube id="g1XSbEwR3bU" /> }}
 
-![](/images/mbpm2.jpg)
+![](/images/mbpm2.webp)
 
-![](/images/mbpm.jpg)
+![](/images/mbpm.webp)
 
-![](/images/MBPM3.jpg)
+![](/images/MBPM3.webp)
 
-![](/images/MBPM5.png)
+![](/images/MBPM5.webp)
 
 ## Links we love
 

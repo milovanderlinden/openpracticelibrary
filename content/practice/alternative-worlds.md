@@ -11,7 +11,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/alternative-worlds.png
+  icon: /images/alternative-worlds.webp
   people: 1-10+
   time: 15-60 min
   difficulty: easy
@@ -71,9 +71,9 @@ While there are many variations for this activity, my approach described below h
 
 ## Media
 
-![](/images/Alternative%20Worlds.png)
+![](/images/Alternative%20Worlds.webp)
 
-![](/images/Alternative%20Worlds%202.png)
+![](/images/Alternative%20Worlds%202.webp)
 
 ## Links we love
 

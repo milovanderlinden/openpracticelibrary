@@ -11,7 +11,7 @@ extra:
   - culture
   - methods
   mobiusTag: foundation
-  icon: /images/team-canvas.png
+  icon: /images/team-canvas.webp
   time: 1.5 Hours
   difficulty: moderate
   participants:
@@ -117,9 +117,9 @@ Using Team Canvas ultimately leads to improved collaboration, better decision-ma
 
 ## Media
 
-![](/images/2-canvases.png)
+![](/images/2-canvases.webp)
 
-![](/images/team-canvas.png)
+![](/images/team-canvas.webp)
 
 ## Links we love
 

@@ -11,7 +11,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/targetoutcomes_original.png
+  icon: /images/targetoutcomes_original.webp
   participants:
   - Product Owner
   - Team Members
@@ -53,11 +53,11 @@ extra:
 
 ## Media
 
-![](/images/Target%20Outcomes%203.jpg)
+![](/images/Target%20Outcomes%203.webp)
 
-![](/images/Target%20Outcomes.png)
+![](/images/Target%20Outcomes.webp)
 
-![](/images/target%20outcomes%202.JPG)
+![](/images/target%20outcomes%202.webp)
 
 ## Links we love
 

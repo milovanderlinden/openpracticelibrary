@@ -11,7 +11,7 @@ extra:
   tags: []
   perspectives:
   - product-ownership
-  icon: /images/funnel-analysis.jpg
+  icon: /images/funnel-analysis.webp
   people: 2+
   time: 2-10 days
   difficulty: moderate
@@ -55,7 +55,7 @@ The analysis is the final step before decision-making. It aims to produce action
 
 ## Media
 
-![](/images/funnel-analysis.jpg)
+![](/images/funnel-analysis.webp)
 
 ## Links we love
 

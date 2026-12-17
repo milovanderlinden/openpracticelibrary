@@ -10,7 +10,7 @@ extra:
   - manupaisable
   - kattekrab
   mobiusTag: discovery
-  icon: /images/opl-tt-ish2.png
+  icon: /images/opl-tt-ish2.webp
   people: 2+
   time: 1-2 hours
   difficulty: easy

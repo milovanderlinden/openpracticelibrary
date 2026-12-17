@@ -14,7 +14,7 @@ extra:
   - insight
   - learn
   mobiusTag: discovery
-  icon: /images/screenshot-2023-07-25-at-12.27.46.png
+  icon: /images/screenshot-2023-07-25-at-12.27.46.webp
   people: 2+
   time: Depends on the group size but we recommend 30-40 mins including wholesome meaningful discussions
   difficulty: moderate
@@ -85,9 +85,9 @@ This exercise not only sparks creativity but also fosters shared understanding w
 
 ## Media
 
-![](/images/53304703118_e54ff4b2ca_b.jpg)
+![](/images/53304703118_e54ff4b2ca_b.webp)
 
-![](/images/53304463721_1bf0e4f365_b.jpg)
+![](/images/53304463721_1bf0e4f365_b.webp)
 
 ## Links we love
 

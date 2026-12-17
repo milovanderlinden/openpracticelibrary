@@ -10,7 +10,7 @@ extra:
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/wall-of-ideas.jpeg
+  icon: /images/wall-of-ideas.webp
   people: 2+
   time: Constant
   difficulty: easy
@@ -83,11 +83,11 @@ And that's it! Now you have a common place for collaborating to solve problems a
 
 ## Media
 
-![](/images/Spaghetti%20Wall%202.jpeg)
+![](/images/Spaghetti%20Wall%202.webp)
 
-![](/images/Wall-of-Ideas-1--1024x571.jpeg)
+![](/images/Wall-of-Ideas-1--1024x571.webp)
 
-![](/images/Spaghetti%20Wall%203.png)
+![](/images/Spaghetti%20Wall%203.webp)
 
 ## Links we love
 

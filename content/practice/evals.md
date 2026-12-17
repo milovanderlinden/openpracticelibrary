@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/evals.jpg
+  icon: /images/evals.webp
   people: 2+
   difficulty: moderate
   participants: []

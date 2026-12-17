@@ -10,8 +10,8 @@ extra:
   area: delivery-measure-and-learn
   perspectives:
   - product-ownership
-  icon: /images/steve-harvey-702421-unsplash.jpg
-  jumbotron: /images/steve-harvey-702421-unsplash.jpg
+  icon: /images/steve-harvey-702421-unsplash.webp
+  jumbotron: /images/steve-harvey-702421-unsplash.webp
   time: 2-12 weeks
   difficulty: hard
   participants:
@@ -57,7 +57,7 @@ Several variations of Multivari Testing to consider:
 
 ## Media
 
-![](/images/steve-harvey-702421-unsplash.jpg)
+![](/images/steve-harvey-702421-unsplash.webp)
 
 ## Links we love
 

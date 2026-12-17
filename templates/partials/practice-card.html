@@ -1,5 +1,5 @@
 {% set tag = practice.extra.mobiusTag | default(value="foundation") | lower %}
-{% set icon = practice.extra.icon | default(value="/images/opl-logo.png") %}
+{% set icon = practice.extra.icon | default(value="/images/opl-logo.webp") %}
 {% if icon is starting_with(pat="http") %}
 {% set icon_url = icon %}
 {% else %}

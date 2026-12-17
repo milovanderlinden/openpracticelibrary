@@ -10,10 +10,10 @@ extra:
   tags:
   - learn
   mobiusTag: delivery
-  icon: /images/canaryreleaseoriginal.png
+  icon: /images/canaryreleaseoriginal.webp
   participants:
   - DevOps Team
-  jumbotron: /images/julia-craice-974133-unsplash.jpg
+  jumbotron: /images/julia-craice-974133-unsplash.webp
   area: delivery-measure-and-learn
   people: 2+
   time: 2+ hours
@@ -53,7 +53,7 @@ Feature toggles are an enabling practice, which allows for Canary Releases to be
 
 ## Media
 
-![](/images/julia-craice-974133-unsplash.jpg)
+![](/images/julia-craice-974133-unsplash.webp)
 
 {{ <youtube id="FT2O-qLj9Hc" /> }}
 

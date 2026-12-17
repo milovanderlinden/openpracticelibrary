@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/kano.jpg
+  icon: /images/kano.webp
   participants:
   - Product Owner
   - DevOps Team
@@ -62,7 +62,7 @@ The Kano Matrix is used to easily plot the product features and have a discussio
 
 ## Media
 
-![](/images/kano.jpg)
+![](/images/kano.webp)
 
 ## Links we love
 

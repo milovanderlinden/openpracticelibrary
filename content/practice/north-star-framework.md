@@ -11,7 +11,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/northstar-dcp8.2.png
+  icon: /images/northstar-dcp8.2.webp
   time: ''
   difficulty: hard
   participants:
@@ -54,7 +54,7 @@ A team using the North Star Framework identifies a single, meaningful metric and
 
 To help find a North Star, we make use of a simple canvas, such as the one provided in Amplitude's playbook:
 
-![Canvas used to help find a north star metric](/images/north-star-canvas.png)
+![Canvas used to help find a north star metric](/images/north-star-canvas.webp)
 
 Y﻿ou may want to consider several different topics in teams/organizations not experienced with the North Star Framework as a journey to get to a working framework:
 

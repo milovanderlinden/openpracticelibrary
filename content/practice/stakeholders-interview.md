@@ -11,7 +11,7 @@ extra:
   - jordiolive
   tags: []
   mobiusTag: discovery
-  icon: /images/screenshot-2021-02-05-at-16.11.47.png
+  icon: /images/screenshot-2021-02-05-at-16.11.47.webp
 ---
 
 ## What Is
@@ -67,6 +67,6 @@ extra:
 
 ## Media
 
-![](/images/1571500958-stakeholderinterviewguide1.jpg)
+![](/images/1571500958-stakeholderinterviewguide1.webp)
 
 {{ <youtube id="MOlDhx_Wn50" /> }}

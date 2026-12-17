@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/knowledge-sharing-openpracticelibrary.png
+  icon: /images/knowledge-sharing-openpracticelibrary.webp
   people: This practice is effective to team sizes of 4 or more
   time: 15 minutes
   participants: []
@@ -44,4 +44,4 @@ This is a practical way to quickly gather knowledge among the team and gauge wha
 
 Repeat the process. Any items that are covered or are no longer of interest can be pulled into the "discard area".
 
-![Knowledge Sharing board](/images/ks.png)
+![Knowledge Sharing board](/images/ks.webp)

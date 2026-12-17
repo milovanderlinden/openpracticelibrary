@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/checkinclock-openpracticelibrary-kattekrab.png
+  icon: /images/checkinclock-openpracticelibrary-kattekrab.webp
   people: 2+
   time: 5-10 minutes
   difficulty: easy
@@ -52,7 +52,7 @@ If you're pairing this with a standup practice, the following questions are grea
 
 ## Media
 
-![](/images/check-in-clock.jpg)
+![](/images/check-in-clock.webp)
 
 ## Links we love
 

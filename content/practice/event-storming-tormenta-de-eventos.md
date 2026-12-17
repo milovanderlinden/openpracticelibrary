@@ -9,7 +9,7 @@ extra:
   - maggieperera
   - sdstolworthy
   mobiusTag: discovery
-  icon: /images/final_event-storming.png
+  icon: /images/final_event-storming.webp
   time: 4+ hours
   difficulty: hard
   participants: []

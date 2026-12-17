@@ -12,7 +12,7 @@ extra:
   - ilaria66
   - kattekrab
   mobiusTag: foundation
-  icon: /images/emergingarchitecture_original.png
+  icon: /images/emergingarchitecture_original.webp
   participants: []
 ---
 
@@ -77,7 +77,7 @@ See [E﻿vent Storming](/practice/event-storming/) and [Big Picture](/practice/t
 
 ## Media
 
-![](/images/emergingarchitecture-sprint1and2.png)
+![](/images/emergingarchitecture-sprint1and2.webp)
 
 ## Links we love
 

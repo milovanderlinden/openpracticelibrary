@@ -13,7 +13,7 @@ extra:
   area: delivery-measure-and-learn
   tags:
   - measure
-  icon: /images/heuristic-evaluation.png
+  icon: /images/heuristic-evaluation.webp
   people: '2'
   time: 30 minutes
   difficulty: moderate
@@ -61,7 +61,7 @@ Heuristic evaluation is a method for reviewing designs based on ten basic princi
 
 ## Media
 
-![](/images/heuristic%20evaluation.png)
+![](/images/heuristic%20evaluation.webp)
 
 ## Links we love
 

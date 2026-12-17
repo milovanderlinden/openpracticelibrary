@@ -11,7 +11,7 @@ extra:
   - ideate
   - methods
   mobiusTag: foundation
-  icon: /images/collins-lesulie-qph6b7une1k-unsplash.jpg
+  icon: /images/collins-lesulie-qph6b7une1k-unsplash.webp
   participants: []
 ---
 
@@ -122,7 +122,7 @@ A structured framework to **design, analyze, and improve interactions** between 
 
 ## Media
 
-![](/images/OPL-RemoteAF-InterTeamAgreement.png)
+![](/images/OPL-RemoteAF-InterTeamAgreement.webp)
 
 ## Links we love
 

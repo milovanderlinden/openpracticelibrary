@@ -10,7 +10,7 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/7sowhats..jpg
+  icon: /images/7sowhats..webp
   people: 1+
   time: 30 minutes
   difficulty: easy
@@ -45,9 +45,9 @@ By the end of the process, you'll have a much more comprehensive understanding o
 ## Media
 {{ <youtube id="NOokE9zamQY" /> }}
 
-![](/images/TLE-Solution-Analysis-768x456.png)
+![](/images/TLE-Solution-Analysis-768x456.webp)
 
-![](/images/7sowhats..jpg)
+![](/images/7sowhats..webp)
 
 ## Links we love
 

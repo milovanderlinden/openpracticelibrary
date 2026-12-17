@@ -12,7 +12,7 @@ extra:
   - value
   - insight
   mobiusTag: discovery
-  icon: /images/screenshot-2021-04-13-at-12.33.22.png
+  icon: /images/screenshot-2021-04-13-at-12.33.22.webp
   time: Quick pass = 30 minutes, fully completed and validated = several hours
   difficulty: moderate
   participants:
@@ -52,7 +52,7 @@ There is no set way around the canvas that is better than another. It generally 
 
 The first iteration of the canvas may be done with or without the stakeholders. 
 
-![The 5 elements canvas. The elements are: development, operations, leadership, product and architecture](/images/screenshot-2021-04-13-at-12.33.22.png)
+![The 5 elements canvas. The elements are: development, operations, leadership, product and architecture](/images/screenshot-2021-04-13-at-12.33.22.webp)
 
 **Steps:**
 
@@ -81,7 +81,7 @@ Once validated, it is relatively straight forward to use the canvas as a springb
 
 **Example:**
 
-![Example of a completed canvas](/images/5-elements-example.png)
+![Example of a completed canvas](/images/5-elements-example.webp)
 
 ## Links we love
 

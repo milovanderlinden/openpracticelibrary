@@ -9,9 +9,9 @@ extra:
   authors:
   - andresuman
   tags: []
-  jumbotron: /images/kanban-picture-english.png
+  jumbotron: /images/kanban-picture-english.webp
   area: delivery-deliver
-  icon: /images/kanban-picture-english.png
+  icon: /images/kanban-picture-english.webp
   mobiusTag: delivery
 ---
 
@@ -80,4 +80,4 @@ Do not have a column for blocked items. A block is a condition for an item in so
 
 ## Media
 
-![](/images/kanban-picture-english.png)
+![](/images/kanban-picture-english.webp)

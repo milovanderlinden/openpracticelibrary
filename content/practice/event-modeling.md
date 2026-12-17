@@ -11,8 +11,8 @@ extra:
   tags:
   - value
   perspectives: []
-  icon: /images/Event Modeling Tutorial - New frame.jpg
-  jumbotron: /images/Event Modeling Tutorial - New frame.jpg
+  icon: /images/Event Modeling Tutorial - New frame.webp
+  jumbotron: /images/Event Modeling Tutorial - New frame.webp
   jumbotronAlt: An example event model
   people: 1+
   time: 1 afternoon
@@ -42,7 +42,7 @@ To help better understand and model an information system with clarity for all (
 
 ## Media
 
-![](/images/event-modeling-tutorial-new-frame.jpg)
+![](/images/event-modeling-tutorial-new-frame.webp)
 
 ## Links we love
 

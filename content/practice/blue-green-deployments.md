@@ -9,7 +9,7 @@ extra:
   - valyonchev
   tags: []
   mobiusTag: delivery
-  icon: /images/bluegreendeployments-deliver.png
+  icon: /images/bluegreendeployments-deliver.webp
   participants:
   - DevOps Team
   area: delivery-deliver
@@ -24,7 +24,7 @@ extra:
 
 Blue Green Deployment is a technique in software development which relies on two productive environments being available to the team. One of them, let’s call it “green” is operational and takes load from the reverse proxy (load balancer/router). The other environment, let’s call it “blue” is a copy upgraded to a new version.
 
-![Blue Green Deployment](/images/blue-green.jpg)
+![Blue Green Deployment](/images/blue-green.webp)
 
 The team can perform all required task for an upgrade of the product version on the “blue” environment without the rush of downtime. Once the “blue” environment is ready, past all kind of smoke tests and checks, the team simply redirects the reverse proxy (load balancer/router) to point to the “blue” environment.
 
@@ -46,7 +46,7 @@ Check out the following links for steps and more:
 
 ## Media
 
-![](/images/blue-green.jpg)
+![](/images/blue-green.webp)
 
 ## Links we love
 

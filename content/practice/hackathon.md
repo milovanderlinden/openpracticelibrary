@@ -9,7 +9,7 @@ extra:
   - nick-woods
   - marthachittendenmilton
   mobiusTag: discovery
-  icon: /images/problem-3303396_1920.png
+  icon: /images/problem-3303396_1920.webp
   people: '8+ '
   time: At least one day
   difficulty: easy
@@ -99,4 +99,4 @@ The other practices that have been included in the suggested agenda work as grea
 ## Media
 {{ <youtube id="LlqqM1a1GQI" /> }}
 
-![](/images/3ca7cd5c60f428d2993940cf9506748d.png)
+![](/images/3ca7cd5c60f428d2993940cf9506748d.webp)

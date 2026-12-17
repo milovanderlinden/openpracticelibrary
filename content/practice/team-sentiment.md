@@ -12,7 +12,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/teamsentiment_original.png
+  icon: /images/teamsentiment_original.webp
   area: foundation-culture-and-collaboration
   perspectives:
   - facilitation-tips-for-remote-sessions
@@ -60,7 +60,7 @@ Team members are regularly reminded they can change their mood marble at any tim
 
 ## Media
 
-![](/images/team%20sentiment%20mood.png)
+![](/images/team%20sentiment%20mood.webp)
 
 ## Links we love
 

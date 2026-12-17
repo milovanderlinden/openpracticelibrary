@@ -11,7 +11,7 @@ extra:
   - methods
   - culture
   mobiusTag: foundation
-  icon: /images/mentorship-kick-off-open-pattern-mentorship-agreement.jpg
+  icon: /images/mentorship-kick-off-open-pattern-mentorship-agreement.webp
   people: 2+
   difficulty: easy
   participants: []

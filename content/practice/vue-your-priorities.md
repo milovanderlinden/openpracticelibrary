@@ -11,7 +11,7 @@ extra:
   tags:
   - insight
   mobiusTag: options
-  icon: /images/johncutler-vue-miro.png
+  icon: /images/johncutler-vue-miro.webp
   participants: []
 ---
 
@@ -39,7 +39,7 @@ S﻿tep 5 - Reveal the weighted cost of delay (CD3), discuss, and adjust.
 
 ## Media
 
-![](/images/https---substack-post-media.s3.amazonaws.com-public-images-7cd519dd-1d04-4446-9965-ff1db3787b99_1829x1770.png)
+![](/images/https---substack-post-media.s3.amazonaws.com-public-images-7cd519dd-1d04-4446-9965-ff1db3787b99_1829x1770.webp)
 
 ## Links we love
 

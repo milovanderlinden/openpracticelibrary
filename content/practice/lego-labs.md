@@ -12,7 +12,7 @@ extra:
   - culture
   - learn
   mobiusTag: foundation
-  icon: /images/productcon_legolabs_010.png
+  icon: /images/productcon_legolabs_010.webp
   time: 90-120 min
   difficulty: moderate
   participants: []
@@ -88,7 +88,7 @@ First is Discovery of the problem space where participants have an opportunity t
 
 Next give a quick introduction to creating a Product Roadmap and explain the difference between Epics and Features. With insights from Discovery fresh in mind, ask the participants a [How Might We](/practice/hmw/) question to brainstorm out loud the high level build areas for the Colony, which will be the Epics. As ideas are shared, write those onto the 8x6 sticky pad, after ideation consolidate similar topics and collaborate on adding build areas to the Spine of the Roadmap.
 
-![ProductCon - Lego Labs](/images/legolabs-opl_1.png)
+![ProductCon - Lego Labs](/images/legolabs-opl_1.webp)
 
 ##### Facilitating Lego Labs at ProductCon in Los Angeles for a VIP group of conference attendees.
 
@@ -98,7 +98,7 @@ Now that the Colony Epics have been determined, give an overview about working i
 
 Allow participants to self-assign into groups of three based on those roles and choose a Mars build area (Epic) to focus upon. Each product team now has a set amount of time to brainstorm together what they will build as specific Features for the Colony area chosen. These features should be noted on 3x3 sticky and consolidated.
 
-![ProductCon - Lego Labs](/images/legolabs-opl_2.png)
+![ProductCon - Lego Labs](/images/legolabs-opl_2.webp)
 
 ###### The teams ideating feature solutions for their build area.
 
@@ -110,7 +110,7 @@ Allow the teams to add features under the Epic on the roadmap and discuss that t
 
 Once the stack feels relevant provide an introduction to using a simple Kanban board for each team to prioritize a backlog. Discuss that the features on the Roadmap can be translated into User Stories and have the Product Managers on each team prepare to manage completion of each item added to the backlog.
 
-![ProductCon - Lego Labs](/images/legolabs-opl_3.png)
+![ProductCon - Lego Labs](/images/legolabs-opl_3.webp)
 
 ###### Groups adding features to the Roadmap and deciding on stack rank.
 
@@ -120,7 +120,7 @@ Refer to the Mobius Loop handout and explain moving through to the Delivery phas
 
 Detail a basic task list for building prototypes: 1) Build 2) Approve 3) Iterate 4) Repeat. Ensure the group understands the goal is to complete more than one feature / user story from their backlog. Allow teams to deploy the prototypes to the Mars Colony Map after completing a story or provide a couple minutes at the end of the building to do so.
 
-![ProductCon - Lego Labs](/images/legolabs-opl_4.png)
+![ProductCon - Lego Labs](/images/legolabs-opl_4.webp)
 
 ###### People who had never met each other before working closely to create a Lego prototype.
 
@@ -130,7 +130,7 @@ Refer back to the Mobius Loop and discuss the Options pivot, this is the time wh
 
 Allow the Colonists to study the work and think out loud about what they see or do not see. Product Owners should be sure to point out any reminders about the vision or goals. Teams can then ask clarifying questions about the feedback received. Talk to the group about developing actionable insights from user feedback, and ensure it is understood how that will inform iterations in the next sprint.
 
-![ProductCon - Lego Labs](/images/legolabs-opl_5.png)
+![ProductCon - Lego Labs](/images/legolabs-opl_5.webp)
 
 ###### Gathering feedback from the Colonists and Product Owners for iteration planning.
 
@@ -140,7 +140,7 @@ Note: Most groups will immediately notice the holistic view of how each separate
 
 At this point teams should be comfortable with the sprint process and some may be ahead of the group in planning out iterations for the prototypes. Before jumping in, ensure the teams are thinking about any Hangover Work that did not get done from the first sprint. This can be incorporated into what is built next.
 
-![ProductCon - Lego Labs](/images/legolabs-opl_6.png)
+![ProductCon - Lego Labs](/images/legolabs-opl_6.webp)
 
 ###### The full workshop room with Roadmap on the left side windows and Kanban board on the right.
 
@@ -148,7 +148,7 @@ At this point teams should be comfortable with the sprint process and some may b
 
 In true agile fashion, the workshop shall end with a [Retrospective](/practice/retrospectives/) for team reflection on what was learned and effectiveness of the session. Please also take time to admire how much creativity and dedication went into building an amazing lego Colony on Mars. If time is running short, consider a simple retrospective style such as Plus/Delta.
 
-![ProductCon - Lego Labs](/images/productcon_legolabs_021.png)
+![ProductCon - Lego Labs](/images/productcon_legolabs_021.webp)
 
 ###### The Colony prototypes added to Mars map with notes to identify features.
 
@@ -164,21 +164,21 @@ The online lego modeling platform [mecabricks.com](https://www.mecabricks.com/) 
 
 ## Media
 
-![](/images/ProductCon_LegoLabs_03.png)
+![](/images/ProductCon_LegoLabs_03.webp)
 
-![](/images/1601421518473-2W585GR9N7J44INP3UJJ.png)
+![](/images/1601421518473-2W585GR9N7J44INP3UJJ.webp)
 
-![](/images/ProductCon_LegoLabs_07.png)
+![](/images/ProductCon_LegoLabs_07.webp)
 
-![](/images/ProductCon_LegoLabs_09.png)
+![](/images/ProductCon_LegoLabs_09.webp)
 
-![](/images/1601421602773-VFM20NHOCKFYWR3N7MDY.png)
+![](/images/1601421602773-VFM20NHOCKFYWR3N7MDY.webp)
 
-![](/images/ProductCon_LegoLabs_016.png)
+![](/images/ProductCon_LegoLabs_016.webp)
 
-![](/images/ProductCon_LegoLabs_019.png)
+![](/images/ProductCon_LegoLabs_019.webp)
 
-![](/images/ProductCon_LegoLabs_020.png)
+![](/images/ProductCon_LegoLabs_020.webp)
 
 ## Links we love
 

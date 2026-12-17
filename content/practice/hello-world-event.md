@@ -10,7 +10,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/hello-world.png
+  icon: /images/hello-world.webp
   people: minimum 2 peers
   time: 20-30 min
   difficulty: easy

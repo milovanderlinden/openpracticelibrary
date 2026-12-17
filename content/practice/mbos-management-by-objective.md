@@ -8,7 +8,7 @@ extra:
   authors:
   - ellie-hill
   mobiusTag: discovery
-  icon: /images/mbos.jpeg
+  icon: /images/mbos.webp
   participants: []
 ---
 

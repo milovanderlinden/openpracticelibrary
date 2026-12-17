@@ -8,7 +8,7 @@ extra:
   authors:
   - ellie-hill
   mobiusTag: discovery
-  icon: /images/group-333.png
+  icon: /images/group-333.webp
   participants: []
 ---
 

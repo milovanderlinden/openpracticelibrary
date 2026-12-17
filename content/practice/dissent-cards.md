@@ -11,7 +11,7 @@ extra:
   - ideate
   - insight
   mobiusTag: options
-  icon: /images/potatoes-1585060_1920.jpg
+  icon: /images/potatoes-1585060_1920.webp
   people: 3+
   difficulty: moderate
   participants: []

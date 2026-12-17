@@ -11,13 +11,13 @@ extra:
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/service_design_blueprint.png
+  icon: /images/service_design_blueprint.webp
   participants:
   - Facilitator(s)
   - Product Team
   - Development Team
   - Business Stakeholder(s)
-  jumbotron: /images/service_design_blueprint.png
+  jumbotron: /images/service_design_blueprint.webp
   area: discovery-loop-why
   people: 3+
   time: 4+ Hours
@@ -62,7 +62,7 @@ Secondary elements such as these can be added as needed:
 
   The example below is a simple overview for the end result of a Service Blueprint. The chart typically begins as a whiteboard sketch and will iterate toward a more refined design. If it suites the project team a digital template could also be completed for this activity.
 
-![service blueprint template](/images/service_design_blueprint.png)
+![service blueprint template](/images/service_design_blueprint.webp)
 
 NOTE: Multiple users are usually added to the People actions because more than one user is often needed to complete a process step. A couple users make for a simple blueprint in a quick amount of activity time, while an increased number of users make for a more complex blueprint which will take longer to create.
 
@@ -180,11 +180,11 @@ These are some examples of highly recommended practices that will help you to ge
 
 ## Media
 
-![](/images/blueprint_concept_sketch.jpg)
+![](/images/blueprint_concept_sketch.webp)
 
-![](/images/service_design_blueprint.png)
+![](/images/service_design_blueprint.webp)
 
-![](/images/51321977279_2681bec389_h.jpg)
+![](/images/51321977279_2681bec389_h.webp)
 
 ## Links we love
 

@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/chase-the-state.jpg
+  icon: /images/chase-the-state.webp
   people: 1-9 people
   time: 30-60 mins
   difficulty: moderate

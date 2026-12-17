@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/mood-marbles.jpeg
+  icon: /images/mood-marbles.webp
   people: 2-100+
   time: Ongoing
   difficulty: easy
@@ -61,9 +61,9 @@ Providing an anonymous means for team members to communicate how they're feeling
 ## Media
 {{ <youtube id="dtcKaVoKj2A" /> }}
 
-![](/images/Mood%20Marbles%20Template.png)
+![](/images/Mood%20Marbles%20Template.webp)
 
-![](/images/Mood%20Marbles.jpeg)
+![](/images/Mood%20Marbles.webp)
 
 ## Links we love
 

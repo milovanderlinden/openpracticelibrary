@@ -11,7 +11,7 @@ extra:
   tags:
   - learn
   mobiusTag: delivery
-  icon: /images/design-retro-active.jpeg
+  icon: /images/design-retro-active.webp
   people: 5+
   time: 1 hour
   difficulty: hard
@@ -54,4 +54,4 @@ Similar to a traditional retro - this is an opportunity to take a break, ideate 
 
 ## Media
 
-![](/images/Design%20Retro%20Active%20Example.png)
+![](/images/Design%20Retro%20Active%20Example.webp)

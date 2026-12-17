@@ -12,7 +12,7 @@ extra:
   tags:
   - value
   mobiusTag: foundation
-  icon: /images/prioritysliders_original.png
+  icon: /images/prioritysliders_original.webp
   participants:
   - Development Team
   - Product Owner
@@ -35,7 +35,7 @@ extra:
 
 * A practice that increases the autonomy of teams (see decision making below)
 
-Whiteboard with words such as "user experience" and "security". Next to each word, there is a sticky note with a number. (/images/final_priority-sliders.png)
+Whiteboard with words such as "user experience" and "security". Next to each word, there is a sticky note with a number. (/images/final_priority-sliders.webp)
 
 ## Why Do
 
@@ -79,9 +79,9 @@ Steps:
 
 ## Media
 
-![](/images/Priority%20Sliders.jpg)
+![](/images/Priority%20Sliders.webp)
 
-![](/images/final_priority-sliders.png)
+![](/images/final_priority-sliders.webp)
 
 ## Links we love
 

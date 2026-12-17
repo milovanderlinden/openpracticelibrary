@@ -11,7 +11,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/steps.jpg
+  icon: /images/steps.webp
   people: 5+
   time: 20 Minutes
   difficulty: easy

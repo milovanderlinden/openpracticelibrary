@@ -10,7 +10,7 @@ extra:
   tags:
   - measure
   mobiusTag: discovery
-  icon: /images/rice-scoring-method-2x-1024x536.jpg
+  icon: /images/rice-scoring-method-2x-1024x536.webp
   people: 2+
   participants: []
 ---
@@ -61,9 +61,9 @@ The RICE s is a simple technique used to scoring Model **prioritize projects or 
 
 ## Media
 
-![](/images/rice-formula.png)
+![](/images/rice-formula.webp)
 
-![](/images/rice-scoring-method-2x-1024x536.jpg)
+![](/images/rice-scoring-method-2x-1024x536.webp)
 
 ## Links we love
 

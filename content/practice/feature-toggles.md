@@ -10,11 +10,11 @@ extra:
   - tenfourty
   tags: []
   mobiusTag: options
-  icon: /images/featureflagoriginal.png
+  icon: /images/featureflagoriginal.webp
   participants:
   - Product Owner
   - Product Team
-  jumbotron: /images/karim-manjra-1136416-unsplash.jpg
+  jumbotron: /images/karim-manjra-1136416-unsplash.webp
   area: foundation-technical
   people: 1+
   time: 1+ hours
@@ -67,15 +67,15 @@ Effectively feature flags allow us to separate deployment of our code from featu
 - **Permissioning Flags** are used to change the features or product experience that certain users receive. For example we may have a set of "premium" features which we only toggle on for our paying customers. Or perhaps we have a set of "alpha" features which are only available to internal users and another set of "beta" features which are only available to internal users plus beta users.
 
 These flag types can be summarised by the following image.
-![These flag types can be summarised by the following image.](/images/fowler_feature_toggles.png)
+![These flag types can be summarised by the following image.](/images/fowler_feature_toggles.webp)
 ### Why & How to combine it with other practices?
 The Feature Toggles can greatly complement and make easier the implementation of practices like [A/B Testing](/practice/split-testing-a-b-testing/), [Canary Release](/practice/canary-release/), [Dark Launches](/practice/dark-launches/) in which the Feature Toggle is used to activate the “new” feature or version for a certain group/part of users. It is essential to the implementation of [Design of experiments](/practice/design-of-experiments/) practice.
 
 ## Media
 
-![](/images/karim-manjra-1136416-unsplash.jpg)
+![](/images/karim-manjra-1136416-unsplash.webp)
 
-![](/images/fowler_feature_toggles.png)
+![](/images/fowler_feature_toggles.webp)
 
 ## Links we love
 

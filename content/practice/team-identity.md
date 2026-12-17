@@ -12,7 +12,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/teamidentity_original.png
+  icon: /images/teamidentity_original.webp
   difficulty: easy
   participants: []
 ---
@@ -46,9 +46,9 @@ This is a process that requires intentional effort and ongoing commitment from a
 
 ## Media
 
-![](/images/team-identity.png)
+![](/images/team-identity.webp)
 
-![](/images/team-identity-t-shirt.png)
+![](/images/team-identity-t-shirt.webp)
 
 ## Links we love
 

@@ -13,7 +13,7 @@ extra:
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/odf.png
+  icon: /images/odf.webp
   participants: []
 ---
 
@@ -74,19 +74,19 @@ Communities form around a common purpose. They bring together diverse ideas and 
 
 ## Media
 
-![](/images/a03.png)
+![](/images/a03.webp)
 
-![](/images/a04.png)
+![](/images/a04.webp)
 
-![](/images/a05.png)
+![](/images/a05.webp)
 
-![](/images/a07.png)
+![](/images/a07.webp)
 
-![](/images/a08.png)
+![](/images/a08.webp)
 
-![](/images/a09.png)
+![](/images/a09.webp)
 
-![](/images/a10.png)
+![](/images/a10.webp)
 
 ## Links we love
 

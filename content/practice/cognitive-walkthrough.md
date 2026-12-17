@@ -12,7 +12,7 @@ extra:
   - learn
   - value
   mobiusTag: discovery
-  icon: /images/inclusive.jpeg
+  icon: /images/inclusive.webp
   difficulty: moderate
   participants: []
 ---

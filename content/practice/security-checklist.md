@@ -10,7 +10,7 @@ extra:
   tags:
   - learn
   mobiusTag: delivery
-  icon: /images/glenn-carstens-peters-rlw-uc03gwc-unsplash.jpg
+  icon: /images/glenn-carstens-peters-rlw-uc03gwc-unsplash.webp
   participants: []
 ---
 
@@ -114,7 +114,7 @@ Cover photo by [Glenn Carstens-Peters](https://unsplash.com/@glenncarstenspeters
 
 ## Media
 
-![](/images/photo-1484480974693-6ca0a78fb36b.jpg)
+![](/images/photo-1484480974693-6ca0a78fb36b.webp)
 
 ## Links we love
 

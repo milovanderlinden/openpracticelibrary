@@ -16,8 +16,8 @@ extra:
   - ideate
   perspectives:
   - product-ownership
-  icon: /images/pre-mortem.jpg
-  jumbotron: /images/matt-botsford-680057-unsplash.jpg
+  icon: /images/pre-mortem.webp
+  jumbotron: /images/matt-botsford-680057-unsplash.webp
   people: 3+
   time: 30-60 min
   difficulty: easy
@@ -62,7 +62,7 @@ It can provide a good approach for [retrospectives](/practice/retrospectives/) t
 
 ## Media
 
-![](/images/pre-mortem.jpg)
+![](/images/pre-mortem.webp)
 
 ## Links we love
 

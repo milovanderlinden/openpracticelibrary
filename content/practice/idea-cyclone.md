@@ -10,7 +10,7 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/gemini_generated_image_93ayif93ayif93ay.jpeg
+  icon: /images/gemini_generated_image_93ayif93ayif93ay.webp
   people: 4to30
   time: 60 to 75 mins
   difficulty: moderate

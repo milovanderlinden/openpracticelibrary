@@ -11,7 +11,7 @@ extra:
   - mtakane
   tags: []
   mobiusTag: discovery
-  icon: /images/all-icons_-start-end.png
+  icon: /images/all-icons_-start-end.webp
   area: discovery-loop-why
   people: 3+
   time: 30 - 60 mins
@@ -71,7 +71,7 @@ Start At The End is a simple exercise to identify a set of assumptions which mus
 
 ## Media
 
-![](/images/Discovery%20-%20Start%20At%20The%20End%20-%20Open%20Practice%20Library.png)
+![](/images/Discovery%20-%20Start%20At%20The%20End%20-%20Open%20Practice%20Library.webp)
 
 ## Links we love
 

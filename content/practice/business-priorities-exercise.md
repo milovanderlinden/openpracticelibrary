@@ -11,11 +11,11 @@ extra:
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/img_0713-3.jpg
+  icon: /images/img_0713-3.webp
   time: 60 Mins
   participants:
   - Business Decision Makers
-  jumbotron: /images/img_0713-3.jpg
+  jumbotron: /images/img_0713-3.webp
   area: discovery-loop-why
   people: 1-2
   perspectives: []
@@ -53,4 +53,4 @@ As a next step, try out the Priority Slider to understand which challenges and h
 
 ## Media
 
-![](/images/img_0713-3.jpg)
+![](/images/img_0713-3.webp)

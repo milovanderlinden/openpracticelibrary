@@ -10,7 +10,7 @@ extra:
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/speam-activities.jpg
+  icon: /images/speam-activities.webp
   participants: []
 ---
 
@@ -74,4 +74,4 @@ C﻿learly, there will be many hyperlinks between contents in different sections
 
 ## Media
 
-![](/images/organum_bh2.jpg)
+![](/images/organum_bh2.webp)

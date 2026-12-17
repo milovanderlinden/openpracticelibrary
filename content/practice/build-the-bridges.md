@@ -10,7 +10,7 @@ extra:
   tags:
   - learn
   mobiusTag: foundation
-  icon: /images/1.png
+  icon: /images/1.webp
   time: 1h30/2h
   difficulty: easy
   participants: []
@@ -83,7 +83,7 @@ The colors of the bricks represent the quality of the link :
 
 ## Media
 
-![](/images/OPL-BuildBridges.png)
+![](/images/OPL-BuildBridges.webp)
 
 ## Links we love
 

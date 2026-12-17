@@ -7,7 +7,7 @@ extra:
   subtitle: Understanding open organisation definition
   authors:
   - shabnoorshah
-  jumbotron: /images/openorg_def_banner_1.jpg
+  jumbotron: /images/openorg_def_banner_1.webp
 ---
 
 ## What is it?

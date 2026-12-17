@@ -9,7 +9,7 @@ extra:
   - ilaria66
   - mvmaestri
   - jonathanjohnston
-  jumbotron: /images/1280px-home_sweet_studio.jpg
+  jumbotron: /images/1280px-home_sweet_studio.webp
 ---
 
 ## What is it?

@@ -9,12 +9,12 @@ extra:
   - kartiknarayanan
   tags: []
   mobiusTag: delivery
-  icon: /images/story-kickoff.jpeg
+  icon: /images/story-kickoff.webp
   participants:
   - 'Mandatory: Product Owner/BAs'
   - 'Developer Pair Optional: Quality Analyst'
   - Others
-  jumbotron: /images/kickoff.jpg
+  jumbotron: /images/kickoff.webp
   area: delivery-deliver
   people: 3+
   time: 1-20 minutes
@@ -77,4 +77,4 @@ A story kick-off gives the opportunity to both refresh the need as well as perfo
 
 ## Media
 
-![](/images/User-Story-Kick-off-Improve-Quality.png)
+![](/images/User-Story-Kick-off-Improve-Quality.webp)

@@ -8,7 +8,7 @@ extra:
   authors:
   - aspanner
   mobiusTag: foundation
-  icon: /images/means2end.png
+  icon: /images/means2end.webp
   difficulty: hard
   participants: []
 ---
@@ -44,4 +44,4 @@ Existing projects can now be mapped to the tactics section to validate your stra
 
 ## Media
 
-![](/images/means2end.png)
+![](/images/means2end.webp)

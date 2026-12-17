@@ -8,7 +8,7 @@ extra:
   authors:
   - aspanner
   mobiusTag: discovery
-  icon: /images/dominatingforces.png
+  icon: /images/dominatingforces.webp
   people: 3+
   time: 2 hrs
   difficulty: hard
@@ -55,4 +55,4 @@ After the goals and strategies have been agreed upon the facilitator can allow b
 
 ## Media
 
-![](/images/Figure-2.-Relating-Strategic-Themes-Legacy-Mindsets-and-Agile-Goals.jpg)
+![](/images/Figure-2.-Relating-Strategic-Themes-Legacy-Mindsets-and-Agile-Goals.webp)

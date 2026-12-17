@@ -12,7 +12,7 @@ extra:
   - culture
   - methods
   mobiusTag: discovery
-  icon: /images/p2p-worksheet-liberating-structures.jpeg
+  icon: /images/p2p-worksheet-liberating-structures.webp
   people: 2+
   difficulty: moderate
   participants: []
@@ -121,9 +121,9 @@ V﻿isit : <https://www.liberatingstructures.com/33-purpose-to-practice-p2p/>
 
 ## Media
 
-![](/images/User%2BGroup%2BP2P.jpg)
+![](/images/User%2BGroup%2BP2P.webp)
 
-![](/images/Slide30.jpg)
+![](/images/Slide30.webp)
 
 ## Links we love
 
