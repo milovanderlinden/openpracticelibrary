@@ -1,0 +1,64 @@
+# Publishes a preview of the site on GitHub Pages, at https://<owner>.github.io/<repository>/,
+# so others can look at changes before they go to the real site.
+name: Preview on GitHub Pages
+
+on:
+  push:
+    branches: [main, practice-pages-rewrite]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push replaces a deployment that is still waiting.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the search index dependency
+        run: pip install pyyaml
+
+      - name: Build the site
+        run: ./scripts/build.sh
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      # The site links with root paths (/images/...), but a project site lives under /<repository>/.
+      - name: Move links under the Pages path
+        run: python3 scripts/rebase-paths.py "${{ steps.pages.outputs.base_path }}" public
+
+      # A preview should not compete with the real site in search engines.
+      - name: Keep search engines out
+        run: printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
