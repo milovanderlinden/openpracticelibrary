@@ -555,19 +555,19 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/fist-of-five-voting-method.webp",
+      "icon": "/images/confidence-voting-illustration.webp",
       "people": "2+",
       "time": "1 minute",
       "difficulty": "easy"
     },
     {
       "title": "Container",
-      "subtitle": "A software package that contains everything the software needs to run. ",
+      "subtitle": "A software package that contains everything the software needs to run.",
       "slug": "containers",
       "path": "/practice/containers/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/containers-png.webp",
+      "icon": "/images/containers-illustration.webp",
       "people": "1",
       "time": "Ongoing",
       "difficulty": "moderate"

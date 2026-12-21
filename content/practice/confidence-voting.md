@@ -3,6 +3,7 @@ title: Confidence Voting
 template: practice.html
 lang: en
 date: '2018-08-10T11:25:16+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Gains consensus around a team's agreement or disagreement on the current activity, event or questions
   authors:
@@ -10,10 +11,23 @@ extra:
   - mtakane
   - theisey
   - shaypeleg
+  - milovanderlinden
+  contributors:
+  - author: tdbeattie
+    date: '2018-08-10'
+  - author: mtakane
+    date: '2018-08-10'
+  - author: theisey
+    date: '2018-08-10'
+  - author: shaypeleg
+    date: '2018-08-10'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/fist-of-five-voting-method.webp
+  icon: /images/confidence-voting-illustration.webp
+  jumbotronAlt: Six people raise one hand each, showing different votes, from a fist to an open hand with five fingers. Above them, a speech bubble says 1, 2, 3!
   difficulty: easy
   participants:
   - Anybody
@@ -22,85 +36,134 @@ extra:
   time: 1 minute
 ---
 
-## What Is
+## Introduction
 
-* A practice that gains consensus around a team's agreement or disagreement on the current activity, event or questions
+Confidence voting is a quick way to find out where a group stands. At the count of three, everyone raises a hand and shows, with zero to five fingers, how confident they are: in an idea, in their understanding of a topic, or in their ability to get something done. A fist means no confidence at all; an open hand means full confidence. The practice is also known as *fist of five*.
 
-* A group voting on how confident they are in doing something or learning something
+It works as a check-in, as a safety check, and as a way to reach a decision. In a minute, the whole group has spoken, and you can see at a glance whether you're ready to move on, or what still needs to be addressed.
 
-* A safety check
+The technique was popularised by Jean Tabaka in her book [Collaboration Explained](https://search.worldcat.org/title/Collaboration-explained-:-facilitation-skills-for-software-project-leaders/oclc/61703948).
 
-## Why Do
+## Why?
 
-* Builds a consensus for team agreement to progress or not progress
+- **Build consensus.** It shows whether the team agrees to go ahead, or not, before anyone acts on an assumption.
+- **Hear everyone.** Everyone votes at the same time, so the vote is democratic, and nobody waits to see what the others do. That reduces the tendency for the loudest voice in the room to dominate.
+- **Measure, then talk.** The vote gives a quick, quantitative picture of where the group collectively stands, and a framework for the conversation that follows.
+- **Fast.** It only takes a minute or two.
 
-* A facilitator will conduct the vote. As a topic discussion concludes, the facilitator will ask the participants to vote how confident they are on understanding the topic, the ability to execute, and sufficent resources and time.
+## In practice
 
-* At the count of 3, all participants will raise their hand and raise fingers indicating their confidence: 1 for low, 5 for high and 2, 3 or 4 for anything in between.
+### The scale
 
-*  In the end the facilitator will count the votes and open a discussion on what is yet to be cleared or addressed before moving on to the next topic.
+<div class="practice-example practice-example--wide">
+<img src="/images/confidence-voting-scale.webp" alt="The six votes, each with a hand. 0, a fist: no way, I block this decision. 1 finger: serious reservations; resolve them first. 2 fingers: some concerns, but I'll go along. 3 fingers: I will support the idea. 4 fingers: I like this idea, sounds good. 5 fingers, an open hand: absolutely, I'll champion it" loading="lazy">
+<div>
 
-## How To
+#### From a fist to five
 
-**Determine the goal:** You can use confidence voting to check in on a topic with the group, to build consensus on a topic, or to move forward on a topic on which you're stuck. Choose one goal.
+- **0, a fist:** no way, terrible choice, I will not go along with it. A fist blocks consensus. If you are voting to decide and move forward, explain this clearly beforehand.
+- **1 finger:** I have serious reservations. I vote to move forward, but I'd prefer to resolve the concerns before supporting it.
+- **2 fingers:** I have some concerns, but I'll go along and try it.
+- **3 fingers:** I will support the idea.
+- **4 fingers:** I like this idea, sounds good.
+- **5 fingers:** absolutely, best idea ever! I'll champion it.
 
-**Suggest the practice:** "I've got a suggestion: let's try using confidence voting for this scenario. We can use it to (*pick one:* check-in || gain consensus || move forward). It only takes a couple minutes. We'll be able to quickly hear from everyone in the room in a democratic way, and take a quantitative measurement of where we collectively stand. I can facilitate. Any objections to us doing it -- right now?"
+</div>
+</div>
 
-**Explain the practice:** "It's pretty simple: I want you to think of a score from zero to five, which represents your point of view on the current topic at hand. A vote of zero (*facilitator shows a closed fist, held above their head)* is a vote of no confidence; a five (*facilitator shows open hand)* represents full confidence. We'll count to three, and then everyone will show their vote at the same time, raising their hands above their head. I'll then tally up the average, and then I'll guide the discussion on how we arrived at our votes. Any questions before we begin?"
+### Running a vote
 
-*It's vital that you capture the vote first, before allowing any discussion on the topic itself. Capturing the vote first ensures that you actually get around to capturing it, and ensures that you prioritize hearing from everyone in a democratic fashion. And, capturing the vote first will then provide a framework for facilitating the subsequent conversation in a way that can reduce the tendency for the 'loudest voice in the room' to dominate.*
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/confidence-voting-goal.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1 · Choose a goal</p>
 
-**State the question**: "So, the question at hand is: should we do Indian food for dinner tonight? Get your vote in your head and get ready to show your score on the count of three, ready?"
+Check in, gain consensus, or move forward.
 
-**Count**: 1, 2, 3, vote!
+</div>
+<div class="practice-stage">
+<img src="/images/confidence-voting-question.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2 · State the question</p>
 
-*Everyone votes at the same time and hands must be held high. This may seem trivial but, for more contentious topics (although this could be one), it is important that people do not look to others in the room to see how to vote.*
+Suggest and explain the practice first.
 
-*Each person votes by holding up 0, 1, 2, 3, 4, or 5 fingers.*
+</div>
+<div class="practice-stage">
+<img src="/images/confidence-voting-vote.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3 · 1, 2, 3, vote!</p>
 
-*The facilitator (or vote caller) looks around the room and quickly tallies the votes.  The votes breakdown like this:*
+Everyone at once, hands held high.
 
-**0 fingers (a fist)**: No way, terrible choice, I will not go along with it. A way to block consensus. If you are running a vote to decide and move forward, it is vital that you explain that fists are the way to block consensus.
+</div>
+<div class="practice-stage">
+<img src="/images/confidence-voting-act.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4 · Act on the result</p>
 
-**1 finger**: I have serious reservations with this idea, but I vote to move forward, but I’d prefer to resolve the concerns before supporting it.
+Tally the votes, then talk.
 
-**2 fingers**: I have some concerns, but I’ll go along and try it.
+</div>
+</div>
 
-**3 fingers**: I will support the idea.
+<div class="practice-steps">
 
-**4 fingers**: I like this idea, sounds good.
+1. **Determine the goal.** You can use confidence voting to check in with the group on a topic, to build consensus, or to move forward on a topic you're stuck on. Choose one.
+2. **Suggest the practice.** For example: *"I've got a suggestion: let's try confidence voting for this. We can use it to check in. It only takes a couple of minutes, we'll quickly hear from everyone in a democratic way, and we'll get a measurement of where we collectively stand. I can facilitate. Any objections to doing it, right now?"*
+3. **Explain the practice.** For example: *"It's simple. Think of a score from zero to five for your point of view on the topic. Zero"* (show a closed fist, above your head) *"is a vote of no confidence. Five"* (show an open hand) *"is full confidence. We'll count to three, and then everyone shows their vote at the same time, with their hand above their head. I'll tally the average, and then we'll talk about how we arrived at our votes. Any questions?"*
+4. **State the question.** For example: *"So, the question is: should we have Indian food for dinner tonight? Get your vote in your head, and get ready to show it on the count of three."*
+5. **Count: 1, 2, 3, vote!** Everyone votes at the same time, with their hand held high. This may seem trivial, but for more contentious topics it matters: people shouldn't look at others to decide how to vote. Quickly look around the room, and tally the votes.
+6. **Take the next step,** based on the goal of the vote (see below).
 
-**5 fingers**: Absolutely, best idea ever! I’ll champion it.
+</div>
 
-Based on the goal of the vote (as noted above), the facilitator takes the next step:
+**Capture the vote first, before any discussion of the topic itself.** That way you make sure the vote actually happens, you hear from everyone in a democratic way, and the vote gives you a framework for the conversation that follows.
 
-**Goal**: **Check-in** — The facilitator announces the results, uses the results to adjust the session, make changes, start a discussion, or other actions based on how the vote went and how he/she sees the process progressing. Was the vote what you expected? Different? Do you believe changes are required?
+### Three goals, three next steps
 
-For example:
+<div class="practice-options practice-options--three">
+<div>
+<img src="/images/confidence-voting-checkin.webp" alt="Three people raise hands with three, four and three fingers. A speech bubble asks: how are we?" loading="lazy">
 
-"We're doing this vote to check-in on things. Our average was 3.2, which means, on average, the team is feeling good about things. Was this result what you had expected? Different? Do you believe changes are required?"
+#### Check in
 
-**Goal**: **Learn and gain consensus** — If you have some 0s, 1s, or 2s, ask for reasons. What reservations do they have? You ask for a brief summary or a bottom-line of the reasons. Ask for other bottom-line comment from others. Then call another vote. You may learn new information to restate the question and vote again.
+Announce the results, and use them to adjust the session, make changes or start a discussion. Was the vote what you expected? Different? Are changes needed?
 
-For example:
+*"We're doing this vote to check in. Our average was 3.2, which means that the team feels good about things, on average. Was this what you expected?"*
 
-"Our average was 4.2, which means, on average, the team likes this idea. And I saw a few outliers -- a couple of you scored it as zero. Let's hear from one of the outliers -- can you briefly share the summary reason behind your vote?"
+</div>
+<div>
+<img src="/images/confidence-voting-consensus.webp" alt="Four people raise their hands. Three show four or five fingers; one shows a fist, which is circled. A speech bubble asks: why the fist?" loading="lazy">
 
-**Goal**: **Vote and move forward** — If everyone has fingers up, that is a yes. If everyone has a fist up, that is a clear no. If there is a mix, it is a winner take all, number of hands with fists, vs. number of hands with fingers up (1 thru 5).
+#### Learn and gain consensus
 
-For example:
+If you see some 0s, 1s or 2s, ask for the reasons: a brief summary, the bottom line. Ask others for their bottom line too. Then vote again; you may learn enough to restate the question first.
 
-"We're doing this to vote and move forward. Our team had a mixture of fists and fingers, but there were more fists (no confidence) than fingers. In this situation, winner takes all, and fists are the winners, so we've decided against the proposal. I'll record the results of the vote as our decision. If we ever need to revisit this decision because our situation has changed, we can quickly run it again. For now, we need to recognize that we've reached our decision with some disagreement, and it's important that we commit to it and move forward."
+*"Our average was 4.2, so on average the team likes this idea. But I saw a couple of zeros. Can one of you briefly share the reason behind your vote?"*
 
-A variation on the **vote and move forward** approach is to pre-announce a cutoff score that would automatically advance or defeat the agenda topic (i.e. "2 or below means we don't move forward; anything above 2 is a go"), calculate the average score, and use the result to quickly move forward.
+</div>
+<div>
+<img src="/images/confidence-voting-forward.webp" alt="Two cards. On the left, an orange fist, labelled 2 fists. On the right, a green hand with fingers up, labelled 5 hands, outlined because it wins" loading="lazy">
 
+#### Vote and move forward
 
+If everyone shows fingers, it's a yes. If everyone shows a fist, it's a clear no. If it's mixed, the winner takes all: count the fists against the hands with fingers up.
 
-*This technique was popularized by Jean Tabaka in her book [Collaboration Explained](https://search.worldcat.org/title/Collaboration-explained-:-facilitation-skills-for-software-project-leaders/oclc/61703948)*
+*"There were more fists than fingers, so we've decided against the proposal. We reached this with some disagreement, and it's important that we commit to it. If our situation changes, we can quickly vote again."*
 
-## Media
+</div>
+</div>
 
-![](/images/fist-of-five-voting-method.webp)
+A variation on *vote and move forward*: announce a cut-off score beforehand, for example "2 or below means we don't go ahead; anything above 2 is a go". Then calculate the average, and use the result to move forward quickly.
+
+<div class="practice-example practice-example--wide">
+<img src="/images/confidence-voting-example.webp" alt="An example vote on the question: should we release on Friday? Seven people vote: Ana 4, Ben 4, Chen 5, Dev 3, Eva 1, Femi 4 and Gus 0. Eva's and Gus's votes are outlined. The average is 3.0" loading="lazy">
+<div>
+
+#### Look beyond the average
+
+An example vote. The average of 3.0 suggests the team supports a Friday release. But Eva has serious reservations, and Gus shows a fist, which blocks the decision. Before you move on, ask them for their reasons. They may know something the rest of the team doesn't.
+
+</div>
+</div>
 
 ## Links we love
 
