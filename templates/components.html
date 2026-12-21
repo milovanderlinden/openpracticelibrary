@@ -91,6 +91,13 @@
 </div></div>
 {%- endcomponent youtube %}
 
+{#- A card for a video on Vimeo, in the same style as the youtube component. -#}
+{% component vimeo(id, title="") -%}
+<div class="video-card"><svg class="video-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9v6l5-3z"/></svg><div class="video-card__body"><span class="video-card__title">{{ title | default(value="Video") }}</span>
+<a href="https://vimeo.com/{{ id }}" target="_blank" rel="noopener noreferrer">Watch on Vimeo</a>
+</div></div>
+{%- endcomponent vimeo %}
+
 {% component content_circle(img="", title="", stat="", label="", text="") %}
 <div class="content-circle">
 {%- if img -%}

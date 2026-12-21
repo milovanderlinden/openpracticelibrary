@@ -1,4 +1,4 @@
-// Click an image in an article (or the practice header) to see it large. Arrow keys go to the
+// Click an image in an article to see it large (not the header image of a practice). Arrow keys go to the
 // previous and next image, Escape or a click closes it.
 (function () {
   const script = document.currentScript;
@@ -11,7 +11,7 @@
   // Images, and links in an article that point to an image (such as "see the whole canvas").
   const isImageLink = (a) => /\.(webp|png|jpe?g|gif|svg|avif)$/i.test(new URL(a.href, location.href).pathname);
   const images = Array.from(
-    document.querySelectorAll(".prose-opl img, .practice-hero__media img, .prose-opl a[href]"),
+    document.querySelectorAll(".prose-opl img, .prose-opl a[href]"),
   ).filter((el) =>
     el.tagName === "A" ? isImageLink(el) : !el.closest("a, .practice-element, .practice-stage"),
   );

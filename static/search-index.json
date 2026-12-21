@@ -309,7 +309,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/burndown_original.webp",
+      "icon": "/images/burndown-illustration.webp",
       "people": "2+",
       "time": "5-10 minutes",
       "difficulty": "moderate"
@@ -323,7 +323,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/dall-e-2024-01-17-11.39.57-a-realistic-and-detailed-burnup-chart-used-in-project-management.-the-chart-should-include-a-horizontal-axis-labeled-time-and-a-vertical-axis-labele.webp",
+      "icon": "/images/burnup-chart-illustration.webp",
       "difficulty": "moderate"
     },
     {
@@ -335,7 +335,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/img_0713-3.webp",
+      "icon": "/images/business-priorities-exercise-illustration.webp",
       "people": "1-2",
       "time": "60 Mins",
       "difficulty": "moderate"
@@ -349,7 +349,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/bytesize-infographic.webp",
+      "icon": "/images/bytesize-architecture-sessions-illustration.webp",
       "people": "2 to 10",
       "time": "45 to 90 minutes",
       "difficulty": "easy"
@@ -365,7 +365,7 @@
         "culture",
         "learn"
       ],
-      "icon": "/images/opl-c4-overview.webp",
+      "icon": "/images/c4-architecture-illustration.webp",
       "people": "3+",
       "time": "Initially, 2 hours",
       "difficulty": "easy"
@@ -379,7 +379,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/canaryreleaseoriginal.webp",
+      "icon": "/images/canary-release-illustration.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "moderate"
@@ -393,7 +393,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/candy-or-swag.webp",
+      "icon": "/images/candy-or-swag-illustration.webp",
       "people": "8+",
       "time": "30min",
       "difficulty": "easy"
@@ -407,7 +407,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/fail-wall.webp",
+      "icon": "/images/celebrating-failure-illustration.webp",
       "people": "2+",
       "time": "1 hour 30 mins (product inception), 5 mins per share throughout with continuous reflection",
       "difficulty": "easy"
@@ -421,7 +421,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/change-agenda-cover.webp",
+      "icon": "/images/change-agenda-illustration.webp",
       "people": "1 or more",
       "time": "2-4 hours, if the overarching strategic vision, corporate goal, or engagement destination is defined",
       "difficulty": "moderate"
@@ -433,7 +433,7 @@
       "path": "/practice/chaos-engineering/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/chaos-engineering.webp"
+      "icon": "/images/chaos-engineering-illustration.webp"
     },
     {
       "title": "Chase the State",
@@ -444,7 +444,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/chase-the-state.webp",
+      "icon": "/images/chase-the-state-illustration.webp",
       "people": "1-9 people",
       "time": "30-60 mins",
       "difficulty": "moderate"
@@ -458,7 +458,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/checkinclock-openpracticelibrary-kattekrab.webp",
+      "icon": "/images/check-ins-illustration.webp",
       "people": "2+",
       "time": "5-10 minutes",
       "difficulty": "easy"
@@ -472,7 +472,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/code-review.webp",
+      "icon": "/images/code-review-illustration.webp",
       "people": "2+",
       "time": "10-60 mins",
       "difficulty": "easy"
@@ -487,7 +487,7 @@
         "culture",
         "insight"
       ],
-      "icon": "/images/cognitive-loadometer-thumb-opl.webp",
+      "icon": "/images/cognitive-loadometer-illustration.webp",
       "difficulty": "easy"
     },
     {
@@ -501,7 +501,7 @@
         "learn",
         "value"
       ],
-      "icon": "/images/inclusive.webp",
+      "icon": "/images/cognitive-walkthrough-illustration.webp",
       "difficulty": "moderate"
     },
     {
@@ -513,7 +513,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/cohort-analysis.webp",
+      "icon": "/images/cohort-analysis-illustration.webp",
       "people": "2+",
       "time": "2-4 hours",
       "difficulty": "moderate"
@@ -527,7 +527,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/dall-e-2024-05-03-15.50.19-a-conceptual-scene-depicting-a-collaborative-workspace-designed-abstractly.-the-setting-includes-a-large-oval-table-surrounded-by-abstract-humanoid-f.webp",
+      "icon": "/images/collaboration-pathways-illustration.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "easy"
@@ -541,9 +541,9 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/screenshot-2023-09-05-at-6.33.08-am.webp",
-      "people": "3 or more. The meeting moderator may be one of the participants (i.e., may draw a concept map as well).",
-      "time": "5 minutes to draw concept maps, 10-30 minutes to compare depending on team size and how similar/different they are.",
+      "icon": "/images/comparing-concept-maps-illustration.webp",
+      "people": "3+",
+      "time": "15-35 minutes",
       "difficulty": "easy"
     },
     {

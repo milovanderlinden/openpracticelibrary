@@ -338,6 +338,10 @@
     @apply mb-6 grid gap-4 md:grid-cols-2;
   }
 
+  .practice-options--three {
+    @apply lg:grid-cols-3;
+  }
+
   .practice-options > div {
     @apply rounded-[10px] border border-neutral-200 bg-white p-5 dark:border-neutral-700 dark:bg-neutral-900;
   }

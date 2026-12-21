@@ -3,16 +3,24 @@ title: C4 Architecture
 template: practice.html
 lang: en
 date: '2021-08-23T16:11:41.686000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Allows for simple layers of abstraction (Context, Containers, Components, Code) for different components of an architecture design
   authors:
   - infosec812
+  - milovanderlinden
+  contributors:
+  - author: infosec812
+    date: '2021-08-23'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - insight
   - culture
   - learn
   mobiusTag: foundation
-  icon: /images/opl-c4-overview.webp
+  icon: /images/c4-architecture-illustration.webp
+  jumbotronAlt: 'Four nested frames, one inside the other: 1, Context, with a person; 2, Containers, with a database; 3, Components, with boxes; 4, Code, with classes. A magnifying glass zooms in'
   people: 3+
   time: Initially, 2 hours
   difficulty: easy
@@ -22,39 +30,130 @@ extra:
   - Stakeholders
 ---
 
-## What Is
+## Introduction
 
-**C4 model** is a lean graphical notation technique for modelling the architecture of software systems.[](https://en.wikipedia.org/wiki/C4_model#cite_note-:0-1) It is based on a structural decomposition of a system into containers and components and relies on existing modelling techniques such as the [Unified Modelling Language (UML)](https://en.wikipedia.org/wiki/Unified_Modeling_Language "Unified Modeling Language") or [Entity Relation Diagrams (ERD)](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model "Entity–relationship model") for the more detailed decomposition of the architectural building blocks.
+Architecture diagrams often try to show everything at once, and end up being understood by nobody. The **C4 model** takes a different approach: it is a lean graphical notation for modelling the architecture of software systems, in four levels of abstraction. Like a map you can zoom in and out of, each level tells a different story to a different audience.
 
-I﻿t is composed of 4 levels of abstraction with associated diagrams:
+1. **Context:** the system and the world around it.
+2. **Containers:** the applications and data stores that make up the system.
+3. **Components:** the building blocks inside one container.
+4. **Code:** how one component is implemented.
 
-<ol>
-<li>C﻿ontext</li>
-<li>C﻿ontainers</li>
-<li>C﻿omponents</li>
-<li>C﻿ode</li>
-</ol>
+The C4 model is based on a structural decomposition of a system into containers and components. For the most detailed level, it relies on existing modelling techniques such as the [Unified Modelling Language (UML)](https://en.wikipedia.org/wiki/Unified_Modeling_Language) or [Entity Relationship Diagrams (ERD)](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model).
 
-## Why Do
+## Why?
 
-C4 Provides a way to visualize different levels of abstraction so that a complex system can be discussed at different levels without requiring all participants to be familiar with the details of every level of the system.
+- **The right level for every conversation.** C4 provides a way to visualise different levels of abstraction. A complex system can be discussed at the level that fits the conversation, without requiring everyone to know the details of every level.
+- **Faster onboarding.** New developers can start with the big picture and zoom in where they need to.
+- **Shared understanding.** Different delivery teams, and the people around them, look at the same diagrams and use the same words.
+- **Simpler reporting.** The higher levels are a clear way to show stakeholders what is being built, and how far along it is.
 
-## How To
+## In practice
 
-C4 Diagrams should be refined and iterated on during each options pivot and as part of the learning portion of the delivery loop. If the C4 diagrams are regularly updated, it makes it faster and simpler to onboard new developers, achieve shared understanding across different delivery teams, and allows for simpler status reporting to stakeholders
+### The four levels
 
-## Media
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/c4-architecture-context.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1 · Context</p>
 
-![](/images/SystemContext.webp)
+The system, its users and the other systems it works with. For everyone, including non-technical people.
 
-![](/images/containers-png.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/c4-architecture-containers.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2 · Containers</p>
 
-![](/images/Components.webp)
+The applications and data stores inside the system, and how they talk. For technical people.
 
-![](/images/MainframeBankingSystemFacade.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/c4-architecture-components.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3 · Components</p>
+
+The main building blocks inside one container. For architects and developers.
+
+</div>
+<div class="practice-stage">
+<img src="/images/c4-architecture-code.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4 · Code</p>
+
+Classes or tables of one component. Optional, and often generated by tools.
+
+</div>
+</div>
+
+A container in C4 is not a Docker container: it is anything that runs or stores data, such as a web application, a mobile app, a database or a file system.
+
+### Zooming in on an example
+
+The [c4model.com](https://c4model.com/) website uses an Internet Banking System as its example. Here it is, level by level.
+
+<div class="practice-example practice-example--wide">
+<img src="/images/SystemContext.webp" alt="System context diagram of the Internet Banking System. A personal banking customer views account balances and makes payments using the Internet Banking System. The Internet Banking System gets account information from, and makes payments using, the Mainframe Banking System, and sends e-mail using the E-mail System, which sends e-mails to the customer" loading="lazy">
+<div>
+
+#### 1 · Context
+
+The Internet Banking System in the middle, the customer who uses it, and the two existing systems it depends on: the mainframe with all the banking data, and the e-mail system.
+
+</div>
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/c4-architecture-container-diagram.webp" alt="Container diagram of the Internet Banking System. The customer visits the Web Application, which delivers the Single-Page Application. The customer uses the Single-Page Application or the Mobile App, which both make API calls to the API Application. The API Application reads from and writes to the Database, sends e-mail using the E-mail System, and makes API calls to the Mainframe Banking System" loading="lazy">
+<div>
+
+#### 2 · Containers
+
+Zoom in on the Internet Banking System, and you see what it is made of: a web application, a single-page application, a mobile app, an API application and a database. Each container shows its technology.
+
+</div>
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/Components.webp" alt="Component diagram of the API Application. The single-page application and the mobile app make API calls to the Sign In Controller, the Reset Password Controller and the Accounts Summary Controller. These use the Security Component, the E-mail Component and the Mainframe Banking System Facade, which talk to the database, the e-mail system and the mainframe" loading="lazy">
+<div>
+
+#### 3 · Components
+
+Zoom in on the API Application: controllers that handle the API calls, and components for security, e-mail and the connection to the mainframe.
+
+</div>
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/MainframeBankingSystemFacade.webp" alt="UML class diagram of the Mainframe Banking System Facade component. The facade implementation creates a GetBalanceRequest, uses a BankingSystemConnection, parses a GetBalanceResponse and throws a MainframeBankingSystemException. The connection sends requests and receives responses" loading="lazy">
+<div>
+
+#### 4 · Code
+
+Zoom in on the Mainframe Banking System Facade, and you are in the code: a UML class diagram. Only draw this level when it adds something, for example for an important or complex component.
+
+<p class="practice-credit">The context, component and code diagrams are from the Internet Banking System example on <a href="https://c4model.com/">c4model.com</a>, by Simon Brown, created with Structurizr. The container diagram is redrawn after the same example.</p>
+
+</div>
+</div>
+
+### Working with C4 diagrams
+
+<div class="practice-steps">
+
+1. **Start with the context.** Get the product owner, architects and stakeholders together, and draw the system context first. It is the diagram that the most people will understand.
+2. **Zoom in where it helps.** Add a container diagram for the system you build. Add component diagrams only for the containers where the team needs them.
+3. **Make every diagram readable on its own.** Give it a title, name the type and technology of each element, add a short description, and label every arrow with what it does.
+4. **Keep them up to date.** Refine and iterate on the diagrams during each options pivot, and as part of the learning in the delivery loop.
+
+</div>
+
+If the C4 diagrams are regularly updated, it is faster and simpler to onboard new developers, to achieve shared understanding across different delivery teams, and to report status to stakeholders.
+
+A good way to learn the model, and to build the diagrams together, is a [Bytesize Architecture Session](/practice/bytesize-architecture-sessions/).
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the C4 Architecture practice with your team, customers or stakeholders.
 
 - [C4 Website](https://c4model.com/)
+- [C4 model on Wikipedia](https://en.wikipedia.org/wiki/C4_model)
+- [Bytesize Architecture Sessions](/practice/bytesize-architecture-sessions/)
