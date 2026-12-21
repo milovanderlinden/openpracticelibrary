@@ -6,6 +6,13 @@
 
 {% component author_path(slug) %}{{ <localize_path path={"/authors/" ~ slug ~ "/"} /> }}{% endcomponent author_path %}
 
+{% component contributor(slug, date) %}
+{%- set author = load_data(path="authors/" ~ slug ~ ".json") -%}
+<li><a class="practice-contributors__name" href="{{ <author_path slug={slug} /> }}">{{ author.title }}</a>{% if date %} {{ <contributor_date date={date} /> }}{% endif %}</li>
+{% endcomponent contributor %}
+
+{% component contributor_date(date) %}<time class="practice-contributors__date" datetime="{{ date | date(format="%Y-%m-%d") }}">{{ date | date(format="%B %d, %Y") }}</time>{% endcomponent contributor_date %}
+
 {% component tag_label(tag) %}{{ tag | replace(from="-", to=" ") }}{% endcomponent tag_label %}
 
 {% component mobius_gradient(tag) %}
@@ -77,7 +84,7 @@
 <div class="video-card"{% if local %} hidden{% endif %}><svg class="video-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9v6l5-3z"/></svg><div class="video-card__body"><span class="video-card__title">{{ name }}</span>
 {%- if available -%}
 {%- if video -%}<span class="video-card__meta">{{ video.channel }}{% if video.duration %} · {{ video.duration }}{% endif %}</span>{%- endif -%}
-<a href="https://www.youtube.com/watch?v={{ id }}{% if list %}&amp;list={{ list }}{% endif %}" target="_blank" rel="noopener noreferrer">Watch on YouTube (requires internet)</a>
+<a href="https://www.youtube.com/watch?v={{ id }}{% if list %}&amp;list={{ list }}{% endif %}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
 {%- else -%}
 <span class="video-card__meta">This video is no longer available on YouTube.</span>
 {%- endif -%}

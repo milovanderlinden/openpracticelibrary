@@ -1,0 +1,24 @@
+{# extra.contributors is a list of author and date. Without it: extra.authors, and the date of the page once, after the names. #}
+{% if page.extra.contributors or page.extra.authors %}
+<section class="practice-contributors" aria-label="{{ i18n.practice_contributors }}">
+    <h2 class="practice-contributors__title">{{ i18n.practice_contributors }}</h2>
+    <ul class="practice-contributors__list">
+      {% if page.extra.contributors %}
+        {% for contributor in page.extra.contributors %}
+          {# people with the same date in a row: show it once, after the last of them #}
+          {% set shown_date = contributor.date | default(value="") %}
+          {% if not loop.last %}
+            {% set next = page.extra.contributors[loop.index] %}
+            {% if next.date | default(value="") == shown_date %}{% set shown_date = "" %}{% endif %}
+          {% endif %}
+          {{ <contributor slug={contributor.author | lower} date={shown_date} /> }}
+        {% endfor %}
+      {% else %}
+        {% for github in page.extra.authors %}
+          {% if github %}{{ <contributor slug={github | lower} date="" /> }}{% endif %}
+        {% endfor %}
+      {% endif %}
+    </ul>
+    {% if not page.extra.contributors and page.date %}{{ <contributor_date date={page.date} /> }}{% endif %}
+</section>
+{% endif %}

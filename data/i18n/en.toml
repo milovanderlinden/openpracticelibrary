@@ -25,6 +25,12 @@ mobius_toggle_label = "Toggle Mobius Loop section"
 
 search_placeholder = "Search a practice"
 
+practice_contributors = "Contributors"
+lightbox_open = "Show larger"
+link_requires_internet = "requires internet"
+lightbox_close = "Close"
+lightbox_previous = "Previous image"
+lightbox_next = "Next image"
 practice_meta_area = "Library loop area"
 practice_meta_people = "People required"
 practice_meta_time = "Time"

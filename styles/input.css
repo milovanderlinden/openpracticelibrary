@@ -103,6 +103,253 @@
     @apply my-4 w-full rounded-lg shadow;
   }
 
+  /* Full-width bar below the header with the people who worked on a practice */
+  /* Hero text: the main block centred, the contributors at the bottom */
+  .practice-hero__main {
+    @apply my-auto;
+  }
+
+  .practice-contributors {
+    @apply mt-6 border-t border-white/25 pt-3 text-sm text-white;
+  }
+
+  .practice-contributors__title {
+    @apply mr-2 inline text-xs font-semibold uppercase tracking-wide text-white/75;
+  }
+
+  .practice-contributors__list,
+  .practice-contributors__list li {
+    @apply inline;
+  }
+
+  .practice-contributors__list li:not(:last-child)::after {
+    @apply mx-1 text-white/60;
+    content: "·";
+  }
+
+  .practice-contributors__name {
+    @apply font-semibold text-white no-underline underline-offset-2 hover:underline;
+  }
+
+  .practice-contributors__date {
+    @apply whitespace-nowrap text-xs text-white/75;
+  }
+
+  /* A photo and the text about it, together in one panel */
+  .practice-example {
+    @apply mb-6 mt-2 grid items-center gap-5 rounded-[10px] bg-neutral-100 p-4 sm:grid-cols-[16rem_minmax(0,1fr)] sm:gap-6 dark:bg-neutral-900;
+  }
+
+  /* "(requires internet)" after links to other sites (static/js/links.js) */
+  /* The external-link symbol sits on the text like a letter: centred on the lowercase letters, not on the baseline */
+  .link-requires-internet {
+    @apply ml-[0.2em] whitespace-nowrap font-normal opacity-70;
+  }
+
+  .link-requires-internet svg {
+    @apply inline-block h-[0.8em] w-[0.8em] align-[-0.06em];
+  }
+
+  /* Images in an article open large on click (static/js/lightbox.js) */
+  .lightbox-trigger {
+    @apply cursor-zoom-in transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary;
+  }
+
+  .lightbox {
+    @apply m-0 h-full max-h-none w-full max-w-none cursor-zoom-out border-0 bg-transparent p-0;
+  }
+
+  .lightbox::backdrop {
+    @apply bg-neutral-950/90;
+  }
+
+  .lightbox__figure {
+    @apply flex h-full w-full flex-col items-center justify-center gap-3 p-4 sm:p-10;
+  }
+
+  .lightbox__image {
+    @apply h-auto max-h-[82vh] max-w-[94vw] rounded-lg bg-white shadow-2xl;
+  }
+
+  .lightbox__caption {
+    @apply max-w-3xl text-center text-sm text-neutral-100;
+  }
+
+  .lightbox__button {
+    @apply absolute flex h-12 w-12 items-center justify-center rounded-full bg-white/15 text-3xl leading-none text-white transition hover:bg-white/30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white;
+  }
+
+  .lightbox__button[hidden] {
+    @apply hidden;
+  }
+
+  .lightbox__close {
+    @apply right-4 top-4;
+  }
+
+  .lightbox__prev {
+    @apply left-4 top-1/2 -translate-y-1/2;
+  }
+
+  .lightbox__next {
+    @apply right-4 top-1/2 -translate-y-1/2;
+  }
+
+  /* A download, such as a printable canvas */
+  .prose-opl .practice-download {
+    @apply inline-flex flex-wrap items-baseline gap-x-2 rounded-lg bg-primary px-4 py-2.5 font-semibold text-white no-underline shadow-sm transition hover:bg-primary-dark;
+  }
+
+  .prose-opl .practice-download::before {
+    content: "↓";
+  }
+
+  .practice-download span {
+    @apply text-xs font-normal opacity-80;
+  }
+
+  /* Stages of a practice side by side, each with a drawing, label and short text */
+  .practice-stages {
+    @apply mb-2 grid gap-4 sm:grid-cols-2 lg:grid-cols-4;
+  }
+
+  .practice-stages--five {
+    @apply lg:grid-cols-5;
+  }
+
+  .practice-stages--three {
+    @apply lg:grid-cols-3;
+  }
+
+  .practice-stage {
+    @apply flex flex-col rounded-[10px] border border-neutral-200 bg-white p-4 dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .prose-opl .practice-stage img {
+    @apply mx-auto mb-3 mt-0 h-32 w-full rounded-none object-contain shadow-none;
+  }
+
+  .prose-opl .practice-stage .practice-stage__label {
+    @apply mb-1 text-sm font-bold text-primary dark:text-neutral-100;
+  }
+
+  .prose-opl .practice-stage p:last-child {
+    @apply mb-0;
+  }
+
+  .prose-opl .practice-credit {
+    @apply mb-6 text-xs text-neutral-600 dark:text-neutral-400;
+  }
+
+  /* Collapsible sections, such as definitions */
+  .prose-opl details {
+    @apply mb-2 rounded-[10px] border border-neutral-200 bg-white px-4 py-2 dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .prose-opl details summary {
+    @apply cursor-pointer font-semibold text-primary dark:text-neutral-100;
+  }
+
+  .prose-opl details[open] summary {
+    @apply mb-3;
+  }
+
+  .prose-opl details blockquote:last-child {
+    @apply mb-1;
+  }
+
+  /* Building blocks of a canvas: small picture, name and explanation */
+  .practice-elements {
+    @apply mb-6 grid gap-4 md:grid-cols-2;
+  }
+
+  .practice-element {
+    @apply grid grid-cols-[5.5rem_minmax(0,1fr)] items-start gap-4 rounded-[10px] border border-neutral-200 bg-white p-4 dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .practice-element--centre {
+    @apply md:col-span-2;
+  }
+
+  .prose-opl .practice-element img {
+    @apply my-0 w-full rounded-none shadow-none;
+  }
+
+  .prose-opl .practice-element h4 {
+    @apply mb-0 mt-0;
+  }
+
+  .prose-opl .practice-element p {
+    @apply mb-0;
+  }
+
+  .prose-opl .practice-element .practice-element__position {
+    @apply mb-2 text-xs font-semibold uppercase tracking-wide text-neutral-600 dark:text-neutral-400;
+  }
+
+  .prose-opl .practice-clip-title {
+    @apply mb-4 mt-2 shadow-none;
+  }
+
+  /* For a detailed photo: more room for the image */
+  .practice-example--wide {
+    @apply md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)];
+  }
+
+  .prose-opl .practice-example img {
+    @apply my-0;
+  }
+
+  .prose-opl .practice-example h4 {
+    @apply mt-0;
+  }
+
+  .prose-opl .practice-example p:last-child {
+    @apply mb-0;
+  }
+
+  /* Numbered steps with a circle and a connecting line */
+  .prose-opl .practice-steps ol {
+    @apply mb-6 max-w-3xl list-none pl-0;
+    counter-reset: step;
+  }
+
+  .prose-opl .practice-steps li {
+    @apply relative mb-0 pb-5 pl-12;
+    counter-increment: step;
+  }
+
+  .practice-steps li::before {
+    @apply absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-primary font-bold text-white;
+    content: counter(step);
+  }
+
+  .practice-steps li:not(:last-child)::after {
+    @apply absolute bottom-0 left-4 top-8 w-px bg-neutral-200 dark:bg-neutral-700;
+    content: "";
+  }
+
+  .practice-steps li > strong:first-child {
+    @apply block text-lg text-primary dark:text-neutral-100;
+  }
+
+  /* Alternatives next to each other */
+  .practice-options {
+    @apply mb-6 grid gap-4 md:grid-cols-2;
+  }
+
+  .practice-options > div {
+    @apply rounded-[10px] border border-neutral-200 bg-white p-5 dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .prose-opl .practice-options h4 {
+    @apply mt-0;
+  }
+
+  .prose-opl .practice-options p:last-child {
+    @apply mb-0;
+  }
+
   .prose-opl__media-grid {
     @apply mb-4 grid grid-cols-1 items-start gap-4 md:grid-cols-2;
   }

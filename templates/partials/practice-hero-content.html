@@ -1,21 +1,9 @@
+<div class="practice-hero__main">
 <h1 class="text-4xl font-bold" data-testid="title">{{ page.title }}</h1>
 <p class="mt-2 text-xl" data-testid="subtitle">{{ page.extra.subtitle | default(value="") }}</p>
 {% set tag_on_dark = true %}
 {% include "partials/practice-tags.html" %}
 {% set on_hero = true %}
 {% include "partials/practice-meta.html" %}
-{% if page.extra.authors %}
-<div class="mt-4 text-sm">
-  <p class="uppercase tracking-wide opacity-80">Contributed by</p>
-  <ul class="mt-1 flex flex-wrap gap-2">
-    {% for github in page.extra.authors %}
-      {% if github %}
-      {% set github_slug = github | lower %}
-      {% set author = load_data(path="authors/" ~ github_slug ~ ".json") %}
-      <li><a href="{{ <author_path slug={github_slug} /> }}" class="text-white underline-offset-2 hover:underline">{{ author.title }}</a></li>
-      {% endif %}
-    {% endfor %}
-  </ul>
-  {% if page.date %}<p class="mt-2 opacity-80">{{ page.date | date(format="%B %d, %Y") }}</p>{% endif %}
 </div>
-{% endif %}
+{% include "partials/practice-contributors.html" %}

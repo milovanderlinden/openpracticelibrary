@@ -26,9 +26,10 @@
   {% if config.extra.dark_mode %}<script src="{{ get_url(path='js/theme.js') | safe }}"></script>{% endif %}
   <script src="{{ get_url(path='js/nav.js') | safe }}" defer></script>
   <script src="{{ get_url(path='js/mobius-toggle.js') | safe }}" defer></script>
-  <script src="{{ get_url(path='js/links.js') | safe }}" defer></script>
+  <script src="{{ get_url(path='js/links.js') | safe }}" data-requires-internet="{{ i18n.link_requires_internet }}" defer></script>
   <script src="{{ get_url(path='js/videos.js') | safe }}" defer></script>
   <script src="{{ get_url(path='js/media-grid.js') | safe }}" defer></script>
+  <script src="{{ get_url(path='js/lightbox.js') | safe }}" data-open="{{ i18n.lightbox_open }}" data-close="{{ i18n.lightbox_close }}" data-previous="{{ i18n.lightbox_previous }}" data-next="{{ i18n.lightbox_next }}" defer></script>
   {% block scripts %}{% endblock scripts %}
 </body>
 </html>

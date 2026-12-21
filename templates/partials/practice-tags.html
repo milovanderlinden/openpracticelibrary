@@ -12,4 +12,17 @@
       {% endif %}
     {% endfor %}
   {% endif %}
+  {# then the tags of the legacy area (data/practice_areas.toml) that the practice doesn't have yet #}
+  {% if page.extra.area %}
+    {% set own_tags = page.extra.tags | default(value=[]) %}
+    {% set areas = load_data(path="practice_areas.toml") %}
+    {% set area_info = areas[page.extra.area] | default(value=false) %}
+    {% if area_info %}
+    {% for area_tag in area_info.tags %}
+      {% if not area_tag in own_tags %}
+      <a href="{{ <tag_path tag={area_tag} /> }}" class="{% if on_dark %}practice-tag--on-dark{% else %}practice-tag--light{% endif %}">{{ <tag_label tag={area_tag} /> }}</a>
+      {% endif %}
+    {% endfor %}
+    {% endif %}
+  {% endif %}
 </div>

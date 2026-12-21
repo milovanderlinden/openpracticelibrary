@@ -1,8 +1,8 @@
 {% set on_hero = on_hero | default(value=false) %}
 {% set has_participants = page.extra.participants and page.extra.participants | length > 0 %}
-{% set has_meta = page.extra.area or page.extra.people or page.extra.time or page.extra.difficulty or has_participants %}
+{# extra.area is not shown: the Mobius button in practice-tags.html already shows the part of the loop #}
+{% set has_meta = page.extra.people or page.extra.time or page.extra.difficulty or has_participants %}
 {% if has_meta %}
-{% set areas = load_data(path="practice_areas.toml") %}
 {% if on_hero %}
 <dl class="mt-4 grid gap-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
   {% if page.extra.people %}
@@ -33,54 +33,10 @@
     </dd>
   </div>
   {% endif %}
-  {% if page.extra.area %}
-  {% set area_key = page.extra.area %}
-  {% set area_info = areas[area_key] | default(value=false) %}
-  <div class="sm:col-span-2 lg:col-span-4">
-    <dt class="text-xs uppercase tracking-wide opacity-70">{{ i18n.practice_meta_area }}</dt>
-    <dd class="mt-1">
-      {% if area_info %}
-      <span class="font-medium">{{ area_info.label }}</span>
-      <div class="mt-2 flex flex-wrap items-center gap-2">
-        {% if area_info.mobius %}
-        <a href="{{ <tag_path tag={area_info.mobius} /> }}" class="{{ <mobius_btn_class tag={area_info.mobius} selected={true} /> }} practice-tag-mobius--on-dark">{{ <mobius_icon tag={area_info.mobius} class="h-4 w-4 shrink-0" /> }} {{ <fix_mobius_label tag={area_info.mobius} upper={true} /> }}</a>
-        {% endif %}
-        {% for area_tag in area_info.tags %}
-        <a href="{{ <tag_path tag={area_tag} /> }}" class="practice-tag--on-dark">{{ <tag_label tag={area_tag} /> }}</a>
-        {% endfor %}
-      </div>
-      {% else %}
-      <span class="font-medium">{{ area_key | replace(from="-", to=" ") }}</span>
-      {% endif %}
-    </dd>
-  </div>
-  {% endif %}
 </dl>
 {% else %}
 <section class="content-width pb-2" aria-label="Practice details">
   <dl class="practice-meta-panel grid gap-3 sm:grid-cols-2">
-    {% if page.extra.area %}
-    {% set area_key = page.extra.area %}
-    {% set area_info = areas[area_key] | default(value=false) %}
-    <div class="sm:col-span-2">
-      <dt class="font-semibold uppercase tracking-wide text-neutral-500">{{ i18n.practice_meta_area }}</dt>
-      <dd class="mt-1 text-neutral-800">
-        {% if area_info %}
-        <span>{{ area_info.label }}</span>
-        <div class="mt-2 flex flex-wrap gap-2">
-          {% if area_info.mobius %}
-          <a href="{{ <tag_path tag={area_info.mobius} /> }}" class="practice-card__badge practice-card__badge--{{ area_info.mobius }}">{{ <fix_mobius_label tag={area_info.mobius} upper={true} /> }}</a>
-          {% endif %}
-          {% for area_tag in area_info.tags %}
-          <a href="{{ <tag_path tag={area_tag} /> }}" class="practice-card__tag">{{ <tag_label tag={area_tag} /> }}</a>
-          {% endfor %}
-        </div>
-        {% else %}
-        {{ area_key | replace(from="-", to=" ") }}
-        {% endif %}
-      </dd>
-    </div>
-    {% endif %}
     {% if page.extra.people %}
     <div>
       <dt class="font-semibold uppercase tracking-wide text-neutral-500">{{ i18n.practice_meta_people }}</dt>
