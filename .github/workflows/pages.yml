@@ -47,7 +47,8 @@ jobs:
 
       # A preview should not compete with the real site in search engines.
       - name: Keep search engines out
-        run: printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
 
       - uses: actions/upload-pages-artifact@v3
         with:
