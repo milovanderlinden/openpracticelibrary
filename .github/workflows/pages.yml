@@ -4,7 +4,7 @@ name: Preview on GitHub Pages
 
 on:
   push:
-    branches: [main, practice-pages-rewrite]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
