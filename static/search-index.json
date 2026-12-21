@@ -581,7 +581,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/continuousdelivery_original.webp",
+      "icon": "/images/continuous-delivery-illustration.webp",
       "people": "1+",
       "time": "Minutes",
       "difficulty": "moderate"
@@ -595,7 +595,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/continuousdeployment_original.webp",
+      "icon": "/images/continuous-deployment-illustration.webp",
       "people": "1+",
       "difficulty": "moderate"
     },
