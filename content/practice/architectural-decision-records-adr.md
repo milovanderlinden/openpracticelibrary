@@ -3,14 +3,22 @@ title: Architectural Decision Records (ADR)
 template: practice.html
 lang: en
 date: '2021-04-06T18:59:59.091000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Open & Transparent Decision History
   authors:
   - infosec812
+  - milovanderlinden
+  contributors:
+  - author: infosec812
+    date: '2021-04-06'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/decisions-1.webp
+  icon: /images/architectural-decision-records-illustration.webp
+  jumbotronAlt: A timeline of numbered decision records, each with a status such as accepted, superseded or proposed, next to a signpost where option A is chosen over option B
   people: 2+
   difficulty: easy
   participants:
@@ -19,17 +27,32 @@ extra:
   - Product Owners
 ---
 
-## What Is
+## Introduction
 
-## Overview
+Six months after a decision, someone asks: *why did we do it this way?* Often nobody remembers, or the people who decided have moved on. An Architectural Decision Record (ADR) answers that question. It is a short document that records one decision: the context, the options you considered, what you chose, and why.
 
-An [Architectural Decision (AD)](https://en.wikipedia.org/wiki/Architectural_decision) is a software design choice that addresses a functional or non-functional requirement that is architecturally significant. This might, for instance, be a technology choice (e.g., Java vs. JavaScript), a choice of the IDE (e.g., IntelliJ vs. Eclipse IDE), a choice between a library (e.g., [SLF4J](https://www.slf4j.org/) vs [java.util.logging](https://docs.oracle.com/javase/8/docs/api/java/util/logging/package-summary.html)), or a decision on features (e.g., infinite undo vs. limited undo). Do not take the term “architecture” too seriously or interpret it too strongly. As the examples illustrate, any decisions that might have an impact on the architecture somehow are architectural decisions.
+An [architectural decision](https://en.wikipedia.org/wiki/Architectural_decision) is a software design choice that addresses an architecturally significant requirement, functional or non-functional. For instance:
 
-It should be as easy as possible to a) write down the decisions and b) to version the decisions.
+- a technology choice, such as Java or JavaScript;
+- a choice of tools, such as IntelliJ or Eclipse IDE;
+- a choice between libraries, such as [SLF4J](https://www.slf4j.org/) or [java.util.logging](https://docs.oracle.com/javase/8/docs/api/java/util/logging/package-summary.html);
+- a decision on features, such as infinite or limited undo.
 
-## What Does an ADR Look Like?
+Don't take the term "architecture" too seriously. As the examples show, any decision that somehow affects the architecture is an architectural decision.
 
-Here's an example of an Architectural Decision Record (In Markdown format) for deciding to adopt Architectural Decision Records.
+## Why?
+
+- **A quick reference.** Anyone can understand what was decided in the past, and why.
+- **Shared thinking.** Your reasoning and methods are open to stakeholders, not only to the people in the room.
+- **Open and transparent communication,** inside and outside the team.
+
+It should be as easy as possible to write decisions down, and to keep them under version control.
+
+## In practice
+
+### What does an ADR look like?
+
+There are several templates, but most ADRs answer the same questions: *what is the context and the problem? Which options did we consider? Which one did we choose, and why?* Here's an example in Markdown, recording the decision to use Markdown Architectural Decision Records:
 
 ```markdown
 # Use Markdown Architectural Decision Records
@@ -60,17 +83,63 @@ Chosen option: "MADR 2.1.2", because
 * Version 2.1.2 is the latest one available when starting to document ADRs.
 ```
 
-## Why Do
+### Choose a template
 
-We use this practice to:
+Look at the available templates, and choose one that fits your team. You can also adapt a template to a format that works for your team and organisation.
 
-* Have a quick reference to understand what has been done in the past
-* Allow us to share our thinking and methods with our stakeholders
-* Maintain open and transparent communication inside and outside of our teams
+<div class="practice-options">
+<div>
 
-## How To
+#### MADR
 
-Have a look at some of the available templates and start reading about them. You can choose to use one of the ones linked below or create your own adaptation of the template in a format which works for your team and your organization.
+[Markdown Architectural Decision Records](https://adr.github.io/madr/): a lean template in Markdown, with sections for the context, considered options, the outcome, and the pros and cons of each option.
+
+</div>
+<div>
+
+#### Michael Nygard's template
+
+The first incarnation of the term "ADR": title, status, context, decision and consequences. Short and simple.
+
+</div>
+<div>
+
+#### Y-statements
+
+[Sustainable Architectural Decisions](https://www.infoq.com/articles/sustainable-architectural-design-decisions) captures a decision in one structured sentence: *in the context of …, facing …, we decided for … and neglected …, to achieve …, accepting that …*
+
+</div>
+<div>
+
+#### More templates
+
+The [architecture decision record collection](https://github.com/joelparkerhenderson/architecture_decision_record) lists many other templates and examples.
+
+</div>
+</div>
+
+### Keep a decision log
+
+<div class="practice-steps">
+
+1. **Store the records with the code.** For example in a `docs/decisions` folder in the repository, so they are versioned and reviewed like everything else.
+2. **One decision per file.** Number the files, so the order of decisions stays clear: `0001-use-markdown-adrs.md`, `0002-…`.
+3. **Write it when you decide.** The context is fresh, and the people who know it are still around.
+4. **Review it together.** Propose a new record in a pull request, and accept it once the team agrees.
+5. **Don't rewrite history.** When a decision changes, write a new record that supersedes the old one, and link the two.
+
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/architectural-decision-records-lifecycle.webp" alt="The life of a decision record: proposed, written down and open for review; then accepted, agreed and in force, the text no longer changes; then either deprecated, no longer relevant, or superseded, replaced by a newer decision such as ADR-0007" loading="lazy">
+<div>
+
+#### The life of a decision record
+
+A record starts as *proposed*, and becomes *accepted* when the team agrees. After that, its text doesn't change. When the decision no longer applies, it is marked *deprecated*. When a new decision replaces it, it is marked *superseded*, with a link to the new record. Together, the records tell the full story of how the architecture evolved.
+
+</div>
+</div>
 
 ## Links we love
 

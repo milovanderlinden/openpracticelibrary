@@ -3,13 +3,21 @@ title: Blue Green Deployments
 template: practice.html
 lang: en
 date: '2018-12-18T18:56:38.846000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Always have a fall back solution
   authors:
   - valyonchev
+  - milovanderlinden
+  contributors:
+  - author: valyonchev
+    date: '2018-12-18'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags: []
   mobiusTag: delivery
-  icon: /images/bluegreendeployments-deliver.webp
+  icon: /images/blue-green-deployments-illustration.webp
+  jumbotronAlt: Users connect to a router, which sends their traffic to the blue environment with version 1.1, while the green environment with version 1.0 stands by for a roll back
   participants:
   - DevOps Team
   area: delivery-deliver
@@ -20,41 +28,80 @@ extra:
   difficulty: moderate
 ---
 
-## What Is
+## Introduction
 
-Blue Green Deployment is a technique in software development which relies on two productive environments being available to the team. One of them, let’s call it “green” is operational and takes load from the reverse proxy (load balancer/router). The other environment, let’s call it “blue” is a copy upgraded to a new version.
+Releasing a new version can feel like changing the engine of a plane in flight. Blue Green Deployment takes away most of that pressure. It relies on two production environments being available to the team.
 
-![Blue Green Deployment](/images/blue-green.webp)
+One of them, let's call it **green**, is operational: it takes the load from the reverse proxy, load balancer or router. The other one, **blue**, is a copy that is upgraded to the new version. When blue is ready, the router simply sends the traffic there instead.
 
-The team can perform all required task for an upgrade of the product version on the “blue” environment without the rush of downtime. Once the “blue” environment is ready, past all kind of smoke tests and checks, the team simply redirects the reverse proxy (load balancer/router) to point to the “blue” environment.
+## Why?
 
-If everything works fine with the “blue” environment, the now outdated “green” can be used to serve as the “blue” for the next release. If things go bad the team can switch back to a stable environment instantly using the reverse proxy/load balancer/router.
+- **Fast feedback.** This is a feedback loop practice: the team gets prompt feedback from real-life use of their changes. It enables [Continuous Delivery](/practice/continuous-delivery/).
+- **Safety for complex releases.** It removes the time pressure, and reduces downtime to practically zero.
+- **Customers don't notice.** Provided the new version performs on par, users see no glitches or unavailability of the service or product.
+- **An instant way back.** If the new version has adverse effects, the team can roll back immediately, which limits the negative impact on customers.
 
-## Why Do
+## In practice
 
-This is a feedback loop practice, which allows the team to get prompt feedback from real life use of their changes. It enables [Continuous Delivery.](/practice/continuous-delivery/)
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/blue-green-deployments-deploy.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1 · Deploy to blue</p>
 
-The practice provides safety for performing complex releases. It removes the time pressure and reduces the downtime to practically zero. This is beneficial for both technical team as for the customers, who will not notice glitches or unavailability of the service/product, provided that the new version is performing at par. In case of adverse effects, it allows the teams to have an instant roll back alternative and limit the negative impact on customers.
+Green serves the users. Install the new version on blue, without the rush of downtime.
 
-## How To
+</div>
+<div class="practice-stage">
+<img src="/images/blue-green-deployments-test.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2 · Test blue</p>
 
-Check out the following links for steps and more:
+Run smoke tests and checks on blue, while green keeps serving the users.
 
-[Blue-green Deployments, A/B Testing, and Canary Releases](http://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/) by Christian Posta
+</div>
+<div class="practice-stage">
+<img src="/images/blue-green-deployments-switch.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3 · Switch</p>
 
-[BlueGreen Deployments](https://martinfowler.com/bliki/BlueGreenDeployment.html) by Martin Fowler
+Point the router to blue. The users now get the new version.
 
-## Media
+</div>
+<div class="practice-stage">
+<img src="/images/blue-green-deployments-rollback.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4 · Roll back if needed</p>
 
-![](/images/blue-green.webp)
+If something goes wrong, point the router back to green, instantly.
+
+</div>
+</div>
+
+### Step by step
+
+<div class="practice-steps">
+
+1. **Deploy the new version to blue.** The team can perform all tasks for the upgrade on the blue environment, without the rush of downtime. Green keeps serving the users.
+2. **Test blue.** Make sure blue passes all kinds of smoke tests and checks before any user sees it.
+3. **Switch the router.** Redirect the reverse proxy, load balancer or router to point to blue.
+4. **Watch, and keep green ready.** If things go wrong, switch back to the stable green environment instantly. If everything works fine, the now outdated green environment serves as the blue one for the next release.
+
+</div>
+
+### Things to consider
+
+- **Data.** Both environments often share a database. Make sure database changes work with both the old and the new version, so you can still switch back.
+- **Sessions and long-running work.** Decide what happens to users who are in the middle of something when you switch.
+- **Cost.** You need two production environments, or at least enough capacity to run both versions side by side for a while.
+
+### Related practices
+
+Blue Green Deployment switches all users at once. A [Canary Release](/practice/canary-release/) moves a small group of users to the new version first. [Feature Toggles](/practice/feature-toggles/) and [Dark Launches](/practice/dark-launches/) let you release code without exposing new features to everyone straight away.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Blue Green Deployments practice with your team, customers or stakeholders.
 
+- [BlueGreenDeployment](https://martinfowler.com/bliki/BlueGreenDeployment.html) by Martin Fowler
+- [Blue-green Deployments, A/B Testing, and Canary Releases](http://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/) by Christian Posta
 - [Continuous Delivery](/practice/continuous-delivery/)
 - [Feature Toggles](/practice/feature-toggles/)
 - [Canary Release](/practice/canary-release/)
 - [Dark Launches](/practice/dark-launches/)
-- [Blue-green Deployments, A/B Testing, and Canary Releases](http://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/)
-- [BlueGreen Deployments](https://martinfowler.com/bliki/BlueGreenDeployment.html)

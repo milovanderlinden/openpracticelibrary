@@ -3,15 +3,25 @@ title: Alternative Worlds
 template: practice.html
 lang: en
 date: '2022-01-04T14:01:20.470000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Use different perspectives to generate fresh ideas
   authors:
   - graphicfacilitator
   - heyjerrybecker
+  - milovanderlinden
+  contributors:
+  - author: graphicfacilitator
+    date: '2022-01-04'
+  - author: heyjerrybecker
+    date: '2022-01-04'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/alternative-worlds.webp
+  icon: /images/alternative-worlds-illustration.webp
+  jumbotronAlt: 'A card asking how would … solve our problem, surrounded by six small planets, each with its own symbol: a rocket, a circus tent, a heart, a person, a star and a globe'
   people: 1-10+
   time: 15-60 min
   difficulty: easy
@@ -19,61 +29,59 @@ extra:
   - Product Team
 ---
 
-## What Is
+## Introduction
 
-The LUMA Institute best summarizes the ‘what’ of this valuable brainstorming activity – ‘Alternative Worlds’ is a way of using perspectives to help generate fresh ideas. Creative thinkers don’t conjure great ideas from nowhere; instead, they look at common things in an uncommon way.
+Creative thinkers don't conjure great ideas from nowhere. Instead, they look at common things in an uncommon way. The [LUMA Institute](https://www.luma-institute.com/alternative-worlds/) describes Alternative Worlds as a way of using perspectives to help generate fresh ideas.
 
-Alternative worlds is an exercise where you have your team intentionally solve a problem from a different point of view (a famous person, another individual, a creative organization, etc). It helps teams break down mental barriers to solving a problem within their personal context and opens up new possibilities for great ideas.
+In this brainstorming activity, your team intentionally solves a problem from a different point of view: a famous person, someone you know, a creative organisation, and so on. One question does the work: *how would they solve our problem?* It helps teams break down the mental barriers of their own context, and opens up new possibilities for great ideas.
 
-## Why Do
+## Why?
 
-As facilitators, we are frequently called upon to support teams and leaders in their search for new and different ideas for vexing issues. It can be difficult for participants to remove themselves for their own perspectives – often, they let constraints (real and imagined) cloud their ability to think of new ideas.
+As facilitators, we are often asked to help teams and leaders find new and different ideas for vexing issues. It can be difficult for participants to step outside their own perspective. Often, they let constraints, real and imagined, cloud their ability to think of new ideas.
 
-Alternative Worlds gives participants the freedom to develop new ideas.
+- **It gives freedom.** Borrowing someone else's point of view gives participants permission to think beyond their usual constraints.
+- **It makes the unfamiliar concrete.** "How would a circus company do this?" is easier to answer than "think outside the box".
+- **It brings variety.** Different groups with different inspirations produce very different ideas for the same problem.
 
-## How To
+## In practice
 
-While there are many variations for this activity, my approach described below has worked the best for me.
+### Before you begin
 
-***Before you begin…***
+Clearly articulate the issue you are tackling: what is your problem statement? A [How Might We](/practice/hmw/) question works well.
 
-* Clearly articulate the issue you are tackling – what is your problem statement?
+**Materials:** paper, a whiteboard or flip chart, markers, sticky notes, and optionally a timer.
 
-***Materials:***
+### Step by step
 
-* Paper/Whiteboard/Flip Chart
-* Markers
-* Sticky Notes
-* Timer (optional)
+There are many variations of this activity. The approach below has worked best for the authors.
 
-***Step by Step***
+<div class="practice-steps">
 
-<ol>
-<li>Separate participants into groups of 4-5 people.</li>
-<li>Each group brainstorms entities (companies; brands; people) that represent innovative problem solvers.</li>
-</ol>
+1. **Form groups.** Separate participants into groups of 4 or 5 people.
+2. **Brainstorm inspirations.** Each group brainstorms entities that represent innovative problem solvers: companies, brands, people. Use one sticky note for each.
+3. **Find common ground.** Each group discusses its list and identifies the entities that everyone in the group knows.
+4. **Choose one.** Each group selects one innovative problem solver from their list. *Variation:* let the groups share their choices, so that no two groups use the same inspiration.
+5. **Ask the question.** Each group brainstorms answers to: *How would ______ solve our problem?* Use one sticky note for each idea.
+6. **Analyse the ideas.** Make sense of all the ideas with another visual group process, such as [affinity mapping](/practice/affinity-mapping/) or [impact/effort prioritisation](/practice/impact-effort-prioritization-matrix/).
 
-   \- Use sticky notes, one for each entity
-<ol>
-<li>Each group discusses the list they generated and identifies the entities known to everyone in the group.</li>
-<li>Each group selects one innovative problem solver from their list.</li>
-</ol>
+</div>
 
-   \- Variation: You may include a step to review/share everyone’s inspirations to ensure no two groups use the same inspiration.
-<ol>
-<li>Have each group brainstorm answers to the following question: How would \_\_\_\_\_\_\_\_ solve our problem statement?</li>
-</ol>
+<div class="practice-example practice-example--wide">
+<img src="/images/alternative-worlds-inspiration.webp" alt="Six categories of inspiration, each with examples and room to write your own. Creative organisations: a space agency, a circus company, a film studio. Charities and public service: Doctors Without Borders, a national park service, a local food bank. Innovative business models: a streaming service, a ride-sharing app, a warehouse club. Individual people: a famous inventor, a best-selling author, your grandmother. Great customer experience: a luxury hotel, a coffee chain, an online shoe shop. Global reach: the Olympics, a parcel delivery company, the International Space Station" loading="lazy">
+<div>
 
-   \- Use sticky notes, one for each idea
-<ol>
-<li>Analyze your ideas using another visually-based facilitated group process (like <a href="/practice/affinity-mapping/">affinity mapping</a> or <a href="/practice/impact-effort-prioritization-matrix/">impact/effort prioritization</a>)</li>
-</ol>
+#### Stuck for inspiration?
 
-## Media
+Groups sometimes find it hard to come up with inspirations in step 2. Categories help: think of creative organisations, charities, innovative business models, individual people, great customer experiences, or organisations with a global reach.
 
-![](/images/Alternative%20Worlds.webp)
+The best inspiration is one that everyone in the group knows well. Your grandmother can be just as inspiring as a space agency.
 
-![](/images/Alternative%20Worlds%202.webp)
+</div>
+</div>
+
+### An example
+
+Imagine your team is asked to reinvent a public library. *How would a coffee chain do it?* Perhaps with comfortable seats, longer opening hours, and a librarian who knows the regulars by name. *How would a streaming service do it?* Perhaps with personal recommendations, and books delivered to your door. Not every idea will be usable, but each one shows the problem from a new angle.
 
 ## Links we love
 

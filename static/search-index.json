@@ -23,7 +23,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/10-for-10-by-aj-smart-1-.webp",
+      "icon": "/images/10-for-10-illustration.webp",
       "people": "Min. 2",
       "time": "10min",
       "difficulty": "easy"
@@ -52,7 +52,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/person-pencil.webp"
+      "icon": "/images/15-5-reports-illustration.webp"
     },
     {
       "title": "4Ls Retrospective",
@@ -63,7 +63,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/dd8b1513-5617-49c4-b80f-f26b00691124.webp",
+      "icon": "/images/4ls-retrospective-illustration.webp",
       "time": "30-60 minutes",
       "difficulty": "easy"
     },
@@ -78,7 +78,7 @@
         "value",
         "insight"
       ],
-      "icon": "/images/screenshot-2021-04-13-at-12.33.22.webp",
+      "icon": "/images/5-elements-canvas-illustration.webp",
       "time": "Quick pass = 30 minutes, fully completed and validated = several hours",
       "difficulty": "moderate"
     },
@@ -91,7 +91,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/6dimensions.webp",
+      "icon": "/images/6-dimensions-of-discovery-illustration.webp",
       "people": "4+",
       "time": "1 hour",
       "difficulty": "moderate"
@@ -105,7 +105,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/abstraction-ladder-example.webp",
+      "icon": "/images/abstraction-ladder-illustration.webp",
       "people": "1-6",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -119,7 +119,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/actionsteps-miro-template.webp",
+      "icon": "/images/action-steps-illustration.webp",
       "people": "3 or more",
       "time": "10 - 40 mins",
       "difficulty": "easy"
@@ -133,7 +133,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/aeiou-empathy-map.webp",
+      "icon": "/images/aeiou-observation-framework-illustration.webp",
       "people": "2+",
       "time": "1+ Hours",
       "difficulty": "easy"
@@ -147,7 +147,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/am4.webp",
+      "icon": "/images/affinity-mapping-illustration.webp",
       "people": "3+",
       "time": "5-90 min",
       "difficulty": "moderate"
@@ -159,7 +159,7 @@
       "path": "/practice/agile-agenda/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/agile_agenda.webp",
+      "icon": "/images/agile-agenda-illustration.webp",
       "people": "2+",
       "time": "10 minutes",
       "difficulty": "easy"
@@ -174,7 +174,7 @@
         "measure",
         "learn"
       ],
-      "icon": "/images/health-check-sliders.webp",
+      "icon": "/images/agile-health-check-illustration.webp",
       "people": "5-9",
       "time": "1 hour",
       "difficulty": "easy"
@@ -188,7 +188,7 @@
       "tags": [
         "value"
       ],
-      "icon": "/images/alternative-worlds.webp",
+      "icon": "/images/alternative-worlds-illustration.webp",
       "people": "1-10+",
       "time": "15-60 min",
       "difficulty": "easy"
@@ -202,7 +202,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/decisions-1.webp",
+      "icon": "/images/architectural-decision-records-illustration.webp",
       "people": "2+",
       "difficulty": "easy"
     },
@@ -215,7 +215,7 @@
       "tags": [
         "measure"
       ],
-      "icon": "/images/auto-scaling-1.webp"
+      "icon": "/images/autoscaling-illustration.webp"
     },
     {
       "title": "Backcasting / Pre-mortem (Premortem)",
@@ -226,7 +226,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/pre-mortem.webp",
+      "icon": "/images/premortem-illustration.webp",
       "people": "3+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -238,7 +238,7 @@
       "path": "/practice/backlog-refinement/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/productbacklogrefinementoriginal.webp",
+      "icon": "/images/backlog-refinement-illustration.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "moderate"
@@ -252,7 +252,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/bdd.webp",
+      "icon": "/images/behavior-driven-development-illustration.webp",
       "difficulty": "moderate"
     },
     {
@@ -262,7 +262,7 @@
       "path": "/practice/bhags-big-hairy-audacious-goals/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/group-333.webp"
+      "icon": "/images/bhags-illustration.webp"
     },
     {
       "title": "Blameless Postmortem",
@@ -273,7 +273,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/markus-winkler-afw1hht0nss-unsplash.webp"
+      "icon": "/images/blameless-postmortem-illustration.webp"
     },
     {
       "title": "Blue Green Deployments",
@@ -282,7 +282,7 @@
       "path": "/practice/blue-green-deployments/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/bluegreendeployments-deliver.webp",
+      "icon": "/images/blue-green-deployments-illustration.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "moderate"
@@ -296,7 +296,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/1.webp",
+      "icon": "/images/build-the-bridges-illustration.webp",
       "time": "1h30/2h",
       "difficulty": "easy"
     },
@@ -936,7 +936,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/elephantintheroom.webp",
+      "icon": "/images/elephant-in-the-room-illustration.webp",
       "people": "2+",
       "difficulty": "easy"
     },
@@ -2438,7 +2438,7 @@
         "validate",
         "value"
       ],
-      "icon": "/images/remoteaf-backlog-filter.webp",
+      "icon": "/images/backlog-filter-illustration.webp",
       "difficulty": "easy"
     },
     {

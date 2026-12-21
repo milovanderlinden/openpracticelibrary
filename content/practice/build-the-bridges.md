@@ -3,87 +3,99 @@ title: Build The Bridges
 template: practice.html
 lang: en
 date: '2026-03-11T15:26:55.866000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: To identify, visualize, evaluate, and actively improve cross-team collaboration
   authors:
   - johan-ekite
+  - milovanderlinden
+  contributors:
+  - author: johan-ekite
+    date: '2026-03-11'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - learn
   mobiusTag: foundation
-  icon: /images/1.webp
+  icon: /images/build-the-bridges-illustration.webp
+  jumbotronAlt: A central island with three team members, connected by bridges to four surrounding islands. The bridges carry coloured bricks in green, orange, red and purple
   time: 1h30/2h
   difficulty: easy
   participants: []
 ---
 
-## What Is
+## Introduction
 
-A **visual, collaborative exercise** where teams map their interactions with other teams using a metaphor of islands and bridges. Each bridge represents a connection, with bricks indicating the quality of the relationship (green, orange, red, purple) and ownership for improvement.
+No team is an island. Or is it? Build The Bridges is a visual, collaborative exercise in which a team maps its interactions with other teams, using a metaphor of islands and bridges.
 
-## Why Do
+Your team lives on the central island. Around it are other islands, each with a team you work with. Every connection is a bridge. The bridge is built from bricks: each brick is something that links the other team to yours. The colour of a brick shows the quality of that link, and its position shows who is responsible for improving it.
 
-* **Clarify dependencies:** Identify who your team interacts with and how.
-* **Assess collaboration quality:** Highlight strong, weak, or missing connections.
-* **Drive accountability:** Assign responsibility for improving relationships.
-* **Encourage continuous improvement:** Turn insights into actionable commitments with deadlines.
-* **Strengthen teamwork:** Foster transparency and proactive communication across teams.
+## Why?
 
-## How To
+- **Clarify dependencies.** See who your team interacts with, and how.
+- **Assess the quality of collaboration.** Highlight strong, weak and missing connections.
+- **Drive accountability.** Give each connection an owner who will improve it.
+- **Encourage continuous improvement.** Turn insights into concrete commitments, with deadlines.
+- **Strengthen teamwork.** Foster transparency and proactive communication across teams.
 
-Your team is represented by the central island.
+## In practice
 
-Around you can see other islands ! these are the teams you interact with!
+### Pitch the workshop
 
-### **But how do you do this?** 
+The facilitator explains the purpose of the workshop:
 
-**Your goal**: Create connections between your island and the surrounding islands. Build bridges!
+> "Your team is represented by the central island. Around you are other islands, and on each island, a team. Your objective: to identify which other islands you interact with and, more importantly, how. To do this, you need connections: a bridge between your island and the surrounding islands."
 
-The facilitator pitches the workshop to explain its purpose:
+### Build the bridges
 
-“Your team is represented by the central island. Around you are other islands! And on each island, a team.
+<div class="practice-steps">
 
-Your objective: to identify which other islands you interact with and, more importantly, how? To do this, you need connections: a bridge between your island and the surrounding islands.”
+1. **Prepare the central island.** Write your team's name on it, and the names of the team members.
+2. **Identify cross-team collaboration.** List all the teams your team interacts with, and be thorough. Identify the key members of those teams.
+3. **Identify the connections.** For each team you work with, there is a bridge to build.
+4. **(Re)build each connection.** Place bricks on the bridge: each brick is an item that links the other team to yours. Use the rules below for its colour and position.
+5. **Decide who builds.** Name a person responsible for each brick: they are, or will be, responsible for improving that link. Every red or purple brick is a priority: the person in charge commits to a result and a deadline.
 
-**Step 0: Prerequisites**
+</div>
 
-* Put your team's name on the central island
-* Put the names of your team members on the island
+### The rules
 
-**Step 1: Identify cross-functional collaboration**
+<div class="practice-options">
+<div>
 
-* List the teams your team interacts with (be thorough)
-* Identify the key members of these teams
+#### Where the brick goes: who is responsible
 
-**Step 2: Identify the connections
-Step 3: (Re)build the connection**
+- **Near your island:** it's your responsibility.
+- **Near the other team's island:** it's their responsibility.
+- **In the middle:** the responsibility is shared.
 
-There is a bridge to build with each team you work with.
+</div>
+<div>
 
-Each bridge will be built with "bricks": these represent the item that link the other team to yours.
+#### The colour of the brick: the quality of the link
 
-### **The Rules**
+- **Green:** a good link.
+- **Orange:** a mediocre link.
+- **Red:** a bad link.
+- **Purple:** the link doesn't exist yet.
 
-The bricks are placed on the bridge according to the responsibility for the relation.
+</div>
+</div>
 
-* If the brick is near your island: it's your responsibility.
-* If the brick is near the other team's island: it's their responsibility.
-* If it's in the center, the responsibility is mutual.
+<div class="practice-example practice-example--wide">
+<img src="/images/build-the-bridges-example.webp" alt="A bridge between our team and the finance team. Near our island, a green brick: Maria shares a status update every week. In the middle, an orange brick: we have a monthly meeting, but nobody knows what it is about. Near the finance team's island, a red brick: sometimes, Alex sends news about project X. Commitments: Alex sends information about project X systematically, from next week; Maria sends out an agenda before each monthly meeting, by 1 April" loading="lazy">
+<div>
 
-The colors of the bricks represent the quality of the link :
+#### One bridge, up close
 
-* Green bricks: Good link
-* Orange bricks: Mediocre link
-* Red bricks: Bad quality link
-* Purple bricks: Link does not exist
+The green brick near our island is ours, and it works: Maria shares a weekly update. The orange brick in the middle is shared: a monthly meeting without a clear purpose. The red brick near the finance team's island is theirs: news about project X only arrives sometimes. The red and orange bricks get an owner, a commitment and a date.
 
-**Step 4: Who builds?**
+</div>
+</div>
 
-* Designate a person responsible for the brick = they are or will be responsible for improve the link.
-* Commitment: each red or purple brick must be addressed as a priority (the person in charge commits to a result and a maximum date).
+### Materials
 
-## Media
-
-![](/images/OPL-BuildBridges.webp)
+The board and bridge artwork, and playing cards with instructions, are available as PDFs. There is also a Miro template for remote sessions. See the links below.
 
 ## Links we love
 

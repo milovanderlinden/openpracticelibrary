@@ -3,14 +3,22 @@ title: 6 Dimensions of Discovery
 template: practice.html
 lang: en
 date: '2020-04-19T22:51:08.252000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Gather, document, sort and prioritise  our challenges and bright spots across 6 dimensions.
   authors:
   - kattekrab
+  - milovanderlinden
+  contributors:
+  - author: kattekrab
+    date: '2020-04-19'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - ideate
   mobiusTag: discovery
-  icon: /images/6dimensions.webp
+  icon: /images/6-dimensions-of-discovery-illustration.webp
+  jumbotronAlt: A board with six areas, one per dimension, each with an icon and green and pink sticky notes for bright spots and challenges
   participants:
   - Everyone available for a discovery session with relevant insight to share. eg
   - sponsor
@@ -29,125 +37,189 @@ extra:
   difficulty: moderate
 ---
 
-## What Is
+## Introduction
 
-This is a facilitated information gathering activity designed to explore, document and prioritise current challenges and bright spots in an organisation, team or project across six interrelated dimensions.
+Before a team can improve anything, it needs a shared picture of where it stands: what is holding it back, and what is already working well. 6 Dimensions of Discovery is a facilitated activity to build that picture quickly. The group explores, documents and prioritises the current **challenges** and **bright spots** in an organisation, team or project, across six related dimensions.
 
-* People & culture
-* Tools & technologies
-* Process
-* Communication
-* Work environment
-* Governance
+<div class="practice-elements">
+<div class="practice-element">
+<img src="/images/6-dimensions-people.webp" alt="" loading="lazy">
+<div>
 
-**Yes, there are overlaps across these dimensions.**
+#### People &amp; culture
 
-People communicate in governance processes about, and by using tools and technologies according to their culture and environment. The aim here is not to perfectly categorise everything into each dimension, but to think through our bright spots and challenges across these different dimensions.
+<p class="practice-element__position">Organisation design, performance management, professional development, hiring, retention, values, contribution practices</p>
 
-*Debate about the overlaps can also lead to actionable insights and solutions.*
+How people are organised, grow, work together and behave.
 
-This practice originally focussed on challenges, but has been adapted to also explore Bright spots.  Bright spots are described in the book "[Switch: How to change, when change is hard](https://heathbrothers.com/books/switch/)" and has similarities with [Appreciative Inquiry](https://en.wikipedia.org/wiki/Appreciative_inquiry).
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/6-dimensions-tools.webp" alt="" loading="lazy">
+<div>
 
-## Why Do
+#### Tools &amp; technology
 
-Quickly build shared understanding of the context of a given initiative, uncover pain points (challenges) across the organization, team or project, and reveal skills and strengths (bright spots) that should be harnessed to accelerate momentum towards the [target outcomes](/practice/target-outcomes/).
+<p class="practice-element__position">Platforms, networks, interfaces, infrastructure, applications</p>
 
-## How To
+The technology the work depends on, and the tools used to apply it.
 
-Ask the group to **think** about the current bright spots and challenges they experience, and then get them to **categorize** these across 6 these dimensions.
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/6-dimensions-process.webp" alt="" loading="lazy">
+<div>
 
-All participants should individually **write** up their challenges on sticky notes, then **post** them on the walls in the relevant dimension.
+#### Process
 
-Facilitator, or a volunteer from the group should **review**, cluster and **summarise** the responses ([affinity mapping](/practice/affinity-mapping/)), before asking everyone to come back and **vote** for the most pressing challenges, and most relevant or useful bright spots to focus on.
+<p class="practice-element__position">Operations, management, support, release practices, guides and frameworks</p>
 
-**Optional**
+The steps and decisions involved in getting the work done.
 
-You could use 2 different coloured dots when voting to create a prioritisation matrix: Important & Urgent, [Effort & Impact](/practice/impact-effort-prioritization-matrix/), Risk & Value, etc
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/6-dimensions-environment.webp" alt="" loading="lazy">
+<div>
 
-**Focus**
+#### Work environment
 
-Get alignment and be clear on how and where the group should focus.
+<p class="practice-element__position">Physical environments, working styles, open plan, hot desks, remote or distributed</p>
 
-* From their own individual perspective? Or their perception of how others see their challenges?
-* On the organisation? The team? The project? The technology?
-* Are you documenting current state? (issues) or thinking about challenges that might block desired state? (risks)
-* Are you thinking about bright spot skills, strengths, processes within the team? Or in the broader organisation that might be available to help?
+Everything around people while they work, physical and psychological.
 
-**In sequence, or all at once?**
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/6-dimensions-communication.webp" alt="" loading="lazy">
+<div>
 
-A] everyone works in sync going through each dimension, one by one, together as a group spending 5 mins on each one.
+#### Communication
 
-Or
+<p class="practice-element__position">Stakeholder, staff and customer engagement, meeting cadence, online and offline, one-to-one and one-to-many, feedback loops, real-time and asynchronous</p>
 
-B] everyone works independently for 30 mins to populate all 6 frames, and then review each dimension together at the end.
+How information and ideas are shared, and how quickly.
 
-**In person**
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/6-dimensions-governance.webp" alt="" loading="lazy">
+<div>
 
-Tools
+#### Governance
 
-* Markers, sticky notes, sticky dots, sticky easel pad sheets, sufficient wall space.
+<p class="practice-element__position">Direction, decisions, approval checkpoints, policy, budgeting, reporting, metrics, values and principles</p>
 
-For remote facilitation:
-**[Mural template](https://app.mural.co/template/bcdbc8d5-e84c-4159-8fc5-fb84b40b151f/98cf62dd-75cc-44ad-97fd-b6211aee17e2)**
+How direction is set, decisions are made and authority is exercised.
 
-Set-up
+</div>
+</div>
+</div>
 
-* Prepare easel pad sheets with each of the 6 dimensions and post around the walls, or divide a large whiteboard into 6 areas. Give everyone dots, sticky notes, and a marker.
+**Yes, the dimensions overlap.** People communicate in governance processes, about and with tools and technologies, according to their culture and environment. The aim is not to sort everything perfectly into one dimension, but to think about bright spots and challenges from these different angles. A debate about where something belongs can itself lead to useful insights and solutions.
+
+The practice originally focused on challenges only, and was later adapted to explore bright spots too. Bright spots are described in the book [Switch: How to Change Things When Change Is Hard](https://heathbrothers.com/books/switch/) by Chip and Dan Heath, and are similar to [Appreciative Inquiry](https://en.wikipedia.org/wiki/Appreciative_inquiry).
+
+## Why?
+
+- **Shared understanding, fast.** In about an hour, the whole group sees the context of an initiative from many angles.
+- **Pain points come to the surface.** Challenges across the organisation, team or project become visible, not just the ones people usually talk about.
+- **Strengths are found too.** Bright spots reveal skills and strengths you can build on to move faster towards your [target outcomes](/practice/target-outcomes/).
+
+## In practice
+
+### Prepare
+
+**In person,** put six easel pad sheets on the walls, one per dimension, or divide a large whiteboard into six areas. Give everyone sticky notes in two colours, one for challenges and one for bright spots, a marker and sticky dots for voting. Make sure there is enough wall space.
+
+**Remotely,** use a digital whiteboard with six areas. There is a [Mural template](https://app.mural.co/template/bcdbc8d5-e84c-4159-8fc5-fb84b40b151f/98cf62dd-75cc-44ad-97fd-b6211aee17e2) you can start from.
+
+### Agree on the focus
+
+Before people start writing, make sure the group is clear about where to focus:
+
+- **Whose view?** Their own perspective, or how they think others see the challenges?
+- **What scope?** The organisation, the team, the project or the technology?
+- **Now or later?** The current state (issues), or challenges that might block the desired state (risks)?
+- **Where are the bright spots?** Skills, strengths and processes within the team, or in the wider organisation, available to help?
+
+### Run the session
+
+<div class="practice-steps">
+
+1. **Think.** Ask the group to think about the bright spots and challenges they currently experience.
+2. **Write.** Everyone writes their own bright spots and challenges on sticky notes, one per note.
+3. **Post.** Everyone posts their notes in the dimension where they fit best.
+4. **Review and summarise.** The facilitator, or a volunteer, reviews the notes, clusters them and summarises each cluster. [Affinity mapping](/practice/affinity-mapping/) works well for this.
+5. **Vote.** Everyone votes for the most pressing challenges and the most useful bright spots to focus on.
+
+</div>
+
+**Optional:** give everyone dots in two colours to create a prioritisation matrix, such as important and urgent, [effort and impact](/practice/impact-effort-prioritization-matrix/), or risk and value.
+
+### One by one, or all at once?
+
+<div class="practice-options">
+<div>
+
+#### Together, one dimension at a time
+
+The whole group goes through the dimensions together, spending about five minutes on each one.
+
+</div>
+<div>
+
+#### Everyone at their own pace
+
+Everyone works independently for about 30 minutes to fill all six dimensions, and the group then reviews each dimension together.
+
+</div>
+</div>
 
 ### Definitions
 
-Most people can quickly understand each of the dimensions and dive straight into the task without much explanation, but sometimes it becomes necessary to define the terms, discuss the differences, and provide examples. The following may be a useful starting point, or reference, for those who need it to help build shared understanding.
+Most people understand the dimensions straight away and can start without much explanation. Sometimes, though, it helps to define the terms, discuss the differences and give examples. The definitions below are a starting point for that discussion, or a reference. But what do the terms mean to you and your team?
 
-Here's some common definitions of these terms, but what do they mean to you and the team?
-You can use these as a starting point for discussion, or as a reference for clarification.
+<details>
+<summary>People &amp; culture</summary>
 
-**People and culture**: 
-
-Organisation design, Performance management, Professional development, Hiring practices, Retention, Contribution practices
-
-*What do we mean by "Culture?"* 
-
-> "Ideas, customs, and social behaviour of a particular group of people or society." "Maintain an organism in conditions suitable for growth." (common biology def.)
+> "Ideas, customs, and social behaviour of a particular group of people or society." "Maintain an organism in conditions suitable for growth." (common biology definition)
 >
 > "Culture is to a human collective, what personality is to an individual." (Hofstede)
 
-**Tools & Technology**: 
+</details>
 
-Platforms, networks, interfaces, infrastructure, applications.
+<details>
+<summary>Tools &amp; technology</summary>
 
-*What do we mean by "Tools & Technologies?"* 
-
-> "Technology is the knowledge and general concept or idea, and tools are how we apply it.  For example, fire is a technology, and sticks, matches, lighters, fuel, bellows, are how we apply, manage and maintain that technology." "Technology: Use of knowledge for practical purposes."
+> "Technology is the knowledge and general concept or idea, and tools are how we apply it. For example, fire is a technology, and sticks, matches, lighters, fuel, bellows, are how we apply, manage and maintain that technology." "Technology: Use of knowledge for practical purposes."
 >
 > "Tool: Device, implement or application used to carry out a particular function."
 
-**Process**: 
+</details>
 
-Operations, management, support, release practices, guides and frameworks.
+<details>
+<summary>Process</summary>
 
-*What do we mean by "Process?"* 
-
-> "actions or steps taken in order to achieve a particular end."
+> "Actions or steps taken in order to achieve a particular end."
 >
-> "steps and decisions involved in the way work is completed."
+> "Steps and decisions involved in the way work is completed."
 >
-> "interrelated work tasks initiated in response to an event to achieve a specific result."
+> "Interrelated work tasks initiated in response to an event to achieve a specific result."
 >
-> "standardised workflow for achieving a particular task.
+> "Standardised workflow for achieving a particular task."
 
-**Work environment**: 
+</details>
 
-Physical environments, working styles, open plan, hot desks, remote / distributed.
+<details>
+<summary>Work environment</summary>
 
-*What do we mean by "Work environment?"* 
+> "All your surroundings when working. Your physical working environment is, for example, your work tools as well as air, noise and light. But your working environment also includes the psychological aspects of how your work is organised and your wellbeing at work."
 
-> "All your surroundings when working. Your physical working environment is, for example, your work tools as well as air, noise and light. But your working environment also includes the psychological aspects of how your work is organised and your wellbeing at work." 
+</details>
 
-**Communication**:
-
-Stakeholder, staff & customer engagement, meeting cadence, online, offline, 1 to 1, 1 to many, fast feedback loops, realtime/async.
-
-*What do we mean by "Communication?"* 
+<details>
+<summary>Communication</summary>
 
 > "Imparting or exchanging of information by speaking, listening, writing, reading, or using some other medium."
 >
@@ -155,20 +227,17 @@ Stakeholder, staff & customer engagement, meeting cadence, online, offline, 1 to
 >
 > "Ways of sending or receiving information, such as phones, or computers."
 
-**Governance**:
+</details>
 
-Direction, decisions, approval checkpoints, policy, budgeting, reporting, metrics, values and principles.
+<details>
+<summary>Governance</summary>
 
-*What do we mean by "Governance?"* 
-
-> "the framework of rules, relationships, systems and processes within and by which authority is exercised and controlled in corporations."
+> "The framework of rules, relationships, systems and processes within and by which authority is exercised and controlled in corporations."
 >
-> "authority, accountability, stewardship, leadership, direction, and control."
+> "Authority, accountability, stewardship, leadership, direction, and control."
 >
-> "direction and decision-making procedures and metrics for validating impacts to the project."
+> "Direction and decision-making procedures and metrics for validating impacts to the project."
 
-Credit to [David Worthington](https://www.linkedin.com/in/david-worthington-2b65b84/) and [Arash Dadras](https://www.linkedin.com/in/arash-dadras/) for introducing this practice.
+</details>
 
-## Media
-
-![](/images/6dimensions.webp)
+Thanks to [David Worthington](https://www.linkedin.com/in/david-worthington-2b65b84/) and [Arash Dadras](https://www.linkedin.com/in/arash-dadras/) for introducing this practice.

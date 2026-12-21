@@ -3,10 +3,17 @@ title: $100 Prioritisation
 template: practice.html
 lang: en
 date: '2024-01-11T17:39:02.688000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: To help groups prioritise anything
   authors:
   - stellabella2022
+  - milovanderlinden
+  contributors:
+  - author: stellabella2022
+    date: '2024-01-11'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - methods
   - insight
@@ -18,39 +25,94 @@ extra:
   participants: []
 ---
 
-## What Is
+## Introduction
 
-W﻿hen you need to narrow down your options or prioritise.  This is a democratic relative prioritisation exercise where people get $100 each to distribute across whatever needs prioritising, be it objectives, requirements, user stories, your team to-do list or perhaps your friends!
+$100 Prioritisation is a democratic way for a group to decide what matters most when there are more options than it can pursue. Everyone gets an imaginary $100 to spend across the items on the table, and the amount they put on each one shows how much they value it. The items can be almost anything: objectives, requirements, user stories, your team's to-do list, or even plans with friends.
 
-## Why Do
+It is a relative prioritisation exercise. Because the budget is fixed, every dollar spent on one item is a dollar that can't go to another, so people have to weigh the options against each other. When the money is added up, the group has a ranked list that also shows how far apart the items are. An item with $240 next to one with $30 tells you much more than first and second place would.
 
-P﻿rioritising is hard. This is a method that helps everyone be heard, but also navigates you towards consensus in an equitable way.
+## Why?
 
-## How To
+Prioritising is hard. When people are asked what is important, the answer is often "all of it", and in an open discussion the most senior or most confident voices can easily decide the outcome. Giving everyone the same $100 means that each person has an equal say, including those who are less likely to speak up.
 
-## M﻿ethod
+The limited budget also makes trade-offs visible. Someone who puts $70 on a single item is sending a different message from someone who spreads their money evenly, and both are useful to know. Those differences give the group something concrete to talk about, which helps it move towards consensus in an equitable way.
 
-<ol>
-<li>F﻿ind a way of giving people $100.</li>
-<li>P﻿eople can allocate their dollars however they want to. All on one item or spread their cash about!  They have to decide how much they value that thing and then use their dollars to represent that.  </li>
-<li>The result is usually a well-spread priority list.</li>
-</ol>
+## In practice
 
-## Tips:
+### Prepare
 
-* Recommend keeping allocations of money secret until people have finished working out where they are putting their $100 to avoid any tactical voting and maintain the suspense
-* ﻿I often use monopoly money for this that I bought off eBay but my favourite is to create customer currency that personalises the exercise to the group e.g. Bella Bucks or Red Hat Rupeesed. You can also just use post-its! 
-* W﻿hen sharing back the final results - I often convert to a % to help people understand final numbers more easily. 
+Start by writing each option on its own card or sticky note and placing them where everyone can see them, with enough space next to each one for the money. Talk through the list before anyone spends anything, so that people share an understanding of what each item means. Merge duplicates and make sure the items are of a similar kind and size, because it is difficult to compare a broad objective with a small task.
 
-## V﻿ariations: 
+<div class="practice-example">
+<img src="/images/100-prioritise-item.webp" alt="Sticky notes about becoming a loved and trusted brand, grouped on a green card at the top of a flip chart sheet, with the total of £9.5K circled beside them" loading="lazy">
+<div>
 
-<ol>
-<li>You can force people to pick their clear top priority buy giving people certain  notes. For example 2x $50 means they can only pick two things, where 10x $10 gives them more flexibility to spread or back certain things more highly. My preference is combination of both with 1x$50, 1x$20, 2x$10 2x$5. </li>
-<li>D﻿epending on the group size there are variations where people share a $100 allowance. This can be the whole group, or pairs small group or pairs. This can make counting easier in large groups and also gives rise to some really good conversations. My preference is to use <a href="/practice/1-2-4-all/">1-2-4-All </a>practice because, like planning poker, the conversation is super valuable and drives alignment.</li>
-</ol>
+#### Example: one item, one sheet
 
-## Media
+The item here is an objective: to make a loved and trusted brand. Similar sticky notes have been grouped on one green card, which sits at the top of its own flip chart sheet. That leaves plenty of room for the money underneath.
 
-![](/images/100-prioritise-1.webp)
+The circled £9.5K is the total the group spent on this item, added after the money was counted. Comparing it with the totals on the other sheets shows how important the item is to the group.
 
-![](/images/100-prioritise-2.webp)
+</div>
+</div>
+
+You also need a way of giving people their $100. Monopoly money works well and is easy to find second-hand, but sticky notes with amounts written on them do the job too. A favourite is to create a custom currency that personalises the exercise for the group, such as Bella Bucks or Red Hat Rupees.
+
+<div class="practice-example">
+<img src="/images/100-prioritise-money.webp" alt="Custom play money in several currencies, with the same smiling person's portrait on the notes" loading="lazy">
+<div>
+
+#### Example: a custom currency
+
+These notes carry a familiar face in place of the usual portrait. They also show that the budget doesn't have to be $100. Larger amounts work just as well, as long as everyone gets the same.
+
+</div>
+</div>
+
+### Run the exercise
+
+<div class="practice-steps">
+
+1. **Hand out the money.** Give everyone $100 and explain the question they are answering, for example "Which of these should we work on first?". A clear question ensures that everyone is judging the items on the same basis.
+2. **Let people decide on their own.** Each person works out how to divide their money. They can put it all on one item or spread it around, as long as the amounts reflect how much they value each item. Ask them to keep their choices secret for now, which avoids tactical voting and maintains the suspense.
+3. **Place the money together.** Once everybody has decided, ask them all to put their money on the items at the same time.
+4. **Add up the totals.** Count the money for each item, write the total next to it and put the items in order. The result is usually a well-spread priority list.
+5. **Talk about the result.** Look at what came out on top, what received little or nothing, and where opinions were divided. Invite people to explain their choices, then agree on what the group will do with the outcome.
+
+</div>
+
+### Read the result
+
+<div class="practice-example">
+<img src="/images/100-prioritise-spend.webp" alt="Three rows on a flip chart sheet with play money in each, initials beside the money and subtotals of 5K, 1.5K and 2K on the right" loading="lazy">
+<div>
+
+#### Example: comparing contributions
+
+Each row holds the money from one contribution, with initials next to it and the subtotal on the right. One is a single large note and another is a pile of small ones, but the subtotals make them easy to compare. The initials also show who to ask about their reasons.
+
+[See the complete sheet](/images/100-prioritise-1.webp)
+
+</div>
+</div>
+
+When you share the final results, consider converting the totals to percentages. If five people spent $500 between them and one item received $150, saying that it attracted 30% of the money is easier to understand than the raw number.
+
+### Variations
+
+<div class="practice-options">
+<div>
+
+#### Use fixed notes to force a choice
+
+The notes you hand out influence how people spend. With two $50 notes, they can back two items at most, which makes them pick a clear top priority. Ten $10 notes give them more flexibility to spread their money or to back certain items more heavily. A combination of one $50, one $20, two $10 and two $5 notes offers a good balance between the two.
+
+</div>
+<div>
+
+#### Share the $100
+
+Instead of giving everyone their own money, you can ask pairs, small groups or the whole group to agree on how to spend a single $100. This makes counting easier in large groups and gives rise to some really good conversations. The [1-2-4-All](/practice/1-2-4-all/) practice is a good way to structure this. As with planning poker, the conversation is as valuable as the numbers, because it drives alignment.
+
+</div>
+</div>

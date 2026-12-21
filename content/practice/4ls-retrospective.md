@@ -3,14 +3,22 @@ title: 4Ls Retrospective
 template: practice.html
 lang: en
 date: '2021-10-08T18:50:13.721000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: 'A team activity to understand what was liked, learned, lacked, and longed for at the completion of a sprint or project. '
   authors:
   - scheurich
+  - milovanderlinden
+  contributors:
+  - author: scheurich
+    date: '2021-10-08'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - measure
   mobiusTag: delivery
-  icon: /images/dd8b1513-5617-49c4-b80f-f26b00691124.webp
+  icon: /images/4ls-retrospective-illustration.webp
+  jumbotronAlt: A board in four quarters, liked, learned, lacked and longed for, each with an icon and sticky notes
   time: 30-60 minutes
   difficulty: easy
   participants:
@@ -18,112 +26,134 @@ extra:
   - Product Owner
 ---
 
-## What Is
+## Introduction
 
-What is the 4Ls Retrospective?
+At the end of a sprint or project, it helps to pause and take stock before you rush on to the next one. What went well? What did you discover? What held you back, and what would have made it better?
 
-The 4 Ls retrospective is a team activity upon completion of a sprint or project designed to understand what worked, what didn’t, and what can be improved. The 4Ls stand for liked, learned, lacked, and longed for.
+The 4Ls Retrospective answers those questions with four simple words: **liked**, **learned**, **lacked** and **longed for**. The team collects its thoughts under each of the four, groups them into themes and chooses the improvements that matter most. The result is a prioritised list of improvements, each with an owner, to build trust, work more efficiently and keep everyone engaged in the next sprint.
 
-## Why Do
+## Why?
 
-After a sprint/project, it can be helpful for the team to pause and take stock of what happened. The 4Ls retrospective is a useful tool that empowers the team to highlight the positive elements of a sprint/project and understand the negative, allowing them to think from a factual rather than emotional perspective.
+- **It looks at the good and the bad.** The team highlights what went well as well as what didn't, so the retrospective doesn't turn into a list of complaints.
+- **It keeps the conversation factual.** The four Ls give structure, which helps people reflect on what happened rather than on how it felt.
+- **Lessons get shared.** Many valuable lessons stay in people's heads. The "learned" L gives them a place.
+- **It leads to action.** Because the team ends by choosing improvements and owners, the retrospective changes how the next sprint goes.
 
-## How To
+## In practice
 
-At the end of each sprint/project, the team will provide input on what they liked, learned, lacked and longed for across key workstreams.
+### The four Ls
 
-The targeted outcome will be a prioritized list of actionable improvements with assigned owners on focus areas designed to build trust, improve efficiency, and increase engagement as we plan for the next sprint.
+<div class="practice-elements">
+<div class="practice-element">
+<img src="/images/4ls-retrospective-liked.webp" alt="" loading="lazy">
+<div>
 
-### Sample Agenda
+#### Liked
 
-* Introduction
+<p class="practice-element__position">What did the team like?</p>
 
-  * Kickoff 4Ls definition, workshop logistics, target outcomes
-* Collection
+Intentionally broad. Guide people towards *why* they liked something, so you can make sure it happens again.
 
-  * Time boxed activity for participants to document in a digital collaboration tool (i.e. Miro) what was liked, learned, lacked and longed for in the last sprint/project phase
-* Categorization
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/4ls-retrospective-learned.webp" alt="" loading="lazy">
+<div>
 
-  * Summarize & group lessons into themes
-* Prioritization
+#### Learned
 
-  * Time boxed activity for participants to vote on top lessons to action
-* Next Steps
+<p class="practice-element__position">What did the team learn?</p>
 
-  * Assign owners to recommend future improvements for prioritized lessons. Regroup to share findings, align with account team & leadership, plan and implement in next sprint
+The best lessons often come from mistakes and challenges, and often go unshared. Make clear that no lesson is too small.
 
-### Workshop Logistics
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/4ls-retrospective-lacked.webp" alt="" loading="lazy">
+<div>
 
-Google Meet:
+#### Lacked
 
-* Plan for 60 minutes
-* Introduction - 5 minutes
-* Collection - 15-20 minutes
-* Categorization - 10 minutes
-* Prioritization - 10 minutes
-* Next Steps - 10 minutes
+<p class="practice-element__position">What did the team lack?</p>
 
-Please use camera, chat and feel free to use the hand raise feature.
+Everything that held the team back, from slow communication with another team to problems that need more analysis.
 
-Miro Board:
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/4ls-retrospective-longed.webp" alt="" loading="lazy">
+<div>
 
-Participants access a digital collaboration tool, such as a Miro board.
+#### Longed for
 
-The board is divided into four quadrants to represent Liked, Learned, Lacked and Longed For. The quantity of quandrants may be adjusted to reflect workstreams as needed by editing the collaboration board (i.e. Miro).
+<p class="practice-element__position">What did the team long for?</p>
 
-Participants use “sticky notes” to post what was Liked, Learned, Lacked and Longed For during the collection segment.
+Something tangible like better equipment, or less tangible like more, or less, involvement from leadership.
 
-Team to collaborate and align on categorization of “themes” (i.e. Planning, Technical, Leadership, Communication, etc..)
+</div>
+</div>
+</div>
 
-Participants use “voting buttons” to select top actionable improvements during the prioritization segment.
+### Run the session
 
-### Facilitating the 4Ls Retrospective
+A session takes about an hour.
 
-***Set the tone and expectations***
+<div class="practice-steps">
 
-Before starting the retrospective, make sure all participants understand its purpose. If the sprint/project being reflected on was stressful, consider addressing this openly and honestly before starting the retrospective. It is ultimately the facilitators job to set the tone and expectations for the activity, and it shouldn’t be taken lightly. The most successful retrospectives are completed when the team is fully bought into its importance and value, so the facilitator must take extra care to ensure this has happened before starting.
+1. **Introduction, 5 minutes.** Explain the four Ls, how the session works and what you want to achieve.
+2. **Collection, 15 to 20 minutes.** In a time box, everyone writes what they liked, learned, lacked and longed for in the last sprint or project phase, one thought per sticky note, in the matching quarter of the board.
+3. **Grouping, 10 minutes.** Together, group the notes into themes, such as planning, technical, leadership or communication, and summarise each theme.
+4. **Prioritisation, 10 minutes.** In a time box, everyone votes for the lessons they most want to act on, for example with [dot voting](/practice/dot-voting/).
+5. **Next steps, 10 minutes.** Assign an owner to each chosen lesson, who will recommend an improvement. Agree when you will come together to share the findings, align with the account team and leadership, and plan the improvements into the next sprint.
 
-***Determine what was liked about the sprint/project***
+</div>
 
-The first item in the 4 Ls retrospective is intended to uncover what people liked about the sprint/project. This is intentionally broad and open ended. It’s up to the facilitator to guide participants into more and more useful insights into what they liked, and why they liked it. The goal is to uncover the underlying reasons for why a particular thing was liked, in order to ensure it happens again during the next sprint/project.
+### Guide each L
 
-***Determine what was learned***
+**Set the tone first.** Before you start, make sure everyone understands the purpose of the retrospective. If the sprint was stressful, address that openly and honestly first. Setting the tone and the expectations is the facilitator's job, and it shouldn't be taken lightly: retrospectives work best when the whole team believes in their value.
 
-The most valuable lessons are often learned from mistakes made, or challenges overcome during the completion of actual work. Unfortunately, these lessons often go unshared with the team. This element of the retrospective asks participants to reflect on and share anything they might have learned.
+**Liked.** This question is intentionally broad and open-ended. Help the participants find more and more useful insights into what they liked, and why. The goal is to uncover the underlying reasons, so you can make sure those things happen again.
 
-It’s important for the facilitator to ensure the team understands no learning is too small to share, as well as to guide people into uncovering more learnings than they might have realized.
+**Learned.** The most valuable lessons often come from mistakes or from challenges overcome in real work, and too often they are never shared with the team. Make sure everyone understands that no lesson is too small to share, and help people find lessons they might not have noticed themselves.
 
-***Uncover what was lacked***
+**Lacked.** Surface everything that held the team back, so you don't run into the same problems again. People may hesitate to share what was lacking if they think leadership doesn't want to hear it, for example because the solution seems too expensive or too much work. Make sure the team feels comfortable sharing as much as possible.
 
-This step is designed to surface everything that held the team back during the sprint/project. This can be something as simple as slow communication with an outside team, or something more complicated that requires extra analysis to uncover. The purpose of documenting what was lacked during a sprint/project is to make sure you don’t run into the same problem in future sprints/projects.
+**Longed for.** Watch that this L doesn't just mirror what was lacking. It will often be similar, but it lets you think about what would have the most positive impact. If "faster computers" was listed under lacked, "fast computers" isn't the only answer here: faster internet or better software might solve the same problem.
 
-It’s common for participants to feel uncomfortable sharing what was lacking if they feel leadership doesn’t want to hear about it. This might be because they believe the solution is too expensive or time consuming to be worth investing in. Either way, it’s again up to the facilitator to ensure the team feels comfortable sharing as much as possible during this step.
+### Five tips
 
-***Document what was longed for***
+<div class="practice-steps">
 
-The last element of the 4 Ls retrospective involves reflecting on what was longed for. This can be something tangible like better equipment, or something less tangible, like more or less involvement from leadership.
+1. **Give people time to reflect.** Reserve 30 to 60 minutes of uninterrupted time for them to take stock of their thoughts.
+2. **Switch off devices.** Phones and laptops make it harder to reflect, so ask everyone to turn them off.
+3. **There are no wrong answers.** It's not a test. If people don't feel they can give honest feedback about what worked and what didn't, the retrospective won't uncover anything valuable.
+4. **Focus on action, not emotion.** The aim is objective feedback and reflection. After a stressful sprint, consider a short symbolic activity first to ease the tension, such as a deep breath together or a pat on the back.
+5. **Bring remote teams together.** Remote teams often feel isolated, and without a proper debrief morale can suffer. An online retrospective brings the team closer and shows what was challenging, so the next sprint runs more smoothly.
 
-Be careful that the ‘Longed for’ section isn’t simply a mirror of the what was lacked section. It will often be similar, but it gives you the opportunity to determine and prioritize what is needed based on the positive impact it may have. For example, if ‘faster computers’ was listed in the ‘Lacked’ section, ‘fast computers’ isn’t necessarily the only thing to add in this step. You might consider including ‘faster internet’ or ‘better software’ as other things that would solve for what was lacked.
+</div>
 
-***5 tips to a successful 4Ls retrospective***
+### Running it remotely
 
-<ol>
-<li>Give people space and time to reflect. 30-60 minutes of uninterrupted time to take stock of their thoughts.</li>
-<li>Ask everyone to turn off their devices so they can focus on the retrospective. If distracted by phones or laptops, it will be harder to reflect.</li>
-<li>Assure everyone that there are no right or wrong answers. It’s not a test! If people feel like they are unable to give honest feedback on what worked and what didn’t, the retrospective won’t uncover valuable insights.</li>
-<li>Encourage team to focus on action, not emotion. The goal is to collect objective feedback and reflection. If sprint was a stressful one, consider a symbolic debrief activity to ease tension and lighten the mood before holding your retrospective. (Deep breath, pat on back)</li>
-<li>Use the 4Ls retrospective to bring remote teams together after a difficult sprint to collaborate without constraints. Remote teams often feel isolated, and the lack of a formal debrief and reflection can harm morale. Hosting an online retrospective not only brings teams closer, but gives an opportunity to discover what was challenging or stressful to ensure the next sprint runs smoother.</li>
-</ol>
+Use a video call, and ask everyone to keep their camera on and to use the chat and the raise-hand feature. Prepare a board in a digital whiteboard tool, such as Miro, divided into four quarters: liked, learned, lacked and longed for. If you want to look at different workstreams separately, you can add more sections. Participants add sticky notes during the collection, group them together into themes, and use the tool's voting feature to choose the most important improvements.
 
-***Assign followups and action items***
+### Follow up
 
-This is perhaps the most important step in the retrospective process. If you don’t take the time to assign followup action items to specific people or teams, you won’t gain much from having completed the process.
+This is perhaps the most important step. If you don't assign follow-up actions to specific people or teams, you won't gain much from the retrospective.
 
-Before ending the retrospective, ask for volunteers to own next steps. For any followup that doesn’t have a volunteer, assign it to the person most responsible for uncovering the insight during the retrospective. Close the session out by confirming everyone understand what is expected of them moving forward, and thank them for their time.
+Before you end the session, ask for volunteers to own the next steps. If nobody volunteers for a follow-up, assign it to the person who contributed most to that insight. Close by checking that everyone understands what is expected of them, and thank them for their time.
+
+<div class="practice-example practice-example--wide">
+<img src="/images/Modal-Article3.webp" alt="A whiteboard divided into Loved, Loathed, Longed for and Learned, with sticky notes such as strong talent, permit drama, rain, more chargers and make a weather plan" loading="lazy">
+<div>
+
+#### A variation: loved, loathed, longed for, learned
+
+Some teams change the words to suit them. This team, looking back on an event, used **loved** and **loathed** instead of liked and lacked. They loved the strong talent and the flexible security team, loathed the rain and the late equipment, longed for more chargers and rain protection, and learned to make a weather plan.
+
+</div>
+</div>
 
 ## Media
-
-![](/images/Modal-Article3.webp)
 
 {{ <youtube id="HuR0ISFhz4g" /> }}
 

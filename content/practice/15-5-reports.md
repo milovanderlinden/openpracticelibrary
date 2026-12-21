@@ -3,76 +3,132 @@ title: 15/5 Reports
 template: practice.html
 lang: en
 date: '2021-06-04T11:06:35.789000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Reporting for people who don't have time for reports
   authors:
   - tom-geraghty
+  - milovanderlinden
+  contributors:
+  - author: tom-geraghty
+    date: '2021-06-04'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/person-pencil.webp
+  icon: /images/15-5-reports-illustration.webp
+  jumbotronAlt: A report written in 15 minutes, shown with a pencil and a timer, goes to a reader who reads it in 5 minutes
   participants: []
 ---
 
-## What Is
+## Introduction
 
-Originally created by Yvon Chouinard, founder of the clothing brand Patagonia, and inspired by the Scrum standup questions, 15/5 reports are a great way to keep a regular pulse across teams and organisations. They should take no more than 15 minutes to write, and no more than 5 minutes to read.
+Keeping everyone in an organisation up to date is hard. Nobody wants to spend hours writing or reading reports, but relying only on conversations takes a lot of time too, and details get lost along the way.
 
-When you create a weekly cadence of 15/5 reports, you can use them to inform 1-1 meetings you have, and it helps you report up and across to other team leaders or managers.
+15/5 reports are a lightweight answer. Each week, everyone writes a short report that takes no more than 15 minutes to write and no more than 5 minutes to read. The idea comes from Yvon Chouinard, founder of the clothing brand Patagonia, and is inspired by the questions of the Scrum stand-up. With a weekly rhythm of 15/5 reports, you keep a regular pulse across teams and organisations. You can use them to prepare your one-to-one meetings and to report up and across to other team leads and managers.
 
-## Why Do
+## Why?
 
-Ensuring that everyone knows what's going on in an organisation can be hard. None of us want to spend lots of time writing or reading reports, but only communicating verbally can take a lot of time and risk losing granularity or accuracy of information.
+- **Everyone stays informed, without long meetings.** A few minutes of writing and reading a week replaces a lot of status updates.
+- **People get time to think.** Some people find it easier to communicate in writing, because they can think about what they want to say and how to say it.
+- **There is always room to speak up.** Because the reports come every week, people know there is a place to share anything good, bad or interesting.
+- **You see problems coming.** When several people raise the same concern, you can act before it grows.
 
-Some people find it easier to communicate in written form, because it gives them more time to think about what they're saying and how to say it. 
+## In practice
 
-By using weekly 15/5 reports, people know there's always a space to report anything good, bad, or interesting.
+### The weekly rhythm
 
-## How To
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/15-5-reports-notes.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1 · Take notes · during the week</p>
 
-You will probably want to use different questions to the below, and you should also evolve your questions as you and your teams evolve too.
+Jot down achievements, worries and ideas as they happen.
 
-Use the below as a starting point though, and see how you get on. There should be around three "mandatory" questions (though people are free to state "I have nothing to report on", or similar) and you can include a few optional questions that add extra context and ideas.
+</div>
+<div class="practice-stage">
+<img src="/images/15-5-reports-write.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2 · Write · 15 minutes</p>
 
-It can be useful to ask people to have 15/5 reports to you for the end of the week, a Friday morning, for example. This means you have time to digest them before the weekend. Choose the timing and cadence that works best for your team. Suggest to your team that they don't wait until the day to write them - instead, make notes through the week, and then writing it should be really easy - because you already know what to write.
+Turn the notes into answers to the questions. With notes, this is quick.
 
-Even if you have around ten or more people sending reports to you, this is a very effective method of ensuring you can support your team in the best way possible, and can keep yourself and the rest of the organisation informed about progress, challenges, and opportunities.
+</div>
+<div class="practice-stage">
+<img src="/images/15-5-reports-read.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3 · Read · 5 minutes</p>
 
-Be sure to respond to every report - even if it's a quick acknowledgement and thanks - because it can be very demotivating for people to write these without receiving a response.
+The team lead reads each report, ideally before the weekend.
 
+</div>
+<div class="practice-stage">
+<img src="/images/15-5-reports-respond.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4 · Respond · every time</p>
 
+Reply to every report, even if it is just a quick thank you.
 
-Example questions:
+</div>
+</div>
 
-**What are your main achievements this week? What are you most proud of or satisfied with?**
+Choose the day and frequency that work for your team. Asking for the reports by Friday morning, for example, gives you time to read them before the weekend. Suggest that people don't wait until that day to start: if they take notes during the week, writing the report is easy, because they already know what to say.
 
-This question means the report starts with highlighting success. And people should be encouraged to add non-work achievements too.
+The method works even if ten or more people send you a report. It helps you support each of them in the best way, and keeps you and the rest of the organisation informed about progress, challenges and opportunities.
 
-**Is there anything worrying or concerning you in or outside of work?**
+Always respond. Writing a report and never hearing back is demotivating, and people will soon stop making the effort.
 
-This is a really important question. You can address these concerns in your 1-1s, and if multiple people raise the same concern, you can get in front of it before it becomes too big.
+### The questions
 
-**How are you feeling, and what is the morale of your team around you?**
+Use around three or four questions that everyone answers, although "nothing to report" is a fine answer, and add a few optional ones for extra context and ideas. The questions below are a good starting point. You will probably want to adapt them, and keep changing them as you and your team evolve.
 
-This question may take weeks or months before people begin to answer honestly and safely, but it's really important. This is one of the key ways you can keep a pulse on the team culture and morale.
+<div class="practice-options">
+<div>
 
-**Is there anything I could be doing better, differently or more of that would help you?**
+#### What are your main achievements this week? What are you most proud of or satisfied with?
 
-As a leader, it's important that you constantly and consistently ask for feedback. Whilst you might not get any significant feedback every week, asking regularly helps to provide the space to do so. Ensure that you react positively to any feedback you get, and act on it.
+The report starts with success. Encourage people to include achievements outside work too.
 
-**Optional questions:**
+</div>
+<div>
 
-**Where are you facing any challenges or blockages?**
+#### Is there anything worrying or concerning you, in or outside of work?
 
-This is your opportunity to improve productivity and process. As a leader, a huge part of your role means ensuring that your team can work without anything getting in their way.
+A really important question. You can address these concerns in your one-to-ones, and if several people raise the same one, you can deal with it before it becomes too big.
 
-**What would you change about the work environment, the team, or the organisation?**
+</div>
+<div>
 
-Some great ideas come out of this question, especially if you ask it often. Be sure to try to act on any suggestions you receive.
+#### How are you feeling, and what is the morale of the team around you?
 
-## Media
+It may take weeks or months before people answer this honestly and feel safe doing so, but it is one of the best ways to keep a pulse on the team's culture and morale.
 
-![](/images/person-pencil-jpg.webp)
+</div>
+<div>
+
+#### Is there anything I could do better, differently or more of that would help you?
+
+As a leader, ask for feedback constantly and consistently. You won't get much every week, but asking regularly makes room for it. React positively to any feedback you get, and act on it.
+
+</div>
+</div>
+
+#### Optional questions
+
+<div class="practice-options">
+<div>
+
+#### Where are you facing challenges or blockers?
+
+Your chance to improve productivity and process. A big part of a leader's role is making sure the team can work without anything getting in its way.
+
+</div>
+<div>
+
+#### What would you change about the work environment, the team or the organisation?
+
+Some great ideas come out of this question, especially if you ask it often. Try to act on the suggestions you receive.
+
+</div>
+</div>
 
 ## Links we love
 

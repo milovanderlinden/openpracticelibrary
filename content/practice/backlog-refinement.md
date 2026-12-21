@@ -3,6 +3,7 @@ title: Backlog Refinement
 template: practice.html
 lang: en
 date: '2018-08-10T11:50:22+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Understand, prioritise, and clarify items in the backlog to ensure they're ready to work on.
   authors:
@@ -14,9 +15,30 @@ extra:
   - ilaria66
   - mvmaestri
   - cverna
+  - milovanderlinden
+  contributors:
+  - author: theisey
+    date: '2018-08-10'
+  - author: mtakane
+    date: '2018-08-10'
+  - author: tdbeattie
+    date: '2018-08-10'
+  - author: jonathanjohnston
+    date: '2018-08-10'
+  - author: noelo
+    date: '2018-08-10'
+  - author: ilaria66
+    date: '2018-08-10'
+  - author: mvmaestri
+    date: '2018-08-10'
+  - author: cverna
+    date: '2018-08-10'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags: []
   mobiusTag: options
-  icon: /images/productbacklogrefinementoriginal.webp
+  icon: /images/backlog-refinement-illustration.webp
+  jumbotronAlt: A messy pile of sticky notes with question marks turns into an ordered list, with the top items marked as ready
   participants:
   - Product Owner
   - Team Members
@@ -31,43 +53,74 @@ extra:
   difficulty: moderate
 ---
 
-## What Is
+## Introduction
 
-* Having a conversation to provide clarity surrounding the detail or conditions of satisfaction for work items in the backlog
-* Identifying priority for work items in the backlog
-* Sometimes called "Backlog Grooming"
+A backlog fills up easily. Ideas, requests and half-formed plans all end up on it, and an item that made perfect sense to the person who wrote it can puzzle everyone else a few weeks later. Backlog refinement is the ongoing conversation in which a team turns that list into work it understands and is ready to start.
 
-## Why Do
+The team looks at the items that are likely to come up next and talks them through. What is this really about? What has to be true before everyone is satisfied with the result? And is it more important than the item below it? You may also know the practice by its older name, "backlog grooming".
 
-* Drive team shared understanding of work items in regards to:
+## Why?
 
-  * Scope of work in the backlog
-  * Conditions of satisfaction
-  * Prioritization of what to do first
+Without refinement, the questions come up at the worst possible moment: when somebody has already started the work. Talking about an item beforehand gives the whole team the same picture of what is being asked, so there are fewer surprises along the way.
 
-## How To
+That shared understanding covers three things:
 
-### How often should it occur and for how long?
+- **Scope:** what is part of the work, and what isn't.
+- **Conditions of satisfaction:** how everyone will know that the item is done and does what it should.
+- **Priority:** what to do first, and why.
 
-* The simple answer is as often as is necessary.
-* Typically it's advised that 1 hour of refinement a week is enough.
+## In practice
 
-### Tips for Remote Working
+### Prepare
 
-* This is perhaps the one of the most difficult to do remotely to keep the team engaged, especially if there hasn’t been a proper preparation by the Product Owner and Engagement Lead.
-* Ensure the Product Owner is prepared and has the necessary details and research done prior to the group getting together.
-* You can rotate role for leading the sessions to increase the team engagement with less passive behaviours and reduce tiredness on a single person acting as lead.
-* Organise multiple small sessions instead of a single long one for remote refinement, otherwise the session becomes tedious and people lose focus.
-* Use the virtual tools available to make as interactive as possible.
-* Use online tools to share the product backlog.
-* Share definition of done and ready with the team and keep them on display during the meeting.
+A good session starts before anyone joins it. The Product Owner, or whoever knows the items best, picks the ones to discuss and gathers the details and research needed to answer questions about them. Keep the selection small. The items at the top of the backlog deserve the most attention, because they will be worked on first.
 
-### Advice
+Have your [Definition of Ready](/practice/definition-of-ready/) and [Definition of Done](/practice/definition-of-done/) at hand as well, and keep them visible during the conversation. They help the team to judge whether an item has been discussed enough.
 
-* Although typically occurring as a team meeting, backlog refinement can occur throughout the week with the required parties. However information gained in this meeting must be adequately radiated to those who need it.lk
-* Product owners are also not necessarily required for a backlog refinement. The key is to have those who have sufficient knowledge to talk through a backlog item and answer questions. This may come in the form of a Product owner, Stakeholder, Developer etc
+### Run the session
 
-**Want to get better with Backlog Refinement remotely? [Here's a game to help you and your team practice it](https://www.tastycupcakes.org/2015/05/weekend-escape/) 💻 🙏**
+<div class="practice-steps">
+
+1. **Introduce the item.** Someone who knows it well explains what is needed, for whom and why. Keep it short, so that most of the time is left for the conversation.
+2. **Ask questions.** The team explores what is unclear, what is missing and what could get in the way. Questions that nobody can answer yet are noted, along with who will find out.
+3. **Agree on the conditions of satisfaction.** Write down in plain words what must be true when the work is finished. If the list becomes very long, the item is probably too big and can be split.
+4. **Decide on the priority.** Compare the item with the others and move it to the right place in the backlog.
+5. **Check whether it is ready.** If the team could start on it tomorrow, move on to the next item. If not, agree on what is still needed and come back to it later.
+
+</div>
+
+### How often, and for how long?
+
+The simple answer is as often as necessary. An hour a week is usually enough, and you can divide that hour over several short sessions. If the team regularly starts work that turns out to be unclear, that is a sign to refine more often.
+
+### Who should be there?
+
+What matters is that the people in the conversation know enough to talk an item through and answer questions about it. That is often the Product Owner, but it can just as well be a stakeholder, a subject matter expert or a developer. A session doesn't have to wait until the Product Owner is available.
+
+It doesn't always have to be a team meeting either. Two or three people can refine an item whenever it suits them during the week, as long as they share what they learn with everyone who needs to know.
+
+### Working remotely
+
+Backlog refinement is perhaps one of the hardest practices to do remotely. When preparation is lacking, people lose interest quickly, and on a screen that is easy to miss. These two approaches help to keep everyone involved:
+
+<div class="practice-options">
+<div>
+
+#### Keep it short and varied
+
+Organise several small sessions instead of one long one, because a long session becomes tedious and people lose focus. Take turns leading, too. People take a more active part, and the work doesn't always fall to the same person.
+
+</div>
+<div>
+
+#### Make it visible and interactive
+
+Share the backlog in an online tool, so that everyone looks at the same items and can edit them together. Keep the definitions of ready and done on display, and use the interactive features of your tools to get everybody involved.
+
+</div>
+</div>
+
+Would you like to practise first? [Weekend Escape](https://www.tastycupcakes.org/2015/05/weekend-escape/) is a game that helps you and your team get better at refining a backlog remotely.
 
 ## Media
 {{ <youtube id="WuTF6Rng8Vk" /> }}

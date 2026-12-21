@@ -3,14 +3,22 @@ title: Behavior-Driven Development
 template: practice.html
 lang: en
 date: '2023-02-09T16:56:48.187000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Creating a shared understanding of requirements in product teams
   authors:
   - rmarting
+  - milovanderlinden
+  contributors:
+  - author: rmarting
+    date: '2023-02-09'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/bdd.webp
+  icon: /images/behavior-driven-development-illustration.webp
+  jumbotronAlt: A business person in a top hat and a developer with a gear share one speech bubble with Given, When and Then, and a green check mark
   difficulty: moderate
   participants:
   - Product_Owner
@@ -19,41 +27,100 @@ extra:
   - Business_Owner
 ---
 
-## What Is
+## Introduction
 
-Behavior-Driven Development (BDD) is a software development process focused on a test-first, agile testing practice that provides built-in quality by defining tests (and potentially automating them) specifying system behavior.
+A business person and a developer read the same requirement, and picture two different things. Behavior-Driven Development (BDD) closes that gap. It is a software development process built around a test-first, agile testing practice: the team defines tests that specify the behaviour of the system, and possibly automates them. Quality is built in from the start.
 
-This practice is focused on the business value using patterns such as *Given/When/Then* to capture the behavior of the system from a conversation between business and technical people.
+BDD focuses on business value. The behaviour is captured in a conversation between business and technical people, using a simple pattern: *Given* a context, *When* an event happens, *Then* this is the outcome.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/bdd.webp" alt="A drawing of a developer with a gear for a head and a product owner in a top hat. Their shared speech bubble reads: given context, when event, then outcome. Labels: systems behaviors, and understanding requirements" loading="lazy">
+<div>
 
-This is a way for product teams to work that closes the gap between business and technical people by:
+#### One conversation, one language
 
-* Creating a shared understanding of requirements using an ubiquitous language
-* Helping guide development, decreasing rework, and increasing flow
-* Creating business-facing scenarios that attempt to describe the behavior of a story, feature, or capability from a user’s perspective
+The developer and the product owner describe the system's behaviour together, in the same words: the context, the event, and the expected outcome.
 
-## How To
+</div>
+</div>
 
-The BDD process requires to specify the tests of any software in terms of the desired behavior of the unit. The desired behavior consists of the requirements set by the business that has business value for whatever software unit under construction, this is referred to as an “outside-in” activity.
+## Why?
 
-This process is based on conversations between business and technical people, sometimes identified as discovery workshops. Example Mapping, one of the examples of discovery workshops, is based on the idea that multiple examples of specific cases convey information better than a single bad abstraction of a concept.
+BDD is a way for product teams to work that closes the gap between business and technical people. It:
 
-Finally, the technical people will use these tests as part of the acceptance criteria of the building activities, or could automate them to guide the development life cycle.
+- **Creates a shared understanding** of requirements, using a ubiquitous language that everyone understands.
+- **Guides development,** which decreases rework and increases flow.
+- **Describes behaviour from the user's perspective,** in business-facing scenarios for a story, a feature or a capability.
 
-This process could be summarized as:
+## In practice
 
-<ol>
-<li>Set up the scenario or desired behavior of the system</li>
-<li>Document the different tests during the discovery workshops</li>
-<li>Implement the tests or include them as part of the acceptance criteria of the development life cycle</li>
-</ol>
+BDD specifies the tests of any software in terms of its desired behaviour. That behaviour comes from the requirements set by the business, which have business value for the software under construction. This is called working "outside in".
 
-## Media
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/behavior-driven-development-discover.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1 · Discover</p>
 
-![](/images/bdd.webp)
+Business and technical people explore the desired behaviour together, with concrete examples.
 
-![](/images/example-mapping.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/behavior-driven-development-formulate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2 · Formulate</p>
+
+Write the examples down as scenarios: Given, When, Then.
+
+</div>
+<div class="practice-stage">
+<img src="/images/behavior-driven-development-automate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3 · Automate</p>
+
+Use the scenarios as acceptance criteria, or automate them as tests that guide development.
+
+</div>
+</div>
+
+### Discover the behaviour with examples
+
+The process is based on conversations between business and technical people, sometimes called discovery workshops. One of them is [Example Mapping](/practice/example-mapping/), based on the idea that several examples of specific cases convey information better than a single, poor abstraction of a concept.
+
+<div class="practice-example">
+<img src="/images/example-mapping.webp" alt="An example map: a yellow story card at the top, three blue rule cards below it, green example scenario cards under each rule, and red question cards on the side" loading="lazy">
+<div>
+
+#### An example map
+
+A story (yellow) is broken down into the rules it must follow (blue). Each rule gets concrete examples (green), which become scenarios. Questions that nobody can answer yet go on red cards, so they don't block the conversation.
+
+</div>
+</div>
+
+### Formulate the scenarios
+
+Each example becomes a scenario, written in the Given, When, Then pattern. For example:
+
+```text
+Feature: Borrow a book
+
+  Scenario: The book is available
+    Given a member with no overdue books
+    And the book "Thinking, Fast and Slow" is on the shelf
+    When the member borrows the book
+    Then the loan is registered
+    And the return date is three weeks from today
+
+  Scenario: The member has an overdue book
+    Given a member with an overdue book
+    When the member tries to borrow another book
+    Then the loan is refused
+    And the member is asked to return the overdue book first
+```
+
+Business people can read and check these scenarios, and developers can build from them.
+
+### Automate, or use them as acceptance criteria
+
+Finally, the technical people use the scenarios as part of the acceptance criteria of their work, or automate them as tests that guide the development life cycle. Tools such as Cucumber or Behave run scenarios written in this format directly.
 
 ## Links we love
 

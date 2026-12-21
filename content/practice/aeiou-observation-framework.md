@@ -3,6 +3,7 @@ title: AEIOU Observation Framework
 template: practice.html
 lang: en
 date: '2018-11-30T22:42:50.138000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: A heuristic framework used for ethnographic observations.
   participants:
@@ -11,90 +12,175 @@ extra:
   - Project Team
   authors:
   - darcief
+  - milovanderlinden
+  contributors:
+  - author: darcief
+    date: '2018-11-30'
+  - author: milovanderlinden
+    date: '2026-12-21'
   area: discovery-loop-why
   tags:
   - validate
   perspectives:
   - product-ownership
-  icon: /images/aeiou-empathy-map.webp
-  jumbotron: /images/aeiou_worksheet_crop.webp
-  jumbotronAlt: AEIOU Framework
+  icon: /images/aeiou-observation-framework-illustration.webp
+  jumbotronAlt: A clipboard with an observation worksheet in five columns, A, E, I, O and U, filled with sticky notes, and a magnifying glass
   people: 2+
   time: 1+ Hours
   difficulty: easy
   mobiusTag: discovery
 ---
 
-## What Is
+## Introduction
 
-[TheDesignExchange.org](https://thedesignexchange.org) put together a really great video quickly describing the AEIOU Observation Framework in less than one minute, so please take a look by clicking the image below:
-[![AEIOU, The Design Exchange Video](/images/maxresdefault.webp)](https://www.youtube.com/watch?v=Uvvd6pcNX84)
-That video says it all but for reference AEIOU stands for:
-> **A - Activities**
+When you watch people at work, in a shop or using your product, you see far more than you can write down. AEIOU gives that observation a structure. It is a heuristic framework from ethnographic research: five categories that tell you what to look for, and an easy-to-remember mnemonic for them.
 
-> **E - Environments**
+<div class="practice-elements">
+<div class="practice-element">
+<img src="/images/aeiou-activities.webp" alt="" loading="lazy">
+<div>
 
-> **I - Interactions**
+#### A for Activities
 
-> **O - Objects**
+<p class="practice-element__position">What actions and behaviours are people taking to reach their goals?</p>
 
-> **U - Users**
+The things people do, step by step, and the paths they take.
 
-This heuristic framework provides an observation technique used to document contextual inquiries during ethnographic studies. For the purposes of digital product and software practices, AEIOU is helpful for categorizing and interpreting observations gathered during user research field studies and usability testing efforts.
-The acronym AEIOU provides an easy to recall mnemonic for how to observe qualitative research, it also quickly turns raw notes into categories that can inform research analysis to develop key insights and other findings.
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/aeiou-environments.webp" alt="" loading="lazy">
+<div>
 
-## Why Do
+#### E for Environments
 
-AEIOU relates to five heuristic categories to be observed and documented during user interviews, which provides a guideline for how to capture research data. This outline quickly defines each category:
-* **Activities:** What actions and behaviors are people taking to reach goals?
+<p class="practice-element__position">What is the overall setting in which the activities take place?</p>
 
-* **Environments:** What is the overall setting in which the activities are taking place? How are people behaving in the environment?
+The place, its atmosphere and its function, and how people behave there.
 
-* **Interactions:** What are the basic interactions occurring for people to reach goals? What effect do people have on activities and environment?
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/aeiou-interactions.webp" alt="" loading="lazy">
+<div>
 
-* **Objects:** What are all the details that form the environment? How do objects relate to people, activities and interactions?
+#### I for Interactions
 
-* **Users:** Who are the people being observed? What are their personalities like? How do they engage with other people to reach goals?
+<p class="practice-element__position">What are the basic interactions people have to reach their goals?</p>
 
-AEIOU is a starting point for research efforts, the above category definitions can be iterated upon and refined to align with project goals. [Rick E. Robinson](https://www.epicpeople.org/building-a-useful-research-tool/), creator of AEIOU, calls it a “categorizing heuristic” which can be modified.
+Between people, and between people and things, and the effect they have on activities and the environment.
 
-## How To
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/aeiou-objects.webp" alt="" loading="lazy">
+<div>
 
-## How to conduct a contextual inquiry using AEIOU?
-AEIOU provides a template for observing contextual inquiries and collecting qualitative data. Simply use the framework to create a worksheet which can be taken in the field for researchers to utilize. It will help gather observational data in addition to other ethnographic methods such as audio, photos and video.
-The worksheet design can be a simple word processing document with added space to take notes in each section, or organized with columns similar to a spreadsheet like this example:
-![AEIOU Column Worksheet](/images/aeiou_worksheet.webp)
-The worksheet can also be designed in a fun way like this empathy map example:
-![AEIOU Empathy Map https://www.creatlr.com/template/1knjaTEkdFHvtBOLr8DAx/aeiou-empathy-map/](/images/aeiou-empathy-map.webp)
-## How to use AEIOU as a methodology?
-While AEIOU was not necessarily created to inform methodology it can also provide a guideline for conducting user research.
-Sometimes with exploratory studies that have lengthy technically specific discussion guides, the data collection is often broad and later analysis will define the categories of information. In this case, AEIOU can be used as a method for aligning a team upon the heuristic observation strategy and planning research data collection.
-**PRO TIP:** Include a section on the discussion guide cover page with a quick overview of what to look for. This is a helpful reminder for observers and note takers about responsibilities during a user interview session. These bullets are a good example of what to include and can be modified or added to for alignment with project goals:
-* AEIOU Framework (Activities, Environments, Interactions, Objects, Users) * Capture what you see (participant’s body language, artifacts used, etc.) * Capture what you hear in their words (quotes, stories, keywords, contradictions, etc.) * Capture what you feel that the user is feeling (emotions, beliefs, confusion, passion, etc.)
-## Facilitation Notes
-**Prerequisite Knowledge**
+#### O for Objects
 
-Some idea of the research goals is helpful.
+<p class="practice-element__position">What are all the details that form the environment?</p>
 
-**Deliverable**
+The things and devices people use, and how they relate to people, activities and interactions.
 
-The worksheets will be used to include in research analysis activities.
+</div>
+</div>
+<div class="practice-element">
+<img src="/images/aeiou-users.webp" alt="" loading="lazy">
+<div>
 
-**Supply list:**
+#### U for Users
 
-* AEIOU Worksheet
+<p class="practice-element__position">Who are the people being observed?</p>
 
-* Printer
+Their roles, personalities, values and needs, and how they engage with others to reach their goals.
 
-## Media
+</div>
+</div>
+</div>
 
-![](/images/aeiou-empathy-map.webp)
+For digital products and software, AEIOU helps to categorise and interpret what you observe during user research field studies and usability tests. Because your notes are sorted into categories while you write them, raw observations turn into material for analysis much faster.
 
-![](/images/aeiou_worksheet.webp)
+The Design Exchange explains the framework in less than a minute:
 
 {{ <youtube id="Uvvd6pcNX84" /> }}
 
-![](/images/maxresdefault.webp)
+## Why?
+
+- **You know what to look for.** The five categories are a guideline for capturing research data, so observers don't miss whole parts of the picture.
+- **Notes are ready for analysis.** Observations arrive already sorted, which makes it quicker to find patterns and develop key insights.
+- **The team observes the same way.** Shared categories align researchers, note takers and the rest of the team on what to capture.
+- **It adapts to your project.** [Rick E. Robinson](https://www.epicpeople.org/building-a-useful-research-tool/), who created AEIOU, calls it a "categorising heuristic". Refine the category definitions so they fit your project goals.
+
+## In practice
+
+### Prepare a worksheet
+
+Turn the five categories into a worksheet that researchers can take into the field. It complements other ethnographic methods, such as audio, photos and video. A simple document with space for notes under each heading works, and so does a sheet with a column per category.
+
+<div class="practice-example practice-example--wide">
+<img src="/images/aeiou-worksheet-printable.webp" alt="A printable AEIOU worksheet: fields for date, time, type of research, project and researcher, and five columns with a guiding question each" loading="lazy">
+<div>
+
+#### A column for each letter
+
+Write down what you see in the column where it fits. The guiding question at the top of each column reminds you what to look for. The fields above the columns record the context of the observation, so you can compare sessions later.
+
+<p><a class="practice-download" href="/downloads/aeiou-observation-worksheet.pdf" download>Download the worksheet for printing <span>PDF · black and white · A4 landscape</span></a></p>
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in the centre surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left" loading="lazy">
+<div>
+
+#### Or as an empathy map
+
+The worksheet can also be more playful. An AEIOU empathy map puts the person in the middle, with the five categories around them and room for their pains and goal. It works well when you observe one person at a time.
+
+<p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Download the empathy map for printing <span>PDF · black and white · A4 landscape</span></a></p>
+
+</div>
+</div>
+
+### Observe and capture
+
+<div class="practice-steps">
+
+1. **Agree on what to look for.** Share the research goals and the five categories with everyone who observes or takes notes.
+2. **Observe in context.** Watch people where the activity really happens, and write each observation in the category where it fits best.
+3. **Capture more than you see.** Note what you hear in their words (quotes, stories, keywords, contradictions) and what you sense they feel (emotions, beliefs, confusion, passion).
+4. **Bring the worksheets to analysis.** Use the sorted observations in your research analysis, for example with [affinity mapping](/practice/affinity-mapping/), to find patterns and insights.
+
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/aeiou-example-food-stand.webp" alt="An AEIOU worksheet for a food stand at a stadium. Activities: ordering food. Environments: evening, outside, crowded, stadium lights. Interactions: cashier gives the receipt to a worker, worker prepares the food, cashier calls out the order number, food is handed over, customer pays the cashier, people talk in the queue. Objects: money. Users: customers, cashier, kitchen worker" loading="lazy">
+<div>
+
+#### Example: a food stand at a stadium
+
+The example from The Design Exchange video. One activity, ordering food, already produces a lot of observations. Most of them are interactions: who hands what to whom, and when. The environment explains part of the behaviour: it is evening, outside and crowded, so the cashier calls out order numbers.
+
+</div>
+</div>
+
+### AEIOU as a research method
+
+AEIOU was not created as a methodology, but it can guide how you plan user research too. Exploratory studies often have long, technical discussion guides, and the data they collect is broad: the categories are only defined later, during analysis. AEIOU can then align the team on an observation strategy and on how to collect the data from the start.
+
+**Pro tip:** put a short overview of what to look for on the cover page of the discussion guide. It reminds observers and note takers of their responsibilities during the interview. For example:
+
+- The AEIOU framework: activities, environments, interactions, objects, users.
+- What you see: the participant's body language, the artefacts they use.
+- What you hear in their words: quotes, stories, keywords, contradictions.
+- What you sense the user is feeling: emotions, beliefs, confusion, passion.
+
+### Facilitation notes
+
+- **Prerequisite knowledge:** some idea of the research goals helps.
+- **Deliverable:** completed worksheets, used in the research analysis.
+- **Supplies:** printed AEIOU worksheets, and something to write with.
 
 ## Links we love
 
@@ -102,5 +188,3 @@ Check out these great links which can help you dive a little deeper into running
 
 - [Building a Useful Research Tool: An Origin Story of AEIOU](https://www.epicpeople.org/building-a-useful-research-tool/)
 - [AEIOU Framework](https://help.ethnohub.com/guide/aeiou-framework)
-- [Free Column Worksheet](http://www.libraryuxtoolkit.com/search.html#flyOnTheWall)
-- [Free Empathy Map Worksheet](https://www.creatlr.com/template/1knjaTEkdFHvtBOLr8DAx/aeiou-empathy-map/)

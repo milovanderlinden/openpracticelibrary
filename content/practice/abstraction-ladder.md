@@ -3,14 +3,22 @@ title: Abstraction Laddering
 template: practice.html
 lang: en
 date: '2021-03-30T18:10:19.767000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Reconsider a problem statement by broadening or narrowing its focus
   authors:
   - heyjerrybecker
+  - milovanderlinden
+  contributors:
+  - author: heyjerrybecker
+    date: '2021-03-30'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/abstraction-ladder-example.webp
+  icon: /images/abstraction-ladder-illustration.webp
+  jumbotronAlt: A ladder with a problem statement on the middle rung. Asking why leads up to broader statements, asking how leads down to more concrete ones.
   people: 1-6
   time: 30-60 min
   difficulty: easy
@@ -18,54 +26,74 @@ extra:
   - Product Team
 ---
 
-## What Is
+## Introduction
 
-Abstraction Laddering is a problem-framing activity that has participants reconsider problem statements by broadening or narrowing its focus. Participants brainstorm and explore "why" and "how" statements generated from the initial problem statement in order to explore context, possibilities, and potentially reframe the original problem statement to one that is more compelling or broader in nature.
+The way a problem is worded decides which solutions people think of. Ask "How might we build a faster checkout?" and you get ideas about checkouts. Ask why a faster checkout matters, and you might find that the real goal is fewer abandoned orders, which opens the door to many more solutions.
 
-## Why Do
+Abstraction Laddering is a problem-framing activity that does exactly that. You write the problem statement on the middle rung of a ladder. Asking "why?" takes you up the ladder, to broader and more abstract statements. Going the other way takes you down, to narrower and more concrete ones. Along the way, the group explores the context and the possibilities, and often finds a way to reframe the original problem into one that is more compelling.
 
-Taking time to explore a given problem statement can help you reframe the statement in a way that better lends itself to innovative thinking. Of course, sometimes at the end of this activity it is decided that the original problem statement was the best, and in that case you at least explored other options to validate the current wording. But in many cases, the problem statement is reworded or reframed in a way that broadens the aperture of creative solutions, allowing for more ideas and increasing the creative potential of your solution.
+<div class="practice-example practice-example--wide">
+<img src="/images/abstraction-ladder-example-ladder.webp" alt="An example ladder. From more concrete at the bottom to more abstract at the top: bored students at lunch, poor access to activities, opportunities unclear, and communication, with two empty rungs. Asking why moves up the ladder, asking how moves down." loading="lazy">
+<div>
 
-## How To
+#### Example: bored students at lunch
 
-**Steps to facilitate this practice:**
+At the bottom of this ladder is a concrete problem: students are bored at lunch. Asking "why?" leads up to poor access to activities, then to unclear opportunities, and finally to a much broader problem: communication. Each rung suggests a different kind of solution, from a lunchtime games club to a new way of sharing what the school offers.
 
-"**Why" Framing**
+</div>
+</div>
 
-<ol>
-<li>Identify an initial problem statement</li>
-<li>On a whiteboard or digital whiteboarding tool (if facilitating remotely), draw a ladder with multiple rungs. If facilitating in person, ensure each participant has a pad of stickies and a sharpie</li>
-<li>Write your initial problem statement in the middle rung</li>
-<li>Ask the group to write down 3 reasons as to WHY this is a problem, with each reason on its own stickie</li>
-<li>Cluster stickies that are similar together on the board and present them to the group. Reword clusters with a new stickie to captures the problem statements at a level that captures the essence of all stickies in that cluster</li>
-<li>Give the group 3 dots and have them vote on which problem statements they like the most</li>
-<li>Place the top 3 stickies on the next rung of the ladder</li>
-<li>Repeat steps 4 through 7 for the new problem statements 2 more times</li>
-</ol>
+## Why?
 
-**"Causality" framing**
+Taking the time to explore a problem statement helps you reframe it in a way that invites more innovative thinking. Sometimes the group decides at the end that the original statement was the best after all. Then you have at least explored the alternatives and confirmed the wording. But often the statement is reworded or reframed in a way that widens the range of possible solutions, which leads to more ideas and more creative results.
 
-<ol>
-<li>Going back to the original problem statement, ask the group to write down 3 things that answers the question "what problems does this cause?"</li>
-<li>Cluster stickies that are similar together on the board and present them to the group. Reword clusters with a new stickie to captures the problem statements at a level that captures the essence of all stickies in that cluster</li>
-<li>Give the group 3 dots and have them vote on which problem statements they like the most</li>
-<li>Place the top 3 stickies on the next rung of the ladder</li>
-<li>Repeat steps 1 through 4 for the new problem statements 2 more times</li>
-</ol>
+## In practice
 
-**Problem Statement Selection**
+### Prepare
 
-<ol>
-<li>By now, you have a myriad of related problem statements that range from the more abstract (at the top of the ladder) to more concrete (at the bottom of the ladder). In a final vote, have each team member select which problem statement they think is most worth solving in order to generate the biggest impact. </li>
-<li>Take the top-voted statement and now you're ready to ideate solutions!</li>
-</ol>
+Choose the initial problem statement. On a whiteboard, or in a digital whiteboard tool when you facilitate remotely, draw a ladder with several rungs and write the problem statement on the middle rung. In person, make sure everyone has a pad of sticky notes and a marker.
+
+### Climb up: ask why
+
+<div class="practice-steps">
+
+1. **Ask why.** Ask everyone to write down three reasons why this is a problem, each on its own sticky note.
+2. **Cluster.** Group similar sticky notes on the board and present them to the group. For each cluster, write a new sticky note with a problem statement that captures the essence of all the notes in it. [Affinity mapping](/practice/affinity-mapping/) works well for this.
+3. **Vote.** Give everyone three dots to vote for the problem statements they like best.
+4. **Climb a rung.** Place the top three statements on the next rung up.
+5. **Repeat.** Repeat steps 1 to 4 for the new statements, two more times.
+
+</div>
+
+### Explore the consequences
+
+<div class="practice-steps">
+
+1. **Ask what it causes.** Go back to the original problem statement and ask everyone to write down three answers to the question "What problems does this cause?"
+2. **Cluster, vote and place.** Cluster the answers, reword each cluster as a problem statement, vote with three dots and place the top three on the next rung.
+3. **Repeat.** Repeat this for the new statements, two more times.
+
+</div>
+
+Many facilitators move down the ladder with "how?" questions instead, as in the example above: how could this problem be solved, or how does it show up? Choose the question that helps your group most.
+
+### Choose the problem to solve
+
+By now, you have a range of related problem statements, from abstract at the top of the ladder to concrete at the bottom. In a final vote, ask each team member to choose the statement they think is most worth solving to make the biggest impact. Take the statement with the most votes, and you are ready to come up with solutions, for example by turning it into a [How Might We](/practice/hmw/) question.
+
+<div class="practice-example">
+<img src="/images/abstraction-ladder-example.webp" alt="A flip chart from a workshop, with WHY at the top and HOW at the bottom. The problem in the middle reads Fresh blood vs core customer, with many sticky notes above and below it." loading="lazy">
+<div>
+
+#### Example: a ladder in a workshop
+
+On this flip chart, the problem in the middle is "Fresh blood vs core customer": attracting new customers without losing the existing ones. Above it, under **why**, are the broader goals, such as brand growth, more sales and becoming leaders in the industry. Below it, under **how**, are concrete ideas, such as creating a young collection, more retail outlets and targeted marketing campaigns.
+
+</div>
+</div>
 
 ## Media
 {{ <youtube id="1gOt5ggmQVQ" /> }}
-
-![](/images/1-kY6LkR83TppZyJKTg1tMnw.webp)
-
-![](/images/0-WWZkgUrui1QzkE8N.webp)
 
 ## Links we love
 
@@ -73,4 +101,4 @@ Check out these great links which can help you dive a little deeper into running
 
 - [Using Abstraction Laddering: How to Build the Right Question and Stick to it](https://medium.com/the-conversation-factory/using-abstraction-laddering-how-to-build-the-right-question-and-stick-to-it-c0efb012248e)
 - [Up and Down the Ladder of Abstraction](https://medium.com/@tombarrett/up-and-down-the-ladder-of-abstraction-cb73533be751)
-- [Abstraction Laddering Mural Template](https://www.mural.co/templates/abstraction-laddering?utm_medium=paid-search&utm_source=adwords&utm_campaign=201101-Templates_-_Facilitator_Superpowers&utm_adgroup=Templates_-_Business_Model_Canvas&utm_campaign_id=11208697402&utm_content=&utm_adgroupid=110300560016&gclid=Cj0KCQjwmIuDBhDXARIsAFITC_4HvAlkNxU62JIpCkiz435JiymWZJ9JT1958Ym1F6Rd3bSYj21Pv9caAsd0EALw_wcB)
+- [Abstraction Laddering Mural Template](https://www.mural.co/templates/abstraction-laddering)

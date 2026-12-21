@@ -3,66 +3,130 @@ title: Blameless Postmortem
 template: practice.html
 lang: en
 date: '2022-03-22T11:10:08.413000+00:00'
+updated: '2026-12-21'
 extra:
   subtitle: Turn incident into an investment in future reliability
   authors:
   - jfilipcz
+  - milovanderlinden
+  contributors:
+  - author: jfilipcz
+    date: '2022-03-22'
+  - author: milovanderlinden
+    date: '2026-12-21'
   tags:
   - learn
   mobiusTag: delivery
-  icon: /images/markus-winkler-afw1hht0nss-unsplash.webp
+  icon: /images/blameless-postmortem-illustration.webp
+  jumbotronAlt: A team sits together at a table, looking at an incident timeline that runs from an alert, through investigation and fixes, to a green check mark
   participants: []
 ---
 
-## What Is
+## Introduction
 
-Blameless Postmortem is a post-incident practice assessing an incident or other types of outages, its timeline, environment conditions, and all possible factors that lead an incident to happen. A postmortem typically also covers incident timeline and all factors that in a given organization generate incident, and impacts operators behavior before, during and after the outage has happened. Practice allows participants and stakeholders to quickly form conclusions on what were the most important factors contributing to the incident. It also serves a learning purpose, both by providing in depth experience for participants and by producing a postmortem summary which can be shared with all interested parties. A postmortem can be treated as the evolution of a Root Cause Analysis (RCA) which is done in almost all major IT support organizations.
+Something broke. Services were down, people worked hard to fix it, and now everything is running again. What do you do next? A Blameless Postmortem turns the incident into an investment in future reliability.
 
-The major difference between an RCA and Blameless Postmortem is the way both of them are run, with the later putting emphasis not only establishing the root cause but also ensuring that there’s no form of possibly harmful judgement being made along the way. Often a postmortem is also carried out in a less formalized manner, making sure that the actual story comes before documentation.
+It is a practice to assess an incident or outage after the fact: its timeline, the conditions in the environment, and all the factors that led to it. It also looks at how the organisation influenced what people did before, during and after the outage. Participants and stakeholders quickly see which factors contributed most to the incident. And it serves a learning purpose: participants gain in-depth experience, and the postmortem summary can be shared with everyone who is interested.
 
-“Our job is not to point fingers at an unlucky engineer that applied a wrong configuration file, our job is to figure out why he picked the wrong one and what we personally and as an organization can do to prevent it in the future.”
+A postmortem can be seen as the evolution of a Root Cause Analysis (RCA), which almost all major IT support organisations do. The big difference is the way it is run. A blameless postmortem doesn't only establish the root cause: it makes sure no harmful judgement is made along the way. It is often less formal, too, so that the actual story comes before the documentation.
 
-## Why Do
+> "Our job is not to point fingers at an unlucky engineer that applied a wrong configuration file, our job is to figure out why he picked the wrong one and what we personally and as an organization can do to prevent it in the future."
 
-A Blameless Postmortem serves couple of important purposes:
+## Why?
 
-* Identifying factors that lead to an incident and affected the incident timeline, both in good and bad way
-* Improves communication both within the team and across teams involved in the incident response and Postmortem itself - “if we can openly talk about failures, we can talk about anything”
-* Promote the safe culture of “it’s alright to fail”
+- **Understand what really happened.** Identify the factors that led to the incident, and those that affected its timeline, for better or worse.
+- **Improve communication,** within the team and across all teams involved in the incident response. If we can openly talk about failures, we can talk about anything.
+- **Make it safe to fail.** Promote a culture in which it is all right to fail, and to learn from it.
 
-## How To
+## In practice
 
-A successful Blameless Postmortem is build on two fundations:
+A successful blameless postmortem is built on two foundations: **information** about the incident, and **psychological safety** for all participants, so they can speak up openly.
 
-* Availability of the information regarding the incident.
-* Psychological safety of all participants that promotes speaking up openly
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/blameless-postmortem-gather.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1 · Gather</p>
 
-As much information as possible should be secured before the Postmortem meeting, and should include incident tickets, reports and most importantly, a list of actions taken during the incident remediation and resolution. Make sure that whatever the form of track of actions is, it has the information about what has been done, preferably what the outcome of the action was, along with timestamps. Tracking the order of actions and outcomes is often crucial in establishing the general “picture”. Make sure you also identify all parties involved in incident response, and ensure that all those parties are represented on Postmortem meetings. Key business stakeholders may want to participate in the blameless postmortem. It is strongly recommended they do not participate in the postmortem itself as their very presence can prevent others from speaking freely. The best time to involve stakeholders is after the postmortem has been drafted and reviewed by senior engineers for accuracy.
+Secure the facts: tickets, reports, and every action taken, with its outcome and a timestamp.
 
-Before the meeting, make sure expectations are set correctly - Postmortems are not being done with the intent to establish blame , it’s for establishing what went well and what went wrong. Conclusions of any sort should be respectful and only focus on atomic actions, psychological safety of all participants is the key to getting trustworthy results out of a Postmortem. If there’s a disagreement on an action that has been taken, make sure the subject of disagreement is explained in detail and an alternative approach is presented. A Blameless Postmortem assumes every incident participant acted with the best intentions based on the information they had at the time. It also acknowledges that things fail and human beings make mistakes. With those assumptions in mind, it is clear that it is the organization's responsibility to account for, and prepare for, failures and mistakes - the express intent of a Postmortem is to help and improve the organization.
+</div>
+<div class="practice-stage">
+<img src="/images/blameless-postmortem-safety.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2 · Set the stage</p>
 
-Given these rules are accepted by all participants, information is secured, and all parties are represented , you’re ready to run the meeting. Meeting course should be structured in a way that follows the timeline of the incident . Participants go through each item, starting with how the incident was identified, what actions have been taken etc. Consider discussing if all parties needed for incident resolution were involved in a timely manner. That doesn’t stop there as any item considered important for incident response should be also discussed. Think of role playing games, with the script being based on track of actions. Depending on granularity decided by participants, all major actions should be discussed. Be mindful of an action’s context and the information that was available at the point of time the action happened. Also, take advantage of hindsight to help choose better paths in the future. . In general, an action should be discussed in the dimensions of:
+Agree that the goal is learning, not blame. Everyone acted with the best intentions.
 
-* What led to the action being taken?
-* Is the action outcome considered positive or negative?
-* What could we do differently knowing the outcome?
+</div>
+<div class="practice-stage">
+<img src="/images/blameless-postmortem-timeline.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3 · Walk the timeline</p>
 
-Discussion may unveil both small and large issues, and if there’s a general consensus specific thing impacted the incident response in either positive or negative way, be sure remediation is discussed. An Action Point should be raised to to track remediation, and decrease a risk level for reliability. Keep an open mind, some things may be solved by technical means, some are more procedurally based, but all come together in the end and all are important for lowering the risk of incident occurrence.
+Go through the incident step by step, and discuss each action.
 
+</div>
+<div class="practice-stage">
+<img src="/images/blameless-postmortem-act.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4 · Act and share</p>
 
+Raise action points, write a short summary, and follow up.
 
-The meeting should be closed when all participants consider the incident to be explained and well understood, and the Postmortem summary prepared and accepted by all parties present. A postmortem summary that can be shared with stakeholders and other interested parties should be brief and precise, focusing on facts and leaving all personal factors aside. A summary should be prepared with aim of helping others not to make the same mistakes. Last but not least, be sure Action Points are looked up and dealt with. There’s no better booster for the next Postmortem, than participants' knowledge that the previous one wasn’t a waste of time and really improved the way organization works. Don’t forget about another useful practice, called Wheel-of-Misfortune for which Postmortem is a great provider of scripts and content.
+</div>
+</div>
 
-## Media
+### Gather the information
 
-![](/images/IC-Blameless-Post-Mortems-Five-Whys.webp)
+Secure as much information as possible before the meeting: incident tickets, reports and, most importantly, a list of the actions taken to remediate and resolve the incident. Whatever form that track of actions takes, make sure it records what was done, preferably what the outcome was, and when. The order of actions and outcomes is often crucial to see the general picture.
 
-![](/images/IC-Blameless-Post-Mortems-Best-Practices-Infographic.webp)
+Identify all parties involved in the incident response, and make sure they are all represented. Key business stakeholders may want to join. It is strongly recommended that they don't take part in the postmortem itself, because their presence can stop others from speaking freely. Involve them once senior engineers have drafted and reviewed the postmortem for accuracy.
+
+### Set the stage
+
+Set expectations before the meeting: a postmortem is not about establishing blame, but about what went well and what went wrong. Conclusions should be respectful, and focus only on atomic actions. If people disagree about an action that was taken, explain the subject of the disagreement in detail, and present an alternative approach.
+
+A blameless postmortem assumes that everyone acted with the best intentions, based on the information they had at the time. It acknowledges that things fail and that human beings make mistakes. So it is the organisation's responsibility to account and prepare for failures and mistakes: the express intent of a postmortem is to help the organisation improve.
+
+### Walk through the timeline
+
+Once everyone accepts these rules, the information is secured and all parties are represented, you are ready to run the meeting. Follow the timeline of the incident: how it was identified, which actions were taken, and so on. Think of a role-playing game, with the track of actions as the script. Discuss whether everyone needed for the resolution was involved in time, and anything else that mattered for the response.
+
+Be mindful of each action's context, and of the information available at the moment it was taken. Also use hindsight to choose better paths in the future. Discuss each major action with three questions:
+
+- *What led to the action being taken?*
+- *Was the outcome positive or negative?*
+- *What could we do differently, knowing the outcome?*
+
+<div class="practice-example practice-example--wide">
+<img src="/images/blameless-postmortem-five-whys.webp" alt="Five whys for an incident in which the web shop was down for 40 minutes. Why? The database ran out of disk space. Why? Old log files were never cleaned up. Why? The clean-up job had been switched off during a migration. Why? Nobody noticed, because the job had no monitoring. Why? Our checklist for migrations does not include background jobs. Action: add background jobs and their monitoring to the migration checklist" loading="lazy">
+<div>
+
+#### Dig deeper with five whys
+
+To get from what happened to why it could happen, ask [why](/practice/five-whys-5-whys/) several times in a row. Notice where this example ends: not at a person who forgot something, but at a process the organisation can improve.
+
+</div>
+</div>
+
+### Act and share
+
+The discussion may reveal small and large issues. When the group agrees that something affected the incident response, positively or negatively, discuss how to remediate it, and raise an action point to track it. Keep an open mind: some things can be solved by technical means, others are about procedures. All of them help to lower the risk of the next incident.
+
+Close the meeting when all participants consider the incident explained and well understood, and the postmortem summary is prepared and accepted by everyone present. The summary for stakeholders and other interested parties should be brief and precise. It focuses on facts, leaves personal factors aside, and aims to help others avoid the same mistakes.
+
+Last but not least, make sure the action points are followed up. Nothing boosts the next postmortem more than knowing the previous one really improved the way the organisation works. A postmortem is also a great source of scripts for another practice: the [Wheel of Misfortune](/practice/wheel-of-misfortune/).
+
+### Tips for the facilitator
+
+- **Lead by example,** and model the behaviour you want others to show.
+- **Encourage "I" statements** rather than "you" statements.
+- **Stand in their shoes:** look for the reasons why a reasonable, rational and decent person would take that course of action in that situation.
+- **Keep things on track.** If the meeting veers into blaming, steer it back, even if that means pausing or ending the meeting.
+- **Praise the participants** for following the blameless format.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Blameless Postmortem practice with your team, customers or stakeholders.
 
-- [Measuring Psychological Safety](/practice/new/)
+- [Measuring Psychological Safety](/practice/measuring-psychological-safety/)
 - [Debriefing Facilitation Guide](https://extfiles.etsy.com/DebriefingFacilitationGuide.pdf)
 - [Wheel-of-Misfortune](/practice/wheel-of-misfortune/)
+- [Five Whys](/practice/five-whys-5-whys/)
