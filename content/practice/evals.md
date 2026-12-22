@@ -3,203 +3,223 @@ title: Evals
 template: practice.html
 lang: en
 date: '2026-03-05T01:52:33.618000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Systematically measuring AI output quality when there is no single right answer
   authors:
   - huntergerlach
+  - milovanderlinden
+  contributors:
+  - author: huntergerlach
+    date: '2026-03-05'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/evals.webp
+  icon: /images/evals-illustration.webp
+  jumbotronAlt: A drawn speech bubble produced by an AI chip, with an arrow to a gauge that stands at about 85 percent. Below the gauge, two rows of green ticks with a few red crosses
   people: 2+
   difficulty: moderate
   participants: []
 ---
 
-## What Is
+## Introduction
 
-Evals are systematic methods for measuring the quality of AI and LLM outputs.
-  They serve the same purpose as [Test Automation](/practice/test-automation/)
+Evals are systematic methods for measuring the quality of the output of AI systems and large language models (LLMs). They serve the same purpose as [Test Automation](/practice/test-automation/): giving you confidence that your system behaves correctly. But they work in a fundamentally different way.
 
-* giving you confidence that your system behaves correctly - but they are
-  fundamentally different.
+<div class="practice-example practice-example--wide">
+<img src="/images/evals-confidence.webp" alt="Two cards side by side. On the left, one input with an arrow to one output, and a single large green tick. On the right, four speech bubbles with different answers, and below them a gauge that stands at about 85 percent" loading="lazy">
+<div>
 
-  **Traditional tests give you certainty. Evals give you confidence.** A unit
-  test is binary: the function returns 4 or it does not, and you can verify that
-  with 100% accuracy. AI outputs are non-deterministic - the same prompt can
-  produce different responses each time, and "correct" is a spectrum, not a
-  binary. No single eval can tell you the system is working perfectly. Instead,
-  multiple evals across different dimensions combine to build a **level of
-  confidence** about your system's quality - confidence that is measurable,
-  trackable, and sufficient to make informed decisions, but never 100% certain.
+#### Tests give certainty, evals give confidence
 
-  This is a critical distinction for leaders and stakeholders to understand.
-  Expecting evals to provide the same pass/fail certainty as traditional tests
-  sets the wrong expectation and leads to either false confidence or
-  unnecessary disappointment. Evals tell you "we are 85% confident the system
-  produces helpful, accurate responses across our test scenarios" - and that
-  level of confidence, tracked over time, is what you use to decide whether to
-  ship, roll back, or invest more in quality.
+A unit test is binary: the function returns 4 or it doesn't, and you can check that with complete accuracy. AI output is non-deterministic. The same prompt can produce a different response each time, and "correct" is a spectrum, not a yes or no.
 
-  **The right confidence threshold depends on the use case.** If your AI system
-  is doing something that was previously impossible or prohibitively expensive,
-  even modest confidence may be a massive improvement over the status quo. But
-  if humans are already doing the task well, the bar is much higher - and
-  getting there follows a pattern that Andrej Karpathy calls
-  ["the march of nines"](https://www.dwarkesh.com/p/andrej-karpathy):
-  every additional nine of reliability (90% to 99% to 99.9%) requires roughly
-  as much effort as all the previous nines combined. Set your target confidence
-  level based on what the use case actually requires and what existed before,
-  not on an assumption that every AI system must reach near-perfection to be
-  valuable.
+No single eval can tell you the system works perfectly. Instead, several evals across different dimensions together build a **level of confidence** in the system's quality. That confidence is measurable, you can track it, and it is enough to make decisions, but it is never 100% certain.
 
-### Eval scope: components, segments, and end-to-end
+</div>
+</div>
 
-  An AI system is made up of many parts, and you can eval at different scopes:
+Leaders and stakeholders need to understand this difference. If they expect evals to give the same pass or fail certainty as traditional tests, they end up with false confidence or with needless disappointment. An eval tells you "we are 85% confident the system gives helpful, accurate responses across our test scenarios". That confidence, tracked over time, is what you use to decide whether to ship, roll back or invest more in quality.
 
-* **Component evals** measure an individual piece of the system in isolation. The model itself (reasoning, factuality, instruction following), the retrieval pipeline (relevance, recall of retrieved documents), the prompt template, the post-processing logic. The tighter you scope an eval, the easier it is to pinpoint what is working and what needs to improve.
-* **Segment evals** measure multiple components working together. For example, retrieval + prompt + model as a group, to see whether the right context is being pulled in and used effectively. This catches integration problems that component evals miss.
-* **End-to-end evals** measure the full system as a user experiences it - the complete pipeline from input to final output. These are the most realistic but also the hardest to debug when something goes wrong, because the failure could be in any component.
-* Start narrow and work outward. Improving individual components improves the segments they belong to, which improves the end-to-end result. When an end-to-end eval shows a regression, scoped evals help you find exactly where the problem is.
+**The right level of confidence depends on the use case.** If the AI system does something that used to be impossible or far too expensive, even modest confidence can be a big step forward. If people already do the task well, the bar is much higher. Getting there follows what Andrej Karpathy calls ["the march of nines"](https://www.dwarkesh.com/p/andrej-karpathy): every extra nine of reliability (from 90% to 99% to 99.9%) takes about as much effort as all the nines before it. Set your target based on what the use case needs and what existed before, not on the idea that every AI system must be close to perfect to be valuable.
 
-### Not all evals are fuzzy
+### What you can evaluate
 
-  While much of the eval conversation focuses on subjective quality judgments,
-  some evals are fully deterministic. Checking that a required field is present
-  in the output, that a response is valid JSON, that a summary stays under a
-  token limit, or that no forbidden content appears - these are simple binary
-  checks, just like traditional tests. They either pass or they fail.
+<div class="practice-example practice-example--wide">
+<img src="/images/evals-scope.webp" alt="A pipeline from left to right: a person, a database, a document, an AI chip and a speech bubble. Below it, three brackets: a short one under the chip only, a longer one from the database to the chip, and a long one under the whole pipeline" loading="lazy">
+<div>
 
-  These deterministic evals form the base of the eval pyramid (see Step 3).
-  They are fast, cheap, and reliable. The layers above - model-graded evals and
-  human evals - handle the judgments that code cannot make on its own, like
-  whether a response is helpful, accurate, or appropriate in tone. A good eval
-  strategy starts with deterministic checks where they make sense and layers on
-  the more expensive, less certain eval types only where needed.
+#### Components, segments and end to end
 
-### Offline vs. online evals
+An AI system is made of many parts, and you can evaluate it at different scopes:
 
-* **Offline evals** run against a static dataset before deployment. Because the inputs are fixed, results are reproducible and you can compare changes side by side. They offer fast iteration and full control over variables, making them your primary tool for day-to-day development. They may not reflect real user behavior or production data distributions, but they catch regressions before anything reaches users.
-* **Online evals** run against live production traffic or real user interactions. They catch drift - gradual degradation in quality that offline evals miss because your static dataset no longer reflects how users actually use the system. They capture real-world conditions - actual queries, edge cases, and usage patterns - but provide slower feedback and make it harder to isolate variables.
-* Teams need both. Offline evals gate deployment; online evals monitor production.
+- **Component evals** measure one part on its own: the model (reasoning, facts, following instructions), the retrieval pipeline (are the right documents found?), the prompt template or the post-processing. The tighter the scope, the easier it is to see what works and what needs improving.
+- **Segment evals** measure several components together, such as retrieval, prompt and model as a group, to see whether the right context is pulled in and used well. They catch integration problems that component evals miss.
+- **End-to-end evals** measure the whole system as a user experiences it, from input to final output. They are the most realistic, but the hardest to debug, because the failure could be anywhere.
 
-### Evals vs. A/B tests
+Start narrow and work outwards. Better components make better segments, and better segments make a better end result. When an end-to-end eval shows a regression, the narrower evals help you find where the problem is.
 
-  Evals and [A/B tests](/practice/split-testing-a-b-testing/) answer different questions. Evals measure quality against a rubric or reference - you can run them with zero users. A/B tests compare two variants by measuring user behavior at scale - you need significant traffic to reach statistical significance.
+</div>
+</div>
 
-  In practice, the choice often depends on the number of users: low-traffic AI features may never get enough volume for meaningful A/B tests, making evals the primary quality signal. High-traffic features can and should use both. Evals are also essential for higher-risk or regulated use cases where you need to demonstrate quality against specific criteria before exposing users to a change, not after.
+Not all evals are fuzzy. Much of the talk about evals is about subjective judgements, but some evals are fully deterministic. Is a required field present? Is the response valid JSON? Does the summary stay under a token limit? Does any forbidden content appear? These are simple checks, just like traditional tests: they pass or they fail. They are fast, cheap and reliable, and they form the base of the eval pyramid described below.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/evals-offline-online.webp" alt="Two cards side by side. On the left, a database with an arrow to a green tick, above a fixed row of coloured cards. On the right, three groups of people above a line chart that starts level and then falls" loading="lazy">
+<div>
 
-* **Non-deterministic outputs demand a new quality paradigm.** Traditional
-  tests tell you "this works" or "this is broken" with certainty. Evals on
-  their own cannot do that - and they are not supposed to. Instead, evals
-  across multiple dimensions combine to give you a **degree of confidence**
-  that your system is producing quality outputs. That confidence is what drives
-  decisions: confident enough to ship, confident enough to scale, or not
-  confident enough and here is specifically where quality is falling short.
-  That said, tests and evals are not mutually exclusive. When AI generates code
-  or an agentic system produces deterministic artifacts, traditional tests
-  still apply to those outputs. The best strategies pair both: tests for what
-  is deterministic, evals for what is not. Without either, you have no reliable
-  way to know how your system is performing.
-* **Regression detection across changes.** Every prompt tweak, model upgrade, retrieval pipeline change, or system prompt revision can subtly alter output quality. Evals catch regressions before your users do.
-* **Turning prompt engineering from guesswork into engineering.** Without evals, prompt changes are vibes-based. With evals, you have data showing whether a change actually improved outputs across your full range of use cases.
-* **Trust and stakeholder confidence.** Showing stakeholders quantified confidence levels - and trends over time - builds far more trust than anecdotal "it seems to work well." Be upfront that evals provide confidence, not certainty. A stakeholder who understands they are looking at "92% confidence across 200 test cases, up from 78% last month" will make better decisions than one who mistakenly believes the system is guaranteed to be correct.
-* **Safety and harm prevention.** Evals can systematically test for harmful, biased, or inappropriate outputs rather than hoping they do not occur.
-* **Regulatory and governance readiness.** Frameworks like the [NIST AI RMF](https://airc.nist.gov/airmf-resources/playbook/measure/) (MEASURE function) and the [EU AI Act](https://artificialintelligenceact.eu/) require demonstrable evidence that AI systems are monitored and measured. Evals provide that evidence.
-* **Cost optimization (and cost awareness).** Running the same eval suite against different models on your specific tasks lets you make data-driven decisions about which model gives you the best quality-to-cost ratio. But be aware that evals themselves can be expensive. Model-graded evals (LLM-as-judge) use a second, more capable LLM to review the output of your first one, and that review [can cost more than running the application itself](https://www.cio.com/article/4123029/ai-agent-evaluations-the-hidden-cost-of-deployment.html). This is exactly why the eval pyramid (see Step 3) matters: start with cheap, deterministic, code-based checks that catch mechanical problems for nearly zero cost, and reserve expensive model-graded and human evals for the judgments that actually require them.
+#### Offline and online evals
 
-## How To
+**Offline evals** run against a fixed dataset before you deploy. Because the inputs don't change, the results can be repeated and you can compare changes side by side. They give fast iteration and full control, which makes them your main tool for daily development. They may not reflect how real users behave, but they catch regressions before anything reaches users.
 
-### Step 1: Define what "good" looks like
+**Online evals** run against live traffic or real user interactions. They catch drift: quality that slowly gets worse because your fixed dataset no longer matches how people really use the system. They capture real queries, edge cases and usage patterns, but give slower feedback and make it harder to isolate causes.
 
-  Work with domain experts to create a rubric with 3–5 evaluation criteria.
-  For each criterion, document examples of good, acceptable, and poor outputs.
-  This rubric is the foundation everything else builds on - without it, evals
-  produce inconsistent, unreproducible results.
+Teams need both. Offline evals guard deployment; online evals watch production.
 
-### Step 2: Build a representative dataset
+</div>
+</div>
 
-  Start with 20-50 test cases that cover common scenarios, edge cases,
-  adversarial inputs, and historical failures. It is perfectly reasonable to
-  start with synthetic data - either model-generated examples or real data that
-  has been altered to suit your needs. You do not need production traffic to get
-  started. Grow the dataset over time from production data and
-  [Human-in-the-Loop](/practice/human-in-the-loop/) reviews. A small,
-  well-curated dataset is more valuable than a large, sloppy one.
+Evals and [A/B tests](/practice/split-testing-a-b-testing/) answer different questions. Evals measure quality against a rubric or a reference, and you can run them with no users at all. A/B tests compare two variants by measuring user behaviour at scale, so you need a lot of traffic to reach statistical significance. Low-traffic AI features may never get enough volume for a meaningful A/B test, which makes evals their main quality signal. High-traffic features can and should use both. Evals are also essential for high-risk or regulated use cases, where you need to show quality against specific criteria before users see a change, not after.
 
-### Step 3: Prioritize evals by the eval pyramid
+## Why?
 
-  Because eval costs can spiral quickly (see "Cost optimization" above), the
-  order in which you build your eval suite matters. Like the
-  [testing pyramid](https://martinfowler.com/bliki/TestPyramid.html), start with
-  high-volume, low-cost evals at the base and work upward. The base layer is
-  deterministic and nearly free. Each layer above adds nuance but also adds cost.
-  The pyramid ensures you are not paying LLM-as-judge prices to catch problems
-  that a simple format check would have caught for free:
+- **Non-deterministic output needs a new way to look at quality.** Traditional tests say "this works" or "this is broken" with certainty. Evals on their own can't, and they aren't meant to. Evals across several dimensions give you a **degree of confidence**, and that confidence drives decisions: confident enough to ship, confident enough to scale, or not confident enough, and here is exactly where quality falls short. Tests and evals don't exclude each other. When AI generates code, or an agent produces deterministic artefacts, traditional tests still apply to that output. The best approach uses both: tests for what is deterministic, evals for what is not.
+- **Catching regressions.** Every prompt tweak, model upgrade, change to the retrieval pipeline or change to the system prompt can subtly change the quality of the output. Evals catch regressions before your users do.
+- **From guesswork to engineering.** Without evals, prompt changes are based on gut feeling. With evals, you have data that shows whether a change improved the output across all your use cases.
+- **Trust.** Showing stakeholders measured confidence, and how it changes over time, builds far more trust than "it seems to work well". Be open that evals give confidence, not certainty. A stakeholder who knows they are looking at "92% confidence across 200 test cases, up from 78% last month" makes better decisions than one who believes the system is guaranteed to be correct.
+- **Safety.** Evals can test systematically for harmful, biased or inappropriate output, instead of hoping it doesn't happen.
+- **Governance.** Frameworks such as the [NIST AI RMF](https://airc.nist.gov/airmf-resources/playbook/measure/) (its MEASURE function) and the [EU AI Act](https://artificialintelligenceact.eu/) require evidence that AI systems are monitored and measured. Evals provide that evidence.
+- **Cost.** Running the same evals against different models on your own tasks shows which model gives the best quality for its price. But evals cost money too. Model-graded evals use a second LLM to review the output of the first, and that review [can cost more than running the application itself](https://www.cio.com/article/4123029/ai-agent-evaluations-the-hidden-cost-of-deployment.html). That is why the eval pyramid matters.
 
-* **Base - Automated / code-based evals:** Format checks, schema validation, length constraints, forbidden content filters. Fast, cheap, and deterministic. Run on every change.
-* **Middle - Model-graded evals (LLM-as-judge):** Use a language model to score outputs against your rubric. The judge model should be more capable than the model being evaluated - you would not ask a junior developer to review a senior's work. More nuanced than code checks but slower and costlier. Useful for evaluating coherence, relevance, and completeness.
-* **Top - Human evals:** Domain experts review sampled outputs. The gold standard for quality assessment, but expensive and slow. Use human evals to calibrate and validate your automated and model-graded evals.
-* **Separate track - Adversarial evals (red-teaming):** For safety-critical applications, systematically test for jailbreaks, harmful outputs, and policy violations.
-* Start at the base and expand upward. Do not jump to expensive human evals before you have automated the mechanical checks.
+## In practice
 
-### Step 4: Integrate evals into your dev workflow
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/evals-rubric.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Define good</p>
 
-  Run evals locally during prompt engineering for fast feedback. Add evals to
-  your [Continuous Integration](/practice/continuous-integration/) pipeline so
-  that prompt, model, or retrieval changes are automatically evaluated on every
-  change. Define quality thresholds and treat them the same way you treat
-  failing tests - the build is red until the issue is fixed. This is the
-  same principle behind [Test Driven Development](/practice/test-driven-development/)
-  applied to AI systems. A companion practice, Eval-Driven Development, applies
-  TDD's red-green-refactor cycle directly to evals.
+With domain experts, write a rubric of 3 to 5 criteria, with examples of good, acceptable and poor output for each.
 
-### Step 5: Continuously monitor production with online evals
+</div>
+<div class="practice-stage">
+<img src="/images/evals-dataset.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Build a dataset</p>
 
-  Run evals on sampled live traffic to detect drift and regressions in real
-  time. Offline evals validate before deployment; online evals verify that things are
-  working in the wild. When online eval scores diverge from offline scores, it
-  is a signal that your eval dataset no longer represents real-world usage.
+Start with 20 to 50 test cases: common scenarios, edge cases, adversarial inputs and past failures.
 
-### Step 6: Close the loop with user feedback
+</div>
+<div class="practice-stage">
+<img src="/images/evals-layers.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Follow the pyramid</p>
 
-  Leverage both explicit and implicit user feedback as a source of new eval
-  cases. Explicit feedback includes thumbs up/down, corrections, escalations,
-  and complaints. Implicit feedback includes behavior signals like users
-  rephrasing a question, abandoning a flow, copying an answer versus ignoring
-  it, or escalating to a human. **Bucket feedback to find patterns:**
-  individual complaints are noise; clusters of similar feedback reveal the true
-  pattern worth evaluating. Once you identify a pattern, codify it as a new eval
-  test case. This is the MLOps lifecycle applied to generative AI: users
-  surface issues, patterns emerge, new evals catch regressions, and quality
-  improves.
+Build cheap, deterministic checks first, and add model-graded and human evals only where needed.
 
-### Step 7: Review, report, and iterate
+</div>
+<div class="practice-stage">
+<img src="/images/evals-pipeline.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Automate</p>
 
-  Track eval scores as trends over time, not just point-in-time snapshots.
-  Share results with stakeholders to maintain visibility and trust. Treat your
-  eval suite as a living artifact - regularly refresh datasets with new cases
-  from production and user feedback to prevent staleness.
+Run evals locally and in continuous integration. A score below the threshold turns the build red.
 
-### Anti-patterns to avoid
+</div>
+<div class="practice-stage">
+<img src="/images/evals-monitor.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Monitor production</p>
 
-* **Eval-washing:** Running evals but ignoring the results. If scores do not inform decisions, the evals are theater.
-* **Over-relying on a single eval type:** Use the pyramid. Code checks alone miss nuance; human evals alone do not scale.
-* **Teaching to the test:** Over-optimizing for a narrow eval dataset until scores look great but real-world quality has not improved. Refresh your dataset regularly.
-* **Evaluating without a rubric:** Leads to inconsistent, unreproducible results where different reviewers or judge models score the same output differently.
-* **Ignoring LLM judge calibration:** Model-graded evals have known biases - verbosity bias, position bias, and self-preference bias. Always use a more capable model as your judge than the one producing the outputs, and calibrate judge models against human ratings.
-* **Stale eval datasets:** Never updating your eval dataset as the product evolves creates blind spots where new failure modes go undetected.
-* **Expecting 100% accuracy:** Evals are not tests. No eval or combination of evals will tell you the system is perfect. Leaders who expect pass/fail certainty will either over-trust high scores or dismiss the practice entirely when it cannot deliver guarantees. Set expectations early: evals measure confidence, and confidence is what you use to make decisions.
-* **Skipping the feedback loop:** Not turning user feedback and production failures into new eval cases means your eval suite gradually loses relevance.
+Run online evals on sampled live traffic to spot drift and regressions.
+
+</div>
+<div class="practice-stage">
+<img src="/images/evals-feedback-step.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Use feedback</p>
+
+Turn patterns in user feedback into new eval cases.
+
+</div>
+<div class="practice-stage">
+<img src="/images/evals-trend.webp" alt="" loading="lazy">
+<p class="practice-stage__label">7. Review and iterate</p>
+
+Track scores as trends, share them, and keep the dataset fresh.
+
+</div>
+</div>
+
+### 1. Define what good looks like
+
+Work with domain experts to write a rubric with 3 to 5 criteria. For each criterion, write down examples of good, acceptable and poor output. Everything else builds on this rubric. Without it, evals give inconsistent results that you can't reproduce.
+
+### 2. Build a representative dataset
+
+Start with 20 to 50 test cases that cover common scenarios, edge cases, adversarial inputs and past failures. It is fine to start with synthetic data: examples generated by a model, or real data changed to suit your needs. You don't need production traffic to begin. Grow the dataset over time from production data and [Human-in-the-Loop](/practice/human-in-the-loop/) reviews. A small, carefully chosen dataset is worth more than a large, sloppy one.
+
+### 3. Follow the eval pyramid
+
+<div class="practice-example practice-example--wide">
+<img src="/images/evals-pyramid.webp" alt="A pyramid in three layers. The wide green base holds a code symbol and a tick, the blue middle layer holds an AI symbol, and the small orange top holds a person. Next to each layer a stack of coins: one coin at the base, three in the middle and five at the top. To the left of the pyramid, separated by a dashed line, an orange shield" loading="lazy">
+<div>
+
+#### The eval pyramid
+
+Eval costs can grow quickly, so the order in which you build your evals matters. Like the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), start with many cheap evals at the base and work upwards. Each layer adds nuance, and cost.
+
+- **Base: code-based evals.** Format checks, schema validation, length limits and filters for forbidden content. Fast, cheap and deterministic. Run them on every change.
+- **Middle: model-graded evals (LLM as judge).** A language model scores the output against your rubric. Use a more capable model as the judge than the model you evaluate. They are more nuanced than code checks, but slower and more expensive, and useful for coherence, relevance and completeness.
+- **Top: human evals.** Domain experts review a sample of the output. This is the gold standard, but expensive and slow. Use human evals to calibrate and check the layers below.
+- **Separate track: adversarial evals (red-teaming).** For safety-critical applications, test systematically for jailbreaks, harmful output and policy violations.
+
+Start at the base. Don't pay for model-graded or human evals to catch problems a simple format check would catch for free.
+
+</div>
+</div>
+
+### 4. Build evals into your workflow
+
+Run evals locally while you work on prompts, for fast feedback. Add them to your [Continuous Integration](/practice/continuous-integration/) pipeline, so every change to a prompt, model or retrieval step is evaluated automatically. Set quality thresholds and treat them like failing tests: the build stays red until the problem is fixed. This is the idea behind [Test Driven Development](/practice/test-driven-development/), applied to AI systems. Eval-driven development applies TDD's red, green, refactor cycle directly to evals.
+
+### 5. Monitor production with online evals
+
+Run evals on a sample of live traffic to detect drift and regressions as they happen. Offline evals check before you deploy; online evals check that things work in the real world. When online scores move away from offline scores, your eval dataset no longer represents how people really use the system.
+
+### 6. Close the loop with user feedback
+
+<div class="practice-example">
+<img src="/images/evals-feedback.webp" alt="A loop of four white circles around an AI chip, joined by a dashed circle with orange arrows going clockwise: a group of users, a thumbs up and a thumbs down, clusters of pink and blue sticky notes, and a database with a green plus" loading="lazy">
+<div>
+
+#### From feedback to new evals
+
+Use both explicit and implicit feedback as a source of new eval cases. Explicit feedback is a thumbs up or down, a correction, an escalation or a complaint. Implicit feedback is behaviour: users rephrasing a question, abandoning a flow, copying an answer or ignoring it, or asking for a human.
+
+**Group the feedback to find patterns.** A single complaint is noise; a cluster of similar feedback shows a real pattern. When you find one, turn it into a new eval case. Users bring up problems, patterns appear, new evals catch regressions and quality improves.
+
+</div>
+</div>
+
+### 7. Review, report and iterate
+
+Track eval scores as trends over time, not as one-off snapshots. Share the results with stakeholders to keep the work visible and trusted. Treat your evals as a living thing: refresh the dataset regularly with new cases from production and user feedback, so it doesn't go stale.
+
+### Pitfalls
+
+- **Eval-washing:** running evals and ignoring the results. If the scores don't inform decisions, the evals are theatre.
+- **Relying on one kind of eval:** use the pyramid. Code checks alone miss nuance; human evals alone don't scale.
+- **Teaching to the test:** tuning for a narrow dataset until the scores look great while real-world quality hasn't improved. Refresh the dataset regularly.
+- **Evaluating without a rubric:** different reviewers or judge models then score the same output differently.
+- **Uncalibrated judges:** model-graded evals have known biases, such as preferring longer answers, preferring the first option, and preferring output from their own model. Use a more capable model as the judge, and calibrate it against human ratings.
+- **A stale dataset:** if the dataset doesn't grow with the product, new kinds of failure go unnoticed.
+- **Expecting 100% accuracy:** evals are not tests. No combination of evals will say the system is perfect. Leaders who expect pass or fail certainty either over-trust high scores or dismiss evals when they can't give guarantees. Set expectations early: evals measure confidence, and confidence is what you decide with.
+- **Skipping the feedback loop:** if user feedback and production failures don't become new eval cases, your evals slowly lose their relevance.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Evals practice with your team, customers or stakeholders.
 
-- [Hamel Husain - Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)
-- [NIST AI RMF Playbook - MEASURE function covers AI system evaluation](https://airc.nist.gov/airmf-resources/playbook/measure/)
-- [Anthropic - Evaluating AI Systems](https://www.anthropic.com/research/evaluating-ai-systems)
-- [Andrej Karpathy on the Dwarkesh Podcast - 'the march of nines'](https://www.dwarkesh.com/p/andrej-karpathy)
-- [CIO - AI Agent Evaluations: The Hidden Cost of Deployment](https://www.cio.com/article/4123029/ai-agent-evaluations-the-hidden-cost-of-deployment.html)
+- [Hamel Husain: Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)
+- [NIST AI RMF Playbook: the MEASURE function covers AI system evaluation](https://airc.nist.gov/airmf-resources/playbook/measure/)
+- [Anthropic: Evaluating AI Systems](https://www.anthropic.com/research/evaluating-ai-systems)
+- [Andrej Karpathy on the Dwarkesh Podcast: "the march of nines"](https://www.dwarkesh.com/p/andrej-karpathy)
+- [CIO: AI Agent Evaluations: The Hidden Cost of Deployment](https://www.cio.com/article/4123029/ai-agent-evaluations-the-hidden-cost-of-deployment.html)
+- [Martin Fowler: Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html)

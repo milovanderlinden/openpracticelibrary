@@ -49,7 +49,7 @@ module.exports = {
     "site-header__mobile",
     "site-header__mobile-link",
     {
-      pattern: /^practice-card__(media|badge)--(foundation|discovery|options|delivery)$/,
+      pattern: /^practice-card__(media|media-icon|badge)--(foundation|discovery|options|delivery)$/,
     },
     {
       pattern: /^grid-cols-[1-5]$/,

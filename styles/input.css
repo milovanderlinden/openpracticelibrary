@@ -541,23 +541,23 @@
   }
 
   .practice-card__media-icon {
-    @apply absolute bottom-0 right-0 flex h-8 w-8 items-center justify-center rounded-tl text-white;
+    @apply absolute bottom-0 right-0 flex h-8 w-8 items-center justify-center rounded-tl bg-white;
   }
 
   .practice-card__media-icon--foundation {
-    @apply bg-mobiusFoundation;
+    @apply text-mobiusFoundation;
   }
 
   .practice-card__media-icon--discovery {
-    @apply bg-mobiusDiscover;
+    @apply text-mobiusDiscover;
   }
 
   .practice-card__media-icon--options {
-    @apply bg-mobiusDecide;
+    @apply text-mobiusDecide;
   }
 
   .practice-card__media-icon--delivery {
-    @apply bg-mobiusDeliver;
+    @apply text-mobiusDeliver;
   }
 
   .practice-card__body {
