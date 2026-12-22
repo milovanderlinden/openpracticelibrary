@@ -3429,11 +3429,12 @@
       "path": "/practice/tribute-wall/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/img_4285.webp",
+      "icon": "/images/tribute-wall-illustration.webp",
       "people": "1+",
-      "time": "30 min",
+      "time": "30 minutes to set up, then ongoing",
       "difficulty": "easy"
     },
     {
