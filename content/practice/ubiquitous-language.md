@@ -3,69 +3,119 @@ title: Ubiquitous Language
 template: practice.html
 lang: en
 date: '2023-01-10T09:22:39.364000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Unambigulously define the term and concepts of a business domain.
+  subtitle: Unambiguously define the terms and concepts of a business domain.
   authors:
   - jtudelag
+  - milovanderlinden
+  contributors:
+  - author: jtudelag
+    date: '2023-01-10'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
   - learn
+  - foundation
   mobiusTag: foundation
-  icon: /images/ubiquitous_language_galaxy_stable_difussion.webp
+  icon: /images/ubiquitous-language-illustration.webp
+  jumbotronAlt: Two people, each with a speech bubble holding a different green shape, a square and a circle, with arrows from both to an open book in the middle that lists a square, a circle and a triangle with their descriptions
+  people: 3+
+  time: Ongoing
   difficulty: easy
   participants:
   - Team
-  - ProductOwner
+  - Product Owner
   - Stakeholders
   - Users
+  perspectives:
+  - domain-driven-design
 ---
 
-## What Is
+## Introduction
 
-U﻿biquitous Language is a practice of building up a canonical, rigorous and unambigous language between everyone involved in the software development process. Usually a common shared language between the development team and the users, but not limited to that. The product owner and other stakeholders should adopt it as well.
+Ubiquitous Language is the practice of building a precise, unambiguous language that everyone involved in developing the software shares. It is usually a common language between the development team and the users, but it does not stop there: the Product Owner and other stakeholders adopt it too.
 
-I﻿t comes from the Domain Driven Design world. I﻿t was first introduced by Eric Evans in his own book ["Domain-Driven Design: Tackling Complexity in the Heart of Software"](https://www.amazon.com/exec/obidos/ASIN/0321125215/domainlanguag-20) in 2003.
+The practice comes from Domain-Driven Design. Eric Evans introduced it in 2003, in his book "Domain-Driven Design: Tackling Complexity in the Heart of Software".
 
-## Why Do
+## Why?
 
-W﻿hen the business domain is very complex, it is common to find situations where t﻿eam members or users have a different understanding of the same concept.
+When a business domain is complex, team members and users often understand the same concept differently. Examples are "time travelling" in AI model development, or "merge versus join" in data engineering.
 
-The lack of a shared understanding has a deep impact in the velocity and quality of what the development team delivers and can also lead to frustration in the users because what they have in mind is not what is finally implemented.
+Without a shared understanding, the team delivers more slowly and with lower quality. Users get frustrated too, because what is built is not what they had in mind.
 
-Some examples of complex domain concepts:
+A Ubiquitous Language helps to:
 
-* ﻿*"Time travelling"* in AI model development domain
-* *"Merge vs Join"* in the data engineering domain.
+- understand the business domain and the users better
+- remove ambiguity from the development process
+- create a common language for everyone involved, especially developers and users
 
-﻿Developing Ubiquitous Language has many benefits. It helps to 
+## In practice
 
-* better understand the business domain and the users.
-* remove ambiguity from the development process.
-* establish a common language between everyone involved in the development process, especially between developers and users.
+<div class="practice-example">
+<img src="/images/ubiquitous-language-glossary.webp" alt="An open book with three entries, each a coloured shape, a green square, a blue circle and an orange triangle, followed by lines of text on both pages" loading="lazy">
+<div class="practice-example__body">
 
-## How To
+### The glossary
 
-The output of the Ubiquitous Language practice should be a glossary of terms & concepts and their definitions. Ideally this glossary should be available for reading & reviewing by everyone involved in the development process, not only the developers. A git repository where changes can be tracked and suggested could be an ideal place for it.
+The result of the practice is a glossary of terms and concepts, with their definitions. Make it available to everyone involved, not only the developers, so they can read and review it. A git repository works well, because changes can be tracked and suggested.
 
-D﻿on't be afraid of drawing rather than writting. There might be concepts that are better explained in a diagram than in plain words.
+Do not be afraid to draw instead of write: some concepts are easier to explain in a diagram than in words.
 
-I﻿n order to start developing an Ubiquitous Language:
+</div>
+</div>
 
-<ol>
-<li>S﻿tart collecting domain concepts from other practices. <a href="/practice/event-storming/">Event Storming</a> is the perfect candidate practice to start capturing concepts that are relevant for the business domain but n﻿ot equally understood by all the participants of the Event Storming. D﻿on't limit yourself to the Event Storming, other discovery practices like <a href="/practice/impact-mapping/">Impact Mapping</a> or <a href="/practice/empathy-mapping/">Empathy Mapping</a> are good candidates as well.</li>
-<li>D﻿evelop definitions for those concepts. </li>
-<li>Validate those with the development team, the users, the PO, etc. Ask for feedback.</li>
-<li>I﻿terate ;)</li>
-</ol>
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/ubiquitous-language-collect.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Collect</p>
+
+Concepts from other practices
+
+</div>
+<div class="practice-stage">
+<img src="/images/ubiquitous-language-define.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Define</p>
+
+Write the definitions
+
+</div>
+<div class="practice-stage">
+<img src="/images/ubiquitous-language-validate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Validate</p>
+
+Ask for feedback
+
+</div>
+<div class="practice-stage">
+<img src="/images/ubiquitous-language-iterate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Iterate</p>
+
+Keep it alive
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Collect domain concepts.** Gather them from other practices. [Event Storming](/practice/event-storming/) is the perfect place to start: listen for concepts that matter for the domain, but that not all participants understand in the same way. Other discovery practices, such as [Impact Mapping](/practice/impact-mapping/) and [Empathy Mapping](/practice/empathy-mapping/), work well too.
+2. **Define them.** Write a definition for each concept, or draw it.
+3. **Validate them.** Check the definitions with the development team, the users, the Product Owner and others, and ask for feedback.
+4. **Iterate.** Keep refining the glossary, and use the same words in conversations, in the backlog and in the code.
+
+</div>
 
 ## Media
-{{ <youtube id="pMuiVlnGqjk" /> }}
+
+{{ <youtube id="pMuiVlnGqjk" title="What is DDD - Eric Evans - DDD Europe 2019" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Ubiquitous Language practice with your team, customers or stakeholders.
 
-- [Martin Fowler article on Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html)
-- [Eric Evans book: "Domain-Driven Design: Tackling Complexity in the Heart of Software"](https://www.amazon.com/exec/obidos/ASIN/0321125215/domainlanguag-20)
-- [How to develop an Ubiquitous Language](https://thedomaindrivendesign.io/developing-the-ubiquitous-language/)
-  {{ <youtube id="pMuiVlnGqjk" title="What is DDD - Eric Evans - DDD Europe 2019" /> }}
+- [Ubiquitous Language](https://martinfowler.com/bliki/UbiquitousLanguage.html) by Martin Fowler
+- [Domain-Driven Design: Tackling Complexity in the Heart of Software](https://www.domainlanguage.com/ddd/) by Eric Evans
+- [Developing the Ubiquitous Language](https://thedomaindrivendesign.io/developing-the-ubiquitous-language/)
+- [Event Storming](/practice/event-storming/)
+- [Domain Storytelling](/practice/domain-storytelling/)
