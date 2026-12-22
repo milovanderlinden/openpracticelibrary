@@ -2727,11 +2727,13 @@
       "path": "/practice/service-blueprint/",
       "mobiusTag": "discovery",
       "tags": [
-        "ideate"
+        "ideate",
+        "discovery",
+        "insight"
       ],
-      "icon": "/images/service_design_blueprint.webp",
+      "icon": "/images/service-blueprint-illustration.webp",
       "people": "3+",
-      "time": "4+ Hours",
+      "time": "4 hours or more",
       "difficulty": "moderate"
     },
     {

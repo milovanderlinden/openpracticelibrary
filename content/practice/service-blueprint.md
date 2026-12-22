@@ -3,197 +3,201 @@ title: Service Blueprint
 template: practice.html
 lang: en
 date: '2018-11-14T18:39:21.278000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: A business process diagram analyzed from the people perspective.
   authors:
   - darcief
   - jordiolive
+  - milovanderlinden
+  contributors:
+  - author: darcief
+    date: '2018-11-14'
+  - author: jordiolive
+    date: '2018-11-14'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - ideate
+  - discovery
+  - insight
   mobiusTag: discovery
-  icon: /images/service_design_blueprint.webp
+  icon: /images/service-blueprint-illustration.webp
   participants:
-  - Facilitator(s)
-  - Product Team
-  - Development Team
-  - Business Stakeholder(s)
-  jumbotron: /images/service_design_blueprint.webp
+  - Facilitators
+  - Product team
+  - Development team
+  - Business stakeholders
   area: discovery-loop-why
   people: 3+
-  time: 4+ Hours
+  time: 4 hours or more
   perspectives:
   - product-ownership
   difficulty: moderate
-  jumbotronAlt: service blueprint template
+  jumbotronAlt: A drawn service blueprint with five coloured horizontal lanes, marked with a phone, a person, a screen, a database and a headset; white boxes in the lanes are joined by lines, and a solid, a dashed and a dotted line separate the lanes
 ---
 
-## What Is
+## Introduction
 
-> “In 1982, the term “[Service Design](https://www.interaction-design.org/literature/article/service-design-design-is-not-just-for-products/?target=_blank)” was coined by Lynn Shostack. She proposed that a business should develop a “service blueprint” which details the processes within a company and how each process interacts with other processes.”
+A Service Blueprint is a chart that takes apart one workflow, product offering or business process, always from the point of view of the people involved. In one easy-to-read picture, it shows what users do, what they see, what happens behind the scenes, and what supports it.
 
-Lynn Shostack later wrote an article for the [Harvard Business Review](https://hbr.org/1984/01/designing-services-that-deliver/?target=_blank) which evangelized service design methodology and the service blueprint.
+The idea comes from Lynn Shostack, who coined the term [service design](https://ixdf.org/literature/article/service-design-design-is-not-just-for-products) in 1982, and later promoted the blueprint in the [Harvard Business Review](https://hbr.org/1984/01/designing-services-that-deliver).
 
-For the purposes of digital product and software practices, the Service Blueprint is an applied process chart which holistically dissects a particular operational workflow, product offering, business structure, or the like. The blueprint is always mapped from a people perspective providing empathy and shared understanding of the user, business, technical, and support actions for process steps, all in one easy to digest chart.
+A blueprint is read from left to right, over time, and has these parts:
 
-The typical service blueprint for a technical project will identify:
+- **Phases:** the stages in which a user interacts with the service.
+- **Physical evidence:** the tangible things in each step, such as devices or letters.
+- **People actions:** the steps people take.
+- **Line of interaction:** separates people's actions from the technical actions.
+- **Front-stage actions:** the interfaces and tools people interact with.
+- **Line of visibility:** separates what people see from what they don't.
+- **Back-stage actions:** the hidden technical work each step needs.
+- **Line of internal interaction:** separates technical actions from outside support.
+- **Support:** the activities, tools and partners needed to deliver the step.
+- **Flow lines:** arrows show relationships and dependencies: a one-way exchange, or a two-way need for agreement. They also reveal gaps.
 
-* **Phases:** A Service Blueprint is read from left to right, unfolding over time. Define the phases of how a user interacts with a service
-* **Physical Evidence:** Tangible items associated with each step of the process
-* **People Actions:** User steps that people take as part of the process 
-* **Line of Interaction:** Separates people actions from technical actions
-* **Front-stage Actions:** The technical interface or tools people interact with in each step
-* **Line of Visibility:** Separates front-stage and back-stage actions
-* **Back-stage Actions:** Non-visible technical requirements needed for each step
-* **Line of Internal Interaction:** Separates technical actions from external support efforts
-* **Support Channels:** Activities or tools required for the process to be delivered
-* **Flow Lines:** Arrows are a key element of service blueprinting. They Indicate relationships and dependencies. An arrow could represent one-way exchange " --> "or a need for agreement and codependency " <--> " between the deferent parts of the blueprint. Missing elements and information as gaps are revealed in this process.
+You can add secondary layers as needed: **policies and rules** that limit what you can change, the user's **emotional journey**, the **time** each phase takes, and **insights** such as pain points, follow-up questions, critical moments and opportunities.
 
-Secondary elements such as these can be added as needed:
+## Why?
 
-* **Policy/Rules:** Any policies, regulations and laws that affect on how a process is completed. This information helps to understand what can and cannot be changed as you optimize.
-* **Emotional Journey:** The emotional status of the user during the different stages of the experience.
-* **Time:** The estimated duration for each phase of the journey .Also, you can represent the time duration for each of the actors.
-* **Capture Insights:**
+You can map a service as it is today, as it could be soon (quick wins), and as it should be in the long term (the ideal). A blueprint helps you:
 
-  * Pain Points
-  * Follow-up Questions
-  * Critical Moments
-  * Opportunities
+- **Find problems and opportunities** in a process, and new or better product offerings.
+- **Understand all the moving parts** of a service, and how they fit together, end to end.
+- **Align the team** on a shared understanding, and share knowledge visually.
+- **Make the abstract tangible:** the customer flow and the architecture of the service become visible.
+- **Surface assumptions and unknowns** across all business units, and confusion about the steps. This drives user, technical and business research, and later the strategy and solutions.
 
-  The example below is a simple overview for the end result of a Service Blueprint. The chart typically begins as a whiteboard sketch and will iterate toward a more refined design. If it suites the project team a digital template could also be completed for this activity.
+## In practice
 
-![service blueprint template](/images/service_design_blueprint.webp)
+Before you start, know your primary users, and agree on the top user and business problems to solve. Focus each blueprint on **one** main process.
 
-NOTE: Multiple users are usually added to the People actions because more than one user is often needed to complete a process step. A couple users make for a simple blueprint in a quick amount of activity time, while an increased number of users make for a more complex blueprint which will take longer to create.
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/service-blueprint-tape.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Prepare the wall</p>
 
-## Why Do
+A grid of tape for the lanes.
 
-The Service Blueprint can be used to map the actual experience of a service (As is), the quick wins & evolution to be implemented short/middle term (To be) and the long term strategy of evolution of the service (Ideal).
+</div>
+<div class="practice-stage">
+<img src="/images/service-blueprint-theater.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Introduce it</p>
 
-It can help you to:
+Like a theatre play.
 
-* Identify process problem areas and growth opportunities
-* Find a new or existing product offering
-* Recognise the business structure of a startup or established company
-* Align end to end perspectives on a service experience
-* Understand all the moving parts of a service
-* Align the team around a common understanding
-* Visually share knowledge with others
-* Ensure that the pieces of an experience will fit together
-* Envision customer flow and architecture of the service experience
-* Visualise an abstract concepts and make them tangible
+</div>
+<div class="practice-stage">
+<img src="/images/service-blueprint-slice.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Map step by step</p>
 
-The blueprint will quickly point out assumptions and unknowns about a process across all business units, plus discover any confusion or misinterpretations within the process steps. This information can drive exploratory and validation research with users along with necessary technical and business research, to later define opportunities, strategy and solutions.
+One vertical slice at a time.
 
-## How To
+</div>
+<div class="practice-stage">
+<img src="/images/service-blueprint-poster.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Keep it visible</p>
 
-It is important to have primary users identified prior to starting the blueprint but some exploration of secondary or tertiary persona groups will be done with the activity. Focus on one (1) main process per service blueprint, prioritized by the top user/business problems to be solved. Follow these steps to initiate and develop blueprint:
+And update it with research.
 
-**Step #1:** Book a work area with a large whiteboard or flat wall surface to create the blueprint. It is ideal if the chart can remain in this area for the length of the project because it is often referenced with later activities.
+</div>
+</div>
 
-**Step #2:** Before the activity starts create a large physical template for the Service Blueprint chart. If a whiteboard is used make a grid with painters tape to mark off areas for Physical Evidence, People, a Line of Interaction, Front-stage, a Line of Visibility, Back-stage, a Line of Internal Interaction, and Support Channels. Be sure to leave extra space in the height of the action sections (especially People) for adding multiple rows. If a flat wall surface is available butcher paper and sticky notes will also work well.
+<div class="practice-steps">
 
-**Step #3:** Gather project team to the area and walk through an overview of the Service Blueprint template and why it will be helpful in reaching goals. Talk through the how-to instructions and ensure the team is aligned on guidelines. Also, see Tip #2 below for an easy way to introduce the blueprint concept.
+1. **Book a space** with a large whiteboard or a flat wall. Ideally the blueprint can stay there for the whole project, because you will refer to it often.
+2. **Make the template.** Mark the lanes with painter's tape on a whiteboard, or use butcher paper and sticky notes on a wall: physical evidence, people, the line of interaction, front stage, the line of visibility, back stage, the line of internal interaction, and support. Leave extra height in the action lanes, especially for people, so you can add rows.
+3. **Introduce the blueprint** to the team: what it is, why it helps reach your goals, and how you will work. The theatre metaphor below helps.
+4. **Agree on the process** you will map, and the people involved in it. The chart can show a simple or a complex process.
+5. **Map one step at a time,** as a vertical slice through all the lanes:
+   - **Physical evidence:** think of hardware, devices or anything tangible, and draw a small picture of it.
+   - **People:** start with the primary user of the step, then add a row for each other person needed. Draw the actions like a user flow.
+   - **Front stage:** think of email, interfaces, and internal or external tools.
+   - **Back stage:** think of what makes the front stage possible, such as databases or servers. Draw it like an information architecture diagram.
+   - **Support:** think of help systems, chat, or third parties that help deliver the step.
+6. **Share the facilitation.** Let people take turns leading a step, so everyone works through at least one. If the group is less keen, one facilitator can lead the whole blueprint.
 
-**Step #4:** As a team review and align on the business process that will be dissected for this service blueprint activity. Discuss the People who are involved with this process so there is consensus on the actions being considered. The chart is flexible and can unfold a simple or complex process depending on needs of the project.
+</div>
 
-**Step #5:** Facilitate the first step in the process by identifying each section of the blueprint as a vertical slice, ensure the team focuses on just one step at a time. With Front-stage consider tools such as email, interfaces or internal/external tools needed, etc., to complete the step.
+<div class="practice-example">
+<img src="/images/service-blueprint-theater-sketch-photo.webp" alt="Photo of a hand-drawn sketch of a theatre: actors with props on the stage, the audience in front, a curtain marked as the line of visibility, work going on backstage, and support such as popcorn and tickets at the bottom" loading="lazy">
+<div class="practice-example__body">
 
-* Often new users or front/back-stage requirements come up further along in the process chart so leave room for adding new rows.
-* For Physical Evidence consider hardware and devices, or anything tangible and draw a small picture of these items in the row.
-* For People make sure to first focus upon primary users of the action, then add each user in a new row, to complete the step. The action steps can be drawn like a user flow diagram.
-* With Back-stage consider what makes the Front-stage feasible. Consider which databases or servers are required, etc. These sections are usually drawn like an information architecture diagram.
-* With Support Channels think of help systems, chat, or third-parties that help deliver that step.
+### The theatre metaphor
 
-**Step #6:** Take turns facilitating steps of the process chart and try to give everyone on the team a chance to work through at least one step. Or if the group is less inclined to collaborate feel free to use one facilitator for the entire blueprint.
+A blueprint can be hard to grasp at first. A simple story helps, told while you sketch it: on the stage, facing the audience, is the **front stage**. There, actors (the **people**) use props (the **physical evidence**) to act out scenes (the **steps**) in a play (the **process**). Behind the curtain (the **line of visibility**), a lot of work makes the play happen: the **back stage**. And partners keep the theatre running: the **support**.
 
-Some facilitator tips that are good to consider include:
+</div>
+</div>
 
-**Tip #1:** Use different widths or colors of painters tape to separate the sections for Actions from Lines. Sometimes the blueprint length extends longer than anticipated (depending on number of process steps) so keep tape or butcher paper handy if that happens.
+<div class="practice-example">
+<img src="/images/service-blueprint-anatomy.webp" alt="A drawn service blueprint with five horizontal lanes, each marked with an icon: a phone for physical evidence, a person for people, a screen for front stage, a database for back stage and a headset for support; white boxes in six columns are joined by vertical and horizontal lines, and a solid, a dashed and a dotted line separate the lower lanes" loading="lazy">
+<div class="practice-example__body">
 
-**Tip #2:** Introducing the Service Blueprint can be a complex concept to adapt. Using a simple metaphor is a good way to overview the activity for a project team. As with some other user related tasks, the analogy of Live Theater works quite well. The story is usually shared via improv but goes something like this:
+### The lanes
 
-> On stage facing the audience (is the Front-stage) then there are actors (the People) who use props (their Physical Evidence) to act out scenes (the Steps) in a play (our Process). Behind the curtains (which is the Line of Visibility) many tasks produce the play (which is the Back-stage). Also there are partners who keep the theater operating (the Support Channels).
+From top to bottom: physical evidence, people, front stage, back stage and support. The solid line is the line of interaction, the dashed line the line of visibility, and the dotted line the line of internal interaction. Each column is one step.
 
-This is nicely explained while doing a quick whiteboard sketch to talk through the analogy and referencing the blueprint template.
+</div>
+</div>
 
-**Tip #3:** When the service blueprint activity begins, make sure to talk through each vertical step of the process chart out loud prior to documenting. This will ensure alignment and shared decision making.
+<div class="practice-example">
+<img src="/images/service-blueprint-layers.webp" alt="A drawn service blueprint with an extra lane above it showing a red line that rises and falls for the user's emotions, with an exclamation mark at a low point for a pain point and a plus sign at a high point for an opportunity" loading="lazy">
+<div class="practice-example__body">
 
-**Tip #4:** Be visual and use drawings whenever possible to represent the information shared, this will create an easy to reference chart (e.g. draw a cell phone when referring to this as physical evidence or draw a database symbol to reference this in back-stage actions). Also, use multiple colored pens to highlight certain areas of interest with each step, either with notes, boxes, dashed lines, etc.. For example, Red can quickly identify unknowns or problems and maybe Blue can identify opportunities, etc.. Draw a ‘key’ in one corner of the blueprint for viewers to understand symbols and color coding.
+### Extra layers
 
-**Tip #5:** If the blueprint sketch can not stay in the scheduled work area, digitize it and print it as a large poster this will go a long way as point of reference and makes a nice centerpiece for project presentations. Also, be sure to capture pictures through the activity, including panoramic shots! A time-lapse might be nice too.
+An emotional journey on top shows how the user feels at each step. Marks for pain points, questions, critical moments and opportunities show where to focus.
 
-**Tip #6:** Reference the blueprint after conducting research and update it based upon findings. It will be easier to do so if the blueprint is digitized after the initial activity.
+</div>
+</div>
 
-## Outcomes
+### Facilitation tips
 
-A user-centered chart with holistic views across all business units required to deliver the process being reviewed. This includes a detailed contextual understanding of process unknowns, problems and opportunities, plus empathy for the people responsible for each step. This information can be used for research efforts and strategy development.
+- **Tape:** use different widths or colours of tape for the action lanes and the lines. Keep extra tape or paper at hand: blueprints often grow longer than expected.
+- **Talk first:** talk through each step out loud before you write it down, so decisions are shared.
+- **Be visual:** draw wherever you can, such as a phone for a device, or a database symbol in the back stage. Use colours to mark things, for example red for unknowns and problems, and blue for opportunities. Draw a key in one corner.
+- **Capture it:** take photos during the session, including panoramas, or even a time-lapse. If the blueprint can't stay on the wall, digitize it and print it as a large poster.
+- **Keep it alive:** update the blueprint after research. That's easier once it's digital.
 
-Service blueprinting is a fun, collaborative activity that can truly drive direction for many projects,  plus the chart deliverable resonates well with stakeholders.
+### Outcomes
 
-## ‘Process’ Examples
+A user-centred chart that shows, across all business units, what it takes to deliver the process. It gives a detailed understanding of the unknowns, problems and opportunities, and empathy for the people responsible for each step. Use it to guide research and strategy. Stakeholders tend to love it.
 
-* Enterprise B2B Application: Employee Workflow Process
-* Software as a Service: User Journey Process
-* Service Organization: Customer Experience Process
-* Startup Company: Entire Business Process
+### Examples of processes
 
-## Previous Steps
+- An enterprise business application: an employee's workflow.
+- A software service: a user's journey.
+- A service organization: the customer experience.
+- A startup: the entire business process.
 
-It is recommended to check some steps before start mapping to ensure we have the necessary information, user research and appropriate decisions taken:
+### Before you start
 
-* Create your goal statement (Return to that statement as you build your map)
-* Define your target audience and needs
-* Choose the experience to map first
-* Select channels to map (in store, print, web, mobile)
-* Identify Stakeholders
-* Create the user story
+Check that you have the information, research and decisions you need:
 
-These are some examples of highly recommended practices that will help you to get ready to build a Service Blueprint:
+- a goal statement, to return to as you build the map;
+- the target audience and their needs;
+- the experience to map first;
+- the channels to map, such as in a shop, on paper, on the web or on mobile;
+- the stakeholders;
+- the user story.
 
-* Journey Map
-* [Empathy Map](/practice/empathy-mapping/)
-* [Proto-Persona](/practice/proto-persona/)
-* [Impact Map](/practice/impact-mapping/)
+Practices that help you get ready include a journey map, an [Empathy Map](/practice/empathy-mapping/), a [Proto-Persona](/practice/proto-persona/) and an [Impact Map](/practice/impact-mapping/).
 
-## Facilitation Notes
+### Materials
 
-**Prerequisite Knowledge**: It is best if an understanding of the people ecosystem and primary users is known ahead of this activity. A priority of top user and business problems to solve should also be established. Spend time before starting the blueprint to determine one (1) main process to focus upon which aligns with the primary users and prioritized problems.
+**For a whiteboard:** painter's tape (about 2.5 cm for action lanes, about 6 mm for lines), whiteboard markers in several colours, a camera, and sticky notes and markers.
 
-**Deliverable**: The level of  final chart fidelity should be determined by project requirements and goals, this blueprint can be reviewed as a photograph, digitized and shared virtually, or printed as a poster and displayed.
-
-**Experimentation**: It is encouraged to experiment with the type of process reviewed. This activity works well for all industries and business categories.
-
-**Supply list for whiteboard:**
-
-* Painters Tape (1” for Action rows, ¼” for Lines rows)
-* Dry Erase pens (multiple colours)
-* Camera(s) for documenting
-* Sticky notes & Sharpies for good measure
-
-**Supply list for wall space:**
-
-* Butcher Paper (white is best - might need two rows of paper)
-* Markers (multiple colours)
-* or Sticky notes (multiple colours) & Sharpies
-* Camera(s) for documenting
-
-## Media
-
-![](/images/blueprint_concept_sketch.webp)
-
-![](/images/service_design_blueprint.webp)
-
-![](/images/51321977279_2681bec389_h.webp)
+**For a wall:** butcher paper (white works best; you may need two rows), markers in several colours or sticky notes in several colours, and a camera.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Service Blueprint practice with your team, customers or stakeholders.
 
-- [Service Blueprints: Laying the Foundation](https://www.cooper.com/journal/2014/08/service-blueprints-laying-the-foundation)
-- [Rethinking Service Blueprints for Agile Delivery - Paul Harrison, UX Architect](https://wiprodigital.com/2018/08/30/rethinking-service-blueprints-for-agile-delivery/)
-- [Miro Template - Service Blueprint by Essense](https://miro.com/miroverse/service-blueprint-essense/)
-- [Mural.co Blueprint Free Template](https://mural.co/templates/service-blueprint)
-- [Practical Service Design Free Resources](http://www.practicalservicedesign.com/resources)
-- [Service Design Wiki](https://en.wikipedia.org/wiki/Service_design)
-- [Service Blueprint Wiki](https://en.wikipedia.org/wiki/Service_blueprint)
+- [Service Blueprints: Laying the Foundation](http://web.archive.org/web/20191018210815/https://www.cooper.com/journal/2014/08/service-blueprints-laying-the-foundation/) on the Cooper journal (archived copy)
+- [Rethinking Service Blueprints for Agile Delivery](http://web.archive.org/web/20240226133040/https://wiprodigital.com/2018/08/30/rethinking-service-blueprints-for-agile-delivery/) by Paul Harrison (archived copy)
+- [Service blueprint template](https://miro.com/templates/service-blueprint-journey-operations/) on Miro
+- [Service blueprint template](https://www.mural.co/templates/service-blueprint) on Mural
+- [Practical Service Design resources](http://web.archive.org/web/20210427005914/http://www.practicalservicedesign.com/resources) (archived copy)
+- [Service design](https://en.wikipedia.org/wiki/Service_design) on Wikipedia
+- [Service blueprint](https://en.wikipedia.org/wiki/Service_blueprint) on Wikipedia
