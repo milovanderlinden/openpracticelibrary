@@ -3,78 +3,131 @@ title: Story Kick-offs
 template: practice.html
 lang: en
 date: '2019-02-12T03:58:39.284000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: The act of explaining a story to the pair of developers right before they pick it up.
   authors:
   - kartiknarayanan
-  tags: []
+  - milovanderlinden
+  contributors:
+  - author: kartiknarayanan
+    date: '2019-02-12'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - delivery
   mobiusTag: delivery
-  icon: /images/story-kickoff.webp
+  icon: /images/story-kick-offs-illustration.webp
+  jumbotronAlt: A drawn person pointing at a whiteboard with a story card and a sketch, while a pair of developers at a laptop and a tester with a magnifying glass look on
   participants:
-  - 'Mandatory: Product Owner/BAs'
-  - 'Developer Pair Optional: Quality Analyst'
-  - Others
-  jumbotron: /images/kickoff.webp
+  - Product Owner or business analyst
+  - The developer pair
+  - Quality analyst (optional)
+  - Designers or specialists (optional)
   area: delivery-deliver
   people: 3+
-  time: 1-20 minutes
+  time: 1 to 20 minutes
   perspectives:
   - product-ownership
   difficulty: moderate
 ---
 
-## What Is
+## Introduction
 
-* A joint walkthrough/explanation of the story by the product owner with the pair of developers who will be working on it; right before development starts
+A story kick-off is a short walkthrough of a user story by the product owner, with the pair of developers who will work on it, right before they start.
 
-* The developers (and others) use this opportunity to get their questions answered and task out the story or re-validate the tasks.
+- The developers, and others, get their questions answered, and break the story into tasks or check the tasks they already have.
+- It is a final checkpoint to make sure the scope of the story hasn't changed, and if it has, to decide what to do about it.
 
-* A final check-point to ensure that the scope of the story has not changed or if it has, what to do about it.
+## Why?
 
-## Why Do
+A story kick-off refreshes everyone's understanding of the need, and gives room for a deeper look at the story. It deals with three common problems:
 
-* **Time Lag** 
+- **Time lag:** in sprint planning, the team discusses the stories it is likely to pick up next. Days can pass before a story is actually picked up, because of carried-over stories, urgent bug fixes, people on leave and so on. By then, the context is lost.
+- **No deep dive:** depending on the team and the project, there may not have been time for an in-depth look at the story during planning, because of time pressure, pending decisions or other reasons.
+- **Changed context:** even if the story was explored in depth and its tasks were detailed, the context may have changed since planning.
 
-  > In a Sprint Planning Meeting, the team ends up discussing the various stories that are likely to be picked up next. There might be a time lag between this discussion and when the story is actually picked up which leads to a loss of context. This is usually due to real world factors like carried over stories, critical bug fixes, leaves etc.
-* **Lack of deep dive** 
+<div class="practice-example practice-example--wide">
+<img src="/images/story-kick-offs-time-lag.webp" alt="A drawn timeline: on the left a team at a planning table with three story cards; a long dotted line runs past copies of a story card that grow fainter, and a stopwatch, to a whiteboard on the right where the story card is clear again, with three people in front of it" loading="lazy">
+<div class="practice-example__body">
 
-  > In addition, during an IPM, the in-depth story deep-dive may not have happened (this depends on the team and the project) due to a number of reasons like time pressure, pending decisions etc.
-* **Change in context** 
+### Bridging the gap
 
-  > Even if a deep-dive has happened and technical tasks have been detailed out, the context may have changed between the IPM and the time the story was actually picked up.
+What the team understood in planning fades while the story waits. The kick-off brings it back into focus, just before the work starts.
 
-A story kick-off gives the opportunity to both refresh the need as well as perform a more in-depth analysis/validation of the story.
+</div>
+</div>
 
-## How To
+## In practice
 
-**Pre-requisites**
-* **Story** 
-> The Product Owner should have the story ready with the analysis done. This means that the goals, users & value of the story should be clear. Acceptance criteria & assumptions should also be present. In addition, mock-ups, data, scripts etc may be required depending on the context of the project.
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/story-kick-offs-ready.webp" alt="" loading="lazy">
+<p class="practice-stage__label">A ready story</p>
 
-* **Participants** 
-> Ideally, the pair of developers who is going to work on the story and the quality analyst(s) who will be testing it are required at a minimum. Sometimes, there might be the need to bring the User Experience designer or UI Developer or people with specific skill-sets relevant to delivering the story. The Product Owner or the person who has written the story should be present to do the kick-off.
+Goal, value, criteria
 
-**Time**
-* **Duration** 
-> If this is the first story in a feature, the whole team may need to be invited so that everyone is on the same page. Usually, the first few stories in a feature tend to require a lot more preparation and time to explain. Once this is done and the team is familiar with the feature, the time taken reduces quite a bit. Do the kick-off before the developers actually start working on it.
+</div>
+<div class="practice-stage">
+<img src="/images/story-kick-offs-people.webp" alt="" loading="lazy">
+<p class="practice-stage__label">The right people</p>
 
-* **Timing** 
-> A common mistake is to do a kick-off at the end of the day, before lunch, before an IPM or before either of the developers have finished working on their current story. If this happens, it means that some portion of the value of the kick-off is diminished since the purpose i.e. focus on the story, is diluted.
+Pair, tester, owner
 
-**Execution**
+</div>
+<div class="practice-stage">
+<img src="/images/story-kick-offs-timing.webp" alt="" loading="lazy">
+<p class="practice-stage__label">The right time</p>
 
-* **Explanation** 
-> Walk the developers and the QA(s) through the actual story narrative, clearly explaining the context of the story as well as the acceptance criteria
+Just before starting
 
-* **Supporting Artifacts** 
-> It might be better to keep the application open in a window, the story itself in another with supporting materials like sequences etc. in another. Have pen and paper ready or be next to a whiteboard because nothing beats an explanation with writing/drawing. Pictures of your collaborative explanation can be taken and attached to the story if this is of value.
+</div>
+</div>
 
-* **Questions** 
-> Typically, there will be questions even for the most simplest of stories. Most of these questions can be answered easily if the analysis is clear. There might be minor modifications to stories based on the inputs from the developers/QA(s). Conversation outcomes should be captured in the story for later reference.
+### Before the kick-off
 
-* **Roadblocks** 
-> Sometimes, there might be questions which require more analysis or conversations with other stakeholders. In these cases, the team can take a call on whether to proceed with the story while excluding scope related to the question or parking the story itself until the questions are answered.
+- **A ready story.** The product owner prepares the story, with the analysis done. Its goal, users and value are clear, and it has acceptance criteria and assumptions. Depending on the project, you may also need mock-ups, data or scripts. See [Definition of Ready](/practice/definition-of-ready/).
+- **The right people.** At a minimum, the developer pair who will build the story and the quality analysts who will test it. Sometimes you also need a UX designer, a UI developer or other specialists. The product owner, or whoever wrote the story, runs the kick-off.
+- **The right length.** For the first story in a feature, invite the whole team so that everyone is on the same page. The first few stories of a feature usually take more preparation and explanation; once the team knows the feature, kick-offs get much shorter.
+- **The right moment.** Do the kick-off just before the developers start. Avoid the end of the day, just before lunch or a planning meeting, or while either developer is still finishing another story. Those moments dilute the focus on the story, and with it much of the value.
 
-## Media
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/story-kick-offs-explain.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Explain</p>
 
-![](/images/User-Story-Kick-off-Improve-Quality.webp)
+Draw it out
+
+</div>
+<div class="practice-stage">
+<img src="/images/story-kick-offs-questions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Questions</p>
+
+Capture answers
+
+</div>
+<div class="practice-stage">
+<img src="/images/story-kick-offs-roadblocks.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Roadblocks</p>
+
+Narrow or park
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Walk through the story.** Take the developers and testers through the story, explaining its context and the acceptance criteria.
+2. **Show and draw.** Have the application, the story and supporting material such as sequence diagrams open. Keep pen and paper or a whiteboard at hand: nothing beats explaining by drawing. Photograph the sketches and attach them to the story if that helps.
+3. **Answer questions.** There are questions even for the simplest stories, and most are easy to answer if the analysis is clear. The story may change a little based on the developers' and testers' input. Record the outcomes in the story for later.
+4. **Deal with roadblocks.** Some questions need more analysis, or a conversation with other stakeholders. Then the team decides whether to go ahead without the scope affected by the question, or to park the story until the question is answered.
+
+</div>
+
+## Links we love
+
+Check out these great links which can help you dive a little deeper into running the Story Kick-offs practice with your team, customers or stakeholders.
+
+- [Definition of Ready](/practice/definition-of-ready/)
+- [Backlog Refinement](/practice/backlog-refinement/)
+- [Pair Programming](/practice/pair-programming/)

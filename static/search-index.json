@@ -3001,10 +3001,12 @@
       "slug": "story-kick-offs",
       "path": "/practice/story-kick-offs/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/story-kickoff.webp",
+      "tags": [
+        "delivery"
+      ],
+      "icon": "/images/story-kick-offs-illustration.webp",
       "people": "3+",
-      "time": "1-20 minutes",
+      "time": "1 to 20 minutes",
       "difficulty": "moderate"
     },
     {
