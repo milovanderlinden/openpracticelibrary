@@ -1800,12 +1800,17 @@
     },
     {
       "title": "Means to End",
-      "subtitle": "Define and communicate Vision, Mission, Strategy, Goals, Tactics & Objectives",
+      "subtitle": "Define and communicate Vision, Mission, Strategy, Goals, Tactics and Objectives.",
       "slug": "means-to-end",
       "path": "/practice/means-to-end/",
       "mobiusTag": "foundation",
-      "tags": [],
-      "icon": "/images/means2end.webp",
+      "tags": [
+        "foundation",
+        "value"
+      ],
+      "icon": "/images/means-to-end-illustration.webp",
+      "people": "3+",
+      "time": "Several workshops, one per layer",
       "difficulty": "hard"
     },
     {
