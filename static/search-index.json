@@ -1785,12 +1785,18 @@
     },
     {
       "title": "MBOs (Management by Objective)",
-      "subtitle": "Improves employee motivation and commitment. ",
+      "subtitle": "Improves employee motivation and commitment.",
       "slug": "mbos-management-by-objective",
       "path": "/practice/mbos-management-by-objective/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/mbos.webp"
+      "tags": [
+        "measure",
+        "culture"
+      ],
+      "icon": "/images/mbos-illustration.webp",
+      "people": "2+",
+      "time": "A yearly cycle",
+      "difficulty": "moderate"
     },
     {
       "title": "Means to End",
