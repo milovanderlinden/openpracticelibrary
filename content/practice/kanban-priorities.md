@@ -24,7 +24,7 @@ extra:
   - Delivery team
   people: 2+
   difficulty: easy
-  time: 15 minutes
+  time: 15 minutes, or 20 for a larger team
 ---
 
 ## Introduction
@@ -33,7 +33,7 @@ With Kanban Priorities, the Product Owner puts the tasks on the Kanban board in 
 
 <div class="practice-example">
 <img src="/images/kanban-priorities-illustration.webp" alt="Two drawn panels, an evening panel with a moon where a person reorders the cards in a column, and a morning panel with a sun where a team looks at the column with the red card on top" loading="lazy">
-<div>
+<div class="practice-example__body">
 
 #### Ready for the morning
 
@@ -42,14 +42,16 @@ In the evening, the Product Owner moves the cards into the right order. In the m
 </div>
 </div>
 
-Teams can be very diverse, and some people are introverted. Not everyone speaks up in the stand-up to ask which task to take first. A clear order on the board answers that question for everybody.
+Teams can be very diverse, and some people are introverted. Not everyone speaks up in the stand-up to ask which task to take first. A clear order on the board answers that question for everybody, and the discussion at the board gives everyone a natural moment to show their work and ask their open questions.
+
+The practice started at a physical whiteboard with coloured sticky notes, in the office. It works just as well on an online Kanban board.
 
 ## Why?
 
 - **Priorities change every day,** because of team meetings, or tasks that neighbouring teams have finished. If the tasks on the board are in the right order every morning, everybody knows the hot topics of the day.
 - **The right order.** Team members pick up the tasks in the best possible order, without waiting to be told.
 - **Better teamwork.** The shared view of the priorities improves teamwork, and the communication between everybody in the team.
-- **Inclusive.** People who are less likely to speak up in the stand-up still know where to start.
+- **Inclusive.** People who are less likely to speak up still know where to start. Standing together at the board, introverted team members present their work and raise their questions, and the whole team joins in to find solutions.
 
 ## In practice
 
@@ -95,14 +97,15 @@ Team members take the highest priority first.
 
 <div class="practice-example">
 <img src="/images/kanban-priorities-colour-code.webp" alt="A legend of four coloured squares, red, orange, green and blue, with four, three, two and one dark bars next to them, and a board with three columns of coloured cards" loading="lazy">
-<div>
+<div class="practice-example__body">
 
 #### Use a colour code
 
-Colours make the priorities visible at a glance. For example:
+Colours make the priorities visible at a glance. Use the colours of the sticky notes you have, and give the most eye-catching colours to the highest priorities. For example:
 
 - **Red:** expedite.
 - **Orange:** normal priority.
+- **Yellow (optional):** between normal and not critical.
 - **Green:** not critical.
 - **Blue:** low priority.
 
