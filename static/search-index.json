@@ -1815,13 +1815,18 @@
     },
     {
       "title": "Measuring Psychological Safety",
-      "subtitle": "How to measure the Psychological Safety in teams and organisations",
+      "subtitle": "How to measure the psychological safety in teams and organisations.",
       "slug": "measuring-psychological-safety",
       "path": "/practice/measuring-psychological-safety/",
       "mobiusTag": "foundation",
-      "tags": [],
-      "icon": "/images/stagedive.webp",
+      "tags": [
+        "culture",
+        "measure",
+        "insight"
+      ],
+      "icon": "/images/measuring-psychological-safety-illustration.webp",
       "people": "1+",
+      "time": "15 minutes for the survey, every 1-2 weeks for new teams and every 2-3 months for mature teams",
       "difficulty": "moderate"
     },
     {
