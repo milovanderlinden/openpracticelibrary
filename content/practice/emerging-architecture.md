@@ -50,25 +50,24 @@ The idea is to get just enough knowledge and shared understanding of the busines
 
 ## In practice
 
+For example, a team built a learning platform this way, one sprint at a time.
+
+<div class="practice-steps">
+
+1. **Find the components.** The team used [Event Storming](/practice/event-storming/) to find the components of the platform: notification, search, payments, topics, courses and more.
+2. **Sprint 1: build just the first features.** The team built only the front end and the single sign-on service. The front end registers a new user with the sign-on service, and after a successful registration the user returns to the landing page.
+3. **Sprint 2: add what the next features need.** The team added two new services, each with its own database: one for courses and one for course topics. The front end now gets the catalogue of all courses for the landing page, and the topics while a new user is onboarding. After registration, the user now returns to the onboarding page.
+4. **Keep iterating.** In every next sprint, add and refine only the components that the next features need.
+
+</div>
+
 <div class="practice-example practice-example--wide">
 <img src="/images/emerging-architecture-sprints.webp" alt="On the left, a column of pink and yellow sticky notes for the components found during Event Storming. In the middle, Sprint 1: two pink components, a sign-on service and a front end, with arrows going both ways between them. On the right, Sprint 2: the same two components, plus two new services, each with a database, that the front end calls" loading="lazy">
 <div>
 
-#### Example: two sprints of a learning platform
+#### Two sprints of a learning platform
 
-The team used [Event Storming](/practice/event-storming/) to find the components of a learning platform: notification, search, payments, topics, courses and more. They built only what the next features needed.
-
-**Sprint 1.** The front end and the single sign-on service.
-
-1. The front end registers a new user with the sign-on service.
-2. After a successful registration, the user returns to the landing page.
-
-**Sprint 2.** Two new services, each with its own database: one for courses and one for course topics.
-
-1. Register a new user with the sign-on service.
-2. After a successful registration, the user returns to the onboarding page.
-3. The front end gets the catalogue of all courses for the landing page.
-4. The front end gets the topics while a new user is onboarding.
+On the left, the components found with Event Storming. In Sprint 1, only the front end and the sign-on service exist. In Sprint 2, the front end also calls the new course and topic services, each with its own database.
 
 </div>
 </div>
