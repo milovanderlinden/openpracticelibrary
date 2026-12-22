@@ -1861,14 +1861,16 @@
     },
     {
       "title": "Metrics Based Process Mapping (MBPM)",
-      "subtitle": "Map your process in detail and collect key baseline metrics",
+      "subtitle": "Map your process in detail and collect key baseline metrics.",
       "slug": "metrics-based-process-mapping",
       "path": "/practice/metrics-based-process-mapping/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "value",
+        "measure",
+        "insight"
       ],
-      "icon": "/images/mbpm_original.webp",
+      "icon": "/images/metrics-based-process-mapping-illustration.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "easy"
