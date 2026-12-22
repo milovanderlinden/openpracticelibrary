@@ -1140,14 +1140,14 @@
     },
     {
       "title": "Fly on the Wall",
-      "subtitle": "A Crowdsourced Approach to Problem Solving ",
+      "subtitle": "A Crowdsourced Approach to Problem Solving",
       "slug": "fly-on-the-wall",
       "path": "/practice/fly-on-the-wall/",
       "mobiusTag": "discovery",
       "tags": [
         "validate"
       ],
-      "icon": "/images/fly-on-the-wall.webp",
+      "icon": "/images/fly-on-the-wall-illustration.webp",
       "people": "4+",
       "time": "15-45 minutes",
       "difficulty": "easy"
@@ -1161,7 +1161,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/force-field.webp",
+      "icon": "/images/force-field-analysis-force-field-map-illustration.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "easy"
