@@ -2002,14 +2002,15 @@
     },
     {
       "title": "Moving Motivators",
-      "subtitle": "Uncover what motivates your colleagues and yourself",
+      "subtitle": "Uncover what motivates your colleagues and yourself.",
       "slug": "moving-motivators",
       "path": "/practice/moving-motivators/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "insight"
       ],
-      "icon": "/images/2018-09-28-08.04.09.webp",
+      "icon": "/images/moving-motivators-illustration.webp",
       "people": "1+",
       "time": "30 minutes",
       "difficulty": "easy"
