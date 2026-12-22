@@ -2320,10 +2320,13 @@
       "path": "/practice/painstorming/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "discovery"
       ],
-      "icon": "/images/painstorming.webp",
-      "time": "30m"
+      "icon": "/images/painstorming-illustration.webp",
+      "people": "3+",
+      "time": "30 to 45 minutes",
+      "difficulty": "easy"
     },
     {
       "title": "Pair Programming",
