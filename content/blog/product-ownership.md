@@ -3,29 +3,80 @@ title: Product Ownership
 template: blog.html
 lang: en
 date: '2018-09-09T11:22:37.360000+00:00'
+updated: '2026-12-22'
+aliases:
+- /practice/product-ownership/
 extra:
   subtitle: Focuses development on products and associated business outcomes as opposed to projects
   authors:
   - tdbeattie
-  aliases:
-  - /practice/product-ownership/
+  jumbotron: /images/product-ownership-illustration.webp
+  jumbotronAlt: A drawn product box above a person who stands between a development team, with a code symbol, and a group of users and stakeholders, with a heart
 ---
 
-## What is it?
+## Introduction
 
-* A practice that focuses development on products and associated business outcomes of those products.
-* Primarily product ownership is about enabling a collaboration between development teams members of a product and all the stakeholders, users and any affected by that product.
-* Supported by many other practices to maximise and prioritise business and customer value of features incrementally built into products.
+Product ownership focuses development on products, and on the business outcomes those products deliver, rather than on projects. At its heart, it is about collaboration: between the team that develops a product, and the stakeholders, users and everyone else affected by it.
 
+Product ownership doesn't stand alone. Many other practices support it, to find, prioritise and deliver the features that bring the most value to the business and its customers, one increment at a time.
 
-## Why use it?
+## Why?
 
-* Facilitates a connection between development teams and the products that deliver business and customer value.
-* Provides a strong foundation for long lived cross functional teams to iteratively discovery and deliver increments of the product releasing value early and often.
-* Enables a flexible and adaptive approach to delivering products that can be responsive to feedback and the market.
+- **A connection to value:** it connects the development team to the product, and to the value that product delivers to the business and its customers.
+- **Long-lived teams:** it gives long-lived, cross-functional teams a strong foundation to discover and deliver the product step by step, releasing value early and often.
+- **Room to adapt:** the team can respond to feedback and to changes in the market, rather than follow a fixed plan.
 
+<div class="practice-example">
+<img src="/images/product-ownership-backlog.webp" alt="A drawn person next to a list of six backlog cards, each with a coloured bar that gets shorter from top to bottom: green, then yellow, then grey. An arrow beside the list points up to a heart" loading="lazy">
+<div>
 
+#### Ordered by value
 
-### Further Information
+The product owner keeps one backlog, ordered by value: what brings the most value to users and the business comes first.
 
-{{ <youtube id="502ILHjX9EE" title="Henrik Kniberg&#39;s &quot;Product Ownership in a Nutshell&quot;" /> }}
+</div>
+</div>
+
+## In practice
+
+Product ownership runs through the whole loop of discovery, options, delivery and learning. These practices in the library support it:
+
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/product-ownership-discover.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Discover</p>
+
+Why, and for whom?
+
+</div>
+<div class="practice-stage">
+<img src="/images/product-ownership-options.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Choose</p>
+
+What first?
+
+</div>
+<div class="practice-stage">
+<img src="/images/product-ownership-deliver.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Deliver</p>
+
+In small increments.
+
+</div>
+<div class="practice-stage">
+<img src="/images/product-ownership-measure.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Learn</p>
+
+Did it work?
+
+</div>
+</div>
+
+- **Discover:** [Lean Canvas](/practice/lean-canvas/), [News Headlines](/practice/news-headlines-aka-cover-story/), [Lean Value Tree](/practice/lean-value-tree/), [Service Blueprint](/practice/service-blueprint/) and [Design Sprint](/practice/design-sprint/).
+- **Choose:** [Impact and Effort Prioritization](/practice/impact-effort-prioritization-matrix/), [How-Now-Wow Prioritization](/practice/how-now-wow-prioritization-matrix/) and the [Kano Model](/practice/kano-model/).
+- **Deliver:** [Backlog Refinement](/practice/backlog-refinement/), [Iteration Planning](/practice/iteration-planning/), [Story Kick-offs](/practice/story-kick-offs/) and [Feature Flags](/practice/feature-toggles/).
+- **Learn:** [A/B Testing](/practice/split-testing-a-b-testing/), [Cohort Analysis](/practice/cohort-analysis/) and [Funnel Analysis](/practice/funnel-analysis/).
+
+### Further information
+
+{{ <youtube id="502ILHjX9EE" title="Agile Product Ownership in a Nutshell" /> }}
