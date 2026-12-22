@@ -780,7 +780,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/designsprintoriginal.webp",
+      "icon": "/images/design-sprint-illustration.webp",
       "people": "4-7+",
       "time": "5 Days",
       "difficulty": "hard"
@@ -794,7 +794,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/design-the-box.webp",
+      "icon": "/images/design-the-box-illustration.webp",
       "people": "2+",
       "time": "30-60 min",
       "difficulty": "easy"
@@ -809,7 +809,7 @@
         "ideate",
         "insight"
       ],
-      "icon": "/images/img_5175.webp"
+      "icon": "/images/disagree-and-commit-illustration.webp"
     },
     {
       "title": "Dissent Cards",
