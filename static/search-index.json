@@ -2692,12 +2692,17 @@
     },
     {
       "title": "Scrum",
-      "subtitle": "A delivery framework for deliver value early and often",
+      "subtitle": "A delivery framework for delivering value early and often",
       "slug": "scrum",
       "path": "/practice/scrum/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/scrum.webp",
+      "tags": [
+        "delivery",
+        "methods"
+      ],
+      "icon": "/images/scrum-illustration.webp",
+      "people": "3 to 10 per team",
+      "time": "Ongoing, in sprints of one to four weeks",
       "difficulty": "moderate"
     },
     {

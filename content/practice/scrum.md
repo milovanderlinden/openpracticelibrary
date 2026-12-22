@@ -3,75 +3,125 @@ title: Scrum
 template: practice.html
 lang: en
 date: '2023-02-20T10:14:45.426000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: A delivery framework for deliver value early and often
+  subtitle: A delivery framework for delivering value early and often
   authors:
   - rmarting
+  - milovanderlinden
+  contributors:
+  - author: rmarting
+    date: '2023-02-20'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - delivery
+  - methods
   mobiusTag: delivery
-  icon: /images/scrum.webp
+  icon: /images/scrum-illustration.webp
+  jumbotronAlt: A drawn stack of sticky notes with an arrow into a large green loop around a team, with a small orange loop on top of it for the daily rhythm; an arrow leads out of the loop to an orange product box
+  people: 3 to 10 per team
+  time: Ongoing, in sprints of one to four weeks
   difficulty: moderate
-  participants: []
+  participants:
+  - Product owner
+  - Scrum master
+  - Developers
+  - Stakeholders
 ---
 
-## What Is
+## Introduction
 
-Scrum is a framework that embodies Agile and makes the principles a reality through a group of practices. It is also, by far, the most popular Agile framework. It’s designed to help teams work tougher more effectively and efficiently, by providing a set of roles, events, and artifacts that facilitate collaboration and continuous improvement.
+Scrum is a framework that turns the Agile values and principles into practice, through a small set of roles, events and artifacts. It is by far the most popular Agile framework. It helps teams work together more effectively, deliver in small steps, and keep improving.
 
-## Why Do
+Work happens in **sprints**: short, fixed periods, usually one to four weeks. In each sprint, the team turns the most valuable items from the backlog into a working product increment, shows it, and looks back on how to improve.
 
-Scrum is a simplicity framework aligned with Agile values and principles emphasizing iterative and incremental delivery, with a focus on delivering value to the customer early and often.
+## Why?
 
-The main benefits of Scrum are:
+- **Smaller pieces:** breaking work down into small, manageable pieces makes the team more productive and effective.
+- **Collaboration:** it improves communication within the team, and with stakeholders.
+- **The right thing first:** priorities are based on value to the customer, so you build what matters most.
+- **Early and often:** working software arrives early and regularly, which lowers risk and brings feedback for improvement.
+- **Room for change:** the team adapts to changing needs and priorities, instead of sticking to a rigid plan.
 
-* Increase productivity and efficiency by breaking down work into smaller, more manageable pieces.
-* Improve collaboration and communication within the team and with stakeholders.
-* Ensure that we’re building the right thing by prioritizing features based on value to the customer.
-* Deliver working software early and often, which reduces risk and provides feedback for continuous improvement.
-* Adapt to changing requirements and priorities throughout the project, rather than sticking to a rigid plan.
+## In practice
 
-## How To
+Scrum is often summed up as **3-5-3**, a bit like a formation for a rugby team: three roles, five events and three artifacts.
 
-Scrum can be explained following the 3-5-3 formation (which sounds a bit like a formation for a sports team, such as rugby):
+### Three roles
 
-* 3 Roles
-* 5 Events (sometimes known as ceremonies)
-* 3 Artifacts
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/scrum-product-owner.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Product owner</p>
 
-**3 Roles:**
+Shares the vision of the product, and sets the priorities.
 
-* Product Owner: Conveys the message of the envisioned product and sets priorities for the team.
-* Scrum Master: Coaches the team on Scrum the process and helps iterate towards a productive environment.
-* Development Team Members: Self-organize to transform backlog items into a potentially releasable product increment.
+</div>
+<div class="practice-stage">
+<img src="/images/scrum-scrum-master.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Scrum master</p>
 
-**5 Events:**
+Coaches the team on Scrum, and helps create a productive environment.
 
-* Sprint Planning: Commit to a set of defined work as a team for the upcoming sprint cycle. The end result is the Sprint Backlog.
-* Daily Standup: Daily sync to share common understanding of the goals, coordinate the team effort, report on progress of work, and communicate problems and improvements.
-* Sprint Review: Review what was completed during the sprint with all relevant stakeholders to collect feedback.
-* Sprint Retrospective: Help teams reflect on their internal team process with the goal to continuously improve.
-* Sprint: A time-boxed event that moves the team towards the goal set for that iteration and ends with reviewing the product increment.
+</div>
+<div class="practice-stage">
+<img src="/images/scrum-developers.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Developers</p>
 
-**3 Artifacts:**
+Organize themselves to turn backlog items into a releasable increment.
 
-* Product Backlog: Set of all baseline requirements prioritized for the team.
-* Sprint Backlog: Subset of the Product Backlog that the team agreed to pull into the Sprint to work on.
-* Product Increment: The most important artifact that is produced at the end of each Sprint.
+</div>
+</div>
 
-The workflow of Scrum starts with a prioritization of the Product Backlog during the Sprint Planning between the Product Owner and Development Team to create the Sprint Backlog for the next Sprint. The Development Team holds daily stand-up meetings to monitor progress and identify obstacles, where the Scrum Master could help to. At the end of the iteration the Development team will show the Product Increment during a Sprint Review with the Stakeholders. Finally a Sprint Retrospective allows the Development Team to identify areas of improvement and reflect about their internal process.
+<div class="practice-example">
+<img src="/images/scrum-events.webp" alt="A drawn cycle: a dashed green circle around a team, with four events on it: a short stack of notes for planning at the top, a small orange loop with a stopwatch for the daily meeting on the right, a product box with two people for the review at the bottom, and a magnifying glass for the retrospective on the left" loading="lazy">
+<div class="practice-example__body">
 
-## Media
+### Five events
 
-![](/images/scrum.webp)
+- **Sprint:** a timebox that moves the team towards the goal of that sprint. It holds all the other events.
+- **[Sprint Planning](/practice/iteration-planning/):** the team agrees on the work for the coming sprint. The result is the sprint backlog.
+- **[Daily Scrum](/practice/daily-standup/)** (or daily stand-up): a short daily sync to share progress towards the goal, coordinate, and raise problems.
+- **Sprint Review:** the team shows what it completed to the stakeholders, and collects feedback. See [Showcase](/practice/showcase/).
+- **[Sprint Retrospective](/practice/retrospectives/):** the team reflects on how it works, to keep improving.
 
-![](/images/sprint-board.webp)
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/scrum-artifacts.webp" alt="A drawn tall stack of yellow sticky notes, an arrow to a short stack of blue notes, and another arrow to an orange product box" loading="lazy">
+<div class="practice-example__body">
+
+### Three artifacts
+
+- **Product backlog:** everything the product might need, ordered by priority.
+- **Sprint backlog:** the part of the product backlog the team pulls into the sprint.
+- **Increment:** the most important artifact: a working, usable step forward in the product, made during the sprint. The [Definition of Done](/practice/definition-of-done/) says when it is finished.
+
+</div>
+</div>
+
+### A sprint, step by step
+
+<div class="practice-steps">
+
+1. **Plan.** In Sprint Planning, the product owner and the developers go through the ordered product backlog, and create the sprint backlog for the coming sprint.
+2. **Work and sync daily.** The developers meet every day to check progress and spot obstacles. The scrum master helps remove them.
+3. **Review.** At the end of the sprint, the developers show the increment to the stakeholders in the Sprint Review, and gather feedback for the backlog.
+4. **Reflect.** In the Sprint Retrospective, the team looks at how it worked, and agrees on improvements.
+5. **Start the next sprint.**
+
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Scrum practice with your team, customers or stakeholders.
 
+- [The Scrum Guide](https://scrumguides.org/), the official definition of Scrum
+- [Scrum.org](https://www.scrum.org/)
 - [Sprint Planning](/practice/iteration-planning/)
 - [Daily Standup](/practice/daily-standup/)
 - [Showcase](/practice/showcase/)
 - [Retrospectives](/practice/retrospectives/)
-- [Scrum Guides](https://scrumguides.org/)
-- [scrum.org - The home of Scrum](https://www.scrum.org/)
+- [Backlog Refinement](/practice/backlog-refinement/)
