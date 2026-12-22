@@ -695,16 +695,16 @@
     },
     {
       "title": "Lightning Decision Jam",
-      "subtitle": "A workshop to solve any problem, with any amount of people",
+      "subtitle": "A workshop to solve any problem, with any number of people.",
       "slug": "decision-jam",
       "path": "/practice/decision-jam/",
       "mobiusTag": "discovery",
       "tags": [
         "ideate"
       ],
-      "icon": "/images/decision-jam-small.webp",
-      "people": "4-100+",
-      "time": "60 - 90 min",
+      "icon": "/images/decision-jam-illustration.webp",
+      "people": "4+",
+      "time": "60-90 minutes",
       "difficulty": "moderate"
     },
     {
