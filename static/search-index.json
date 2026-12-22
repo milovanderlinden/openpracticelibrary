@@ -2882,11 +2882,12 @@
       "path": "/practice/stacey-matrix/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "options"
       ],
-      "icon": "/images/dfinegood-stacey-matrix-3-scaled-e1590521113869.webp",
+      "icon": "/images/stacey-matrix-illustration.webp",
       "people": "2+",
-      "time": "1",
+      "time": "30 to 60 minutes",
       "difficulty": "moderate"
     },
     {
