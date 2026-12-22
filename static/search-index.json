@@ -2395,10 +2395,12 @@
       "path": "/practice/pick-play-pass/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "options"
       ],
-      "icon": "/images/pickplaypassicon.webp",
+      "icon": "/images/pick-play-pass-illustration.webp",
       "people": "2+",
+      "time": "15 to 45 minutes, depending on the number of items and people",
       "difficulty": "easy"
     },
     {
