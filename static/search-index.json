@@ -2939,8 +2939,14 @@
       "slug": "stakeholders-interview",
       "path": "/practice/stakeholders-interview/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/screenshot-2021-02-05-at-16.11.47.webp"
+      "tags": [
+        "insight",
+        "discovery"
+      ],
+      "icon": "/images/stakeholders-interview-illustration.webp",
+      "people": "2 to 3",
+      "time": "45 to 60 minutes per interview",
+      "difficulty": "easy"
     },
     {
       "title": "Start At The End",
