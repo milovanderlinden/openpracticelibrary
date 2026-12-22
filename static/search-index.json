@@ -1481,8 +1481,9 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/innersource-for-dummies.webp",
-      "people": "2+"
+      "icon": "/images/innersource-illustration.webp",
+      "people": "2+",
+      "difficulty": "moderate"
     },
     {
       "title": "Inter-Team Agreement",
