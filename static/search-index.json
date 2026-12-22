@@ -3108,11 +3108,12 @@
       "path": "/practice/system-diagram/",
       "mobiusTag": "discovery",
       "tags": [
-        "ideate"
+        "ideate",
+        "discovery"
       ],
-      "icon": "/images/screenshot_2022-02-16_10-41-33.webp",
+      "icon": "/images/system-diagram-illustration.webp",
       "people": "1+",
-      "time": "15 minutes or more, as required to flesh out all the components of the diagram",
+      "time": "15 minutes or more, until all parts of the diagram are fleshed out",
       "difficulty": "moderate"
     },
     {
