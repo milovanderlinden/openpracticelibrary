@@ -2032,12 +2032,18 @@
     },
     {
       "title": "Mutation Testing",
-      "subtitle": "Mutation testing is used to design new software tests and evaluate the quality of existing software tests.",
+      "subtitle": "Design new software tests and evaluate the quality of existing ones.",
       "slug": "mutation-testing",
       "path": "/practice/mutation-testing/",
       "mobiusTag": "foundation",
-      "tags": [],
-      "icon": "/images/mutation-testing.webp"
+      "tags": [
+        "delivery",
+        "measure"
+      ],
+      "icon": "/images/mutation-testing-illustration.webp",
+      "people": "1+",
+      "time": "Minutes to hours per run, depending on the size of the code",
+      "difficulty": "moderate"
     },
     {
       "title": "NCTs (Narrative, Commitment, Task)",
