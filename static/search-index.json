@@ -3707,7 +3707,7 @@
     },
     {
       "title": "Wheel-of-Misfortune",
-      "subtitle": "A game that aims to build confidence via simulated outage scenarios.",
+      "subtitle": "A game that builds the confidence of on-call engineers through simulated outages.",
       "slug": "wheel-of-misfortune",
       "path": "/practice/wheel-of-misfortune/",
       "mobiusTag": "foundation",
@@ -3716,8 +3716,9 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/fposter-small-wall_texture-product-750x1000.u5.webp",
-      "time": "2+",
+      "icon": "/images/wheel-of-misfortune-illustration.webp",
+      "people": "3 to 12",
+      "time": "1 to 2 hours",
       "difficulty": "easy"
     },
     {
