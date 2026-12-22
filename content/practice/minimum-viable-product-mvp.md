@@ -20,7 +20,7 @@ extra:
   - validate
   mobiusTag: options
   icon: /images/minimum-viable-product-illustration.webp
-  jumbotronAlt: A drawn skateboard, scooter, bicycle and car in a row, each with a smiling face above it and arrows leading from one to the next
+  jumbotronAlt: A drawn skateboard, scooter, bicycle and car in a row, with arrows leading from one to the next and a face above each that smiles wider at every step, from a small smile over the skateboard to a big open grin over the car
   people: 3+
   time: Ongoing, one iteration at a time
   difficulty: moderate
@@ -39,12 +39,12 @@ A Minimum Viable Product (MVP) is the smallest thing you can produce that still 
 That value doesn't have to come from a public release. It can come from closed user testing, where the value is the feedback you receive. That is why many in the agile community prefer the term Earliest Testable Product (ETP) to MVP.
 
 <div class="practice-example">
-<img src="/images/minimum-viable-product-illustration.webp" alt="A drawn skateboard, scooter, bicycle and car in a row, each with a smiling face above it and arrows leading from one to the next" loading="lazy">
+<img src="/images/minimum-viable-product-illustration.webp" alt="A drawn skateboard, scooter, bicycle and car in a row, with arrows leading from one to the next and a face above each that smiles wider at every step, from a small smile over the skateboard to a big open grin over the car" loading="lazy">
 <div>
 
 #### Usable at every step
 
-Each version solves the user's problem, getting around, a little better than the one before. The user can use and give feedback on each version, instead of waiting for the finished car.
+Each version solves the user's problem, getting around, a little better than the one before, and the user gets happier with each one. The user can use and give feedback on each version, instead of waiting for the finished car.
 
 </div>
 </div>
