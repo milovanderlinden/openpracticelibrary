@@ -2455,9 +2455,10 @@
       "path": "/practice/priority-sliders/",
       "mobiusTag": "foundation",
       "tags": [
-        "value"
+        "value",
+        "options"
       ],
-      "icon": "/images/prioritysliders_original.webp",
+      "icon": "/images/priority-sliders-illustration.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "moderate"
