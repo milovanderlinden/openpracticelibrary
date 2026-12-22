@@ -2510,16 +2510,17 @@
     },
     {
       "title": "Raison d'\u00eatre",
-      "subtitle": "Defining the teams reason for being",
+      "subtitle": "Defining the team's reason for being",
       "slug": "raison-detre",
       "path": "/practice/raison-detre/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/steps.webp",
+      "icon": "/images/raison-detre-illustration.webp",
       "people": "5+",
-      "time": "20 Minutes",
+      "time": "20 minutes",
       "difficulty": "easy"
     },
     {
