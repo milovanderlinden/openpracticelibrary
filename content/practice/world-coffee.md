@@ -3,77 +3,123 @@ title: World Coffee
 template: practice.html
 lang: en
 date: '2025-06-06T17:27:52.574000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: To leverage our collective intelligence to generate fresh perspectives and actionable ideas on the central theme.
+  subtitle: Use the collective intelligence of a large group to find fresh perspectives and practical ideas on one theme.
   authors:
   - moimero
+  - milovanderlinden
+  contributors:
+  - author: moimero
+    date: '2025-06-06'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - validate
+  - ideate
+  - culture
   mobiusTag: discovery
-  icon: /images/world-coffee.webp
-  time: 'Minimun Time 90 mins Standard Time: 2.5 to 4 Hours (rounds of 20-30 minutes each)'
+  icon: /images/world-coffee-illustration.webp
+  jumbotronAlt: Three drawn round café tables with doodles and coffee cups on paper tablecloths, people seated around them, and dashed arrows showing people moving between tables
+  people: 12 to 100+
+  time: At least 90 minutes; usually 2.5 to 4 hours, with rounds of 20 to 30 minutes
   difficulty: hard
   participants:
-  - 12to100+
+  - Anyone with a stake in the theme
+  - A facilitator
+  - Table hosts
 ---
 
-## What Is
+## Introduction
 
-The World Café is a structured conversational process that simulates the relaxed, creative, and engaging atmosphere of a café. Participants are seated in small groups at tables to discuss a specific, powerful question. After set "rounds" of conversation, participants move to different tables, mixing with new people. This movement acts as a cross-pollination mechanism, allowing ideas and insights to travel and connect throughout the entire group, leading to a deeper, collective discovery.
+World Coffee, better known as the World Café, is a structured conversation that recreates the relaxed, creative and engaging atmosphere of a café.
 
-## Why Do
+Participants sit in small groups at tables and discuss a specific, powerful question. After each round, they move to different tables and mix with new people. This movement cross-pollinates ideas: insights travel and connect across the whole group, which leads to deeper, shared discoveries.
 
-This practice is chosen over traditional meetings or presentations for several key reasons:
+## Why?
 
-* **Fosters Deep Collaboration:** It breaks down hierarchies and silos, encouraging authentic dialogue among people who might not normally interact.
-* **Surfaces Collective Wisdom:** It is based on the principle that the knowledge and answers a group seeks are already present within its members. The Café provides a method to surface this collective wisdom.
-* **Encourages Diverse Perspectives:** The rotation of participants ensures that ideas are examined from multiple viewpoints, leading to more robust and innovative solutions.
-* **Creates Shared Ownership:** By participating directly in the creation of ideas and solutions, individuals feel a greater sense of ownership and are more likely to be committed to follow-up actions.
-* **Addresses Complex Challenges:** It is particularly effective for exploring complex, adaptive challenges that do not have a single, simple answer.
+Choose a World Café over a traditional meeting or presentation when you want to:
 
-## How To
+- **Collaborate deeply.** It breaks down hierarchies and silos, and encourages honest conversation between people who don't usually talk to each other.
+- **Bring out collective wisdom.** It is based on the idea that the knowledge and answers a group is looking for are already present in its members.
+- **Include different perspectives.** Because people rotate, each idea is examined from several points of view, which leads to stronger and more innovative solutions.
+- **Create shared ownership.** People who help create the ideas and solutions feel more ownership, and are more committed to follow-up actions.
+- **Explore complex challenges.** It works especially well for complex, adaptive challenges that don't have one simple answer.
 
-Executing a World Café involves a few key steps and roles.
+## In practice
 
-**Preparation Phase:**
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/world-coffee-space.webp" alt="" loading="lazy">
+<p class="practice-stage__label">A café space</p>
 
-<ol>
-<li><strong>Create a Hospitable Space:</strong> Arrange the room with several small tables (for 4-5 people each) to feel like a café. Cover tables with paper "tablecloths" and provide plenty of colorful markers for doodling and writing down ideas.</li>
-<li><strong>Define Powerful Questions:</strong> The success of a World Café depends on the quality of its questions. They should be open-ended, relevant to the group, and thought-provoking. You can use one question for all rounds or a series of questions that build on each other.</li>
-</ol>
+Small tables with paper tablecloths
 
-**Execution Phase:** 
+</div>
+<div class="practice-stage">
+<img src="/images/world-coffee-question.webp" alt="" loading="lazy">
+<p class="practice-stage__label">A powerful question</p>
 
-<ol>
-<li><strong>Welcome and Introduction:</strong> The facilitator welcomes participants, explains the purpose of the session, the process (including the rotations), and the "Café Etiquette" (e.g., focus on what matters, contribute your thinking, listen to understand, connect diverse perspectives). </li>
-</ol>
+Open, relevant and thought-provoking
 
-<ol>
-<li><strong>Round 1 (20-30 minutes):</strong> Participants at each table discuss the first powerful question. They are encouraged to write, draw, and connect ideas on their paper tablecloths. </li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/world-coffee-rounds.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Rounds</p>
 
-<ol>
-<li><strong>The Rotation:</strong> At the end of the round, one person is asked to remain at the table as the "Table Host." All other participants ("Travelers") move to a different table. </li>
-</ol>
+Travel to new tables, mix ideas
 
-<ol>
-<li><strong>Round 2 & 3 (20-30 minutes each):</strong> </li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/world-coffee-harvest.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Harvest</p>
 
-\* The Table Host welcomes the new arrivals and briefly shares the essence of the previous conversation. 
+Share patterns and insights together
 
-\* The Travelers share key insights from their former tables. 
+</div>
+</div>
 
-\* The group then continues the conversation, building on the layered ideas. This cycle is typically repeated for 2-3 rounds.
+### Prepare
 
-**Harvesting Phase:** 
+<div class="practice-steps">
 
-<ol>
-<li><strong>Collective Harvest (30-45 minutes):</strong> After the final round, the entire group comes together to "harvest" the collective discoveries. A facilitator asks the group to share patterns, themes, key insights, and deeper questions that emerged from their conversations. These are captured on a flip chart or whiteboard for everyone to see, creating a visual map of the group's collective intelligence.</li>
-</ol>
+1. **Create a welcoming space.** Set up several small tables for four or five people each, so the room feels like a café. Cover the tables with paper tablecloths, and put out plenty of coloured markers for doodling and writing.
+2. **Define powerful questions.** The success of a World Café depends on the quality of its questions. Make them open, relevant to the group and thought-provoking. Use one question for all rounds, or a series of questions that build on each other.
+
+</div>
+
+### Run the rounds
+
+<div class="practice-steps">
+
+1. **Welcome everyone.** Explain the purpose of the session, how the rounds and rotations work, and the café etiquette: focus on what matters, contribute your thinking, listen to understand, and connect different perspectives.
+2. **Round 1 (20 to 30 minutes).** At each table, people discuss the first question. Encourage them to write, draw and connect ideas on the tablecloth.
+3. **Rotate.** At the end of the round, one person stays at each table as the table host. Everyone else travels to a different table.
+4. **Rounds 2 and 3 (20 to 30 minutes each).** The table host welcomes the newcomers and briefly shares the essence of the previous conversation. The travellers share key insights from their former tables. Then the group continues the conversation, building on the ideas. Repeat this for two or three rounds.
+
+</div>
+
+<div class="practice-example">
+<img src="/images/world-coffee-rotation.webp" alt="Three drawn café tables, each with a yellow dot marking the table host who stays, and coloured dashed arrows showing the other people travelling to different tables" loading="lazy">
+<div class="practice-example__body">
+
+### Hosts and travellers
+
+Each table keeps one host, marked here with a yellow dot. The host carries the conversation of that table from round to round. The travellers carry ideas from table to table, so that by the end, ideas from every table have met.
+
+</div>
+</div>
+
+### Harvest
+
+<div class="practice-steps">
+
+1. **Harvest together (30 to 45 minutes).** After the last round, bring the whole group together. Ask people to share the patterns, themes, key insights and deeper questions that came up. Capture them on a flip chart or whiteboard, so everyone can see a visual map of the group's collective intelligence.
+
+</div>
+
+For a smaller group, see [Lean Coffee](/practice/lean-coffee/) or [1-2-4-All](/practice/1-2-4-all/).
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the World Coffee practice with your team, customers or stakeholders.
-
-- [The World Café Official Website: The primary source for principles, stories, and resources.](http://www.theworldcafe.com)
+- [The World Café](https://theworldcafe.com/), the official website, with principles, stories and resources

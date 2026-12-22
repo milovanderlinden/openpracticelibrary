@@ -3771,15 +3771,18 @@
     },
     {
       "title": "World Coffee",
-      "subtitle": "To leverage our collective intelligence to generate fresh perspectives and actionable ideas on the central theme.",
+      "subtitle": "Use the collective intelligence of a large group to find fresh perspectives and practical ideas on one theme.",
       "slug": "world-coffee",
       "path": "/practice/world-coffee/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "ideate",
+        "culture"
       ],
-      "icon": "/images/world-coffee.webp",
-      "time": "Minimun Time 90 mins Standard Time: 2.5 to 4 Hours (rounds of 20-30 minutes each)",
+      "icon": "/images/world-coffee-illustration.webp",
+      "people": "12 to 100+",
+      "time": "At least 90 minutes; usually 2.5 to 4 hours, with rounds of 20 to 30 minutes",
       "difficulty": "hard"
     },
     {
