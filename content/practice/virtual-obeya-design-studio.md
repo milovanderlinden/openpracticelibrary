@@ -3,114 +3,153 @@ title: Virtual Obeya Design Studio
 template: practice.html
 lang: en
 date: '2025-05-24T12:38:43.200000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: 'Create a centralized digital hub ("Obeya") to aggregate and radiate critical information across teams. '
+  subtitle: Create a central digital hub, an "Obeya", that gathers and radiates critical information across teams.
   authors:
   - operationalx
+  - milovanderlinden
+  contributors:
+  - author: operationalx
+    date: '2025-05-24'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - validate
+  - insight
+  - measure
   mobiusTag: discovery
-  icon: /images/jan-jakub-nanista-uhyrjkpsshk-unsplash.webp
-  participants: []
+  icon: /images/virtual-obeya-design-studio-illustration.webp
+  jumbotronAlt: A drawn large screen divided into four areas - a target, a bar chart, a board with sticky notes and a heart - connected by dashed lines to four laptops below
+  people: 5 to 15
+  time: 2 hours, plus preparation and follow-up
+  difficulty: moderate
+  participants:
+  - Leaders
+  - Team members
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Photo by [Ján Jakub Naništa](https://unsplash.com/@janjakubnanista?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)
+Obeya is Japanese for "large room". The idea comes from the Toyota Production System: a physical room where charts, progress and key metrics are on the walls, so everyone can see them and act on them.
 
-**Obeya** (Japanese for "Large Room"):  
+A Virtual Obeya is the digital version, made for remote and hybrid teams. It is a central place that radiates information about the organisation from several perspectives: strategy, data, work and culture. It is kept up to date, so it reflects how the business, the culture and the strategy are doing right now.
 
-* Originated from the Toyota Production System and Agile practices.  
-* Traditionally a physical space displaying charts, progress, and key metrics for visibility and accountability.  
+The Virtual Obeya Design Studio is a workshop in which leaders and teams design their own Virtual Obeya together.
 
-**Virtual Obeya**:  
+## Why?
 
-* A digital adaptation of the physical Obeya, designed for remote/hybrid teams.  
-* Acts as a central radiator of organizational information, supporting multiple perspectives (strategy, data, work, culture).  
-* Dynamically updates to reflect real-time business performance, cultural metrics, and strategic alignment.
+Look for these signals that you need one: there is no shared, central view of how the strategy breaks down, of the work across teams, of progress and flow, or of team health and social connections.
 
-## Why Do
+A Virtual Obeya:
 
-**Key Signals for Implementation**:  
-- Decentralized or absent visualization of:  
-  - Strategy decomposition.  
-  - Cross-team work portfolios.  
-  - Progress, flow efficiency, and performance metrics.  
-  - Team health and social connections.  
+- brings critical information, such as leading and lagging indicators and cultural signals, together in one place for leaders and teams
+- helps make timely, fact-based decisions and interventions
+- supports autonomy, because everyone can see the direction and how things are going
+- helps onboard new people and supports continuous learning
 
-**Value Proposition**:  
-- Centralizes critical information (lead/lag indicators, cultural heuristics) for leaders and teams.  
-- Enables expedient, data-driven decisions and interventions.  
-- Promotes autonomy through directional alignment and transparency.  
-- Supports onboarding and continuous organizational learning.  
+## In practice
 
-The goal is to facilitate timely, fact-based decision-making, strategic alignment, and transparency in remote/hybrid work environments by visualizing strategy, work, performance, and cultural health.
+Each perspective in the Obeya is called a "mado", Japanese for "window". The design studio works through four of them.
 
-## How To
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/virtual-obeya-design-studio-strategy.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Strategy</p>
 
-### **Preparation**
+How the strategy breaks down into goals
 
-<ol>
-<li><strong>Pre-Session Communication</strong>:  </li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/virtual-obeya-design-studio-data.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Data</p>
 
-   * Share background materials asynchronously (e.g., "What is an Obeya?").  
-   * Set clear expectations for synchronous/asynchronous contributions.  
-<ol>
-<li><strong>Board Setup</strong>:  </li>
-</ol>
+Progress, flow and performance metrics
 
-   * Prepare digital boards for each "MADO" (Strategy, Data, Work, Culture).  
-   * Include facilitation notes, frameworks, and access instructions.  
+</div>
+<div class="practice-stage">
+<img src="/images/virtual-obeya-design-studio-work.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Work</p>
 
+The work across teams
 
+</div>
+<div class="practice-stage">
+<img src="/images/virtual-obeya-design-studio-culture.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Culture</p>
 
-### **Execution Framework**
+Team health and social connections
 
-<ol>
-<li><strong>Synchronous Sessions (120 mins max)</strong>:  </li>
-</ol>
+</div>
+</div>
 
-   * Divide into four sections: **Strategy MADO**, **Data MADO**, **Work MADO**, **Culture MADO**.  
-   * Timebox each section and prioritize high-value activities.  
-<ol>
-<li><strong>Activity Flow for Each MADO</strong>:  </li>
-</ol>
+### Preparation
 
-   * **Capture Information Types**: Participants brainstorm required metrics (e.g., OKRs, risk dashboards).  
-   * **Group & Vote**: Democratically prioritize top 5 needs through voting.  
-   * **Validate & Assign Ownership**: Confirm data frequency, ownership, and tooling gaps.  
-   * **Mitigate Risks**: Address confidentiality, integrity, and availability risks.  
-<ol>
-<li><strong>Async Facilitation</strong>:  </li>
-</ol>
+<div class="practice-steps">
 
-   * Pre-load data via surveys or existing tools to reduce session time.  
-   * Document constraints and outcomes explicitly for team reference.  
+1. **Communicate before the session.** Share background materials, such as what an Obeya is, so people can read them in their own time. Make clear what you expect people to contribute during and outside the session.
+2. **Set up the boards.** Prepare a digital board for each mado: strategy, data, work and culture. Add facilitation notes, frameworks and instructions for access.
+3. **Pre-load data.** Collect what you already know through surveys or existing tools, to save time in the session.
 
+</div>
 
+<div class="practice-example">
+<img src="/images/virtual-obeya-design-studio-remote.webp" alt="A drawn large screen divided into four areas, with a target, a bar chart, a board with sticky notes and a heart, connected by dashed lines to four people, each at their own laptop" loading="lazy">
+<div class="practice-example__body">
 
-### **Post-Session Actions**
+### The session
 
-* **Track Actions**: Prioritize and complete decisions surfaced during sessions.  
-* **Update Group Memory**: Translate workshop outputs into the Virtual Obeya tool.  
-* **Schedule Reviews**: Regularly revisit the Obeya to adapt to organizational changes.  
-* **Onboard New Members**: Include a Virtual Obeya tour in onboarding processes.  
+Run a synchronous session of no more than 120 minutes. Split it into four parts, one for each mado, and timebox each part. Spend the most time on the activities with the highest value.
 
+Work done outside the session is just as important. Write down constraints and outcomes, so the team can refer back to them.
 
+</div>
+</div>
 
-### **Key Considerations**
+### For each mado
 
-* **Respect Fear**: Acknowledge potential intimidation and establish boundaries.  
-* **Tooling Gaps**: Identify and address missing tools during the "Tooling Gaps" activity.  
-* **Balance Sync/Async**: Tailor facilitation to team collaboration habits.
+<div class="practice-steps">
 
-## Media
+1. **Capture the information.** Brainstorm what information people need, such as OKRs or risk dashboards.
+2. **Group and vote.** Group the ideas and vote to pick the top five needs.
+3. **Validate and assign owners.** Agree how often the information is refreshed, who owns it, and where data or tools are missing.
+4. **Address the risks.** Discuss risks to the confidentiality, integrity and availability of the information.
 
-![](/images/OPL_VirtualObeya.webp)
+</div>
+
+<div class="practice-example">
+<img src="/images/virtual-obeya-design-studio-work-mado-canvas.webp" alt="The work mado canvas: rows asking what management information is needed, how often it should be refreshed (quarterly or more, monthly, weekly, daily or real time), who owns it, what information and tooling gaps there are, and what confidentiality, integrity or availability risks are known" loading="lazy">
+<div class="practice-example__body">
+
+### The work mado canvas
+
+The canvas for each mado has a row for each question: what information you need, how often it should be refreshed, who owns it, which information and tooling gaps there are, and which risks you are aware of.
+
+The canvas is published under the Creative Commons Attribution 4.0 licence.
+
+</div>
+</div>
+
+### After the session
+
+<div class="practice-steps">
+
+1. **Track the actions.** Prioritise and complete the decisions from the session.
+2. **Update the group memory.** Move the workshop outputs into the tool you use for the Virtual Obeya.
+3. **Schedule reviews.** Revisit the Obeya regularly, so it keeps up with changes in the organisation.
+4. **Onboard new members.** Include a tour of the Virtual Obeya when people join.
+
+</div>
+
+### Things to keep in mind
+
+- **Respect fear.** Making information visible can feel intimidating. Acknowledge that, and agree on boundaries.
+- **Tooling gaps.** Identify and address missing tools during the session.
+- **Balance synchronous and asynchronous work.** Fit the facilitation to how the team usually collaborates.
+
+To decide which goals and results go into the strategy mado, see [Objectives & Key Results (OKRs)](/practice/objectives-key-results-okrs/).
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the Virtual Obeya Design Studio practice with your team, customers or stakeholders.
-
-- [Virtual Obeya Design Studio Download](https://github.com/operationalX/organisational_methods/tree/main/Virtual%20Obeya)
+- [Virtual Obeya Design Studio materials](https://github.com/operationalX/organisational_methods/tree/main/Virtual%20Obeya) on GitHub

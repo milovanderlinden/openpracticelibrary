@@ -3549,14 +3549,19 @@
     },
     {
       "title": "Virtual Obeya Design Studio",
-      "subtitle": "Create a centralized digital hub (\"Obeya\") to aggregate and radiate critical information across teams. ",
+      "subtitle": "Create a central digital hub, an \"Obeya\", that gathers and radiates critical information across teams.",
       "slug": "virtual-obeya-design-studio",
       "path": "/practice/virtual-obeya-design-studio/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "insight",
+        "measure"
       ],
-      "icon": "/images/jan-jakub-nanista-uhyrjkpsshk-unsplash.webp"
+      "icon": "/images/virtual-obeya-design-studio-illustration.webp",
+      "people": "5 to 15",
+      "time": "2 hours, plus preparation and follow-up",
+      "difficulty": "moderate"
     },
     {
       "title": "Virtual Office",
