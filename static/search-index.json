@@ -2682,11 +2682,12 @@
       "path": "/practice/scenario-casting/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "discovery"
       ],
-      "icon": "/images/opl-scenariocasting-historic-maritime-map.webp",
+      "icon": "/images/scenario-casting-illustration.webp",
       "people": "1+",
-      "time": "30 min",
+      "time": "30 minutes, or longer for a large domain",
       "difficulty": "easy"
     },
     {
