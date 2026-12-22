@@ -3597,16 +3597,18 @@
     },
     {
       "title": "Value Stream Mapping",
-      "subtitle": "Visual Representation of how work flows through your system, with associated metrics to inform improvement decisions.",
+      "subtitle": "Visualise how work flows through your system, with metrics to inform improvement decisions.",
       "slug": "vsm-and-mbpm",
       "path": "/practice/vsm-and-mbpm/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "measure",
+        "delivery"
       ],
-      "icon": "/images/vsm.webp",
-      "people": "<10",
-      "time": "2 - 3 Days",
+      "icon": "/images/value-stream-mapping-illustration.webp",
+      "people": "5 to 10",
+      "time": "2 to 3 days",
       "difficulty": "hard"
     },
     {
