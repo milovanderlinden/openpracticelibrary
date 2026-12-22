@@ -3216,9 +3216,13 @@
       "path": "/practice/team-sentiment/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/teamsentiment_original.webp"
+      "icon": "/images/team-sentiment-illustration.webp",
+      "people": "3+",
+      "time": "5 to 10 minutes to start, then ongoing",
+      "difficulty": "easy"
     },
     {
       "title": "Team Workspaces",
