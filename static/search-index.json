@@ -3628,14 +3628,19 @@
     },
     {
       "title": "VUE your priorities",
-      "subtitle": "Identify Value, Urgency, and Effort to prioritise the items in your backlog or ToDo list.",
+      "subtitle": "Look at the value, urgency and effort of each item to prioritise your backlog or to-do list.",
       "slug": "vue-your-priorities",
       "path": "/practice/vue-your-priorities/",
       "mobiusTag": "options",
       "tags": [
-        "insight"
+        "insight",
+        "options",
+        "value"
       ],
-      "icon": "/images/johncutler-vue-miro.webp"
+      "icon": "/images/vue-your-priorities-illustration.webp",
+      "people": "3 to 10",
+      "time": "1 to 2 hours",
+      "difficulty": "moderate"
     },
     {
       "title": "Wardley Mapping",
