@@ -3,56 +3,110 @@ title: Wardley Mapping
 template: practice.html
 lang: en
 date: '2022-07-14T09:48:17.086000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Strategic decisioning through visualization of a value chain's evolution.
+  subtitle: Make strategic decisions by visualising how a value chain evolves.
   authors:
   - karstengresch
+  - milovanderlinden
+  contributors:
+  - author: karstengresch
+    date: '2022-07-14'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
   - insight
   - learn
   mobiusTag: discovery
-  icon: /images/wardleymap.webp
+  icon: /images/wardley-mapping-illustration.webp
+  jumbotronAlt: A drawn Wardley map - a user at the top connected by lines to circles below, placed across four coloured vertical bands, with a dashed red arrow showing one circle moving to the right
   people: 1+
+  time: 1 to 4 hours for a first map
   difficulty: moderate
-  participants: []
+  participants:
+  - Product owners
+  - Architects
+  - Business leaders
+  - The team
 ---
 
-## What Is
+## Introduction
 
-Wardley Mapping is a framework of practices, invented by [Simon Wardley](https://uk.linkedin.com/in/simonwardley) in 2005. 
+Wardley Mapping is a set of practices that Simon Wardley invented in 2005.
 
-Inspired by Sun Tzu's *[Art of War](https://en.wikipedia.org/wiki/The_Art_of_War)* and the historical use of geographical maps in battle situations, Wardley used geographic maps as a paradigm for strategic orientation in business to gain "topographical intelligence".
+He was inspired by Sun Tzu's [The Art of War](https://en.wikipedia.org/wiki/The_Art_of_War) and the way armies have long used maps of the terrain. Without knowing the landscape, where your own forces are and where your opponent is, it makes no sense to start a battle. Wardley applied the same idea to business: you need "situational awareness" before you start or run a business.
 
+A Wardley map shows a value chain, from the users and their needs at the top to the capabilities that meet them below, and places each part on an axis of evolution: from new and uncertain to standard and commodity.
 
+## Why?
 
-Without knowing the geography of the battlefield, the location of one's own forces, or the enemy's whereabouts, it makes absolutely no sense to start a battle. Or, translated, to start or run a business.
+Wardley Mapping helps you see the strategic landscape you are in. With that picture, decisions and collaboration are based on knowledge and awareness instead of guesses.
 
-## Why Do
+A map gives clear insight into what needs to be done to deliver the value you want. It shows what you don't know yet, and helps you prioritise. It also helps you decide what to build yourself, what to buy as a product, and what to use as a commodity or utility.
 
-Transferred to business outcomes, Wardley Mapping helps identifying the strategic landscape (i.e., creating the Wardley Map) and derive knowledge- and awareness-driven decision making and collaboration.
+Wardley maps fit well with domain-driven design practices, as [this presentation by Susanne Kaiser](https://www.kaiser-consulting.net/conferences/slides/serverlessdays-virtual-2020.pdf) shows. A facilitator can also draw one on the spot to add a strategic dimension to a discussion about a value chain.
 
-*Wardley Mapping* helps people to gain strategic orientation. It can deliver clear insights about what needs to be done to deliver desired value, identify unknowns and prioritize.
+## In practice
 
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/wardley-mapping-users.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Users</p>
 
+Who does the business serve?
 
-*Wardley Maps* in particular greatly support common DDD practices (see this presentation: <https://www.kaiser-consulting.net/conferences/slides/serverlessdays-virtual-2020.pdf>).
+</div>
+<div class="practice-stage">
+<img src="/images/wardley-mapping-needs.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Needs</p>
 
-They can be used as an ad-hoc tool by the facilitator to quickly gain insights in value chain discussions and add a strategic dimension to it.
+What do those users need?
 
-## How To
+</div>
+<div class="practice-stage">
+<img src="/images/wardley-mapping-capabilities.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Capabilities</p>
 
-<ol>
-<li>Identify the <strong>users</strong> being served by the business.</li>
-<li>Identify the user's <strong>needs</strong> to be satisfied (think of these as top-level product offerings (== <em>capabilities</em>)).</li>
-<li>Identify the <strong>capabilities</strong> needed to meet the needs identifyied.</li>
-<li>For each capability, determine the stage of <strong>evolution</strong>. Evaluate its characteristics using tools such as  (if it’s difficult to decide, try breaking the Capability down into multiple, smaller Capabilities)</li>
-<li>Draw the complete value chain — User at the top, Needs and Capabilities underneath, with dependency relationships included and Capabilities placed in Stages I, II, III, or IV of Evolution</li>
-</ol>
+What is needed to meet those needs?
 
-Wardley Mapping is licensed by courtesy of Simon Wardley under a [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) license.
+</div>
+<div class="practice-stage">
+<img src="/images/wardley-mapping-evolution.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Evolution</p>
 
-## Media
+How evolved is each capability?
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Identify the users.** Who does the business serve?
+2. **Identify their needs.** What needs must be met? Think of these as the top-level product offerings.
+3. **Identify the capabilities.** What capabilities are needed to meet those needs, and what do they depend on in turn?
+4. **Determine the evolution.** For each capability, decide which stage of evolution it is in: genesis, custom built, product or commodity. If that is hard to decide, break the capability down into smaller ones.
+5. **Draw the map.** Put the users at the top, with the needs and capabilities below them, connected by their dependencies. Place each capability in its stage of evolution, from left to right.
+
+</div>
+
+<div class="practice-example">
+<img src="/images/wardley-mapping-map.webp" alt="A drawn Wardley map: a vertical axis for the value chain and a horizontal axis for evolution, divided into four coloured bands by dashed lines. A user at the top is connected by lines to circles for needs and capabilities, placed across the bands. A dashed red arrow shows one capability moving to the right" loading="lazy">
+<div class="practice-example__body">
+
+### Reading the map
+
+The vertical axis is the value chain. Things near the top are visible to the user; things near the bottom are further away from them.
+
+The horizontal axis is evolution. From left to right, the four bands are genesis, custom built, product (and rental) and commodity (and utility).
+
+Over time, everything moves to the right. An arrow on the map shows how you expect a capability to evolve, which helps you anticipate change and choose where to invest.
+
+</div>
+</div>
+
+### Videos
+
 {{ <youtube id="-jCFVhnf2HE" /> }}
 
 {{ <youtube id="9jvMiq4CZJ0" /> }}
@@ -61,15 +115,16 @@ Wardley Mapping is licensed by courtesy of Simon Wardley under a [Creative Comm
 
 {{ <youtube id="nhkAnsLixBw" /> }}
 
+Wardley Mapping is licensed by courtesy of Simon Wardley under a [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode) licence.
+
+Related practices are [Value Stream Mapping](/practice/vsm-and-mbpm/), [Domain Storytelling](/practice/domain-storytelling/) and [System Context Mapping](/practice/system-context-mapping/).
+
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the Wardley Mapping practice with your team, customers or stakeholders.
-
-- [List of various resources related to Wardley Maps](https://list.wardleymaps.com/)
-- [Wardleypedia](https://wardleypedia.org)
-- [The official version of the Wardley Maps book.](https://github.com/andrewharmellaw/wardley-maps-book/releases)
+- [Wardley Maps](https://github.com/andrewharmellaw/wardley-maps-book/releases), the book by Simon Wardley
 - [Simon Wardley's blog](https://blog.gardeviance.org/)
-- [Wardley Map creation with Miro](https://miro.com/blog/wardley-maps-whiteboard-canvas/)
-- [YouTube Channel by Ben Mosior (learnwardleymapping.com) on Wardley Mapping](https://www.youtube.com/c/HiredThought/featured)
-- [Zalando's Wardley Map](https://joapen.com/blog/2021/09/16/zalando-a-wardley-map-about-how-they-play-the-game/)
-- [Online Wardley Map Tool](https://onlinewardleymaps.com/)
+- [A list of resources about Wardley Maps](https://list.wardleymaps.com/)
+- [Learn Wardley Mapping](https://www.youtube.com/c/HiredThought/featured), YouTube channel by Ben Mosior
+- [Online Wardley Maps](https://onlinewardleymaps.com/), a tool to draw maps as text
+- [Wardley maps on a whiteboard canvas](https://miro.com/blog/wardley-maps-whiteboard-canvas/) on the Miro blog
+- [Zalando: a Wardley map about how they play the game](https://joapen.com/blog/2021/09/16/zalando-a-wardley-map-about-how-they-play-the-game/) on the joapen blog

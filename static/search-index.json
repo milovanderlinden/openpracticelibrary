@@ -3644,7 +3644,7 @@
     },
     {
       "title": "Wardley Mapping",
-      "subtitle": "Strategic decisioning through visualization of a value chain's evolution.",
+      "subtitle": "Make strategic decisions by visualising how a value chain evolves.",
       "slug": "wardley-mapping",
       "path": "/practice/wardley-mapping/",
       "mobiusTag": "discovery",
@@ -3653,8 +3653,9 @@
         "insight",
         "learn"
       ],
-      "icon": "/images/wardleymap.webp",
+      "icon": "/images/wardley-mapping-illustration.webp",
       "people": "1+",
+      "time": "1 to 4 hours for a first map",
       "difficulty": "moderate"
     },
     {
