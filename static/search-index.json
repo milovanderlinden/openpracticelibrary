@@ -3508,9 +3508,13 @@
       "path": "/practice/user-story-mapping/",
       "mobiusTag": "options",
       "tags": [
-        "insight"
+        "insight",
+        "options"
       ],
-      "icon": "/images/valueslicingoriginal.webp"
+      "icon": "/images/user-story-mapping-illustration.webp",
+      "people": "4+",
+      "time": "About 4 hours, in sessions of about 90 minutes",
+      "difficulty": "easy"
     },
     {
       "title": "Unicorn, Skunk, Rat (USR)",
