@@ -3139,10 +3139,12 @@
       "path": "/practice/t2r2-talk-type-read-review/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/t2r2.webp",
+      "icon": "/images/t2r2-talk-type-read-review-illustration.webp",
       "people": "3+",
+      "time": "2 to 10 minutes per step",
       "difficulty": "moderate"
     },
     {
