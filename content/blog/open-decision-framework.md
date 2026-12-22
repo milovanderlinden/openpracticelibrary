@@ -7,7 +7,8 @@ extra:
   subtitle: Learn about Open Decision Frame-work for Open Decision Making
   authors:
   - shabnoorshah
-  jumbotron: /images/odf_badge_mojo-sidebar_horizontal-red.webp
+  jumbotron: /images/blog-open-decision-framework-illustration.webp
+  jumbotronAlt: Four drawn people with speech bubbles around a fork in a path; the green branch ends at a check mark, the grey one fades
 ---
 
 ## What is it?

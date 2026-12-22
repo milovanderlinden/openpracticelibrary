@@ -1,0 +1,17 @@
+{#- The number of practices and of people who wrote at least one practice or blog post, counted when
+    the site is built. Authors are compared in lower case, as "[slug]" in a string of all authors.
+    Sections are not available while markdown is rendered, so this is a partial for templates. -#}
+{%- set practice_section = get_section(path="practice/_index.md", lang=lang) -%}
+{%- set blog_section = get_section(path="blog/_index.md", lang=lang) -%}
+{%- set_global names = "" -%}
+{%- for p in practice_section.pages %}{% for a in p.extra.authors | default(value=[]) %}{% set_global names = names ~ "[" ~ (a | lower) ~ "]" %}{% endfor %}{% endfor -%}
+{%- for p in blog_section.pages %}{% for a in p.extra.authors | default(value=[]) %}{% set_global names = names ~ "[" ~ (a | lower) ~ "]" %}{% endfor %}{% endfor -%}
+{%- set authors_section = get_section(path="authors/_index.md") -%}
+{%- set_global contributors = 0 -%}
+{%- for author_page in authors_section.pages -%}
+  {%- if "[" ~ (author_page.extra.author | lower) ~ "]" in names %}{% set_global contributors = contributors + 1 %}{% endif -%}
+{%- endfor -%}
+<div class="community-stats not-prose">
+<div class="community-stats__item"><span class="community-stats__number">{{ practice_section.pages | length }}</span><span class="community-stats__label">{{ i18n.about_stats_practices }}</span></div>
+<div class="community-stats__item"><span class="community-stats__number">{{ contributors }}</span><span class="community-stats__label">{{ i18n.about_stats_contributors }}</span></div>
+</div>

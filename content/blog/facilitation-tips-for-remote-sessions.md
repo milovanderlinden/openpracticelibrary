@@ -9,7 +9,8 @@ extra:
   - ilaria66
   - mvmaestri
   - jonathanjohnston
-  jumbotron: /images/1280px-home_sweet_studio.webp
+  jumbotron: /images/blog-remote-facilitation-illustration.webp
+  jumbotronAlt: A drawn monitor showing a video call with six people in coloured tiles, next to four sticky notes and a clock
 ---
 
 ## What is it?

@@ -7,8 +7,8 @@ extra:
   subtitle: Contributing to the Open Practice Library is a fun way to participate in a global community of practitioners who are all willing to share their knowledge and improve their own ways of working.
   authors:
   - kattekrab
-  jumbotron: /images/books_read_list_stack_study.webp
-  jumbotronAlt: Stack of books for reading - image by opensource.com
+  jumbotron: /images/blog-contribute-illustration.webp
+  jumbotronAlt: A drawn shelf of colourful books with one new green book being added, marked with a plus, above three people
 ---
 
 The [Open Practice Library](/learn) is a community-driven collection of practices for teams to use in support of working together. A "practice" is a behaviour or "trick" that teams use to improve how they achieve their goals. Sometimes those goals are technical, like programming and IT, but all teams can use help defining their practices. Whether you're a teacher, event planner, salesperson, or artist, the process is important. When you're a team, getting on the same page is vital, and that's what the Open Practice Library can help you do.

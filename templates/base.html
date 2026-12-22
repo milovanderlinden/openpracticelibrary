@@ -25,11 +25,23 @@
   {% block body %}{% endblock body %}
   {% if config.extra.dark_mode %}<script src="{{ get_url(path='js/theme.js') | safe }}"></script>{% endif %}
   <script src="{{ get_url(path='js/nav.js') | safe }}" defer></script>
-  <script src="{{ get_url(path='js/mobius-toggle.js') | safe }}" defer></script>
   <script src="{{ get_url(path='js/links.js') | safe }}" data-requires-internet="{{ i18n.link_requires_internet }}" defer></script>
+  {#- The other scripts only load on the pages that need them: decided from the page settings and its
+      rendered content. Pages can add their own in the scripts block. -#}
+  {%- set script_extra = section?.extra or page?.extra or false -%}
+  {%- set page_html = page?.content | default(value="") -%}
+  {%- if script_extra and script_extra.selected_tag %}
+  <script src="{{ get_url(path='js/mobius-toggle.js') | safe }}" defer></script>
+  {%- endif -%}
+  {%- if "data-local-video" in page_html %}
   <script src="{{ get_url(path='js/videos.js') | safe }}" defer></script>
+  {%- endif -%}
+  {%- if 'id="media"' in page_html %}
   <script src="{{ get_url(path='js/media-grid.js') | safe }}" defer></script>
+  {%- endif -%}
+  {%- if "<img" in page_html or ".webp" in page_html or ".png" in page_html or ".jpg" in page_html or ".jpeg" in page_html or ".gif" in page_html or ".svg" in page_html or ".avif" in page_html %}
   <script src="{{ get_url(path='js/lightbox.js') | safe }}" data-open="{{ i18n.lightbox_open }}" data-close="{{ i18n.lightbox_close }}" data-previous="{{ i18n.lightbox_previous }}" data-next="{{ i18n.lightbox_next }}" defer></script>
+  {%- endif %}
   {% block scripts %}{% endblock scripts %}
 </body>
 </html>

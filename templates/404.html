@@ -1,15 +1,33 @@
-{% extends "base.html" %}
+{% extends "page.html" %}
 
-{% block body %}
-{% set i18n = load_data(path="i18n/" ~ lang ~ ".toml") %}
+{% block title %}{% set title_i18n = load_data(path="i18n/" ~ lang ~ ".toml") %}{{ title_i18n.not_found_title }} | {{ config.title }}{% endblock title %}
+
+{% block content %}
 {% set messages = i18n.not_found_messages %}
-<section class="flex min-h-screen flex-col items-center justify-center bg-hero-gradient-2 px-4 text-center text-white">
-  <h1 class="text-3xl font-bold">{{ messages | first }}</h1>
-  <img src="{{ get_url(path='images/whiteboarding.webp') | safe }}" alt="Living Sticky Notes" class="my-8 max-w-4xl">
-  <h2 class="text-2xl font-bold">{{ i18n.not_found_title }}</h2>
-  <div class="mt-6 flex gap-4">
-    <button type="button" class="btn-primary" data-go-back>{{ i18n.not_found_go_back }}</button>
-    <a href="/" class="btn-primary">{{ i18n.not_found_go_home }}</a>
+<section class="bg-hero-gradient-brand py-16 text-white">
+  <div class="content-width">
+    <p class="text-sm font-semibold uppercase tracking-widest opacity-80">{{ i18n.not_found_title }}</p>
+    <h1 class="mt-2 text-4xl font-bold">{{ messages | first }}</h1>
+    <p class="mt-2 max-w-2xl text-xl">{{ i18n.not_found_text }}</p>
   </div>
 </section>
-{% endblock body %}
+
+<div class="content-width py-12">
+  <div class="not-found">
+    <img class="not-found__img" src="{{ get_url(path='images/not-found-illustration.webp') | safe }}" alt="" width="1600" height="1000">
+    <div>
+      <h2 class="not-found__heading">{{ i18n.not_found_next }}</h2>
+      <div class="mt-5 flex flex-wrap gap-3">
+        <button type="button" class="btn-primary" data-go-back>{{ i18n.not_found_go_back }}</button>
+        <a href="{{ <localize_path path="/" /> }}" class="btn-primary border border-primary bg-white text-primary">{{ i18n.not_found_go_home }}</a>
+      </div>
+      <ul class="not-found__links">
+        <li><a href="{{ <localize_path path="/" /> }}">{{ i18n.nav_view_library }} →</a></li>
+        <li><a href="{{ <localize_path path="/learn/" /> }}">{{ i18n.nav_learn_more }} →</a></li>
+        <li><a href="{{ <localize_path path="/blog/" /> }}">{{ i18n.nav_blog }} →</a></li>
+        <li><a href="{{ <localize_path path="/page/contribution-guide/" /> }}">{{ i18n.nav_contributing }} →</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock content %}

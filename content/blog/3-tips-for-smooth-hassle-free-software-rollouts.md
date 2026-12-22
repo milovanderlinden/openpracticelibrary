@@ -7,8 +7,8 @@ extra:
   subtitle: Ensure your next rollout is a success
   authors:
   - cherylcwellness
-  jumbotron: /images/blog1.webp
-  jumbotronAlt: Two people are sitting together in front of a laptop and a large screen, doing pair programming.
+  jumbotron: /images/blog-software-rollouts-illustration.webp
+  jumbotronAlt: A drawn rocket lifting off from a laptop, next to a clipboard with three green check marks
 ---
 
 *Image via [Pexels](https://www.pexels.com/photo/woman-wearing-red-and-black-checkered-blouse-using-macbook-1181472/)*

@@ -2,32 +2,37 @@
 title: About Us
 template: about.html
 lang: en
+extra:
+  subtitle: An open, community-driven library of practices for building better products and better teams.
 ---
 
-## Our history & values
+## Our history
 
-In 2016, [Red Hat Open Innovation Labs](https://www.redhat.com/en/services/consulting/open-innovation-labs) saw an opportunity to document the open practices and principles they used during customer engagements, thus was born the Open Practice Library.
+In 2016, [Red Hat Open Innovation Labs](https://www.redhat.com/en/services/consulting/open-innovation-labs) saw an opportunity to document the open practices and principles they used during customer engagements. That is how the Open Practice Library was born.
 
-{% <circle_grid cols="3"> %}
+<div class="practice-example">
+<img src="/images/about-history.webp" alt="A drawn open book with colourful practice cards rising from its pages, and people standing on both sides" loading="lazy">
+<div class="practice-example__body">
 
-{{ <content_circle img="/images/astronaut-friends.svg" title="Friendly" text="We are here to be friends with and make connections for the Open Practice Library community." /> }}
+### A library that grows with its community
 
-{{ <content_circle img="/images/astronaut-map.svg" title="Trustworthy" text="We strive to provide expertise and advice that will seamlessly fit into our users' work life." /> }}
+Since then, practitioners from all over the world have added the practices they use every day. Every practice is shared under a Creative Commons licence, so anyone can use it, improve it and pass it on.
 
-{{ <content_circle img="/images/astronaut-flag.svg" title="Inspiring" text="We will venture into the unknown and share experiments that will drive innovation of the library." /> }}
+</div>
+</div>
 
-{% </circle_grid> %}
+## Our values
+
+{% <value_grid> %}
+
+{{ <value_card img="/images/about-friendly.webp" title="Friendly" text="We are here to be friends with and make connections for the Open Practice Library community." /> }}
+
+{{ <value_card img="/images/about-trustworthy.webp" title="Trustworthy" text="We strive to provide expertise and advice that will seamlessly fit into our users' work life." /> }}
+
+{{ <value_card img="/images/about-inspiring.webp" title="Inspiring" text="We will venture into the unknown and share experiments that will drive innovation of the library." /> }}
+
+{% </value_grid> %}
 
 ## Our product team
 
-The 2020 pandemic led to forming a small Global remote product team for improving the library and delivering upon the growth strategy.
-
-## Community Driven
-
-{% <circle_grid cols="2" spacing="mt-6"> %}
-
-{{ <content_circle stat="265" label="Product Lifecycle Practices" /> }}
-
-{{ <content_circle stat="151" label="Creative Commons Contributors" /> }}
-
-{% </circle_grid> %}
+The 2020 pandemic led to forming a small global remote product team, to improve the library and deliver on its growth strategy.

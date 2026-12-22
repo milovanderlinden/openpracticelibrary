@@ -8,7 +8,8 @@ extra:
   authors:
   - dsunwar
   - mvmaestri
-  jumbotron: /images/1280px-home_sweet_studio.webp
+  jumbotron: /images/blog-home-working-space-illustration.webp
+  jumbotronAlt: A drawn desk with a laptop, a desk lamp and a plant, a chair, and a window with the sun outside
 ---
 
 ## Introduction:

@@ -1,8 +1,14 @@
 {% extends "page.html" %}
 
 {% block content %}
-<article class="content-width py-8 prose-opl">
-  <h1>{{ page.title }}</h1>
+<section class="bg-hero-gradient-brand py-16 text-white">
+  <div class="content-width">
+    <h1 class="text-4xl font-bold">{{ page.title }}</h1>
+    {% if page.extra.subtitle %}<p class="mt-2 max-w-2xl text-xl">{{ page.extra.subtitle }}</p>{% endif %}
+  </div>
+</section>
+<article class="content-width py-10 prose-opl">
   {{ page.content | safe }}
+  {% if page.extra.authors_list %}{% include "partials/authors-by-contribution.html" %}{% endif %}
 </article>
 {% endblock content %}

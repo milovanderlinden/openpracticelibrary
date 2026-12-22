@@ -123,3 +123,20 @@
 {{ body }}
 </div>
 {% endcomponent circle_grid %}
+
+{#- A card with a drawing, a title and a short text, in the style of the practice cards. Put several in a value_grid. -#}
+{% component value_card(img, title, text) %}
+<div class="value-card">
+<img class="value-card__img" src="{{ img | safe }}" alt="" loading="lazy">
+<div class="value-card__body">
+<h3 class="value-card__title">{{ title }}</h3>
+<p class="value-card__text">{{ text }}</p>
+</div>
+</div>
+{% endcomponent value_card %}
+
+{% component value_grid() %}
+<div class="value-grid not-prose">
+{{ body }}
+</div>
+{% endcomponent value_grid %}

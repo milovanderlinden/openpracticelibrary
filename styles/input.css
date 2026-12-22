@@ -66,11 +66,12 @@
   }
 
   .content-width {
-    @apply mx-auto w-full max-w-3xl px-6 sm:px-8 lg:px-12 xl:px-16 lg:max-w-5xl xl:max-w-6xl;
+    /* The one page width: the header bands, the text and the blog grid all line up. */
+    @apply mx-auto w-full max-w-screen-2xl px-6 sm:px-8 lg:px-12 xl:px-16;
   }
 
   .prose-opl {
-    @apply max-w-none leading-relaxed dark:text-neutral-200;
+    @apply leading-relaxed dark:text-neutral-200;
   }
 
   .prose-opl h2 {
@@ -127,6 +128,158 @@
     content: "·";
   }
 
+  .not-found {
+    @apply grid items-center gap-8 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:gap-12;
+  }
+  .not-found__img {
+    @apply h-auto w-full rounded-[10px] shadow-sm;
+  }
+  .not-found__heading {
+    @apply text-2xl font-bold text-primary dark:text-neutral-100;
+  }
+  .not-found__links {
+    @apply mt-8 grid list-none gap-2 border-t border-neutral-200 p-0 pt-6 sm:grid-cols-2 dark:border-neutral-700;
+  }
+  .not-found__links a {
+    @apply font-semibold text-secondary no-underline hover:underline;
+  }
+  .learn-hero {
+    @apply flex min-h-[60vh] items-center bg-cover bg-center py-16 text-white;
+  }
+  .learn-lead {
+    @apply max-w-4xl text-2xl font-semibold leading-snug text-primary dark:text-neutral-100;
+  }
+  .learn-heading {
+    @apply text-3xl font-bold text-primary dark:text-neutral-100;
+  }
+  .learn-stages {
+    @apply mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4;
+  }
+  .learn-stage {
+    @apply flex h-full flex-col overflow-hidden rounded-[10px] border border-neutral-200 bg-white no-underline shadow-sm transition hover:shadow-md dark:border-neutral-700 dark:bg-neutral-900;
+  }
+  .learn-stage__band {
+    @apply flex h-28 items-center justify-center;
+  }
+  .learn-stage__band .mobius-icon {
+    @apply w-24 rounded-full bg-white/90 p-3;
+  }
+  .learn-stage__body {
+    @apply flex flex-1 flex-col p-5;
+  }
+  .learn-stage__title {
+    @apply text-lg font-bold text-secondary;
+  }
+  .learn-stage__text {
+    @apply mt-2 flex-1 text-sm text-neutral-700 dark:text-neutral-300;
+  }
+  .learn-stage__more {
+    @apply mt-4 text-sm font-semibold text-primary dark:text-neutral-100;
+  }
+  .value-grid {
+    @apply my-8 grid gap-6 md:grid-cols-3;
+  }
+  .value-card {
+    @apply flex h-full flex-col overflow-hidden rounded-[10px] border border-neutral-200 bg-white shadow-sm transition hover:shadow-md dark:border-neutral-700 dark:bg-neutral-900;
+  }
+  .value-card__img {
+    @apply aspect-[400/260] w-full object-cover;
+  }
+  .value-card__body {
+    @apply flex-1 p-5;
+  }
+  .value-card__title {
+    @apply text-lg font-bold text-primary dark:text-neutral-100;
+  }
+  .value-card__text {
+    @apply mt-2 text-sm text-neutral-700 dark:text-neutral-300;
+  }
+  .community-stats {
+    @apply my-8 grid gap-6 sm:grid-cols-2;
+  }
+  .community-stats__item {
+    @apply flex flex-col items-center rounded-[10px] bg-hero-gradient-brand px-6 py-8 text-center text-white shadow-sm;
+  }
+  .community-stats__number {
+    @apply text-5xl font-bold;
+  }
+  .community-stats__label {
+    @apply mt-2 text-sm font-medium uppercase tracking-wide opacity-90;
+  }
+  /* The list sits in a text page: .authors-list in front of every rule wins over .prose-opl h2, p and ul. */
+  .authors-list {
+    @apply mt-12 border-t border-neutral-200 pt-10 dark:border-neutral-700;
+  }
+  .authors-list .authors-list__title {
+    @apply text-3xl font-bold text-neutral-900 dark:text-neutral-100;
+  }
+  .authors-list .authors-list__intro {
+    @apply mt-2 max-w-2xl text-neutral-600 dark:text-neutral-300;
+  }
+  .authors-list .authors-list__controls {
+    @apply mt-6 flex flex-col gap-3 rounded-xl bg-neutral-100 p-3 dark:bg-neutral-800 md:flex-row md:items-center;
+  }
+  .authors-list .authors-list__controls[hidden] {
+    @apply hidden;
+  }
+  .authors-list .authors-list__search {
+    @apply relative flex-1;
+  }
+  .authors-list .authors-list__search-icon {
+    @apply pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-400;
+  }
+  .authors-list .authors-list__input {
+    @apply w-full rounded-lg border border-neutral-300 bg-white py-2 pl-9 pr-3 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30 dark:border-neutral-600 dark:bg-neutral-900 dark:text-neutral-100;
+  }
+  .authors-list .authors-list__filters {
+    @apply inline-flex shrink-0 rounded-lg border border-neutral-300 bg-white p-1 dark:border-neutral-600 dark:bg-neutral-900;
+  }
+  .authors-list .authors-list__filter {
+    @apply rounded-md px-3 py-1.5 text-sm font-medium text-neutral-600 transition hover:text-neutral-900 dark:text-neutral-300 dark:hover:text-white;
+  }
+  .authors-list .authors-list__filter[aria-pressed="true"] {
+    @apply bg-primary text-white hover:text-white;
+  }
+  .authors-list .authors-list__status {
+    @apply mt-3 min-h-[1.25rem] text-sm text-neutral-500 dark:text-neutral-400;
+  }
+  .authors-list .authors-list__grid {
+    @apply mb-0 mt-2 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3;
+  }
+  .authors-list .authors-list__item {
+    @apply m-0 p-0;
+  }
+  .authors-list .authors-list__item[hidden] {
+    @apply hidden;
+  }
+  .authors-list .authors-list__card {
+    /* the same card and hover as .practice-card on the front page */
+    @apply flex h-full rounded-[10px] border border-neutral-200 bg-white p-4 no-underline shadow-sm transition hover:shadow-md dark:border-neutral-700 dark:bg-neutral-900;
+  }
+  .authors-list .authors-list__who {
+    @apply flex min-w-0 flex-1 flex-col;
+  }
+  .authors-list .authors-list__name {
+    @apply truncate font-semibold text-neutral-900 dark:text-neutral-100;
+  }
+  .authors-list .authors-list__handle {
+    @apply truncate text-xs text-neutral-500 dark:text-neutral-400;
+  }
+  .authors-list .authors-list__counts {
+    @apply mt-2 flex flex-wrap gap-1.5;
+  }
+  .authors-list .authors-list__pill {
+    @apply rounded-full px-2 py-0.5 text-xs font-medium;
+  }
+  .authors-list .authors-list__pill--practices {
+    @apply bg-primary/10 text-primary dark:bg-primary/30 dark:text-white;
+  }
+  .authors-list .authors-list__pill--posts {
+    @apply bg-[#ec6624]/10 text-[#c2410c] dark:bg-[#ec6624]/30 dark:text-white;
+  }
+  .authors-list .authors-list__empty {
+    @apply mt-4 rounded-xl border border-dashed border-neutral-300 p-6 text-center text-neutral-500 dark:border-neutral-600;
+  }
   .practice-contributors__name {
     @apply font-semibold text-white no-underline underline-offset-2 hover:underline;
   }

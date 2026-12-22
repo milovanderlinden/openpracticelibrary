@@ -42,14 +42,43 @@
   </div>
 </section>
 
+{#- The practices and blog posts of this author. A page's authors are compared in lower case, as
+    "[slug]" in a string of all its authors. Each heading is only shown when it has pages. -#}
+{%- set blog_section = get_section(path="blog/_index.md", lang=lang) -%}
+{%- set needle = "[" ~ author_slug ~ "]" -%}
+{%- set_global n_practices = 0 -%}
+{%- for practice in practice_section.pages -%}
+  {%- set_global names = "" -%}{%- for a in practice.extra.authors | default(value=[]) %}{% set_global names = names ~ "[" ~ (a | lower) ~ "]" %}{% endfor -%}
+  {%- if needle in names %}{% set_global n_practices = n_practices + 1 %}{% endif -%}
+{%- endfor -%}
+{%- set_global n_posts = 0 -%}
+{%- for post in blog_section.pages -%}
+  {%- set_global names = "" -%}{%- for a in post.extra.authors | default(value=[]) %}{% set_global names = names ~ "[" ~ (a | lower) ~ "]" %}{% endfor -%}
+  {%- if needle in names %}{% set_global n_posts = n_posts + 1 %}{% endif -%}
+{%- endfor %}
 <div class="mx-auto max-w-7xl px-4 py-8">
+  {% if n_practices > 0 %}
   <h2 class="mb-6 text-2xl font-semibold text-neutral-900 dark:text-neutral-100">{{ i18n.author_practices_heading }}</h2>
   <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-testid="author-practice-grid">
     {% for practice in practice_section.pages %}
-      {% if author_slug in practice.extra.authors %}
+      {%- set_global names = "" -%}{%- for a in practice.extra.authors | default(value=[]) %}{% set_global names = names ~ "[" ~ (a | lower) ~ "]" %}{% endfor -%}
+      {% if needle in names %}
         {% include "partials/practice-card.html" %}
       {% endif %}
     {% endfor %}
   </div>
+  {% endif %}
+  {% if n_posts > 0 %}
+  <h2 class="mb-6 {% if n_practices > 0 %}mt-12 {% endif %}text-2xl font-semibold text-neutral-900 dark:text-neutral-100">{{ i18n.author_posts_heading }}</h2>
+  <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3" data-testid="author-post-grid">
+    {% set featured = false %}
+    {% for post in blog_section.pages %}
+      {%- set_global names = "" -%}{%- for a in post.extra.authors | default(value=[]) %}{% set_global names = names ~ "[" ~ (a | lower) ~ "]" %}{% endfor -%}
+      {% if needle in names %}
+        {% include "partials/blog-card.html" %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
 </div>
 {% endblock content %}

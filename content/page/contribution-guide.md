@@ -4,10 +4,12 @@ template: additional-page.html
 lang: en
 date: '2017-10-19T21:03:59+00:00'
 extra:
+  subtitle: Share a practice, improve one, or help build the site. Every contribution makes the library better.
   authors:
   - rdebeasi
   - springdo
   menu: main
+  authors_list: true
   weight: 4
   aliases:
   - /contribution-guide/

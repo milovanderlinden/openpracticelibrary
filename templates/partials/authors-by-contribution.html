@@ -1,0 +1,73 @@
+{#- All authors with at least one practice or blog post, in alphabetical order, with their numbers
+    of practices and blog posts, and a search and filter (static/js/authors-list.js). Needs i18n.
+    Shown on a page with extra.authors_list = true. -#}
+{%- set practice_section = get_section(path="practice/_index.md", lang=lang) -%}
+{%- set practices = practice_section.pages -%}
+{%- set blog_section = get_section(path="blog/_index.md", lang=lang) -%}
+{%- set posts = blog_section.pages -%}
+{%- set authors_section = get_section(path="authors/_index.md") -%}
+{#- Every author of every page as "[slug]", so an author can be counted by splitting on it. -#}
+{%- set_global practice_slugs = "" -%}
+{%- for p in practices %}{% for a in p.extra.authors | default(value=[]) %}{% set_global practice_slugs = practice_slugs ~ "[" ~ (a | lower) ~ "]" %}{% endfor %}{% endfor -%}
+{%- set_global post_slugs = "" -%}
+{%- for p in posts %}{% for a in p.extra.authors | default(value=[]) %}{% set_global post_slugs = post_slugs ~ "[" ~ (a | lower) ~ "]" %}{% endfor %}{% endfor -%}
+{%- set_global sorted_keys = "" -%}
+{%- for author_page in authors_section.pages -%}
+  {%- set slug = author_page.extra.author | lower -%}
+  {#- the number of times [slug] occurs: the number of parts after splitting on it, minus one -#}
+  {%- set n_practices = (practice_slugs | split(pat="[" ~ slug ~ "]") | length) - 1 -%}
+  {%- set n_posts = (post_slugs | split(pat="[" ~ slug ~ "]") | length) - 1 -%}
+  {%- set total = n_practices + n_posts -%}
+  {%- if total > 0 -%}
+    {%- set author = load_data(path="authors/" ~ slug ~ ".json") -%}
+    {#- a key that sorts by name -#}
+    {%- set key = (author.title | trim | lower) ~ "|" ~ slug ~ "|" ~ n_practices ~ "|" ~ n_posts -%}
+    {%- set_global sorted_keys = sorted_keys ~ ";" ~ key -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- set keys = sorted_keys | trim_start(pat=";") | split(pat=";") | sort %}
+<section class="authors-list not-prose" aria-labelledby="authors-list-title" data-authors-list
+  data-count-template="{{ i18n.authors_list_count }}">
+  <div class="authors-list__header">
+    <div>
+      <h2 id="authors-list-title" class="authors-list__title">{{ i18n.authors_list_heading }}</h2>
+      <p class="authors-list__intro">{{ i18n.authors_list_intro }}</p>
+    </div>
+  </div>
+
+  <div class="authors-list__controls" hidden data-authors-controls>
+    <label class="authors-list__search">
+      <span class="sr-only">{{ i18n.authors_list_search }}</span>
+      <svg class="authors-list__search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" class="authors-list__input" placeholder="{{ i18n.authors_list_search }}" autocomplete="off" data-authors-search>
+    </label>
+    <div class="authors-list__filters" role="group" aria-label="{{ i18n.authors_list_filter }}">
+      <button type="button" class="authors-list__filter" aria-pressed="true" data-authors-filter="all">{{ i18n.authors_list_filter_all }}</button>
+      <button type="button" class="authors-list__filter" aria-pressed="false" data-authors-filter="practices">{{ i18n.authors_list_filter_practices }}</button>
+      <button type="button" class="authors-list__filter" aria-pressed="false" data-authors-filter="posts">{{ i18n.authors_list_filter_posts }}</button>
+    </div>
+  </div>
+  <p class="authors-list__status" aria-live="polite" data-authors-status></p>
+
+  <ul class="authors-list__grid" data-authors-grid>
+    {%- for key in keys %}
+    {%- set parts = key | split(pat="|") -%}
+    {%- set slug = parts[1] -%}
+    {%- set author = load_data(path="authors/" ~ slug ~ ".json") -%}
+    <li class="authors-list__item" data-name="{{ author.title | trim | lower }} {{ author.github | default(value="") | lower }}" data-practices="{{ parts[2] }}" data-posts="{{ parts[3] }}">
+      <a class="authors-list__card" href="{{ <author_path slug={slug} /> }}">
+        <span class="authors-list__who">
+          <span class="authors-list__name">{{ author.title | trim }}</span>
+          {%- if author.github %}<span class="authors-list__handle">@{{ author.github }}</span>{% endif %}
+          <span class="authors-list__counts">
+            {%- if parts[2] != "0" %}<span class="authors-list__pill authors-list__pill--practices">{{ parts[2] }} {% if parts[2] == "1" %}{{ i18n.authors_list_practice }}{% else %}{{ i18n.authors_list_practices }}{% endif %}</span>{% endif -%}
+            {%- if parts[3] != "0" %}<span class="authors-list__pill authors-list__pill--posts">{{ parts[3] }} {% if parts[3] == "1" %}{{ i18n.authors_list_post }}{% else %}{{ i18n.authors_list_posts }}{% endif %}</span>{% endif -%}
+          </span>
+        </span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="authors-list__empty" hidden data-authors-empty>{{ i18n.authors_list_empty }}</p>
+</section>
+<script src="{{ get_url(path='js/authors-list.js') | safe }}" defer></script>

@@ -7,7 +7,8 @@ extra:
   subtitle: Understanding open organisation definition
   authors:
   - shabnoorshah
-  jumbotron: /images/openorg_def_banner_1.webp
+  jumbotron: /images/blog-open-organization-illustration.webp
+  jumbotronAlt: A drawn open door with a person standing in it, connected by dotted lines to four people around it
 ---
 
 ## What is it?

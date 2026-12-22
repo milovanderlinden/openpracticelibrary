@@ -4,9 +4,19 @@
 <section class="bg-hero-gradient-brand py-16 text-white">
   <div class="content-width">
     <h1 class="text-4xl font-bold" data-testid="hellotext">{{ page.title }}</h1>
+    {% if page.extra.subtitle %}<p class="mt-2 max-w-2xl text-xl">{{ page.extra.subtitle }}</p>{% endif %}
   </div>
 </section>
-<article class="content-width py-8 prose-opl" data-testid="aboutPageGrid">
+<article class="content-width py-10 prose-opl" data-testid="aboutPageGrid">
   {{ page.content | safe }}
+  <h2>{{ i18n.about_stats_heading }}</h2>
+  {% include "partials/community-stats.html" %}
 </article>
+<div class="bg-primary px-8 py-10 text-center text-white sm:px-12 lg:px-16">
+  <h2 class="text-2xl font-bold">{{ i18n.about_cta_heading }}</h2>
+  <div class="mt-5 flex flex-wrap justify-center gap-3">
+    <a href="{{ <localize_path path="/" /> }}" class="btn-primary bg-white text-primary">{{ i18n.nav_view_library }}</a>
+    <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="btn-primary border border-white bg-transparent text-white">{{ i18n.nav_contributing }}</a>
+  </div>
+</div>
 {% endblock content %}

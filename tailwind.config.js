@@ -119,7 +119,7 @@ module.exports = {
           "linear-gradient(135deg, #404040 0%, #737373 100%)",
       },
       fontFamily: {
-        sans: ["ROSans", "system-ui", "sans-serif"],
+        sans: ["system-ui", "sans-serif"],
       },
       zIndex: {
         drawer: "1200",

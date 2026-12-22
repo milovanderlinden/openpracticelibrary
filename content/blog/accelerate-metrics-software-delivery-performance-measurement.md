@@ -7,7 +7,8 @@ extra:
   subtitle: Measurements that demonstrate software delivery capability
   authors:
   - tom-geraghty
-  jumbotron: /images/1_wro4ylkc8rnayiikowgudq.webp
+  jumbotron: /images/blog-dora-metrics-illustration.webp
+  jumbotronAlt: Four drawn gauges on white tiles, three green and one light blue, each with its needle at a different level
 ---
 
 ## What are the Accelerate Metrics?

@@ -6,7 +6,8 @@ date: '2019-06-11T08:45:38.061000+00:00'
 extra:
   subtitle: As Red Hat grows, it's easy for us to lose sight of who we want to be as an organization, and why we do what we do. Why are we in business? Why do we advance the mission that we have embraced? Working together with Simon Sinek and many Red Hatters across the globe, we embarked on a year-long journey to re-discover our overarching company, functional, and personal Whys
   authors: []
-  jumbotron: /images/bus_oswhy_520x292_ma.webp
+  jumbotron: /images/blog-culture-why-illustration.webp
+  jumbotronAlt: Three drawn concentric circles with a question mark at the centre, and four people around them
 ---
 
 ## What is it?

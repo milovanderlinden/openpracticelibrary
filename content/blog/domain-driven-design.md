@@ -8,7 +8,8 @@ extra:
   authors:
   - sherl0cks
   - rdebeasi
-  jumbotron: /images/kandinsky.webp
+  jumbotron: /images/blog-domain-driven-design-illustration.webp
+  jumbotronAlt: Three drawn dashed circles, each holding a few connected coloured dots, with lines linking dots across the circles
 ---
 
 ## What is it?
