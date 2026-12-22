@@ -3676,12 +3676,19 @@
     },
     {
       "title": "Westrums Cultural Typology Assessment",
-      "subtitle": "Organisational culture bears a predictive relationship with safety and performance",
+      "subtitle": "Measure your organisation's culture, which predicts both safety and performance.",
       "slug": "westrums-cultural-typology-assessment",
       "path": "/practice/westrums-cultural-typology-assessment/",
       "mobiusTag": "foundation",
-      "tags": [],
-      "icon": "/images/meghan-lamle-rupbbdebcfs-unsplash.webp"
+      "tags": [
+        "culture",
+        "measure",
+        "insight"
+      ],
+      "icon": "/images/westrums-cultural-typology-assessment-illustration.webp",
+      "people": "5+",
+      "time": "10 minutes per survey, every three to six months",
+      "difficulty": "easy"
     },
     {
       "title": "What If...",
