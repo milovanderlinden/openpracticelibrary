@@ -2047,12 +2047,18 @@
     },
     {
       "title": "NCTs (Narrative, Commitment, Task)",
-      "subtitle": "Give more context around goals as to \u2018why\u2019 they were defined",
+      "subtitle": "Give goals a story, so the team knows why they matter.",
       "slug": "ncts-narrative-commitment-task",
       "path": "/practice/ncts-narrative-commitment-task/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/kelly-sikkema-1_rzl8bgbm-unsplash.webp"
+      "tags": [
+        "discovery",
+        "options"
+      ],
+      "icon": "/images/ncts-illustration.webp",
+      "people": "3+",
+      "time": "1 to 2 hours per quarter",
+      "difficulty": "easy"
     },
     {
       "title": "Network Mapping",
