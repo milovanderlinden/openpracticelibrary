@@ -3,121 +3,175 @@ title: Storytelling Framework
 template: practice.html
 lang: en
 date: '2023-08-23T10:51:52.626000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Morph ideas into impactful, emotive stories to resonate with your audience.
   authors:
   - thyboz
   - bridmacks
+  - milovanderlinden
+  contributors:
+  - author: thyboz
+    date: '2023-08-23'
+  - author: bridmacks
+    date: '2023-08-23'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
+  - culture
   mobiusTag: foundation
-  icon: /images/fireplace-storytelling.webp
-  participants: []
+  icon: /images/storytelling-framework-illustration.webp
+  jumbotronAlt: Four drawn people sitting around a campfire, under a speech bubble that holds a zigzag line like the ups and downs of a story
+  people: 1+
+  time: 1 to 2 hours
+  difficulty: easy
+  participants:
+  - Storyteller
+  - Team (optional)
 ---
 
-## What Is
+## Introduction
 
-This framework will help you put together a story that will stick with your audience. And when your audience is your own team, or another team, it could make a key difference in the quality of your communication. Because ultimately, it is not your message or idea that matters… It is getting people to not just hear it, but to connect, care and remember it.
+The Storytelling Framework helps you build a story that sticks with your audience. When that audience is your own team or another team, it can make a real difference to how well you communicate. In the end, it isn't your message or idea that matters, but whether people hear it, connect with it, care about it and remember it.
 
-## Why Do
+The framework helps you:
 
-Ever wondered how to get your core message across to your audience in a way that will get their attention and make them care?
+- put your core idea or message into words;
+- gather facts, anecdotes and observations;
+- frame the idea as a story;
+- predict the emotional journey of your audience.
 
-Do you want to create a common understanding within your team, or wish to share an important message with other teams?
+## Why?
 
-Then this framework is for you. It will enhance your communication within your team, or between multiple teams, depending on who you wish to communicate with. You can use it alone, or craft a story as a team exercise, which helps create alignment behind the core message you wish to communicate to others.
+- **Get your message across:** win your audience's attention, and make them care.
+- **Common understanding:** build a shared understanding within your team, or share an important message with other teams.
+- **Alignment:** crafting a story together aligns the team behind the message it wants to share.
 
-The following practice is designed to help you:
+## In practice
 
-* articulate your core idea or message
-* gather facts, anecdotes and observations
-* frame the concept in a story
-* gauge the potential emotional journey of your audience.
+You can use the framework in two ways:
 
-## How To
+- **On your own:** if you already have a message to share and like to work alone, go straight into the framework and let its structure guide you.
+- **As a team:** if you work better brainstorming with others, fill in the template together as the discussion flows. This is also a great way to agree as a team on what you will communicate.
 
-You can choose to use it in different ways:
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/storytelling-framework-build.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Build</p>
 
-* You already have an idea or message which you believe needs to be shared with others? You are comfortable putting your story together alone, without help from anyone? Jump right into the framework alone, and use the structure to guide you!
+Your story
 
-OR
+</div>
+<div class="practice-stage">
+<img src="/images/storytelling-framework-design.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Design</p>
 
-* Work on it as a team! This is for you if you work better brainstorming with a group. You have a topic you want to talk about and share, but you need peers to work with to generate the content for your story. Go through the template and fill it out together as the discussion flows! This is also a great option if you wish to craft a message as a team, and create alignment within your own team on what will be communicated.
+Your telling
 
-Follow the 4 steps below to go through the framework:
+</div>
+<div class="practice-stage">
+<img src="/images/storytelling-framework-emotions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Emotions</p>
 
-**Step 1: Build your story**
+Your audience's journey
 
-Visualize your content by answering the following questions:
+</div>
+<div class="practice-stage">
+<img src="/images/storytelling-framework-tangible.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Tangible</p>
 
-* What ONE **idea or message** would you like to share? What should stick with people out of the entire communication?
-* What is your **objective**? What is the expected outcome of the communication? A change? A call to action?
+Your images
 
-Tip: if your sole objective is to inform, be aware that this will most likely lead to ineffective communication. Information only is not enough to make your audience care, and if they do not care, they will not remember it.
+</div>
+<div class="practice-stage">
+<img src="/images/storytelling-framework-format.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Format</p>
 
-* Who is your **target**? Who is your audience?
-* What **data** do you have that supports your idea / message? It can be quotes, analytics, references, etc.
+Your medium
 
-Tip: keep your data short, or you risk losing your audience in the data, and your key message will not come across.
+</div>
+</div>
 
-* What are the challenges or **obstacles** that you face?
-* What **story** or experience can you share that supports your message? It can be professional or personal.
+### Step 1: Build your story
 
-![](/images/CmyFL_3vaPs80ykxLpp-hClYbe7eum-GD8ahchikSXf6ujTStATp686CnNBLSbgVGxbK0HNkeeSXTrEMdEwmLQr9NIKU0BJ-RW1aW-tvs5yKjD6_q5pVrg_ol9x5Y4YpX8TyxZm22UxHh8qZZrH4GYw.webp)
+Gather your content by answering six questions:
 
-![](/images/SSDMBooniM257EEF83GsTd_0GpIVJ3iw4zK9N-TclDCj_Z7M4sH9XMwWuZNhOfe3_ul-SBaAgEDdFAjwQM_UEhL_A9vZd74hPKsmAVh0M5fXNcp1Zs6tZygqZTFNpxjMBZfb4RocUf619e7bCDAWEFY.webp)
+- **Idea or message:** what *one* idea should stick with people from the whole communication?
+- **Objective:** what outcome do you expect? A change? A call to action? If you only want to inform, be aware that this rarely works: information alone doesn't make people care, and if they don't care, they won't remember.
+- **Target:** who is your audience?
+- **Data:** what supports your message? Quotes, analytics, references. Keep it short, or your audience gets lost in the data and misses the message.
+- **Obstacles:** what challenges do you face?
+- **Stories:** what experience, professional or personal, can you share to support your message?
 
-**Step 2: Design your telling**
+<div class="practice-example">
+<img src="/images/storytelling-framework-build-wall-photo.webp" alt="Photo of a grey wall divided into six areas by blue tape, each with a yellow sticky note as a heading: idea or message, objective, target audience, data, obstacles and supporting stories" loading="lazy">
+<div class="practice-example__body">
 
-This is where you structure your content, defining up to 6 key sections. We recommend the following 6 key sections: Opening, Key Message, Change / Impact, Story, Data, Closing.
+### On the wall
 
-Pay attention to opening and closing sections, those are very memorable ones. Each section will turn into one or more slides in a presentation, for example, or section of an email or blog.
+Divide a wall into six areas, one for each question, and fill them with sticky notes. A [digital template](/images/storytelling-framework-build-template.webp) with the same six boxes works for remote teams.
 
-You can then add in each section the answers you provided in step 1.
+</div>
+</div>
 
-![](/images/9rv3N5lSnJdo2jcpZja4-o1xVX3x-AqiKswgkm0H8QvFlFCge8v-sY5t_bmb_rK7iGWBWO-hZZkOT7cIjYC7BOyhIYBHiY1h5T_lClBJOWtft2_A1nq9cJCXOk1BqcU5TS87KmWJqU85SfKA1IcArlE.webp)
+### Step 2: Design your telling
 
-**Step 3: Reflect the emotions**
+Structure your content in up to six sections. We recommend: **opening**, **key message**, **change or impact**, **story**, **data** and **closing**. Take extra care with the opening and the closing: those are the parts people remember. Each section becomes one or more slides in a presentation, for example, or a part of an email or blog post. Then add your answers from step 1 to the right sections.
 
-Now, put yourself in your audience's shoes and try to predict what kind of emotion your storytelling provokes at every moment.
+<div class="practice-example">
+<img src="/images/storytelling-framework-telling-wall-photo.webp" alt="Photo of a dark wall with blue tape columns, each topped with an orange or yellow sticky note as a section heading" loading="lazy">
+<div class="practice-example__body">
 
-Assign an emotional smiley to every section. For example, you could start your Opening with Curiosity, Surprise or Intrigue. And as you move through the section, you will want that emotion to vary, to reflect the emotional journey of the audience.
+### Six sections
 
-Ideally, you have multiple emotions along the way! Otherwise, it will be flat and less engaging. Use this to then adjust the tone you use in each section.
+Lay the sections out as columns from left to right, in the order you'll tell them.
 
-Keep in mind: only if your audience feels emotion will they care, and only if they care will they remember. Aiming for a specific emotional journey, and adjusting the tone of your content to that emotion, will be key to the success of your communication.
+</div>
+</div>
 
-![](/images/314---RSgGxMXyWYxcWSLltzIhuzXDV-p8d49DIdH9CPrh2XRsI8jzNk-2uE4i1sw0tYOQh7wxyZn9N6zHRQxpqGIkWUX3-b0JYoQtZCnyxEF_AZ3Aa7nH3e-otaBKyqam7Dq24qlJWkYxGKpE3fWow.webp)
+### Step 3: Reflect the emotions
 
-**Step 4: Make it tangible**
+Put yourself in your audience's shoes, and predict which emotion each section will provoke. Give each section an emotion: you might open with curiosity, surprise or intrigue, for example. As the story moves on, the emotion should change, to create an emotional journey. With only one emotion, the story falls flat.
 
-If you plan to use images to illustrate your story, now is the time to reflect and map them to each section you created. This will already make your story more visual.
+Then adjust the tone of each section to its emotion. Remember: only if your audience feels something will they care, and only if they care will they remember.
 
-Those images can be very useful to guide the development of slides or videos. For example, are you going to use illustrations, or photographs? Minimalist icons, or black & white nature panoramas? This step can help you to decide which consistent look you want, and integrate it into the format you will use.
+<div class="practice-example">
+<img src="/images/storytelling-framework-journey.webp" alt="A drawn row of six columns, each with a sticky note at the top and a small picture at the bottom; a red line connects a face in each column, rising and falling from curious to surprised, down to sad and neutral, and up to happy" loading="lazy">
+<div class="practice-example__body">
 
-![](/images/3P1SKJswWA31Wpqu3IesroeMRZh4IejmuA7NPfZfejAPp_FiHlrY94IZBcrTyyOcTr9F8Cd51CgoCvyLWdulPZJXQ7u-nqzI2C2wQgod1eVKnj7ZbdYoaPI3sVMJO4aIMP7n2I-D90bXqUVtaG8P-Ug.webp)
+### The emotional journey
 
-![](/images/HjISaWhSey1GTEVKQI1JBTgh4tpv6LzLPiFSA2zqIse3PWc0wlOUX17BWz-juDHaylu_fijcNrANXQomo-Cz0dwfQM3htaao5ky1EOta_pgRp53aasBnEcfxNOPX3VyzIvKJdhrPIA2dRApkDQUHfEg.webp)
+A good story has ups and downs. Plot the emotion of each section, and look for a journey that varies, with a strong, positive ending.
 
-**Closing**
+</div>
+</div>
 
-Once you have all this mapped out, you can brainstorm on the best format or medium for your story. For example, is it a blog article, a short video, a podcast, a presentation in a call?
+### Step 4: Make it tangible
 
-Considerations: Which medium best brings your story to life? Which way are people most likely to consume your story?
+If you plan to use images, choose them now and map them to each section. This makes your story more visual, and guides the design of your slides or video. Will you use illustrations or photographs? Simple icons, or black-and-white landscapes? Decide on a consistent look that suits your format.
 
-This will guide the final format of your communication, and how you will be sending it out.
+<div class="practice-example">
+<img src="/images/storytelling-framework-telling-full-wall-photo.webp" alt="Photo of the same dark wall with blue tape, now a grid with section headings along the top, sticky notes in each column, and rows for emotions and images" loading="lazy">
+<div class="practice-example__body">
 
-![](/images/h0AGhCda48ehI2OezgglwP9pwXeSFVAIoiEyEQIaT2cDEWP8D9Lv-59D9bZKQIbXIZQ6QeX1ib0d43rBPTs3bjYTfzEmK1ZG3PD3W1RuhuuSgKRN2GM2-0Z2Bxxf6NFBvj2YRgf9EjXxmosyRkaaEtI.webp)
+### The full picture
 
-Once that decision is made, convert your content into the format you have decided on, and your story is ready to go out!
+With sections, emotions and images in place, your whole story fits on one wall. There is also a [digital template](/images/storytelling-framework-telling-template.webp) with rows for the sections, emotions and images.
 
-Happy storytelling!
+</div>
+</div>
+
+### Step 5: Choose the format
+
+Now decide on the best format for your story: a blog post, a short video, a podcast, a presentation in a call? Which medium brings your story to life best, and how are people most likely to take it in? Then turn your content into that format, and your story is ready to go out. Happy storytelling!
+
+{{ <youtube id="oP3c1h8v2ZQ" title="Kurt Vonnegut on the Shapes of Stories" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Storytelling Framework practice with your team, customers or stakeholders.
 
-{{ <youtube id="oP3c1h8v2ZQ" title="Shapes of stories, by Kurt Vonnegut" /> }}
-
-- [6 ways to make stories stick & spread](https://www.linkedin.com/pulse/6-ways-make-stories-sticky-spread-story-framework-devin-marks/)
-- [Recommended read: Made to stick, by Chip & Dan Heath](https://en.wikipedia.org/wiki/Made_to_Stick)
+- [6 ways to make stories sticky and spread](https://www.linkedin.com/pulse/6-ways-make-stories-sticky-spread-story-framework-devin-marks/) by Devin Marks, on LinkedIn
+- [Made to Stick](https://en.wikipedia.org/wiki/Made_to_Stick), a recommended book by Chip and Dan Heath
+- [Emotional Journey](/practice/emotional-journey/)

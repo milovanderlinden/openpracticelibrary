@@ -3032,9 +3032,13 @@
       "path": "/practice/storytelling-framework/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "culture"
       ],
-      "icon": "/images/fireplace-storytelling.webp"
+      "icon": "/images/storytelling-framework-illustration.webp",
+      "people": "1+",
+      "time": "1 to 2 hours",
+      "difficulty": "easy"
     },
     {
       "title": "Strategic Pre-Mortem",
