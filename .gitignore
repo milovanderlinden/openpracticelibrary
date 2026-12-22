@@ -6,6 +6,10 @@ node_modules/
 # Cropped images (generated at build)
 static/images/scaled
 
+# Python bytecode
+__pycache__/
+*.pyc
+
 # Editor files
 *.swp
 
