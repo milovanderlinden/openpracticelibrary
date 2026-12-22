@@ -3077,8 +3077,13 @@
       "slug": "swot-analysis-strengths-weaknesses-opportunities-threats",
       "path": "/practice/swot-analysis-strengths-weaknesses-opportunities-threats/",
       "mobiusTag": "options",
-      "tags": [],
-      "icon": "/images/swot_wikimedia.webp",
+      "tags": [
+        "options",
+        "insight"
+      ],
+      "icon": "/images/swot-analysis-illustration.webp",
+      "people": "2+",
+      "time": "1 to 3 hours",
       "difficulty": "moderate"
     },
     {
