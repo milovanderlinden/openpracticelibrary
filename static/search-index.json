@@ -1621,14 +1621,17 @@
     },
     {
       "title": "Leadership Launch",
-      "subtitle": "Get strategic leadership focus with structured synchronous and asynchronous facilitation",
+      "subtitle": "Give a leadership team a strategic focus, with structured live and asynchronous facilitation.",
       "slug": "leadership-launch",
       "path": "/practice/leadership-launch/",
       "mobiusTag": "foundation",
       "tags": [
         "methods"
       ],
-      "icon": "/images/nasa-dcgbraqmtqa-unsplash.webp"
+      "icon": "/images/leadership-launch-illustration.webp",
+      "people": "3+",
+      "time": "Several sessions of 60-90 minutes",
+      "difficulty": "moderate"
     },
     {
       "title": "Leadership Map",

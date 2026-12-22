@@ -3,114 +3,153 @@ title: Leadership Launch
 template: practice.html
 lang: en
 date: '2025-05-24T12:02:06.612000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Get strategic leadership focus with structured synchronous and asynchronous facilitation
+  subtitle: Give a leadership team a strategic focus, with structured live and asynchronous facilitation.
   authors:
   - operationalx
+  - milovanderlinden
+  contributors:
+  - author: operationalx
+    date: '2025-05-24'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
   mobiusTag: foundation
-  icon: /images/nasa-dcgbraqmtqa-unsplash.webp
-  participants: []
+  icon: /images/leadership-launch-illustration.webp
+  jumbotronAlt: A drawn orange rocket lifting off on a yellow trail of smoke, between two groups of people
+  participants:
+  - Leadership team
+  - Facilitator
+  people: 3+
+  difficulty: moderate
+  time: Several sessions of 60-90 minutes
 ---
 
-## What Is
+## Introduction
 
-Photo by [NASA](https://unsplash.com/@nasa?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)
+Leadership Launch is a structured facilitation process for leadership teams. It helps them shift their focus from operational tasks to strategic leadership, and set up ways of working that improve decision-making, communication and accountability. It helps leadership teams to:
 
-A structured facilitation process designed to help leadership teams:  
+- **Align priorities** and clarify roles.
+- **Delegate effectively,** by improving how decisions are made.
+- **Set up communication channels,** to cut redundant meetings.
+- **Model the behaviour they want,** through deliberate collaboration and vulnerability.
 
-* **Align priorities** and clarify roles.  
-* **Delegate effectively** by refining decision-making frameworks.  
-* **Establish communication channels** to reduce redundant meetings.  
-* **Model desired behaviors** through intentional collaboration and vulnerability.\
-  The practice combines synchronous workshops and asynchronous activities to create a "living document" that evolves with the team’s needs.
+<div class="practice-example">
+<img src="/images/leadership-launch-illustration.webp" alt="A drawn orange rocket lifting off on a yellow trail of smoke, between two groups of people" loading="lazy">
+<div>
 
-To align leadership teams, shift focus from operational tasks to strategic leadership, and establish collaborative frameworks that enhance decision-making, communication, and accountability. This practice ensures leaders model behaviors that foster trust, empower teams, and drive organizational improvement.
+#### A living document
 
-## Why Do
+The practice combines live workshops with asynchronous activities. Together they produce a "living document" that changes as the team's needs change. Leaders who work this way model behaviour that builds trust, empowers teams and improves the organisation.
 
-**Signals indicating the need:**  
-- Leadership fatigue or misalignment.  
-- Excessive time spent in meetings or operational tasks.  
-- Lack of transparency or communication between leaders.  
-- Organizational restructuring or shift to hybrid/remote work.  
+</div>
+</div>
 
-**Key benefits:**  
-- **Stronger alignment:** Creates shared understanding of roles and priorities.  
-- **Efficiency:** Reduces time spent in low-value activities through clear communication protocols.  
-- **Trust-building:** Encourages vulnerability and collaboration via exercises like *Story.Me* and SCARF model discussions.  
-- **Scalability:** Outputs serve as onboarding materials for new leaders and adapt to organizational changes.
+## Why?
 
-## How To
+### Signs that you need it
 
-### **Preparation**
+- Leaders are tired, or not aligned.
+- Leaders spend too much time in meetings or on operational tasks.
+- There is little transparency or communication between leaders.
+- The organisation is being restructured, or moving to hybrid or remote work.
 
-<ol>
-<li><strong>Async Setup:</strong>  </li>
-</ol>
+### What you get
 
-   * Prepare a digital board (e.g., Miro) with sections for activities like *Lifting Our Eyes* and *Decision Design*.  
-   * Share pre-work (e.g., SCARF assessments, delegation policies) to streamline sessions.  
-<ol>
-<li><strong>Team Briefing:</strong>  </li>
-</ol>
+- **Stronger alignment.** A shared understanding of roles and priorities.
+- **Efficiency.** Clear communication agreements reduce the time spent on low-value activities.
+- **Trust.** Exercises such as *Story.Me* and discussions of the SCARF model encourage vulnerability and collaboration.
+- **Scalability.** The results serve as onboarding material for new leaders, and adapt as the organisation changes.
 
-   * Communicate goals and pre-work requirements (15-minute recorded briefing).  
+## In practice
 
+### Preparation
 
+1. **Set up the board (async).** Prepare a digital board (for example in Miro) with sections for activities such as *Lifting our eyes* and *Decision design*. Share the pre-work, such as SCARF assessments and delegation policies, so the live sessions go faster.
+2. **Brief the team.** Explain the goals and the pre-work, for example in a recorded briefing of 15 minutes.
 
-### **Key Activities**
+### Key activities
 
-<ol>
-<li><strong>Lifting Our Eyes</strong> (90 mins live):  </li>
-</ol>
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/leadership-launch-lift.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Lifting our eyes</p>
 
-   * Discuss time allocation across *Setting Direction*, *Building Systems*, *Improving Systems*, and *Stuck in Weeds*.  
-   * Compare ideal vs. actual time distribution; identify actions to align priorities.  
-<ol>
-<li><strong>Decision Design</strong> (Async + Live Validation):  </li>
-</ol>
+Where does your time go?
 
-   * Map decisions to four tiers: *Executive*, *Leader*, *Team*, *Individual*.  
-   * Define support systems (e.g., frameworks, escalation policies).  
-<ol>
-<li><strong>Measures</strong> (Live):  </li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/leadership-launch-decide.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Decision design</p>
 
-   * Agree on metrics for continuous improvement (customer, group, team).  
-   * Stress-test metrics to avoid misuse.  
-<ol>
-<li><strong>Collaboration & SCARF Model</strong> (Live):  </li>
-</ol>
+Who decides what?
 
-   * Rank SCARF dimensions (Status, Certainty, Autonomy, Relatedness, Fairness) to understand team motivations.  
-<ol>
-<li><strong>Leadership Behaviors</strong> (Live):  </li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/leadership-launch-measure.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Measures</p>
 
-   * Define team norms for *Vibe*, *Difficulty*, *Growth*, and *Support*.  
-<ol>
-<li><strong>Communication Channels & Scheduling</strong> (Live):  </li>
-</ol>
+How do we know we improve?
 
-   * Align on tools, response times, and emergency protocols.  
-   * Schedule recurring events (e.g., strategy reviews) with clear ownership.  
+</div>
+<div class="practice-stage">
+<img src="/images/leadership-launch-scarf.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. SCARF</p>
 
+What motivates us?
 
+</div>
+<div class="practice-stage">
+<img src="/images/leadership-launch-behave.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Behaviours</p>
 
-### **Post-Workshop**
+How do we treat each other?
 
-* **Document & Share:** Convert outputs into a living document accessible via the team’s knowledge platform.  
-* **Track Actions:** Assign owners and deadlines for follow-up tasks.  
-* **Revisit:** Schedule quarterly reviews to update agreements and metrics.
+</div>
+<div class="practice-stage">
+<img src="/images/leadership-launch-communicate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Communication</p>
 
-## Media
+How and when do we talk?
 
-![](/images/OPL-leadership-launch.webp)
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/leadership-launch-lifting-our-eyes.webp" alt="Two stacked bars side by side, each in four colours with icons on the left, a compass, a gear, a wrench and weeds. The left bar, with a green tick above it, is mostly teal and blue. The right bar, with a magnifying glass above it, is mostly yellow and brown" loading="lazy">
+<div>
+
+#### 1. Lifting our eyes (90 minutes, live)
+
+Find the work that distracts leaders from enabling value creation. Discuss how you divide your time between:
+
+- **Setting direction** (the compass).
+- **Building the system** (the gear).
+- **Improving the system** (the wrench).
+- **Stuck in the weeds** (the weeds).
+
+Compare the ideal division (left) with the actual one (right), and agree on actions to close the gap.
+
+</div>
+</div>
+
+2. **Decision design** (async, then confirmed live). Map decisions to four levels: *executive*, *leader*, *team* and *individual*. Define what supports them, such as frameworks and escalation policies.
+3. **Measures** (live). Agree on metrics for continuous improvement, for customers, the group and the team. Stress-test the metrics, so they can't be misused.
+4. **Collaboration and the SCARF model** (live). Rank the SCARF dimensions (Status, Certainty, Autonomy, Relatedness and Fairness) to understand what motivates each team member.
+5. **Leadership behaviours** (live). Define team norms for *vibe*, *difficulty*, *growth* and *support*.
+6. **Communication channels and scheduling** (live). Agree on tools, response times and emergency procedures. Schedule recurring events, such as strategy reviews, each with a clear owner.
+
+### After the workshops
+
+- **Document and share.** Turn the results into a living document on the team's knowledge platform.
+- **Track actions.** Give each follow-up task an owner and a deadline.
+- **Revisit.** Schedule quarterly reviews to update the agreements and the metrics.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Leadership Launch practice with your team, customers or stakeholders.
 
-- [Leadership Launch Download](https://github.com/operationalX/organisational_methods/tree/main/Leadership%20Launch)
+- [Leadership Launch materials](https://github.com/operationalX/organisational_methods/tree/main/Leadership%20Launch) by Operational Excellence CoOp, on GitHub
+- [Moving Motivators](/practice/moving-motivators/) and [Social Contract](/practice/social-contract/)
