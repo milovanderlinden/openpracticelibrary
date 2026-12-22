@@ -3,82 +3,146 @@ title: Start At The End
 template: practice.html
 lang: en
 date: '2018-12-18T18:26:48.625000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Describe what success looks like and use this to define the goal of effort
   authors:
   - sherl0cks
   - infosec812
   - mtakane
-  tags: []
+  - milovanderlinden
+  contributors:
+  - author: sherl0cks
+    date: '2018-12-18'
+  - author: infosec812
+    date: '2018-12-18'
+  - author: mtakane
+    date: '2018-12-18'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - discovery
+  - value
+  - insight
   mobiusTag: discovery
-  icon: /images/all-icons_-start-end.webp
+  icon: /images/start-at-the-end-illustration.webp
+  jumbotronAlt: A drawn person with a green map pin above their head, at the start of a dotted path that winds up to a red flag with a yellow star; an orange arrow leads back from the flag towards the person
   area: discovery-loop-why
   people: 3+
-  time: 30 - 60 mins
+  time: 1 to 2 hours
   perspectives:
   - domain-driven-design
-  - facilitation-tips-for-remote-sessions
-  difficulty: moderate
+  difficulty: easy
+  participants:
+  - Facilitator
+  - Product Owner
+  - Business and technical sponsors
+  - Architects
   aliases:
   - /practice/visioning/
 ---
 
-## What Is
+## Introduction
 
-Start At The End is a simple exercise to identify a set of assumptions which must be tested in order achieve a long term goal. It's a rather simple exercise, which asks participants to describe what success looks like for their work, and use this to define the goal of the effort. We default to 12 months, but it can be longer or shorter. Then, the exercise asks participants to imagine all the ways their project can fail, and using the results to enumerate key questions or assumptions that must be examined at the start of the work. The technique is derived from Chapter 4 of The Sprint Book. At the end of the exercise, you will have:
+Start At The End is a quick exercise to agree on the goal of a piece of work, and to find the assumptions you need to test to get there. It comes from chapter 4 of [Sprint](https://www.thesprintbook.com), the book by Jake Knapp and others.
 
-* A shared understanding of your effort's goal.
+Participants first describe what success looks like, usually 12 months from now, though it can be longer or shorter. Then they imagine all the ways the project could fail, and use both to list the key questions and assumptions to examine at the start.
 
-* A list of key questions or assumptions that need to be examined early in the work effort in order for the team to achieve the goal.
+At the end, you have:
 
-* A prioritization of the key questions.
+- a shared understanding of the goal of your work;
+- a list of key questions and assumptions to examine early, so the team can reach that goal;
+- the key questions in order of priority.
 
-## Why Do
+## Why?
 
-* Most planning activities revolve around juggling a "shopping list of features," as Gojko Adzic calls them in [Impact Mapping](/practice/impact-mapping/). Even though the features are delivered, often the business objective is not achieved. Start At The End gives us a light weight approach to put the business value at the center of our work and make sure that assumptions that could lead to failure are clearly identified for examination.
+- **Value at the centre:** most planning juggles a "shopping list of features", as Gojko Adzic calls it in [Impact Mapping](/practice/impact-mapping/). The features get delivered, but often the business objective is not achieved. Start At The End puts business value at the centre, and makes the assumptions that could lead to failure visible.
+- **Quick and easy:** it's easy to facilitate, and often gives great results. That makes it a good choice for new facilitators, or when time is short.
+- **A shared picture of success:** the team imagines together what the future looks like when they succeed.
+- **Learning from fear:** many teams never talk about failure. It's surprising how much you learn about a domain by letting people share their fears.
 
-* Start At The End is really easy and quick to facilitate, but often yields great results. It's a great technique for those new to facilitating workshops or sessions that are short on time.
+## In practice
 
-* This activity helps you and your team envision what the future will look like when you will reach success.
+You need no preparation from participants. Sticky notes and markers help if you want people to write on their own first, and then present.
 
-## How To
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/start-at-the-end-success.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Success</p>
 
-### Tips
-* When defining what success looks like, it may be helpful to focus on goal setting from the perspective of the customer and business.  Identify what value or success looks likes for your customer.  Then define what value you are looking to achieve for your business.  
+What does it look like?
 
-* The technique forces participants to think about failure, which many teams never do. It's surprising how much you can learn about a domain just by getting participants to share their fears. 
+</div>
+<div class="practice-stage">
+<img src="/images/start-at-the-end-failure.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Failure</p>
 
-* It's easy to communicate the results of the session in slide ware and project rooms. We'd recommend keeping the results up in the project space throughout your effort.
+What could go wrong?
 
-### Who do you need?
-* Facilitator
-* Product Owner
-* Project Sponsor, both technical and business
-* Architects
+</div>
+<div class="practice-stage">
+<img src="/images/start-at-the-end-questions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Questions</p>
 
-### Suggested Time
-* 1-2 hours. The session can be done without any participant prep.
+What must we know?
 
-### Difficulty
-* Facilitator: Easy
-* Participants: Easy
+</div>
+<div class="practice-stage">
+<img src="/images/start-at-the-end-assumptions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Assumptions</p>
 
-### Facilitation Materials Needed
-* None required, but 3x5 sticky notes with markers can be useful if you want participants to jot their notes down independently and then present back.
+What do we believe?
 
-### How does it fit?
-* Typically done in the Why area of the Discovery of the Open Practice Library
+</div>
+<div class="practice-stage">
+<img src="/images/start-at-the-end-prioritise.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Prioritise</p>
 
-## Media
+What first?
 
-![](/images/Discovery%20-%20Start%20At%20The%20End%20-%20Open%20Practice%20Library.webp)
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Imagine success.** Ask: "It's 12 months from now, and this initiative has been wildly successful. What does that look like?" Look at it from the customer's point of view first, then from the business's.
+2. **Imagine failure.** Ask: "It's 12 months from now, and this initiative has been a total failure. What happened?"
+3. **List the questions.** Based on the success and failure stories, ask: what do we need to know to make sure we succeed? Write down the questions that uncover unknowns and uncertainties.
+4. **List the assumptions.** Which beliefs are you relying on that you haven't yet checked? Write them down as assumptions to verify.
+5. **Prioritise.** Choose the questions and assumptions to tackle first, for example with [dot voting](/practice/dot-voting/).
+
+</div>
+
+<div class="practice-example">
+<img src="/images/start-at-the-end-board-drawing.webp" alt="A drawn board in four parts: top left green, with a flag, a star and green sticky notes; top right red, with a warning sign and pink notes; bottom left blue, with a question mark and blue notes; bottom right yellow, with an exclamation mark and yellow notes; red voting dots on some notes" loading="lazy">
+<div class="practice-example__body">
+
+### The board
+
+Divide a wall or a digital board into four areas: success, failure, questions and assumptions. Fill the top two first, then use them to fill the bottom two. Dots show which questions and assumptions the team will tackle first.
+
+Keep the board up in the team space throughout the work. You can also use the goal as the start of [Target Outcomes](/practice/target-outcomes/) or an [Impact Map](/practice/impact-mapping/).
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/start-at-the-end-board-template.webp" alt="A screenshot of the Open Practice Library's digital Start at the End board, with the steps, hints and tips and materials on the left, and areas for success, failure, questions and assumptions" loading="lazy">
+<div class="practice-example__body">
+
+### The digital template
+
+The Open Practice Library's board for remote sessions has the steps and tips on the left, and room for success, failure, questions and assumptions on the right. A copy is available on [Miroverse](https://miro.com/miroverse/start-at-the-end/). See also the [tips for remote sessions](/blog/facilitation-tips-for-remote-sessions/).
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Start At The End practice with your team, customers or stakeholders.
 
-- [The Sprint Book](https://www.thesprintbook.com)
-- [Double Diamond Design Model](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)
-- [Why and How Visioning Works](https://www.zingtrain.com/content/why-and-how-visioning-works)
-- [Remote Facilitation Tips](/blog/facilitation-tips-for-remote-sessions/)
-- [Miroverse template](https://miro.com/miroverse/start-at-the-end/)
+- [Sprint](https://www.thesprintbook.com), the book by Jake Knapp, John Zeratsky and Braden Kowitz
+- [How to apply a design thinking, HCD, UX or any creative process from scratch](https://web.archive.org/web/20261124183404/https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812), about the Double Diamond (archived copy)
+- [Why and how visioning works](https://www.zingtrain.com/content/why-and-how-visioning-works) on ZingTrain
+- [Start at the End template](https://miro.com/miroverse/start-at-the-end/) on Miroverse
+- [Backcasting / Pre-mortem](/practice/backcasting-pre-mortem-premortem/)
