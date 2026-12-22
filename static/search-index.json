@@ -2175,10 +2175,12 @@
       "path": "/practice/off-boarding/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "delivery"
       ],
-      "icon": "/images/axel-ahoi-hjeesk4ksds-unsplash.webp",
+      "icon": "/images/offboarding-illustration.webp",
       "people": "1+",
+      "time": "1 to 2 hours, every 1 to 3 weeks",
       "difficulty": "moderate"
     },
     {
