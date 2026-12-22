@@ -1708,16 +1708,16 @@
     },
     {
       "title": "Lean Value Tree",
-      "subtitle": "A simple tool to align people and initiatives across all levels of the business",
+      "subtitle": "A simple tool to align people and initiatives across all levels of the business.",
       "slug": "lean-value-tree",
       "path": "/practice/lean-value-tree/",
       "mobiusTag": "discovery",
       "tags": [
         "value"
       ],
-      "icon": "/images/lean-value-tree-2.webp",
+      "icon": "/images/lean-value-tree-illustration.webp",
       "people": "4+",
-      "time": "1hr+",
+      "time": "1 hour or more",
       "difficulty": "moderate"
     },
     {
