@@ -3,128 +3,147 @@ title: Open Leader Persona
 template: practice.html
 lang: en
 date: '2023-07-25T12:30:58.266000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: ' Identify the mindset, challenges, behaviours, and strengths of open leaders'
+  subtitle: 'Identify the mindset, challenges, behaviours, and strengths of open leaders'
   authors:
   - shabnoorshah
   - maryprovinciatto
   - jordiolive
   - kattekrab
+  - milovanderlinden
+  contributors:
+  - author: shabnoorshah
+    date: '2023-07-25'
+  - author: maryprovinciatto
+    date: '2023-07-25'
+  - author: jordiolive
+    date: '2023-07-25'
+  - author: kattekrab
+    date: '2023-07-25'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - learn
   mobiusTag: foundation
-  icon: /images/screenshot-2023-07-25-at-14.32.05.webp
-  people: '2'
-  time: 25mins+
+  icon: /images/open-leader-persona-illustration.webp
+  jumbotronAlt: A drawn persona card with a portrait and four sections marked with a light bulb, a mountain with a flag, a speech bubble and a star, each holding sticky notes; around it five round icons for transparency, inclusivity, community, collaboration and adaptability
+  people: 3+
+  time: 25 minutes or more
   difficulty: easy
-  participants: []
+  participants:
+  - Leaders and aspiring leaders
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-T﻿his practice invites participants to collectively create an "Open Leader Persona" that reflects the mindset, challenges, behaviors, and strengths of an open leader. The objective is to create a collective understanding of what it means to embody the five characteristics of open leadership 
+In this practice, a group creates an **Open Leader Persona** together: a picture of what an open leader thinks, the challenges they face, how they behave, and their strengths. The goal is a shared understanding of what it means to live the five characteristics of open leadership:
 
-<ol>
-<li>transparency</li>
-<li>inclusivity</li>
-<li>community</li>
-<li>collaboration</li>
-<li>adaptability</li>
-</ol>
+<div class="practice-example practice-example--wide">
+<img src="/images/open-leader-persona-characteristics.webp" alt="Five drawn round icons in a row: a window, a heart, a group of people, two overlapping circles, and a circular arrow" loading="lazy">
+<div>
 
-Through group collaboration, participants jointly construct a persona that encapsulates an open leader's mindset, challenges they might face, behaviours they exhibit, and outline their strengths.
+#### Five characteristics
 
-By reflecting on each of the five characteristics, and developing a persona, participants collaboratively develop a clear understanding of what it means to embody these traits. 
+From left to right: **transparency** (the window), **inclusivity** (the heart), **community** (the group), **collaboration** (the overlapping circles) and **adaptability** (the circular arrow).
 
-The exercise aims to empower participants to apply these principles in their leadership roles, fostering a culture of inclusivity, collaboration, and continuous improvement within their organisation. This will help them to drive positive change and nurture a more transparent and collaborative work environment.
+</div>
+</div>
 
-## Why Do
+By reflecting on each characteristic while building the persona, participants get a clear picture of what these traits look like in practice. That helps them apply the principles in their own leadership, and build a culture of inclusivity, collaboration and continuous improvement in their organization.
 
-The "Open Leader Persona Practice" is conducted for several important reasons:
-<ol>
-<li>Create a Shared Understanding: By collaboratively developing the "Open Leadership Persona," participants contribute to a shared understanding of what it means to be an open leader. This shared vision promotes alignment and consistency in leadership practices within the organization.</li>
-<li>Encourage Application of Open Leadership Principles: The exercise empowers participants to apply the principles of open leadership in their own leadership roles. By creating a persona that embodies these traits, participants are inspired to emulate open leadership behaviors and foster a more inclusive and collaborative work environment.</li>
-<li>Foster Collaborative Problem-Solving: Through group discussions and brainstorming, the exercise encourages collaborative problem-solving. Participants work together to identify challenges and potential solutions, leveraging diverse perspectives for more comprehensive and innovative outcomes.</li>
-<li>Strengthen Organizational Culture: The exercise promotes the integration of open leadership principles into the organization's culture. It emphasizes transparency, inclusivity, and collaboration as essential values, contributing to a more positive and cohesive work environment.</li>
-<li>Empower Participants: By actively involving participants in the creation of the "Open Leadership Persona," the exercise empowers them to take ownership of open leadership principles. Participants feel more accountable for implementing positive changes in their leadership styles and team dynamics.</li>
-<li>Drive Continuous Improvement: The exercise reinforces the idea of continuous improvement. As participants identify challenges and behaviors, they are encouraged to seek opportunities for growth and adaptability in their leadership roles.</li>
-<li>Inspire Positive Change: Through the creation of actionable personas, the exercise inspires participants to take concrete steps towards becoming open leaders. It motivates them to lead with transparency, empathy, and inclusivity, ultimately driving positive change within the organization.</li>
-</ol>
+## Why?
 
-## How To
+- **A shared understanding** of what it means to be an open leader, which brings alignment and consistency in how people lead.
+- **Applying the principles:** a concrete persona inspires participants to show the same behaviours in their own roles.
+- **Solving problems together:** discussing challenges and possible solutions draws on diverse perspectives.
+- **A stronger culture:** it makes transparency, inclusivity and collaboration explicit values of the organization.
+- **Ownership:** participants who build the persona feel more responsible for putting it into practice.
+- **Continuous improvement:** naming challenges and behaviours shows where leaders can still grow.
 
-Open Leader Persona Practice Instructions:
+## In practice
 
-Step 1: Set Up the Flip Chart
+<div class="practice-example">
+<img src="/images/open-leader-persona-canvas.webp" alt="A drawn persona canvas: a portrait in a dashed frame at the top left, a green section with a light bulb at the top right, and three bands below marked with a mountain with a flag, a speech bubble and a star, each with sticky notes" loading="lazy">
+<div>
 
-<ol>
-<li>Prepare a flip chart with the following headings: "Open Leader Persona."</li>
-<li>Create four workspaces under the respective headings: "Mindset," "Challenges," "Behaviors," and "Strengths."</li>
-</ol>
+#### The canvas
 
-Step 2: Explore Open Leader Characteristics
+A portrait of the open leader, with four sections:
 
-<ol>
-<li>Begin the practice by outlining the five characteristics of open leadership; transparency, inclusivity, community, collaboration, and adaptability.</li>
-<li>Highlight the importance of fostering a collaborative and transparent leadership style that embraces inclusivity and continuous improvement.</li>
-</ol>
+- **Mindset** (the light bulb, green)
+- **Challenges** (the mountain, pink)
+- **Behaviours** (the speech bubble, blue)
+- **Strengths** (the star, yellow)
 
-Step 3: Create the Persona as a Group
+</div>
+</div>
 
-<ol>
-<li>Invite participants to work together as a group to jointly create the "Open Leader Persona."</li>
-<li>Explain that they will collectively capture their understanding of an open leader's mindset, challenges they might face, behaviours they exhibit, and their strengths in these roles.</li>
-</ol>
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/open-leader-persona-set-up.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Set up</p>
 
-Step 4: Fill in the Mindset Section
+The canvas.
 
-<ol>
-<li>Start with the "Mindset" section and ask participants to share their insights and understanding of the mindset an open leader should possess.</li>
-<li>Encourage them to discuss qualities such as empathy, adaptability, openness to feedback, and a commitment to collaboration.</li>
-<li>Facilitate a group discussion to reach a consensus and record their agreed-upon points under the "Mindset" heading.</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/open-leader-persona-five.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Introduce</p>
 
-Step 5: Explore the Challenges Faced
+The five characteristics.
 
-<ol>
-<li>Move on to the "Challenges" section and prompt participants to identify the challenges an open leader might encounter.</li>
-<li>Discuss potential obstacles, such as managing diverse perspectives, navigating organizational resistance to change, or fostering a culture of open communication.</li>
-<li>Encourage participants to share real-world examples or experiences related to open leadership challenges.</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/open-leader-persona-mindset.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Mindset</p>
 
-Step 6: Define Behaviours of an Open Leader
+How do they think?
 
-<ol>
-<li>Proceed to the "Behaviours" section and ask participants to brainstorm the specific behaviours an open leader would exhibit.</li>
-<li>Discuss behaviours like active listening, encouraging diverse input, promoting transparency, and giving credit to team members.</li>
-<li>Encourage participants to draw from the workshop learnings and share practical examples of these behaviours in action.</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/open-leader-persona-challenges.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Challenges</p>
 
-Step 7: Identify Strengths of an Open Leader
+What do they face?
 
-<ol>
-<li>Finally, focus on the "Strengths" section and invite participants to list the strengths an open leader possesses.</li>
-<li>Discuss attributes such as adaptability, resilience, visionary thinking, and the ability to build strong relationships.</li>
-<li>Encourage participants to recognize these strengths in themselves and in others they admire as open leaders.</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/open-leader-persona-behaviours.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Behaviours</p>
 
-Step 8: Review and Finalise
+What do they do?
 
-<ol>
-<li>Once the group has collaboratively filled in each section, review the "Open Leadership Persona" together.</li>
-<li>Discuss any additional insights, refinements, or adjustments that the group deems necessary to accurately capture the essence of an open leader.</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/open-leader-persona-strengths.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Strengths</p>
 
-Step 9: Concluding Remarks
+What are they good at?
 
-<ol>
-<li>Conclude the practice by thanking participants for their active participation in creating the "Open Leader Persona."</li>
-<li>Emphasise the importance of embracing open leadership principles and applying them to foster an inclusive, collaborative, and empowering work environment.</li>
-<li>Encourage participants to apply the learnings from the exercise in their leadership roles to drive positive change and promote a culture of open leadership within the organisation.</li>
-</ol>
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Set up the canvas.** On a flip chart or digital whiteboard, draw the persona with a portrait and four sections: mindset, challenges, behaviours and strengths.
+2. **Introduce the five characteristics.** Explain transparency, inclusivity, community, collaboration and adaptability, and why a collaborative, transparent and inclusive way of leading matters.
+3. **Build the persona together.** Explain that the group will capture, together, an open leader's mindset, the challenges they may face, their behaviours and their strengths.
+4. **Mindset.** Ask what mindset an open leader has, for example empathy, adaptability, openness to feedback and a commitment to collaboration. Discuss until the group agrees, and write down the points.
+5. **Challenges.** Ask what challenges an open leader may meet, such as managing diverse perspectives, resistance to change, or building a culture of open communication. Invite real examples.
+6. **Behaviours.** Brainstorm what an open leader does, such as active listening, asking for diverse input, being transparent and giving credit to others. Ask for practical examples.
+7. **Strengths.** List the strengths of an open leader, such as adaptability, resilience, vision and building strong relationships. Ask people to recognize these strengths in themselves and in leaders they admire.
+8. **Review.** Look at the whole persona together, and refine it where needed.
+9. **Close.** Thank everyone, and encourage them to apply what they learned in their own roles.
+
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Open Leader Persona practice with your team, customers or stakeholders.
 
-- [Characteristics of Open Leadership](https://theopenorganization.org/definition/open-leadership-definition/)
+- [Characteristics of open leadership](https://theopenorganization.org/definition/open-leadership-definition/) by The Open Organization
+- [Open Leadership Mindset](/practice/open-decision-making/)
+- [User Persona](/practice/user-persona/)

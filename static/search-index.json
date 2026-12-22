@@ -2256,16 +2256,17 @@
     },
     {
       "title": "Open Leader Persona",
-      "subtitle": " Identify the mindset, challenges, behaviours, and strengths of open leaders",
+      "subtitle": "Identify the mindset, challenges, behaviours, and strengths of open leaders",
       "slug": "open-leader-persona",
       "path": "/practice/open-leader-persona/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "learn"
       ],
-      "icon": "/images/screenshot-2023-07-25-at-14.32.05.webp",
-      "people": "2",
-      "time": "25mins+",
+      "icon": "/images/open-leader-persona-illustration.webp",
+      "people": "3+",
+      "time": "25 minutes or more",
       "difficulty": "easy"
     },
     {
