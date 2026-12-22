@@ -26,6 +26,8 @@ SRCSET = re.compile(r'(\ssrcset=["\'])([^"\']*)')
 CSS_URL = re.compile(r'(url\((?:["\']|&quot;|&#x27;)?)' + ROOT_PATH)
 # <meta http-equiv="refresh" content="0; url=/...">
 REFRESH = re.compile(r'(;\s*url=)' + ROOT_PATH)
+# the script in Zola's redirect page for an alias
+REDIRECT_TARGET = re.compile(r'(const target = ")' + ROOT_PATH)
 # JSON string values and string literals in scripts that start with a root-relative path.
 STRING = re.compile(r'(["`])' + r"/(?=(?:images|practice|tags|downloads|blog|page|learn|perspective|search-index)\b)")
 
@@ -36,6 +38,7 @@ def rebase_html(text: str, prefix: str) -> str:
         lambda m: m.group(1) + SRCSET_ENTRY.sub(rf"\1{prefix}/", m.group(2)), text
     )
     text = CSS_URL.sub(rf"\1{prefix}/", text)
+    text = REDIRECT_TARGET.sub(rf"\1{prefix}/", text)
     return REFRESH.sub(rf"\1{prefix}/", text)
 
 
