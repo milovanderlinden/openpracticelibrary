@@ -3660,14 +3660,18 @@
     },
     {
       "title": "Weighted Shortest Job First",
-      "subtitle": "Practice for quantitatively assessing and agreeing backlog prioritisation",
+      "subtitle": "Assess and agree on the priority of backlog items, based on numbers.",
       "slug": "weighted-shortest-job-first",
       "path": "/practice/weighted-shortest-job-first/",
       "mobiusTag": "options",
       "tags": [
-        "insight"
+        "insight",
+        "options",
+        "value"
       ],
-      "icon": "/images/wsjf_original.webp",
+      "icon": "/images/weighted-shortest-job-first-illustration.webp",
+      "people": "3 to 10",
+      "time": "1 to 2 hours",
       "difficulty": "moderate"
     },
     {
