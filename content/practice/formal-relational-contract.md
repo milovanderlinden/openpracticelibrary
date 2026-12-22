@@ -3,63 +3,136 @@ title: Formal Relational Contract
 template: practice.html
 lang: en
 date: '2021-09-30T13:21:54.557000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Govern highly complex relationships that demand collaboration and flexibility which exist in an ecosystem
   authors:
   - sot015
+  - milovanderlinden
+  contributors:
+  - author: sot015
+    date: '2021-09-30'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
   - validate
   mobiusTag: discovery
-  icon: /images/screenshot-2021-09-30-at-15.23.12.webp
+  icon: /images/formal-relational-contract-illustration.webp
+  jumbotronAlt: A drawn contract with a heart and a green seal in the middle, linked to four groups of people in yellow, purple, pink and blue circles around it
   people: 2+
-  participants: []
+  participants:
+  - Representatives of each party in the ecosystem
 ---
 
-## What Is
+## Introduction
 
-The formal relational contract is a new approach to contracts. It is an approach to govern the highly complex relationships that demand collaboration and flexibility which exist in an ecosystem. Transactional (legal) contracts are still relevant but do not cover all required parts which are essential for collaboration based on transparency and trust. We believe collaboration, building an ecosystem as we do more and more does not fit in a transactional contract but actually needs a formal (written) relational contract.
+A formal relational contract is a new approach to contracts. It governs complex relationships that need collaboration and flexibility, such as the relationships between the parties in an ecosystem.
 
-## Why Do
+Traditional, transactional (legal) contracts are still relevant, but they don't cover everything that collaboration based on transparency and trust needs. Collaborating and building an ecosystem, as we do more and more, doesn't fit in a transactional contract. It needs a formal, written, relational contract.
 
-Different parties of an ecosystem (2 or more players involved) are often struggling to smoothly find a way of going along, determining their operating model, defining rules of engagement. The formal relational contract is the key to smooth out the collaboration and have the right level of trust and transparency between individual parties of the ecosystem.
+<div class="practice-example practice-example--wide">
+<img src="/images/formal-relational-contract-relational.webp" alt="Two cards. On the left, a contract above two people with a row of coins between them, joined by a dashed line. On the right, four groups of people in coloured circles around a heart, joined to it and to each other by a dashed circle" loading="lazy">
+<div>
 
-![Leaders are catalysts, turning shared purpose into shared results](/images/screenshot-2021-09-30-at-15.29.48.webp)
+#### Transactional and relational
 
-## How To
+A transactional contract describes what each party delivers and what it costs. A relational contract adds how the parties will work together: their shared vision, the principles they live by, and how they keep the relationship healthy as things change.
 
-The 7 steps towards building a formal relational contract are:
+The approach is described in the Harvard Business Review article [A New Approach to Contracts](https://hbr.org/2019/09/a-new-approach-to-contracts) (2019).
 
-1 - [Social Contract](/practice/social-contract/). A way to enable team autonomy and self accountability. The foundation for feeling safe.
+</div>
+</div>
 
-![Social Contract](/images/screenshot-2021-09-30-at-15.39.55.webp)
+## Why?
 
-2- A foundation based on trust. Being transparent on aspirations, individual goals and concerns. Having multi-level relationships between parties.
+Parties in an ecosystem, two or more, often struggle to find a smooth way of working together, to agree on an operating model and to set rules of engagement. A formal relational contract helps them:
 
-![Foundation based on trust](/images/screenshot-2021-09-30-at-15.40.06.webp)
+- **work together smoothly**, with clear agreements on how they collaborate;
+- **build trust and transparency** between the individual parties;
+- **solve problems jointly** instead of negotiating against each other;
+- **adapt to change**, because the contract includes ways to deal with a new reality;
+- **share purpose and results:** leaders act as catalysts that turn a shared purpose into shared results.
 
-3- Set vision & goals for the ecosystem. Define a vision as well as desired outcomes, goals and tactical, measurable objectives. We use the [Start at the End](/practice/start-at-the-end/) exercise to support us.
+## In practice
 
-![Set Joint vision & Goals](/images/screenshot-2021-09-30-at-15.40.12.webp)
+There are seven steps towards a formal relational contract:
 
-4- Adhere to the guiding principles: reciprocity, autonomy, honesty, loyalty, equity, and integrity. All parties share their interpretations of the guiding principles.
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/formal-relational-contract-social.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Social contract</p>
 
-![Adhere to guiding principles](/images/screenshot-2021-09-30-at-15.40.20.webp)
+The foundation for feeling safe.
 
-5 - Terms & Conditions to align to the defined principles. Responsibilities, pricing and metrics for example. Using the foundation this should be a joint problem solving exercise instead of a negotiation.
+</div>
+<div class="practice-stage">
+<img src="/images/formal-relational-contract-trust.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. A foundation of trust</p>
 
-![Terms & Conditions](/images/screenshot-2021-09-30-at-15.40.29.webp)
+Be open about aspirations, goals and concerns.
 
-6 - Establish governance mechanisms (on top of T&C). Eg. governance teams, for example relationship, excellence, sustainability and best-value teams. Sustainability teams could for example accommodate scope updates, the new reality.
+</div>
+<div class="practice-stage">
+<img src="/images/formal-relational-contract-vision.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Vision and goals</p>
 
-![Establish Governance Mechanisms](/images/screenshot-2021-09-30-at-15.40.37.webp)
+Agree on a shared vision and measurable objectives.
 
-7 - Consolidate all learnings in a canvas for an overview. Do not forget to iterate the individual elements. For example regularly revisit individual goals, concerns, processes as well as joint-goals, etc.
+</div>
+<div class="practice-stage">
+<img src="/images/formal-relational-contract-principles.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Guiding principles</p>
 
-![Multi-party formal relational contract](/images/screenshot-2021-09-30-at-15.40.48.webp)
+Reciprocity, autonomy, honesty, loyalty, equity and integrity.
+
+</div>
+<div class="practice-stage">
+<img src="/images/formal-relational-contract-terms.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Terms and conditions</p>
+
+Align responsibilities, pricing and metrics with the principles.
+
+</div>
+<div class="practice-stage">
+<img src="/images/formal-relational-contract-governance.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Governance</p>
+
+Set up the teams and mechanisms that keep it on track.
+
+</div>
+<div class="practice-stage">
+<img src="/images/formal-relational-contract-canvas-step.webp" alt="" loading="lazy">
+<p class="practice-stage__label">7. Consolidate</p>
+
+Bring everything together on one canvas, and keep iterating.
+
+</div>
+</div>
+
+1. **Social contract.** Start with a [Social Contract](/practice/social-contract/): a way to enable team autonomy and accountability. It is the foundation for feeling safe.
+2. **A foundation of trust.** Be transparent about aspirations, individual goals and concerns. Build relationships between the parties at several levels.
+3. **A shared vision and goals.** Define a vision for the ecosystem, the outcomes you want, goals, and tactical, measurable objectives. The [Start at the End](/practice/start-at-the-end/) exercise helps here.
+4. **Guiding principles.** Commit to the guiding principles: reciprocity, autonomy, honesty, loyalty, equity and integrity. Every party shares how it interprets each principle.
+5. **Terms and conditions.** Align the terms and conditions with the principles: responsibilities, pricing and metrics, for example. With the foundation in place, this becomes joint problem solving instead of a negotiation.
+6. **Governance mechanisms.** Set up governance on top of the terms and conditions, for example teams for the relationship, for excellence, for sustainability and for best value. A sustainability team could, for example, handle changes in scope when reality changes.
+7. **Consolidate.** Bring everything you learned together on one canvas, for an overview. Keep iterating on each element: regularly revisit individual goals, concerns and processes, and the shared goals.
+
+<div class="practice-example practice-example--wide">
+<img src="/images/formal-relational-contract-canvas.webp" alt="A canvas with four coloured party squares at the top left, five coloured bands stacked on top of each other, each with a row of sticky notes under it, and a grey signing area on the right with a contract and a green seal" loading="lazy">
+<div>
+
+#### The multi-party canvas
+
+The finished canvas shows all parties at the top left and, from the bottom up, the foundation of trust, the vision and goals, the guiding principles, the terms and conditions, and the governance mechanisms. A signing area on the side holds the social contract that every party signs.
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Formal Relational Contract practice with your team, customers or stakeholders.
 
-- [The source for this Open Practice](https://hbr.org/2019/09/a-new-approach-to-contracts)
+- [Harvard Business Review: A New Approach to Contracts](https://hbr.org/2019/09/a-new-approach-to-contracts)
+- [Social Contract](/practice/social-contract/)
+- [Start at the End](/practice/start-at-the-end/)
