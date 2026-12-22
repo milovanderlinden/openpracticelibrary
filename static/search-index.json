@@ -1754,16 +1754,17 @@
     },
     {
       "title": "Limit Work in Progress",
-      "subtitle": "Pipes that aren't clogged increase the flow through the system",
+      "subtitle": "Pipes that aren't clogged increase the flow through the system.",
       "slug": "limit-work-in-progress",
       "path": "/practice/limit-work-in-progress/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "delivery"
       ],
-      "icon": "/images/valves.webp",
-      "people": "1",
-      "time": "0",
+      "icon": "/images/limit-work-in-progress-illustration.webp",
+      "people": "1+",
+      "time": "Ongoing, reviewed at the end of each sprint",
       "difficulty": "moderate"
     },
     {
