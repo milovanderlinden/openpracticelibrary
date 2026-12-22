@@ -1,0 +1,17 @@
+{# A practice with translations (<slug>.<lang>.md next to it): links to each language, by its own name #}
+{% if page.translations and page.translations | length > 1 %}
+<nav class="practice-languages" aria-label="{{ i18n.practice_languages }}">
+  <ul class="practice-languages__list">
+    {% for translation in page.translations | sort(attribute="lang") %}
+    {% set name = config.extra.language_names[translation.lang] | default(value=translation.lang) %}
+    <li>
+      {% if translation.lang == page.lang %}
+      <span class="practice-languages__current" aria-current="page" lang="{{ translation.lang }}">{{ name }}</span>
+      {% else %}
+      <a class="practice-languages__link" href="{{ translation.permalink | safe }}" hreflang="{{ translation.lang }}" lang="{{ translation.lang }}">{{ name }}</a>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}

@@ -3,108 +3,162 @@ title: Meditation
 template: practice.html
 lang: en
 date: '2020-06-24T02:33:44.915000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Generate positive emotions for the team and help to develop an empathetic mindset towards team members
+  subtitle: Generate positive emotions for the team and help to develop an empathetic mindset towards team members.
   authors:
   - maggieperera
+  - milovanderlinden
+  contributors:
+  - author: maggieperera
+    date: '2020-06-24'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/meditation-jpg.webp
+  icon: /images/meditation-illustration.webp
+  jumbotronAlt: A drawn person sits cross-legged with a pink heart on their chest, with warm yellow rings spreading out to four team members around them
   participants:
   - The team
-  jumbotron: /images/virtual-meditation.webp
+  - Facilitator
   area: foundation-culture-and-collaboration
   people: 2+
-  time: '15 minutes '
-  perspectives: []
+  time: 10-15 minutes
   difficulty: easy
-  jumbotronAlt: Help to develop an empathetic mindset towards team members
 ---
 
-## What Is
+## Introduction
 
-This practice consists of a meditation of 10 minutes based, on the Metta Bhavana Buddhist practice, that can help to develop an empathetic mindset towards team members, calm thoughts, stimulate positive emotions, reduce the level of stress, and relieve anxiety. The most common form of the practice is in five stages, each of which should last about 2 minutes for a beginner.
+This practice is a 10-minute meditation based on the Buddhist practice of Metta Bhavana (loving-kindness). It can help to develop an empathetic mindset towards team members, calm thoughts, stimulate positive emotions, reduce stress and relieve anxiety. The most common form has five stages, each lasting about 2 minutes for a beginner.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/meditation-jpg.webp" alt="A photo of a woman meditating at her desk with her eyes closed and her hands resting on her knees, next to a laptop and a notebook" loading="lazy">
+<div>
 
-We value individuals and interactions over processes and tools, so we provide tools for team members to improve their interactions. Sometimes, because of daily work, misunderstandings may arise in the team, as well as lack of integration, so we need to help generate empathy and positive emotions within the team. It is suggested to do this practice before the start of a retrospective, so that people will be more receptive, empathetic, and calm.
+#### Ten minutes before the retrospective
 
-## How To
+A short meditation before a retrospective helps people arrive calm, receptive and empathetic.
 
-### Steps
-Invite the group to a 10-minutes meditation to generate positive emotions for the team.
+</div>
+</div>
 
-Explain that this practice will have 5 stages of 2 minutes each:
+## Why?
 
-<ol>
-<li>Self</li>
-<li>Friend</li>
-<li>Neutral person</li>
-<li>Difficult person</li>
-<li>Everyone in the team.</li>
-</ol>
+We value individuals and interactions over processes and tools, so we give team members tools to improve their interactions. Daily work sometimes leads to misunderstandings in the team, or to a lack of integration. Then we need to help generate empathy and positive emotions within the team.
 
-It is usually best to choose the people for the stages before you begin the meditation. So, ask the participants to choose three team members in their minds:
+Do this practice before the start of a [retrospective](/practice/retrospectives/), so people are more receptive, empathetic and calm.
 
-* The first must be the person who they get along with best. It can be someone they consider their friend.
-* The second person is someone neutral, preferably someone you have some contact with but for whom you have no particular feelings of like or dislike. It may be the person with whom you have the least contact on the team.
-* Finally, the third person will be the team member they dislike the most; someone with whom they may have had a problem or disagreement: Someone who can be difficult to work with. Also bear in mind that well-wishing does not necessarily imply approval of any of their specific behaviours.
+## In practice
 
-Give some recommendations:
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/meditation-self.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Self</p>
 
-* In each stage, to generate positive emotions, use phrases to focus your intention, such as:
-  * may I be happy
-  * may you be well
-  * may she be free from suffering
-  * may he make progress
-* Using memories, such as reconnecting with times when you were experiencing an attitude of loving-kindness in the past.
-* Using imagination, for example, to imagine people being happy or well or to include them in warm rays of light.
-* Attending to sensations in your body associated with loving- kindness, for example, openness, warmth, and relaxation.
+Kindness to yourself.
 
-Make sure everyone is seated comfortably.
+</div>
+<div class="practice-stage">
+<img src="/images/meditation-friend.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Friend</p>
 
-Set a timer for 2 minutes and repeat 5 times, the use of a meditation app is recommended (e.g. Insight Timer; it has a timer with programmable meditation bells).
+Who you get along with best.
 
-Ask participants to close their eyes and focus on their breath. Have them inhale through their nose and exhale through their mouth slowly.
+</div>
+<div class="practice-stage">
+<img src="/images/meditation-neutral.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Neutral person</p>
 
-Start to guide the meditation. This is an example:
+No strong feelings either way.
 
-*Begin the practice by acknowledging your current emotional state, whatever this is. Then, it is helpful to search for any elements of kindness, appreciation, or well-wishing and to dwell on them with a view that helps them enhance.*
+</div>
+<div class="practice-stage">
+<img src="/images/meditation-difficult.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Difficult person</p>
 
-* *1st stage: Self. Generate a feeling of loving-kindness towards yourself. Start by becoming aware of yourself and focusing on feelings of peace, calm, and tranquility. Then, let these grow in feelings of strength and confidence and develop as love within your heart. You can use an image, like a golden light flooding into your body, or a phrase such as ‘may I be well and happy’, which you can repeat to yourself. These are ways of stimulating the feeling of loving-kindness for yourself.*
+Someone hard to work with.
 
-* *2nd stage: Friend. Bring them to mind as vividly as you can, and think of him/her good qualities. Feel your connection with your friend, and your loving he/she, and encourage these to grow by repeating ‘may he/she be well; may he/she be happy’ quietly to yourself. You can also use an image, such as a shining light from your heart into him/her. You can use these techniques — a phrase or an image — in the next two stages as well.*
+</div>
+<div class="practice-stage">
+<img src="/images/meditation-everyone.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Everyone</p>
 
-* *3rd stage: Neutral person. Now extend your well-wishing and loving-kindness towards a ‘neutral’ person, preferably someone you have some contact with but for whom you have no particular feelings of like or dislike, this may be someone you do not know well but see around: "May he/she be happy, may she/he be well".*
+The whole team.
 
-* *4th stage: Difficult person. Include in your loving-kindness a person you dislike or currently have difficulty with: "May he/she be happy, may she/he be well". Trying not to get caught up in any feelings of hatred, think of him/her positively, and send your positive emotions to him/her as well.*
+</div>
+</div>
 
-* *5th stage: Everyone. First equalize your well-wishing across all four people so far: yourself, the friend, neutral person, and difficult person. Then gradually extend the well-wishing to include all members of the team. Have a sense of waves of loving-kindness spreading from your heart to the team: May we be happy, may we be well.*
+### Prepare
 
-*Then, gradually relax out of meditation, and bring the practice to an end.*
+<div class="practice-steps">
 
-When 10 minutes are over carry on with your sprint ceremonies.
+1. **Invite the team.** Invite the group to a 10-minute meditation to generate positive emotions for the team.
+2. **Explain the five stages.** The meditation has five stages of 2 minutes each: self, friend, neutral person, difficult person, and everyone in the team.
+3. **Choose three people.** Choose the people for the stages before you begin, so minds don't wander during the meditation. Ask participants to think of three team members, see the panel below.
+4. **Give some tips.** In each stage, participants can generate positive emotions with:
+   - **Phrases** that focus the intention, such as "may I be happy", "may you be well", "may they be free from suffering" or "may they make progress".
+   - **Memories,** reconnecting with times when they felt loving-kindness in the past.
+   - **Imagination,** for example picturing people being happy and well, or bathed in warm rays of light.
+   - **Body sensations** that go with loving-kindness, such as openness, warmth and relaxation.
+5. **Get comfortable.** Make sure everyone is seated comfortably.
+6. **Set a timer.** Set a timer for 2 minutes and repeat it five times. A meditation app with programmable meditation bells, such as Insight Timer, works well.
 
-The short version may include only 3 stages:
+</div>
 
-* 1st stage Self.
-* 2nd stage: Friend.
-* 5th stage: Everyone.
+<div class="practice-example">
+<img src="/images/meditation-choose.webp" alt="A drawn person sits cross-legged under a thought bubble with three colleagues in it: a green one with a pink heart, a grey one with a grey dot, and an orange one with a grey cloud" loading="lazy">
+<div>
 
-Another variation could work is extending each stage from 2 minutes until 5 minutes.
-### **Tips for remote working**
-Works quite well remotely, be sure to mute all microphones and ask participants to move to a quiet room and close the door.
+#### The three people
 
-## Media
+- **A friend** (green): the team member they get along with best. It can be someone they consider a friend.
+- **A neutral person** (grey): someone they have some contact with, but no particular feelings of like or dislike for. It may be the person they have the least contact with on the team.
+- **A difficult person** (orange): the team member they like least, someone they may have had a problem or disagreement with, or who can be difficult to work with. Wishing someone well does not mean approving of everything they do.
 
-![](/images/meditation-jpg.webp)
+</div>
+</div>
 
-![](/images/virtual-meditation.webp)
+### Guide the meditation
+
+<div class="practice-steps" style="--step-start: 6">
+
+7. **Breathe.** Ask participants to close their eyes and focus on their breath: in slowly through the nose, and out slowly through the mouth.
+8. **Begin.** Guide the meditation. Here is an example:
+
+   *Begin by acknowledging your current emotional state, whatever it is. Then look for any elements of kindness, appreciation or well-wishing, and dwell on them so they can grow.*
+   - ***Self.** Generate a feeling of loving-kindness towards yourself. Become aware of yourself and focus on feelings of peace, calm and tranquility. Let these grow into feelings of strength and confidence, and develop into love within your heart. You can use an image, like a golden light flooding into your body, or a phrase such as "may I be well and happy", which you repeat to yourself.*
+   - ***Friend.** Bring your friend to mind as vividly as you can, and think of their good qualities. Feel your connection with them and your fondness for them, and encourage these to grow by quietly repeating "may they be well, may they be happy". You can also picture a shining light from your heart to them. You can use a phrase or an image in the next two stages as well.*
+   - ***Neutral person.** Now extend your well-wishing and loving-kindness to the neutral person, someone you may not know well but see around: "may they be happy, may they be well".*
+   - ***Difficult person.** Include in your loving-kindness the person you dislike or currently have difficulty with: "may they be happy, may they be well". Try not to get caught up in any feelings of dislike. Think of them positively, and send your positive emotions to them as well.*
+   - ***Everyone.** First spread your well-wishing equally across all four people so far: yourself, your friend, the neutral person and the difficult person. Then gradually extend it to all members of the team. Feel waves of loving-kindness spreading from your heart to the team: may we be happy, may we be well.*
+9. **Close.** *Gradually relax out of the meditation, bring the practice to an end, and slowly open your eyes.*
+10. **Carry on.** When the 10 minutes are over, carry on with your sprint events.
+
+</div>
+
+### Variations
+
+- **Short version:** only three stages: self, friend and everyone.
+- **Longer stages:** once the team practises regularly, extend each stage from 2 to 5 minutes.
+
+### Remote meditation
+
+<div class="practice-example">
+<img src="/images/virtual-meditation.webp" alt="A screenshot of a video call with four participants sitting quietly in front of their cameras during a guided meditation" loading="lazy">
+<div>
+
+#### It works remotely too
+
+This works well remotely. Make sure all microphones are muted, and ask participants to move to a quiet room and close the door.
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Meditation practice with your team, customers or stakeholders.
 
-- [Positive Emotions](https://thebuddhistcentre.com/search/node/positive%20emotions)
-- [Loving Kindness Meditation](https://thebuddhistcentre.com/text/loving-kindness-meditation)
+- [Loving-kindness meditation](https://thebuddhistcentre.com/text/loving-kindness-meditation) on The Buddhist Centre
+- [Positive emotion](https://thebuddhistcentre.com/text/positive-emotion) on The Buddhist Centre
+- [Retrospectives](/practice/retrospectives/)

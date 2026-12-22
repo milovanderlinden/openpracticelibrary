@@ -1,0 +1,72 @@
+nav_practices = "Prácticas"
+nav_view_library = "Ver la biblioteca"
+nav_learn_more = "Saber más"
+nav_add_practice = "Añadir una práctica"
+nav_community = "Comunidad"
+nav_about_us = "Quiénes somos"
+nav_blog = "Blog"
+nav_contributing = "Contribuir"
+nav_podcast = "Nuestro pódcast"
+nav_feedback = "Enviar comentarios"
+theme_use_dark = "Cambiar al tema oscuro"
+theme_use_light = "Cambiar al tema claro"
+
+mobius_all = "Todas"
+mobius_foundation = "Fundamentos"
+mobius_discovery = "Descubrimiento"
+mobius_options = "Opciones"
+mobius_delivery = "Entrega"
+mobius_discover = "Descubrir"
+mobius_decide = "Decidir"
+mobius_deliver = "Entregar"
+
+mobius_section_title = "Sobre el Mobius Loop"
+mobius_toggle_label = "Mostrar u ocultar la sección del Mobius Loop"
+
+search_placeholder = "Buscar una práctica"
+
+practice_contributors = "Colaboradores"
+practice_languages = "Idiomas de esta práctica"
+lightbox_open = "Ver más grande"
+link_requires_internet = "requiere internet"
+lightbox_close = "Cerrar"
+lightbox_previous = "Imagen anterior"
+lightbox_next = "Imagen siguiente"
+practice_meta_area = "Área del ciclo"
+practice_meta_people = "Personas necesarias"
+practice_meta_time = "Tiempo"
+practice_meta_difficulty = "Dificultad de facilitación"
+practice_meta_participants = "Participantes esperados"
+difficulty_easy = "Fácil"
+difficulty_moderate = "Moderada"
+difficulty_hard = "Difícil"
+
+author_page_description = "Prácticas aportadas por"
+author_practices_heading = "Prácticas aportadas"
+author_location = "Ubicación"
+author_github = "GitHub"
+author_website = "Sitio web"
+
+footer_powered_by = "con la tecnología de"
+footer_connect = "Conecta con nuestra comunidad:"
+footer_labs_alt = "Logotipo de Open Innovation Labs"
+footer_license_prefix = "Salvo que se indique lo contrario, el contenido de este sitio está bajo una licencia"
+footer_license_name = "Creative Commons Atribución 4.0"
+footer_license_suffix = "Internacional. Este sitio está alojado gracias a"
+footer_netlify = "Netlify"
+
+footer_social_podcast = "Pódcast de Open Practice Library"
+footer_social_github = "Open Practice Library en GitHub"
+footer_social_email = "Enviar un correo a Open Practice Library"
+footer_social_linkedin = "Open Practice Library en LinkedIn"
+footer_social_store = "Tienda de Open Practice Library"
+footer_social_opencollective = "Apoya a Open Practice Library en Open Collective"
+
+not_found_title = "404: Página no encontrada"
+not_found_go_back = "Volver"
+not_found_go_home = "Ir al inicio"
+not_found_messages = [
+  "En medio de un Options Pivot, ¡lo sentimos!",
+  "¡Todavía intentamos entender este flujo de usuario!",
+  "¡Parece que olvidamos el \"QUÉ\" aquí!",
+]

@@ -1,6 +1,8 @@
 {% set on_hero = on_hero | default(value=false) %}
 {% set has_participants = page.extra.participants and page.extra.participants | length > 0 %}
 {# extra.area is not shown: the Mobius button in practice-tags.html already shows the part of the loop #}
+{% set difficulty_label = page.extra.difficulty | default(value="") %}
+{% if difficulty_label %}{% set difficulty_label = i18n["difficulty_" ~ difficulty_label | lower] | default(value=difficulty_label) %}{% endif %}
 {% set has_meta = page.extra.people or page.extra.time or page.extra.difficulty or has_participants %}
 {% if has_meta %}
 {% if on_hero %}
@@ -20,7 +22,7 @@
   {% if page.extra.difficulty %}
   <div>
     <dt class="text-xs uppercase tracking-wide opacity-70">{{ i18n.practice_meta_difficulty }}</dt>
-    <dd class="mt-0.5 font-medium capitalize">{{ page.extra.difficulty }}</dd>
+    <dd class="mt-0.5 font-medium capitalize">{{ difficulty_label }}</dd>
   </div>
   {% endif %}
   {% if has_participants %}
@@ -52,7 +54,7 @@
     {% if page.extra.difficulty %}
     <div>
       <dt class="font-semibold uppercase tracking-wide text-neutral-500">{{ i18n.practice_meta_difficulty }}</dt>
-      <dd class="mt-1 capitalize text-neutral-800">{{ page.extra.difficulty }}</dd>
+      <dd class="mt-1 capitalize text-neutral-800">{{ difficulty_label }}</dd>
     </div>
     {% endif %}
     {% if has_participants %}

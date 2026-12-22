@@ -19,6 +19,14 @@
 {%- endif -%}
 {% endblock og_image %}
 
+{% block head_extra %}
+{%- if page.translations and page.translations | length > 1 -%}
+{%- for translation in page.translations %}
+<link rel="alternate" hreflang="{{ translation.lang }}" href="{{ translation.permalink | safe }}">
+{%- endfor %}
+{%- endif %}
+{% endblock head_extra %}
+
 {% block content %}
 {% set tag = page.extra.mobiusTag | default(value="foundation") | lower %}
 {% set hero_image = page.extra.jumbotron | default(value=page.extra.icon) %}

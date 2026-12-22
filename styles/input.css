@@ -135,6 +135,32 @@
     @apply whitespace-nowrap text-xs text-white/75;
   }
 
+  /* The languages of a translated practice, above the contributors */
+  .practice-languages {
+    @apply mt-6 text-sm text-white;
+  }
+
+  .practice-languages + .practice-contributors {
+    @apply mt-3;
+  }
+
+  .practice-languages__list {
+    @apply m-0 flex list-none flex-wrap gap-2 p-0;
+  }
+
+  .practice-languages__link,
+  .practice-languages__current {
+    @apply inline-block rounded-full border border-white/50 px-3 py-0.5 font-semibold text-white no-underline;
+  }
+
+  .practice-languages__link:hover {
+    @apply bg-white/15;
+  }
+
+  .practice-languages__current {
+    @apply bg-white text-neutral-900;
+  }
+
   /* A photo and the text about it, together in one panel */
   .practice-example {
     @apply mb-6 mt-2 grid items-center gap-5 rounded-[10px] bg-neutral-100 p-4 sm:grid-cols-[16rem_minmax(0,1fr)] sm:gap-6 dark:bg-neutral-900;

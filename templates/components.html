@@ -6,12 +6,12 @@
 
 {% component author_path(slug) %}{{ <localize_path path={"/authors/" ~ slug ~ "/"} /> }}{% endcomponent author_path %}
 
-{% component contributor(slug, date) %}
+{% component contributor(slug, date, lang="en") %}
 {%- set author = load_data(path="authors/" ~ slug ~ ".json") -%}
-<li><a class="practice-contributors__name" href="{{ <author_path slug={slug} /> }}">{{ author.title }}</a>{% if date %} {{ <contributor_date date={date} /> }}{% endif %}</li>
+<li><a class="practice-contributors__name" href="{{ <author_path slug={slug} /> }}">{{ author.title }}</a>{% if date %} {{ <contributor_date date={date} lang={lang} /> }}{% endif %}</li>
 {% endcomponent contributor %}
 
-{% component contributor_date(date) %}<time class="practice-contributors__date" datetime="{{ date | date(format="%Y-%m-%d") }}">{{ date | date(format="%B %d, %Y") }}</time>{% endcomponent contributor_date %}
+{% component contributor_date(date, lang="en") %}<time class="practice-contributors__date" datetime="{{ date | date(format="%Y-%m-%d") }}">{% if lang == "es" %}{{ date | date(format="d 'de' MMMM 'de' y", locale="es") }}{% else %}{{ date | date(format="%B %d, %Y") }}{% endif %}</time>{% endcomponent contributor_date %}
 
 {% component tag_label(tag) %}{{ tag | replace(from="-", to=" ") }}{% endcomponent tag_label %}
 

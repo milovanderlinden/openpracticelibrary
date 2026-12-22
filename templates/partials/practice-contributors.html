@@ -11,14 +11,14 @@
             {% set next = page.extra.contributors[loop.index] %}
             {% if next.date | default(value="") == shown_date %}{% set shown_date = "" %}{% endif %}
           {% endif %}
-          {{ <contributor slug={contributor.author | lower} date={shown_date} /> }}
+          {{ <contributor slug={contributor.author | lower} date={shown_date} lang={page.lang} /> }}
         {% endfor %}
       {% else %}
         {% for github in page.extra.authors %}
-          {% if github %}{{ <contributor slug={github | lower} date="" /> }}{% endif %}
+          {% if github %}{{ <contributor slug={github | lower} date="" lang={page.lang} /> }}{% endif %}
         {% endfor %}
       {% endif %}
     </ul>
-    {% if not page.extra.contributors and page.date %}{{ <contributor_date date={page.date} /> }}{% endif %}
+    {% if not page.extra.contributors and page.date %}{{ <contributor_date date={page.date} lang={page.lang} /> }}{% endif %}
 </section>
 {% endif %}

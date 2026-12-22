@@ -50,6 +50,9 @@ def main() -> None:
     for path in sorted(CONTENT.glob("*.md")):
         if path.name.startswith("_"):
             continue
+        # a translation (<slug>.<lang>.md) is reached from its practice, not listed on its own
+        if "." in path.stem:
+            continue
 
         text = path.read_text(encoding="utf-8")
         fm = parse_frontmatter(text)

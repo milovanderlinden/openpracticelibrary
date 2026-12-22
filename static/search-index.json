@@ -1830,28 +1830,17 @@
       "difficulty": "moderate"
     },
     {
-      "title": "Meditaci\u00f3n ",
-      "subtitle": "Generar emociones positivas para el equipo y ayudar a desarrollar una mentalidad emp\u00e1tica hacia los miembros del equipo.",
-      "slug": "meditacion",
-      "path": "/practice/meditacion/",
-      "mobiusTag": "foundation",
-      "tags": [
-        "culture"
-      ],
-      "icon": "/images/meditation.webp"
-    },
-    {
       "title": "Meditation",
-      "subtitle": "Generate positive emotions for the team and help to develop an empathetic mindset towards team members",
+      "subtitle": "Generate positive emotions for the team and help to develop an empathetic mindset towards team members.",
       "slug": "meditation-to-generate-positive-emotions-for-the-team",
       "path": "/practice/meditation-to-generate-positive-emotions-for-the-team/",
       "mobiusTag": "foundation",
       "tags": [
         "culture"
       ],
-      "icon": "/images/meditation-jpg.webp",
+      "icon": "/images/meditation-illustration.webp",
       "people": "2+",
-      "time": "15 minutes ",
+      "time": "10-15 minutes",
       "difficulty": "easy"
     },
     {

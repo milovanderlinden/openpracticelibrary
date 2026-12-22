@@ -81,6 +81,15 @@ Colors and font are set in `tailwind.config.js`. The dark theme is off; `dark_mo
 
 Mobius loop descriptions and license text live in `content/mobius/`. UI strings live in `data/i18n/en.toml` (copied to `i18n/` during build for Zola templates).
 
+### Translations
+
+The library is in English. A practice can have translations:
+
+1. Save the translation next to the practice as `<slug>.<lang>.md`, for example `content/practice/meditation-to-generate-positive-emotions-for-the-team.es.md`. Keep the same slug, so Zola links the two as `page.translations`, and set `lang:` in the front matter.
+2. The translation is served at `/<lang>/practice/<slug>/`. Both pages get a language switch in the hero and `hreflang` links. Only the English page is listed in the library and the search index.
+3. For a new language, add it to `config.toml` (`[languages.<lang>]` and `extra.language_names`), add `content/_index.<lang>.md` and `content/practice/_index.<lang>.md` (both `render: false`, as for Spanish), and add `data/i18n/<lang>.toml` with the same keys as `en.toml`.
+4. If the translation used to be a practice of its own, keep its old address working with `aliases:` in the front matter.
+
 ### Site structure
 
 - `config.toml` — site configuration

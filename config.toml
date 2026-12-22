@@ -10,6 +10,13 @@ minify_html = false
 generate_feeds = true
 feed_filenames = ["atom.xml"]
 
+# Translations of a practice sit next to it, as <slug>.<lang>.md; Zola links them as page.translations.
+# A translation is not listed in the library or the search, and links to the other languages.
+[languages.es]
+title = "Open Practice Library"
+description = "Prácticas que ayudan a los equipos a colaborar y entregar de forma iterativa"
+generate_feeds = false
+
 [markdown.highlighting]
 theme = "material-theme-ocean"
 
@@ -18,3 +25,5 @@ theme = "material-theme-ocean"
 dark_mode = false
 default_og_image = "/images/opl-logo.webp"
 mobius_tags = ["all", "foundation", "discovery", "options", "delivery"]
+# Each language by its own name, for the language switch on a translated practice
+language_names = { en = "English", es = "Español" }
