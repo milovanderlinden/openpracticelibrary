@@ -1,5 +1,6 @@
-// Click an image in an article to see it large (not the header image of a practice). Arrow keys go to the
-// previous and next image, Escape or a click closes it.
+// Click an image in an article to see it large (not the header image of a practice). Arrow keys, or a swipe
+// on a touch screen, go to the previous and next image. Escape, the close button or a click beside the image
+// closes it; a tap on the image itself does not, so readers can pinch to zoom and look closer.
 (function () {
   const script = document.currentScript;
   const labels = {
@@ -87,7 +88,27 @@
   prev.addEventListener("click", (event) => { event.stopPropagation(); show(current - 1); });
   next.addEventListener("click", (event) => { event.stopPropagation(); show(current + 1); });
   dialog.addEventListener("click", (event) => {
-    if (!event.target.closest(".lightbox__prev, .lightbox__next")) dialog.close();
+    if (!event.target.closest(".lightbox__image, .lightbox__caption, .lightbox__prev, .lightbox__next")) dialog.close();
+  });
+
+  // Swipe left or right with one finger. Not while the page is zoomed in, when a swipe pans the image,
+  // and not during a pinch.
+  let touchStart = null;
+  const zoomed = () => (window.visualViewport ? window.visualViewport.scale > 1.05 : false);
+  dialog.addEventListener("touchstart", (event) => {
+    touchStart = event.touches.length === 1 && !zoomed()
+      ? { x: event.touches[0].clientX, y: event.touches[0].clientY }
+      : null;
+  }, { passive: true });
+  dialog.addEventListener("touchmove", (event) => {
+    if (event.touches.length > 1) touchStart = null;
+  }, { passive: true });
+  dialog.addEventListener("touchend", (event) => {
+    if (!touchStart || images.length < 2 || zoomed()) return;
+    const dx = event.changedTouches[0].clientX - touchStart.x;
+    const dy = event.changedTouches[0].clientY - touchStart.y;
+    touchStart = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(current + (dx < 0 ? 1 : -1));
   });
   dialog.addEventListener("keydown", (event) => {
     if (event.key === "ArrowLeft") show(current - 1);

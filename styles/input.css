@@ -194,7 +194,7 @@
   }
 
   .lightbox__image {
-    @apply h-auto max-h-[82vh] max-w-[94vw] rounded-lg bg-white shadow-2xl;
+    @apply h-auto max-h-[82vh] max-w-[94vw] rounded-lg bg-white shadow-2xl cursor-default;
   }
 
   .lightbox__caption {
