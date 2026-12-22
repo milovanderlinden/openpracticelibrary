@@ -2987,9 +2987,13 @@
       "path": "/practice/stop-the-world-event/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/stoptheworld_original.webp"
+      "icon": "/images/stop-the-world-event-illustration.webp",
+      "people": "Whole team",
+      "time": "Until the team reaches consensus",
+      "difficulty": "hard"
     },
     {
       "title": "Story Kick-offs",
