@@ -122,27 +122,43 @@ Who carries out the experiment, with which roles?
 </div>
 </div>
 
-### 1. The problem
+<div class="practice-steps">
 
-What problem are we trying to solve? Why do we need to experiment with something new?
+1. **The problem.** What problem are we trying to solve? Why do we need to experiment with something new?
 
-- If the team already has a problem statement, put it here. If it has several, list them all, vote, and focus on the one with the most votes.
-- If the team struggles to put the problem into words, run an [Abstraction Ladder](/practice/abstraction-ladder/) first to map the context of the problem, and bring the top-voted problem back to the canvas.
+   - If the team already has a problem statement, put it here. If it has several, list them all, vote, and focus on the one with the most votes.
+   - If the team struggles to put the problem into words, run an [Abstraction Ladder](/practice/abstraction-ladder/) first to map the context of the problem, and bring the top-voted problem back to the canvas.
 
-### 2. The people
+2. **The people.** Who will be affected by our experiment? Who experiences the problem? Who do we need to engage and involve?
 
-Who will be affected by our experiment? Who experiences the problem? Who do we need to engage and involve?
+   - Ask the team and have a group conversation. Capture each idea on its own sticky note, and when the ideas dry up, read back what you captured.
+   - Don't focus on the core team yet: that comes under "The scientists". This section is about the people who benefit, the people who need to know the experiment is happening, and the people you may occasionally work with. None of them work on the experiment full time.
 
-- Ask the team and have a group conversation. Capture each idea on its own sticky note, and when the ideas dry up, read back what you captured.
-- Don't focus on the core team yet: that comes under "The scientists". This section is about the people who benefit, the people who need to know the experiment is happening, and the people you may occasionally work with. None of them work on the experiment full time.
+3. **The outcome.** What outcomes do we want? What do we hope to achieve with the experiment?
 
-### 3. The outcome
+   - Another group conversation. Aim for 3 to 5 outcomes. If there are more, vote on the top 3 to 5 to keep focus.
 
-What outcomes do we want? What do we hope to achieve with the experiment?
+4. **The hypothesis.** Write the hypothesis in four parts: if, by, will and because (see the panel below the steps). This section will probably take longest, but it matters most. The facilitator leads the discussion, writes notes and then opens it up to the team. With a small group, the team can come up with ideas while you capture them. With a larger group, or one that is stuck, propose an option yourself as a starting point for discussion.
 
-- Another group conversation. Aim for 3 to 5 outcomes. If there are more, vote on the top 3 to 5 to keep focus.
+5. **The results.** How will we know the hypothesis is true? How will we know it is false?
 
-### 4. The hypothesis
+   - Another group conversation. Help the team choose specific targets that mean pass or fail. Numbers work well, such as "a 25% increase in conversion".
+
+6. **The litmus test.** Which metrics, data or key performance indicators do we need to measure?
+
+   - Another group conversation. Ask: what do we need to measure to know whether we reached the results we agreed on?
+
+7. **The trials.** When will we measure the results? What are the next steps to bring the experiment to life?
+
+   - Another group conversation. Make sure the group agrees on a specific timeframe for the experiment.
+   - Put a name on every action, so each one has an owner.
+
+8. **The scientists.** Who will carry out the experiment? What are our roles and responsibilities?
+
+   - Another group conversation. Ask: "Now that we know what we want to do and how much time we have, who should be in the core team that drives this experiment?"
+   - The scientists differ from the people in section 2: they will spend the most time running the experiment.
+
+</div>
 
 <div class="practice-example">
 <img src="/images/experiment-canvas-hypothesis.webp" alt="Four coloured bars, one under the other: a yellow bar with a target, a blue bar with a gear, a green bar with a rising arrow, and a pink bar with a heart" loading="lazy">
@@ -158,40 +174,16 @@ What outcomes do we want? What do we hope to achieve with the experiment?
 </div>
 </div>
 
-This section will probably take longest, but it matters most. The facilitator leads the discussion, writes notes and then opens it up to the team. With a small group, the team can come up with ideas while you capture them. With a larger group, or one that is stuck, propose an option yourself as a starting point for discussion.
-
-### 5. The results
-
-How will we know the hypothesis is true? How will we know it is false?
-
-- Another group conversation. Help the team choose specific targets that mean pass or fail. Numbers work well, such as "a 25% increase in conversion".
-
-### 6. The litmus test
-
-Which metrics, data or key performance indicators do we need to measure?
-
-- Another group conversation. Ask: what do we need to measure to know whether we reached the results we agreed on?
-
-### 7. The trials
-
-When will we measure the results? What are the next steps to bring the experiment to life?
-
-- Another group conversation. Make sure the group agrees on a specific timeframe for the experiment.
-- Put a name on every action, so each one has an owner.
-
-### 8. The scientists
-
-Who will carry out the experiment? What are our roles and responsibilities?
-
-- Another group conversation. Ask: "Now that we know what we want to do and how much time we have, who should be in the core team that drives this experiment?"
-- The scientists differ from the people in section 2: they will spend the most time running the experiment.
-
 ### After the canvas
 
-- The owners of each next step carry out their step, to get the experiment ready.
-- When it is ready, start the experiment, and plan a follow-up meeting as soon as possible after the end date.
-- In the follow-up, hold a team retrospective. Look at the data you collected and compare it with what you agreed under "The results".
-- Ask the team what worked and what didn't.
+<div class="practice-steps">
+
+1. **Prepare.** The owners of each next step carry out their step, to get the experiment ready.
+2. **Run the experiment.** When it is ready, start the experiment, and plan a follow-up meeting as soon as possible after the end date.
+3. **Look back.** In the follow-up, hold a team retrospective. Look at the data you collected and compare it with what you agreed under "The results".
+4. **Learn.** Ask the team what worked and what didn't.
+
+</div>
 
 <div class="practice-example">
 <img src="/images/experiment-canvas-decide.webp" alt="Three cards. The first has a green tick above three groups of people. The second has a yellow circular arrow above a small canvas. The third has a red cross above a small canvas with a green plus" loading="lazy">
