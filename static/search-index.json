@@ -1096,7 +1096,7 @@
         "measure",
         "learn"
       ],
-      "icon": "/images/experiment-canvas.webp",
+      "icon": "/images/experiment-canvas-illustration.webp",
       "people": "1-25",
       "time": "1hr",
       "difficulty": "moderate"
@@ -1108,7 +1108,7 @@
       "path": "/practice/feature-toggles/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/featureflagoriginal.webp",
+      "icon": "/images/feature-toggles-illustration.webp",
       "people": "1+",
       "time": "1+ hours",
       "difficulty": "moderate"
