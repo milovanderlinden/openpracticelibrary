@@ -1545,8 +1545,12 @@
       "slug": "kanban-picture",
       "path": "/practice/kanban-picture/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/kanban-picture-english.webp"
+      "tags": [
+        "delivery"
+      ],
+      "icon": "/images/kanban-picture-illustration.webp",
+      "people": "3+",
+      "difficulty": "easy"
     },
     {
       "title": "Kanban Priorities",
