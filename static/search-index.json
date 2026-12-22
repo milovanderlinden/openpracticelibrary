@@ -2799,15 +2799,19 @@
       "difficulty": "easy"
     },
     {
-      "title": "SMART Goals ",
-      "subtitle": "Setting SMART objectives ensure that your goals hit 5 key criteria, to ensure progress. ",
+      "title": "SMART Goals",
+      "subtitle": "Setting SMART objectives ensures that your goals hit 5 key criteria, to ensure progress.",
       "slug": "smart-goals",
       "path": "/practice/smart-goals/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "value",
+        "measure"
       ],
-      "icon": "/images/hand-writing-definition-smart-goal-setting-notebook.webp"
+      "icon": "/images/smart-goals-illustration.webp",
+      "people": "1+",
+      "time": "15 to 30 minutes per goal",
+      "difficulty": "easy"
     },
     {
       "title": "Social Contract",
