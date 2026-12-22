@@ -2233,9 +2233,13 @@
       "path": "/practice/open-decision-framework/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "options"
       ],
-      "icon": "/images/odf.webp"
+      "icon": "/images/open-decision-framework-illustration.webp",
+      "people": "2+",
+      "time": "Weeks, depending on the size of the decision",
+      "difficulty": "moderate"
     },
     {
       "title": "Open Leadership Mindset",
