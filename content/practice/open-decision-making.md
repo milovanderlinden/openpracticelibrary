@@ -3,75 +3,94 @@ title: Open Leadership Mindset
 template: practice.html
 lang: en
 date: '2019-05-30T18:20:06.600000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: A specific fusion of behaviors and mindsets characterizes the next generation of leaders.
   authors:
   - shabnoorshah
+  - milovanderlinden
+  contributors:
+  - author: shabnoorshah
+    date: '2019-05-30'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - learn
   mobiusTag: foundation
-  icon: /images/pic-students-working-on-project.webp
+  icon: /images/open-leadership-mindset-illustration.webp
+  jumbotronAlt: A drawn open door in the middle of four arrows pointing outwards, with four coloured circles around it holding a group of people, a person raising a hand, a young plant and an office building
   difficulty: moderate
+  people: 1+
   participants:
   - The team
-  - relevant stakeholders
-  - impacted teams and individuals
-  - SMEs
-  jumbotron: /images/pic-students-working-on-project.webp
+  - Relevant stakeholders
+  - Impacted teams and individuals
+  - Subject matter experts
   area: foundation-culture-and-collaboration
-  time: Depends on the size of an initiative, objective or decision to be taken.
+  time: Ongoing; how long depends on the size of the initiative, objective or decision
 ---
 
-## What Is
+## Introduction
 
-Open leadership is a blend of mindsets, behaviors, and practices that enable people to thrive and contribute in an open organization.
+Open leadership is a blend of mindsets, behaviours and practices that help people thrive and contribute in an open organization.
 
-![The Open Leadership Mindset: How open leaders think, on our best days; Inclusive, Opt-in, Growtg, Enterprise. Default to Open. Open is a better wat\\y.](/images/updated-open-leadership-mindset-4-.webp)
+Leadership is not a position: the opportunity to lead is open to everyone. The role someone has in the organization only expresses and amplifies their leadership behaviours, for good or for bad.
 
-Leadership is not a position. The opportunity to lead is open to everyone. The role a person holds in the organization provides expression and amplification of their leadership behaviors, for good or for bad.
+Open leaders **default to open**, in how they think and in what they do. They believe that:
 
-Open leaders default to open in their thinking and their actions.
+- everyone has something special to contribute;
+- everyone has untapped potential;
+- everyone has the responsibility to lead;
+- everyone has a stake in the success of the organization.
 
-Open leaders  believe:
+## Why?
 
-Everyone has something special to contribute
+An open leadership mindset unlocks the potential of your team. When everyone is invited to contribute, to grow and to lead, more people bring their best ideas and take responsibility for the shared result.
 
-Everyone has untapped potential
+## In practice
 
-Everyone has the responsibility to lead
+<div class="practice-example">
+<img src="/images/open-leadership-mindset-map.webp" alt="A drawn open door in the middle of four arrows pointing outwards; around it four coloured circles: purple with a group of people, orange with a person raising a hand, pink with a young plant, and blue with an office building" loading="lazy">
+<div>
 
-Everyone has a stake in the success of the company
+#### Default to open, and four mindsets
 
-## Why Do
+The open door in the middle is the default to open. Around it, the four mindsets of open leaders: **inclusive** (the group), **opt-in** (the raised hand), **growth** (the plant) and **enterprise** (the building).
 
-An Open Leadership Mindset unlocks your team's potential.
+</div>
+</div>
 
-## How To
+### Default to open
 
-Here are some tools to help you create an Open Leadership Mindset for your team:
+Open is a better way of doing things, so it is the default setting. Information is transparent and open to everyone, unless there is a good reason to close it. Everything from source code to policies, ideas and knowledge should be open for others to see, improve, build on, remix and adapt to make it useful in new ways.
 
-**Default to open mindset** - We believe open is a better way to do things, and therefore, it’s our “default setting.” Information should be transparent and open to all, unless there’s a good reason to close others’ access to it. You believe that everything from source code to policies to ideas to knowledge should be open to others to see, improve, build upon, remix, and modify to make it useful in new ways.
+### Inclusive mindset
 
-**Inclusive mindset** - Everyone has something to contribute, and therefore, it’s best to include them in your efforts,. You don’t believe that you always know best, or that only “subject matter experts” should be included, though, they play a special role. You’re open to collaboration and co-creation.
+Everyone has something to contribute, so it is best to include them. You don't assume you always know best, or that only subject matter experts should be involved, although they play a special role. You are open to collaboration and co-creation.
 
-**Growth mindset** - as opposed to a fixed mindset. You believe that everyone has untapped potential, and that everyone is capable of improving through practice, training, and effort.
+### Growth mindset
 
-You believe that talent is not a fixed quality and that you're born with a certain amount.  While we all have different baseline levels of ability, anyone can improve at anything. Effort is far more important than talent, when it comes to achievement. This plays well with the inclusive mindset, because it opens you to the possibility that anyone can make a difference.
+As opposed to a fixed mindset: you believe everyone has untapped potential, and can improve through practice, training and effort. Talent is not a fixed amount you are born with. We all start at different levels, but anyone can improve at anything, and effort matters far more than talent. This fits well with the inclusive mindset: anyone can make a difference.
 
-**Opt-in  mindset / Appreciative**  while not everyone is a people manager, in an open organisation everyone can be a leader. You believe that everyone is capable of leading, and indeed, has a responsibility to do so. You believe it’s best to use your personal power (your influence), rather than your positional power, when interacting with others. And there are times when, even though you have the positional power, you expect your team members to lead the way and you will follow.
+### Opt-in mindset
 
-**Enterprise mindset** - Putting the organization or company’s interests ahead of your own team’s interests or your self interest. It’s the belief that everyone benefits (at least on the whole), when we set aside our individual fiefdoms and interests, and work together toward common goals and with a shared purpose. It’s as relevant in open source communities as it is in companies.
+Not everyone manages people, but in an open organization everyone can lead, and has a responsibility to do so. Use your personal power, your influence, rather than the power of your position. And sometimes, even when you have the positional power, you let your team members lead, and you follow.
 
-You can use Open Decision Framework (ODF) to practise open decision making. Check out the links section for more.
+### Enterprise mindset
 
-## Media
-{{ <youtube id="H43MfMGeV2c" /> }}
+Put the interests of the organization ahead of those of your own team, or your own. On the whole, everyone benefits when people set aside their own territory and interests, and work together towards common goals with a shared purpose. That is as true in open source communities as it is in companies.
 
-![](/images/updated-open-leadership-mindset-4-.webp)
+### Putting it to work
+
+To practise open decision making, use the [Open Decision Framework](/practice/open-decision-framework/). To make the mindsets concrete with a group, build an [Open Leader Persona](/practice/open-leader-persona/) together.
+
+{{ <youtube id="H43MfMGeV2c" title="The Open Leadership Definition" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Open Leadership Mindset practice with your team, customers or stakeholders.
 
-- [The Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework)
-- [What is the Open Decision Framework?](https://opensource.com/open-organization/resources/open-decision-framework)
+- [The Open Decision Framework on GitHub](https://github.com/open-organization/open-decision-framework)
+- [What is the Open Decision Framework?](https://opensource.com/open-organization/resources/open-decision-framework) on Opensource.com
+- [Characteristics of open leadership](https://theopenorganization.org/definition/open-leadership-definition/) by The Open Organization

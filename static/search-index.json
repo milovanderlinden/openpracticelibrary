@@ -2248,10 +2248,12 @@
       "path": "/practice/open-decision-making/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "learn"
       ],
-      "icon": "/images/pic-students-working-on-project.webp",
-      "time": "Depends on the size of an initiative, objective or decision to be taken.",
+      "icon": "/images/open-leadership-mindset-illustration.webp",
+      "people": "1+",
+      "time": "Ongoing; how long depends on the size of the initiative, objective or decision",
       "difficulty": "moderate"
     },
     {
