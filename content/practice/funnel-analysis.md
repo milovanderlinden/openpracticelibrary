@@ -129,7 +129,7 @@ Check out these great links which can help you dive a little deeper into running
 - [Wikipedia: Funnel analysis](https://en.wikipedia.org/wiki/Funnel_analysis)
 - [The Lean Startup by Eric Ries](https://theleanstartup.com/)
 - [Split Testing A B Testing](/practice/split-testing-a-b-testing/)
-- [Split Testing Multivari Testing](/practice/split-testing-multivari-testing/)
+- [Split Testing - Multivariate Testing](/practice/split-testing-multivari-testing/)
 - [Design Of Experiments](/practice/design-of-experiments/)
 - [Feature Flag](/practice/feature-toggles/)
 - [Cohort Analysis](/practice/cohort-analysis/)

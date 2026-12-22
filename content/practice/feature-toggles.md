@@ -171,5 +171,5 @@ Check out these great links which can help you dive a little deeper into running
 - [Canary Release](/practice/canary-release/)
 - [Dark Launches](/practice/dark-launches/)
 - [Split Testing A B Testing](/practice/split-testing-a-b-testing/)
-- [Split Testing Multivari Testing](/practice/split-testing-multivari-testing/)
+- [Split Testing - Multivariate Testing](/practice/split-testing-multivari-testing/)
 - [Blue Green Deployments](/practice/blue-green-deployments/)

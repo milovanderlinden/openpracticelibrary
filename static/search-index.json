@@ -2861,16 +2861,18 @@
       "difficulty": "moderate"
     },
     {
-      "title": "Split Testing - Multivari Testing",
+      "title": "Split Testing - Multivariate Testing",
       "subtitle": "Quantitatively test how multiple factors influence the success of a design",
       "slug": "split-testing-multivari-testing",
       "path": "/practice/split-testing-multivari-testing/",
       "mobiusTag": "delivery",
       "tags": [
-        "validate"
+        "validate",
+        "measure"
       ],
-      "icon": "/images/steve-harvey-702421-unsplash.webp",
-      "time": "2-12 weeks",
+      "icon": "/images/multivariate-testing-illustration.webp",
+      "people": "2+",
+      "time": "2 to 12 weeks",
       "difficulty": "hard"
     },
     {

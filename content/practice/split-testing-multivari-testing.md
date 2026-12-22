@@ -1,18 +1,26 @@
 ---
-title: Split Testing - Multivari Testing
+title: Split Testing - Multivariate Testing
 template: practice.html
 lang: en
 date: '2018-12-17T21:55:06.953000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Quantitatively test how multiple factors influence the success of a design
   authors:
   - valyonchev
+  - milovanderlinden
+  contributors:
+  - author: valyonchev
+    date: '2018-12-17'
+  - author: milovanderlinden
+    date: '2026-12-22'
   area: delivery-measure-and-learn
   perspectives:
   - product-ownership
-  icon: /images/steve-harvey-702421-unsplash.webp
-  jumbotron: /images/steve-harvey-702421-unsplash.webp
-  time: 2-12 weeks
+  icon: /images/multivariate-testing-illustration.webp
+  jumbotronAlt: A drawn group of people fanning out over four versions of a web page, combining an orange circle or a red triangle with a green square or blue rounded button, next to a bar chart where one bar is much taller and has a green tick
+  people: 2+
+  time: 2 to 12 weeks
   difficulty: hard
   participants:
   - Product Owner
@@ -21,49 +29,94 @@ extra:
   - DevOps Team
   tags:
   - validate
+  - measure
   mobiusTag: delivery
 ---
 
-## What Is
+## Introduction
 
-Multivari, aka Multivariate or Multi-variable testing, is a product testing approach, which allow teams to understand influence of multiple different factors on the product performance.
+Multivariate testing, also called multi-variable testing, shows how several factors together influence how well a product performs.
 
-## Why Do
+In an [A/B test](/practice/split-testing-a-b-testing/) you compare two versions that differ in one factor. In a multivariate test, the versions differ in several factors at once, for example both the main image and the button. As in A/B testing, all versions run live in production, and users are randomly sent to one of them.
 
-This practice can save significant efforts and time when assessing the impacts of different factors on the performance of a product/service. When multiple factors are at play, an A/B test becomes hard to impossible to execute and as pointed an A/B test will not really provide answers on the interplay fo factors.
+## Why?
 
-The results of the testing will ultimately provide answers to the question which combination of factors (e.g. features) achieves the best performance.
+- **Saves time and effort:** with many factors at play, testing them one at a time with A/B tests takes a huge number of tests, or becomes impossible.
+- **Shows how factors interact:** an A/B test can't tell you whether two changes reinforce or cancel each other out. A multivariate test can.
+- **Finds the best combination:** the result tells you which combination of factors, such as features, performs best.
 
-This is why this practice is one of the important practices in the pivot phase of product development.
+That makes it an important practice when you are deciding whether to pivot a product.
 
-## How To
+## In practice
 
-If you have many factors (potentially) influencing the performance of a product, an [A/B testing](/practice/split-testing-a-b-testing/) approach will take enormous amount of tests and time, because you can only test the difference of the product performance with two different values of a particular factor (A and B) at a time. An A/B test will also not tell you of potential reinforcement between factors.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/multivariate-testing-factors.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Factors</p>
 
-This is where Multivari testing comes in. Unlike [A/B testing](/practice/split-testing-a-b-testing/), Multivari testing will allow you to design product versions which differ from each other on multiple different factors. As in A/B testing all of the different product versions will be available in production and customers will be randomly redirected to different versions. The results from the customer interactions with the different versions will be collected as raw data.
+What to vary
 
-You can then understand the impact of each factor as well as the interplay of those factors using a statistical analysis of variance (ANOVA or MANOVA) over the collected data.
+</div>
+<div class="practice-stage">
+<img src="/images/multivariate-testing-combine.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Combine</p>
 
-It is important to note that multivari testing requires more transactions/interactions with the product in order to achieve a statistically significant amount of data. If the data is insufficient the results will not be representative of the whole population, i.e. not meaningful. 
+Build versions
 
-Several variations of Multivari Testing to consider:
-* **Full factorial testing** - testing of all possible combinations of the factors
-* **Fractional factorial testing** - only partial combination of the factors is tested
-* **Taguchi testing** - a partial combination defined with use of heuristics or other methods
+</div>
+<div class="practice-stage">
+<img src="/images/multivariate-testing-split.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Split</p>
 
-## Related Practices
-[Split Testing - A/B Testing](/practice/split-testing-a-b-testing/)
-[Design of Experiments](/practice/design-of-experiments/)
+Random users
 
-## Media
+</div>
+<div class="practice-stage">
+<img src="/images/multivariate-testing-analyse.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Analyse</p>
 
-![](/images/steve-harvey-702421-unsplash.webp)
+Effects and interplay
+
+</div>
+<div class="practice-stage">
+<img src="/images/multivariate-testing-best.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Best</p>
+
+Winning combination
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Choose the factors.** Pick the factors you think influence performance, and the values to test for each, for example two main images and two button styles.
+2. **Build the versions.** Combine the values into versions of the product. Two factors with two values each give four versions.
+3. **Split the traffic.** Make all versions available in production and send each user randomly to one of them. Collect the raw data on how users interact with each version.
+4. **Analyse the results.** Use analysis of variance (ANOVA, or MANOVA for several outcomes) to find the effect of each factor, and of the factors together.
+5. **Pick the best combination.** Roll out the version that performs best, and use it as the start for your next test.
+
+</div>
+
+A multivariate test needs much more traffic than an A/B test, because the users are spread over more versions. Without enough data for statistically significant results, the results won't represent all your users, and won't mean much.
+
+<div class="practice-example">
+<img src="/images/multivariate-testing-factorial.webp" alt="A drawn comparison: on the left, four versions of a web page that combine two images and two buttons, each with a green tick; on the right, the same four, but only two are clear and ticked while the other two are faded" loading="lazy">
+<div class="practice-example__body">
+
+### Full or fractional?
+
+- **Full factorial testing** tests every possible combination of the factors (left). It gives the most complete answer, but needs the most traffic.
+- **Fractional factorial testing** tests only some of the combinations (right), chosen so you can still estimate the main effects.
+- **Taguchi testing** chooses the partial set of combinations with heuristics or other methods.
+
+</div>
+</div>
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the Split Testing - Multivari Testing practice with your team, customers or stakeholders.
+Check out these great links which can help you dive a little deeper into running the Split Testing - Multivariate Testing practice with your team, customers or stakeholders.
 
-- [Multivariate Testing 101: A Scientific Method Of Optimizing Design, Paras Chopra, Smashing Magazine](https://www.smashingmagazine.com/2011/04/multivariate-testing-101-a-scientific-method-of-optimizing-design/)
-- [Multivariate Testing In Action: Five Simple Steps To Increase Conversion Rates, Paras Chopra, Smashing Magazine](https://www.smashingmagazine.com/2010/11/multivariate-testing-in-action-five-simple-steps-to-increase-conversion-rates/)
-- [Split Testing A B Testing](/practice/split-testing-a-b-testing/)
-- [Design Of Experiments](/practice/design-of-experiments/)
+- [Multivariate testing 101: a scientific method of optimizing design](https://www.smashingmagazine.com/2011/04/multivariate-testing-101-a-scientific-method-of-optimizing-design/) by Paras Chopra, on Smashing Magazine
+- [Multivariate testing in action: five simple steps to increase conversion rates](https://www.smashingmagazine.com/2010/11/multivariate-testing-in-action-five-simple-steps-to-increase-conversion-rates/) by Paras Chopra, on Smashing Magazine
+- [Split Testing - A/B Testing](/practice/split-testing-a-b-testing/)
+- [Design of Experiments](/practice/design-of-experiments/)
