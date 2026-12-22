@@ -2753,14 +2753,15 @@
     },
     {
       "title": "Seven So-Whats",
-      "subtitle": "Critical thinking to help uncover the consequences of fresh ideas ",
+      "subtitle": "Critical thinking to help uncover the consequences of fresh ideas",
       "slug": "seven-so-whats",
       "path": "/practice/seven-so-whats/",
       "mobiusTag": "options",
       "tags": [
-        "insight"
+        "insight",
+        "options"
       ],
-      "icon": "/images/7sowhats..webp",
+      "icon": "/images/seven-so-whats-illustration.webp",
       "people": "1+",
       "time": "30 minutes",
       "difficulty": "easy"
