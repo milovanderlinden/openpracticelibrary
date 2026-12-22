@@ -1,133 +1,149 @@
 ---
-title: 'Purpose to practice (P2P) '
+title: Purpose to Practice (P2P)
 template: practice.html
 lang: en
 date: '2023-10-30T11:14:03.685000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: 'Enables stakeholders to collaboratively shape the success of their initiative. '
+  subtitle: Enables stakeholders to collaboratively shape the success of their initiative.
   authors:
   - shabnoorshah
+  - milovanderlinden
+  contributors:
+  - author: shabnoorshah
+    date: '2023-10-30'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - ideate
   - culture
   - methods
   mobiusTag: discovery
-  icon: /images/p2p-worksheet-liberating-structures.webp
-  people: 2+
+  icon: /images/purpose-to-practice-illustration.webp
+  jumbotronAlt: Five drawn circles in a ring, joined by arrows; a target stands for purpose, a tick and a cross for principles, a group of people for participants, a small network for structure and a gear for practices; a green tick sits in the middle
+  people: 4+
+  time: About 2 to 3 hours, or several sessions for a big initiative
   difficulty: moderate
-  participants: []
+  participants:
+  - Everyone with a stake in the initiative
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-**Five Structural Elements – Min Specs**
+Purpose to Practice (P2P) is a [Liberating Structure](https://www.liberatingstructures.com/ls-menu-1) for the start of an initiative. Instead of a small group designing it behind closed doors, all the stakeholders shape it together, through five elements:
 
-**What is made possible?** By using **P2P** at the start of an initiative, the stakeholders can shape together all the elements that will determine the success of their initiative. The group begins by generating a shared purpose (i.e., why the work is important to each participant and the larger community). All additional elements—principles, participants, structure, and practices—are designed to help achieve the purpose. By shaping these five elements together, participants clarify how they can organize themselves to adapt creatively and scale up for success. For big initiatives, **P2P** makes it possible to include a large number of stakeholders in shaping their future initiative.
+1. **Purpose:** why the work matters to each participant and to the wider community.
+2. **Principles:** the rules you must follow, and what you must never do, to achieve the purpose.
+3. **Participants:** who can help achieve the purpose and must be included.
+4. **Structure:** how you organize yourselves and share control.
+5. **Practices:** what you will do and offer, and how.
 
-\
-**Attribution**: Liberating Structure developed by Henri Lipmanowicz and Keith McCandless. Inspired by Dee Hock (see his book *Birth of the Chaordic Age*).
+The purpose comes first; the other four elements are designed to serve it. Shaping them together shows the group how to organize itself, adapt and grow. For big initiatives, it lets a large number of stakeholders help shape their future.
 
-V﻿isit : <https://www.liberatingstructures.com/33-purpose-to-practice-p2p/>
+P2P was developed by Henri Lipmanowicz and Keith McCandless, inspired by Dee Hock (see his book *Birth of the Chaordic Age*).
 
-## Why Do
+## Why?
 
-* Engage and focus everyone’s imagination in designing the collective future of participants.
-* Avoid “design” by a small group of people or experts-only behind closed doors.
-* Pull together all the elements needed to launch and sustain an effort, thereby avoiding a fragmented process.
-* Develop innovative strategies that can be implemented and spread quickly because there is shared ownership.
-* Increase resilience and the ability to absorb disruptions by distributing power fairly.
-* Build the capacity to rapidly adapt any of the elements to changing circumstances.
+- **Everyone's imagination:** everyone helps design their shared future, not just a few experts.
+- **One coherent whole:** all the elements needed to launch and sustain the work come together, instead of in a fragmented process.
+- **Shared ownership:** strategies that people designed themselves can be put into practice, and spread, quickly.
+- **Resilience:** sharing power fairly helps the initiative absorb disruptions.
+- **Adaptability:** the group can quickly change any element when circumstances change.
 
-## How To
+## In practice
 
-<ol>
-<li>Structuring Invitation</li>
-</ol>
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/purpose-to-practice-purpose.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Purpose</p>
 
-* Invite all or most stakeholders to participate in the design of their new initiative in order to specify its five essential elements: purpose, principles, participants, structure, and practices.
+Why is the work important to you and to the wider community?
 
-<ol>
-<li>How Space Is Arranged and Materials Needed</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/purpose-to-practice-principles.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Principles</p>
 
-* Chairs and small tables for people to work in groups of 4
-* A large wall with poster paper for recording the P2P result for each element
-* For each participant five worksheets, one for each of the five elements
+What rules must we follow to achieve our purpose?
 
-<ol>
-<li>How Participation Is Distributed</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/purpose-to-practice-participants.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Participants</p>
 
-* All individuals who have a stake in launching the initiative are included
-* Everyone has an equal opportunity to contribute
+Who can contribute and must be included?
 
-<ol>
-<li>How Groups Are Configured</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/purpose-to-practice-structure.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Structure</p>
 
-* [1-2-4-All](https://www.liberatingstructures.com/1-1-2-4-all/)
-* Whole group for finalizing each element
+How do we organize and share control?
 
-<ol>
-<li>Sequence of Steps and Time Allocation</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/purpose-to-practice-practices.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Practices</p>
 
-* Introduce the idea of **P2P**, the five elements, and related questions, and hand out blank worksheets. 5 min.
-* To clarify the first element, Purpose, ask the question: “Why is the work important to you and the larger community?”
-* Use **1-2-4** to generate individual ideas and stories for Purpose. 10 min.
-* In groups of four, compare, sift, and amplify the top ideas. 10 min.
-* As a whole group, integrate themes and finalize ideas for Purpose. 10 min.
-* Move to the remaining **P2P** elements, in turn, repeating the three steps of **1-2-4-All**. Be prepared to go back and revise previous elements as needed (expect some messy nonlinearity). Use the following questions to guide the development of the next four elements:
+What will we do and offer, and how?
 
-  * Principles: “What rules must we absolutely obey to succeed in achieving our purpose?”
-  * Participants: “Who can contribute to achieving our purpose and must be included?”
-  * Structure: “How must we organize (both macro- and microstructures) and distribute control to achieve our purpose?”
-  * Practices: “What are we going to do? What will we offer to our users/clients and how will we do it?”
-* After each element, ask, “Has this element shed new light that suggests revisions to previous elements?” 5 min.
-* When all elements have been completed, ask participants to step back and take a close look at their draft of the five elements together. Ask them to use **What, So What, Now What?** in small groups to make sense of all of the possible next steps and prioritize them as a whole group. 15 min.
-* After the initiative has been launched, invite the participants to revisit their P2P design periodically and adapt elements based on their experience.
+</div>
+</div>
 
-**Tips and Traps**
+### Prepare
 
-* Crafting a powerful, wildly attractive “purpose” is the most important step: you may want to use [Nine Whys](https://www.liberatingstructures.com/3-nine-whys/), [Appreciative Interviews](https://www.liberatingstructures.com/5-appreciative-interviews-ai/), or [TRIZ](https://www.liberatingstructures.com/6-making-space-with-triz/) to deepen the conversation
-* A purpose may be expressed as something positive you are going to start/create or something negative you are going to stop
-* Work in quick cycles, failing forward iteratively
-* Multiple sessions spread out over weeks or even months may be required
-* “Structure” usually is the element that requires the most imagination and leaps away from top-down to more distributed control.  Using metaphors (e.g., how can we structure ourselves like a spider plant?) and visual representations can help draw out creative designs.
-* Principles: *Must dos* and *must not dos* often come from hard lessons learned in the field (positive and negative)
-* Rely on small groups to do the heavy lifting, and keep it moving
-* Keep rounds on schedule and when more time is needed, do two rounds
-* Rely on and draw out the inspiring-and-despairing experience of group members
-* Invite the participants to use their intuition as the process unfolds
+- **Invite** all, or most, of the stakeholders to design the new initiative together.
+- **Set up the room** with small tables and chairs for groups of four, and a large wall with poster paper to record the result for each element.
+- **Hand out worksheets:** one per element for each participant, five in all.
 
-**Riffs and Variations**
+<div class="practice-example">
+<img src="/images/purpose-to-practice-1-2-4-all.webp" alt="Drawn people in four rounds, joined by arrows: one person alone with a sticky note, then a pair, then a group of four, then the whole group; each round has its own sticky notes" loading="lazy">
+<div class="practice-example__body">
 
-* Start with one 30-minute, very rapid cycle covering all five elements to illustrate the need for a strong and clear purpose: without one, it is easy to come up with a half-baked design
-* Graphic recording helps to hold attention and focus through the rigorous design process
-* You can add questions to enrich the conversation about Practices: What is happening around us that creates an opportunity? What is at stake if we do not take a risk? Where are we starting, honestly?
-* When integrating all five elements for a project is too much, just do the one or two design elements that seem most important
-* Use the five **P2P** questions routinely as an easy checklist for small projects
-* Use with virtual groups by inviting participants to answer the five questions via a chat version of **1-2-All**. Sift and sort answers with a whiteboard and a person playing a “synthesizer” role. Don’t worry about perfection in the first rounds. Virtual rounds can deepen or complement face-to-face exchanges.
-* Use **P2P** to structure a much longer design session (e.g., a planning or strategy retreat)
-* Invite talented participants to take on roles (e.g., writing, drawing, synthesizing)
+### 1-2-4-All for every element
 
-**Examples**
+Each element is worked out with [1-2-4-All](/practice/1-2-4-all/): first alone, then in pairs, then in fours, and finally with the whole group. Everyone gets an equal chance to contribute, and the best ideas rise to the top.
 
-* By the leaders of the Conversation Café dialogue movement
-* The Quality Commons, a group of researchers from eight health systems, used **P2P** to successfully create their consortium
-* Going through the first stage of the **P2P**, a management team discovered a much deeper purpose than it expected. The new purpose and shared experience inspired the team to rethink its business model.
-* To guide the launch of LS user groups
-* By the Latin American region of a corporation to launch a new customer-focused business strategy
+</div>
+</div>
 
-## Media
+### Run the session
 
-![](/images/User%2BGroup%2BP2P.webp)
+<div class="practice-steps">
 
-![](/images/Slide30.webp)
+1. **Introduce P2P,** the five elements and their questions, and hand out the blank worksheets. *5 minutes.*
+2. **Start with the purpose.** Ask: "Why is this work important to you and to the wider community?" Let everyone write their own ideas and stories, then share them in pairs. *10 minutes.*
+3. **Sift in fours.** In groups of four, compare the ideas and pick out and strengthen the best. *10 minutes.*
+4. **Bring it together.** As a whole group, combine the themes and settle the purpose. *10 minutes.*
+5. **Repeat for the other four elements:** principles, participants, structure and practices, each with 1-2-4-All and the questions above.
+6. **Look back after each element.** Ask: "Does this shed new light on what we decided before?" and revise if needed. Expect some going back and forth. *5 minutes.*
+7. **Step back and look at all five together.** Use [What, So What, Now What?](https://www.liberatingstructures.com/what-so-what-now-what) in small groups to make sense of the next steps, then prioritize them as a whole group. *15 minutes.*
+8. **Revisit regularly.** After the launch, come back to the design from time to time, and adapt it based on experience.
+
+</div>
+
+### Tips
+
+- **Spend the most care on the purpose.** A strong, attractive purpose matters most. [Nine Whys](https://www.liberatingstructures.com/nine-whys), [Appreciative Interviews](https://www.liberatingstructures.com/appreciative-interviews) or [TRIZ](https://www.liberatingstructures.com/creative-destruction) can deepen the conversation. A purpose can be about something good to create, or something bad to stop.
+- **Expect structure to be hardest.** It usually takes the most imagination to move from top-down control to shared control. Metaphors and drawings help.
+- **Draw principles from experience.** Must-dos and must-not-dos often come from hard lessons, good and bad.
+- **Keep it moving.** Let small groups do the heavy lifting, keep rounds on time, and add a second round when more time is needed. Work in quick cycles, and fail forward.
+- **Take your time overall.** A big initiative may need several sessions, spread over weeks or months.
+
+### Variations
+
+- **A quick first pass:** run one very fast 30-minute cycle over all five elements, to show how weak the design is without a strong, clear purpose.
+- **Just one or two elements:** when all five are too much, work on the ones that matter most.
+- **A checklist:** use the five questions as an easy checklist for small projects.
+- **Remote:** answer the five questions in a chat, and have one person sort and combine the answers on a shared whiteboard.
+- **Roles:** invite people to record, draw or summarize. Graphic recording helps the group keep focus.
+- **A longer session:** use P2P to structure a planning or strategy retreat.
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the Purpose to practice (P2P)  practice with your team, customers or stakeholders.
+Check out these great links which can help you dive a little deeper into running the Purpose to Practice (P2P) practice with your team, customers or stakeholders.
 
-- [Purpose to Practice (P2P) Liberating Structure](https://www.liberatingstructures.com/33-purpose-to-practice-p2p/)
-- [Menu of other Liberating Structures](https://www.liberatingstructures.com/ls/)
+- [Purpose to Practice (P2P)](https://www.liberatingstructures.com/purpose-to-practice) on Liberating Structures, with examples and a worksheet
+- [The menu of Liberating Structures](https://www.liberatingstructures.com/ls-menu-1)
+- [1-2-4-All](/practice/1-2-4-all/)

@@ -2479,8 +2479,8 @@
       "difficulty": "easy"
     },
     {
-      "title": "Purpose to practice (P2P) ",
-      "subtitle": "Enables stakeholders to collaboratively shape the success of their initiative. ",
+      "title": "Purpose to Practice (P2P)",
+      "subtitle": "Enables stakeholders to collaboratively shape the success of their initiative.",
       "slug": "purpose-to-practice-p2p",
       "path": "/practice/purpose-to-practice-p2p/",
       "mobiusTag": "discovery",
@@ -2489,8 +2489,9 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/p2p-worksheet-liberating-structures.webp",
-      "people": "2+",
+      "icon": "/images/purpose-to-practice-illustration.webp",
+      "people": "4+",
+      "time": "About 2 to 3 hours, or several sessions for a big initiative",
       "difficulty": "moderate"
     },
     {
