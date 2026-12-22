@@ -3186,11 +3186,12 @@
       "path": "/practice/team-empowerment-agreement/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/people-2569234_1280.webp",
-      "people": "2",
-      "time": "30mins + (depends on the team size)",
+      "icon": "/images/team-empowerment-agreement-illustration.webp",
+      "people": "2+",
+      "time": "30 minutes or more, depending on team size",
       "difficulty": "moderate"
     },
     {

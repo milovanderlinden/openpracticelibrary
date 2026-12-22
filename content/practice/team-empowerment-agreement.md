@@ -3,94 +3,110 @@ title: Team Empowerment Agreement
 template: practice.html
 lang: en
 date: '2025-04-28T13:43:16.685000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Accelerate confident decision-making and reduce bottlenecks by clarifying boundaries to foster autonomy, trust, and accountability.
   authors:
   - shabnoorshah
+  - milovanderlinden
+  contributors:
+  - author: shabnoorshah
+    date: '2025-04-28'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - foundation
   mobiusTag: foundation
-  icon: /images/people-2569234_1280.webp
-  people: '2'
-  time: 30mins + (depends on the team size)
+  icon: /images/team-empowerment-agreement-illustration.webp
+  jumbotronAlt: A drawn board with three columns, headed by a green tick, a speech bubble and a rising bar chart, each filled with sticky notes, with a leader and two groups of team members standing below it
+  people: 2+
+  time: 30 minutes or more, depending on team size
   difficulty: moderate
   participants:
-  - '* Team leaders'
-  - people managers
-  - or project leads. * Agile coaches
-  - Scrum Masters
-  - or transformation leads. * Teams working in open
-  - distributed
-  - or cross-functional environments. * Change agents promoting open leadership and participatory decision-making.
+  - Team
+  - Team leader or manager
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Empowerment Agreements are co-created understandings between managers/leaders and their teams that clarify decision-making boundaries, check-in points, and definitions of success. These agreements foster autonomy, mutual trust, and aligned accountability, enabling faster, more confident decision-making and reducing dependency bottlenecks.
+A Team Empowerment Agreement is a shared understanding, created together by a leader or manager and their team, that makes clear which decisions the team can make on its own, which decisions need a check-in, and how everyone will know that the empowerment is working. It builds autonomy, mutual trust and shared accountability, so decisions are made faster and with more confidence, and the team depends less on one person's approval.
 
-**W﻿hen to use it?**
+Use it when a team forms or is restructured, when a new project or transformation starts, when feedback shows confusion or delays around decisions, or when introducing agile, open or distributed leadership.
 
-* During team formation or restructuring.
-* When launching a new project, initiative, or transformation effort.
-* After feedback highlights issues around decision-making confusion or slowdowns.
-* When introducing Agile, Open, or Distributed leadership models.
-* As part of empowerment or leadership development initiatives.
+## Why?
 
-## Why Do
+- **Psychological safety:** people no longer have to guess who may decide what.
+- **Autonomy with alignment:** the team gets room to act, while leaders keep the oversight they need.
+- **Faster, better decisions:** decisions are made at the right level, without waiting.
+- **Less micromanagement:** leaders know where to step back, which supports open leadership.
+- **Ownership and motivation:** people who are trusted to decide take more ownership.
 
-* Build **psychological safety** by removing ambiguity around decision authority.
-* Accelerate **team autonomy** while maintaining appropriate **alignment and oversight**.
-* Improve **speed and quality of decision-making** at all levels.
-* Minimize **micro-management** tendencies and foster **open leadership** principles.
-* Increase **ownership** and **motivation** among team members.
+## In practice
 
-## How To
+<div class="practice-example">
+<img src="/images/team-empowerment-agreement-zones.webp" alt="Three coloured zones: in the first a group of team members with a green tick, in the second a leader and a group of team members with speech bubbles, and in the third a rising bar chart with an upward arrow" loading="lazy">
+<div class="practice-example__body">
 
-### Step 1: **Set the Context**
+### Three questions
 
-Explain the intent: to enable **clear, shared understanding** of empowerment — not restrict or control. This is about making collaboration smoother and freeing up energy for outcomes, not politics.
+- **Decide independently:** which decisions can the team make without approval? For example: prioritising the daily work, choosing technical tools within the security guidelines, or adjusting sprint commitments.
+- **Check-in points:** which decisions do we discuss or confirm together? For example: major resource allocation, customer-facing policy changes, or going over the budget.
+- **Success measures:** how will we know that the empowerment is working? For example: faster delivery, higher team morale, or reaching key objectives.
 
-> Example introduction:\
-> "Today we're going to define how we work together regarding decisions. Our goal is to ensure you have the clarity and freedom to act without hesitation while maintaining trust and alignment."
+</div>
+</div>
 
-### Step 2: **Co-create the Empowerment Agreement**
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/team-empowerment-agreement-context.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Set the context</p>
 
-Facilitate a structured conversation with the team. Use three simple prompts:
+Empower, not control
 
-**1. D﻿ecide Independently** 
+</div>
+<div class="practice-stage">
+<img src="/images/team-empowerment-agreement-cocreate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Co-create</p>
 
-G﻿uiding Question : What decisions can you make without needing approval?
+Answer the three questions
 
-E﻿xample Outputs : Prioritising daily work, Choosing Technical Tools (within securoty guidelines), Adjusting sprint commitments etc
+</div>
+<div class="practice-stage">
+<img src="/images/team-empowerment-agreement-capture.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Capture</p>
 
-**2﻿. Check-in Points** 
+Keep it light
 
-G﻿uiding Question : What decisions should we discuss or confirm together?
+</div>
+<div class="practice-stage">
+<img src="/images/team-empowerment-agreement-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Review</p>
 
-E﻿xample Outputs: Major resource allocation, Customer-facing policy changes, Exceeding budget limits etc
+Adapt as trust grows
 
-**3﻿. Success Measures** 
+</div>
+</div>
 
-"Ho﻿w will we know our empowerment is working?
+<div class="practice-steps">
 
-E﻿xample Outputs: Increased speed of delivery - Higher team Morale, Achievement of key OKRs etc.
+1. **Set the context.** Explain that the aim is a clear, shared understanding of empowerment, not to restrict or control. For example: "Today we define how we work together on decisions, so you have the clarity and freedom to act without hesitation, while we keep trust and alignment."
+2. **Co-create the agreement.** Facilitate a conversation with the team about the three questions: what the team decides on its own, where the check-in points are, and how success is measured.
+3. **Capture it.** Write the agreements in a simple document or visual that everyone can access. Keep it to one or two pages; a table works well.
+4. **Review and adapt.** Plan regular reviews, for example every quarter. What works well? Where do we need more clarity? Where can we give more autonomy? Adjust the agreement as trust grows and the team matures.
 
-Capture the collective agreements into a simple, clear document or visual format that everyone can access.\
-Keep it lightweight (1–2 pages maximum). Optionally, format it like a table for easy reference.
+</div>
 
-### Step 4: **Review and Adapt Regularly**
+### Tips
 
-Schedule regular touch-points (e.g., quarterly) to review the Empowerment Agreement:
+- **Language matters.** Frame the agreement as empowerment and growth, not as policing decisions.
+- **Leaders set the example.** Leaders must really support and respect the autonomy that was agreed.
+- **Let it evolve.** Start with more check-ins if needed, and reduce them as confidence grows.
+- **Make it visible.** Display the agreement, or a decision map, where the team can see it.
 
-* What’s working well?
-* Where do we need more clarity?
-* Where can we expand autonomy even further?
+## Links we love
 
-Adjust as trust deepens and the team matures.
-
-## Tips for Success
-
-* **Language matters**: Frame this as empowerment and growth, not as policing decisions.
-* **Leader modeling**: Leaders should genuinely **support and respect** the agreed autonomy.
-* **Evolving agreements**: Start with tighter check-ins if needed but relax them over time as confidence grows.
-* **Visual reminders**: Display empowerment maps or decision trees openly if helpful.
+- [Delegation Poker and delegation board](https://management30.com/practice/delegation-poker/) by Management 3.0
+- [Leadership Launch](/practice/leadership-launch/)
+- [Social Contract](/practice/social-contract/)
