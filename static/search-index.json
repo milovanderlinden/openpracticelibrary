@@ -2971,9 +2971,11 @@
       "path": "/practice/start-with-why/",
       "mobiusTag": "discovery",
       "tags": [
-        "insight"
+        "insight",
+        "culture",
+        "value"
       ],
-      "icon": "/images/golden-circle-png.webp",
+      "icon": "/images/start-with-why-illustration.webp",
       "people": "1+",
       "time": "1 day to 1 year",
       "difficulty": "moderate"

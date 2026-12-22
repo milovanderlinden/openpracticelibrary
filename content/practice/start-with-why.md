@@ -3,104 +3,158 @@ title: Start With Why
 template: practice.html
 lang: en
 date: '2019-05-22T12:57:41.956000+00:00'
+updated: '2026-12-22'
 extra:
   participants:
   - Organisation
+  - Leadership team
+  - Facilitator
   subtitle: Connect to your purpose
   authors:
   - tenfourty
+  - milovanderlinden
+  contributors:
+  - author: tenfourty
+    date: '2019-05-22'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - insight
-  icon: /images/golden-circle-png.webp
-  jumbotron: /images/golden-circle.webp
+  - culture
+  - value
+  icon: /images/start-with-why-illustration.webp
   area: discovery-loop-why
   time: 1 day to 1 year
   people: 1+
   perspectives: []
   difficulty: moderate
-  jumbotronAlt: Start With Why
+  jumbotronAlt: Three drawn concentric circles, an orange centre with a white heart, a middle ring with three green gears, and an outer ring with six small parcels
   mobiusTag: discovery
 ---
 
-## What Is
+## Introduction
 
-Start with why is a practice to discover your organisation's or your personal why. The "Why" is within you and finding your "Why" is a process of discovery, not invention.
+Start With Why is a practice to discover the purpose, or *why*, of an organisation, a team or a person. Simon Sinek made the idea popular in his book and talk *Start With Why*, with a model he calls the Golden Circle:
 
-## Why Do
+- **Why:** the purpose, cause or belief. Why do you exist?
+- **How:** the way you bring that purpose to life, your values and approach.
+- **What:** the products and services you offer.
 
-Why are you here? Why does your organisation exist? Is it just to please the shareholders?
+Most organisations communicate from the outside in: they start with *what* they do. Organisations that inspire start from the inside out: they start with *why*.
 
-You will have heard the brilliant statement by Harvard marketing professor Theodore Levitt: “People don’t want to buy a quarter-inch drill. They want a quarter-inch hole.” In his book, This Is Marketing, Seth Godin says:
-> The lesson is that the drill bit is merely a feature, a means to an end, but what people truly want is the hole it makes.
-> But that doesn’t go nearly far enough. No one wants a hole.
-> What people want is the shelf that will go on the wall once they drill the hole.
-> Actually, what they want is how they’ll feel once they see how uncluttered everything is, when they put their stuff on the shelf that went on the wall now that there’s a quarter-inch hole.
-> But wait…
-> They also want the satisfaction of knowing they did it themselves.
-> Or perhaps the increase in status they’ll get when their spouse admires the the work.
-> Or the peace of mind that comes from knowing that the bedroom isn’t a mess, and that it feels safe and clean.
-> “People don’t want to buy a quarter-inch drill bit. They want to feel safe and respected.”
+Your *why* is already within you. Finding it is a process of discovery, not invention.
 
-Organisations often express their purpose (or their why) in dry terms such as "maximising shareholder value" which their customers and employees cannot connect to or be inspired by. For example does an organisation that tells you the weather exist to give you the most accurate, credible extended forecast or are they really there to protect you?
+## Why?
 
-## Why use it?
-Purpose is powerful. Your purpose connects you to other people and creates movements. Your organisation's purpose connects and inspires people. In an world where it is increasingly hard to find and retain talent, your purpose is a powerful differentiator. Purpose drives belief and engagement.
+**Purpose is powerful.** It connects people, and it can start movements. In a world where it is ever harder to find and keep talent, a clear purpose sets an organisation apart, and drives belief and engagement.
 
-Dan Pink, in his book ["Drive: The Surprising Truth About What Motivates Us"](https://en.wikipedia.org/wiki/Drive:_The_Surprising_Truth_About_What_Motivates_Us), says that [studies done at MIT and other universities](http://people.duke.edu/~dandan/webfiles/PapersUpside/Large%20Stakes%20Big%20Mistakes.pdf), show that higher pay and bonuses resulted in better performance ONLY if the task consisted of basic, mechanical skills. It worked for problems with a defined set of steps and a single answer. If the task involved cognitive skills, decision-making, creativity, or higher-order thinking, higher pay resulted in lower performance. As a supervisor, you should pay employees enough that they are not focused on meeting basic needs and feel that they are being paid fairly. If you don’t pay people enough, they won’t be motivated. Pink suggests that you should pay enough “to take the issue of money off the table.”
+Organisations often express their purpose in dry terms, such as "maximising shareholder value", that neither customers nor employees can connect to. Does a weather service exist to give you the most accurate extended forecast, or to keep you safe?
 
-Pink says that in order to motivate employees who work beyond basic tasks, give them these three factors to increase performance and satisfaction:
-* Autonomy — Our desire to be self directed. It increases engagement over compliance.
-* Mastery — The urge to get better skills.
-* Purpose — The desire to do something that has meaning and is important. Businesses that only focus on profits without valuing purpose will end up with poor customer service and unhappy employees.
+<div class="practice-example practice-example--wide">
+<img src="/images/start-with-why-drill.webp" alt="A drawn sequence linked by arrows: a power drill, a wall with a small hole, the wall with a shelf holding books and a plant, and a person with a heart above their head" loading="lazy">
+<div class="practice-example__body">
 
-Within all of us is a deep desire for meaning and our organisation's "Why" can help our employees and customers connect at a deeper level driving greater engagement.
+### Nobody wants a drill
 
-Simon Sinek says that trust begins to emerge when we see that people and organizations are driven by reasons that go beyond the self-serving. Aligning Why, How and What is a way to build that trust.
+Marketing professor Theodore Levitt famously said that people don't want a quarter-inch drill, they want a quarter-inch hole. In *This Is Marketing*, Seth Godin takes it further. Nobody wants the hole either. They want the shelf on the wall, the tidy room once their things are on it, the pride of having done it themselves, and the peace of mind of a safe, clean home. In the end, Godin says, people "want to feel safe and respected."
 
-Companies that act like commodity producers have a constant challenge to differentiate themselves from the competition. Chasing the competition, trying to match them feature-for-feature only deepens a “What” culture.
+</div>
+</div>
 
-Because consumers and employees are inspired by “Why” you do what you do, companies that begin communicating with the “Why” have a greater flexibility in the market.
+### Purpose motivates
 
-We’re always competing against someone else. Better quality. More features. Better service. We’re always comparing ourselves to the competition. And no one wants to help us.
+In his book [*Drive*](https://en.wikipedia.org/wiki/Drive:_The_Surprising_Truth_About_What_Motivates_Us), Dan Pink describes [studies at MIT and other universities](http://people.duke.edu/~dandan/webfiles/PapersUpside/Large%20Stakes%20Big%20Mistakes.pdf) which found that higher pay and bonuses improved performance *only* for basic, mechanical tasks with a set of steps and a single answer. For tasks that need thinking, decisions or creativity, higher rewards led to *lower* performance. Pay people fairly, Pink says, enough "to take the issue of money off the table". Then, to motivate people beyond basic tasks, give them:
 
-What if we showed up to work every single day to be better than ourselves? For no better reason than to want to leave the organization in a better state than we found it?
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/start-with-why-autonomy.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Autonomy</p>
 
-All organizations start with “Why”, but only the great ones keep their “Why” clear year after year. Those who forget “Why” they were founded show up to the race every day to outdo someone else instead of outdoing themselves.
+The desire to direct our own lives, which builds engagement rather than compliance
 
-You’ve probably heard that before you start a business, market research is key. You do your market research, know your customer and then build your niche. Sinek, however, disagrees. According to Sinek, the “Why” does not come from looking ahead at what you want to achieve and then figuring out an appropriate strategy to get there. It is not born out of market research or for that matter even extensive interviews with customers or employees. It comes from looking in the completely opposite direction from where you are right now. Finding the “Why” is a process of discovery, not invention.
+</div>
+<div class="practice-stage">
+<img src="/images/start-with-why-mastery.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Mastery</p>
 
-The “Why” is within you. And once you find and know your “Why”, the hardest part is to remain true to it.
+The urge to get better and better at something that matters
 
-## Vision and Mission Statements
-The difference between “Why” and “How” types also introduces the difference between the vision and mission statements of an organization.
+</div>
+<div class="practice-stage">
+<img src="/images/start-with-why-purpose.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Purpose</p>
 
-The vision is the founder’s intent, “Why” the company was founded. The mission is a description of “How” the company will create that future.
+The desire to do something meaningful, in service of something bigger
 
-When both are clear, it will help the “Why” and the “How” type of leaders to have clearly defined roles in the partnership.
+</div>
+</div>
 
-## How To
+### Purpose builds trust
 
-# Finding Your Why?
+Sinek says trust grows when we see that people and organisations are driven by more than self-interest. Aligning *why*, *how* and *what* is a way to build that trust.
 
-Every individual or organisation can take a different approach to find their why.
+Organisations that behave like commodity producers struggle to stand out, and chasing competitors feature for feature only deepens a culture of *what*. Customers and employees are inspired by *why* you do what you do, so organisations that communicate their *why* have more room to move. And rather than trying to beat someone else, people can come to work to be better than themselves, and leave the organisation better than they found it.
 
-Red Hat used the [Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework) across their whole organisation to[ find their why](https://www.redhat.com/en/blog/why-open-has-been-red-hat%E2%80%99s-compass-and-purpose-25-years), which is "Open unlock's the world's potential".
+All organisations start with a *why*, but only the great ones keep it clear year after year.
 
-## Media
+## In practice
 
-![](/images/golden-circle-png.webp)
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/start-with-why-why.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Why</p>
+
+Purpose and belief
+
+</div>
+<div class="practice-stage">
+<img src="/images/start-with-why-how.webp" alt="" loading="lazy">
+<p class="practice-stage__label">How</p>
+
+Values and approach
+
+</div>
+<div class="practice-stage">
+<img src="/images/start-with-why-what.webp" alt="" loading="lazy">
+<p class="practice-stage__label">What</p>
+
+Products and services
+
+</div>
+</div>
+
+Every person or organisation can take a different approach to finding their *why*. According to Sinek, it doesn't come from looking ahead at what you want to achieve, from market research, or even from extensive interviews. It comes from looking back, at where you came from and at the moments when you were at your best.
+
+<div class="practice-steps">
+
+1. **Gather stories.** Collect specific stories of moments when you, the team or the organisation were at your best, and proudest of the work.
+2. **Find the themes.** Share the stories and look for what keeps coming back: what was the contribution, and what difference did it make?
+3. **Draft your why.** Write a short statement in the form "to [contribution] so that [impact]". Keep it simple and clear.
+4. **Test it.** Share the draft with others and refine it until it rings true for the people it is about.
+5. **Live it.** Make the *how* and the *what* follow from the *why*. Once you know your *why*, the hardest part is staying true to it.
+
+</div>
+
+### Vision and mission
+
+The difference between *why* and *how* also explains the difference between a vision and a mission statement. The vision is the founder's intent: *why* the organisation was founded. The mission describes *how* the organisation will create that future. When both are clear, leaders who focus on the *why* and those who focus on the *how* can work together in clearly defined roles.
+
+### Example: Red Hat
+
+Red Hat used the [Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework) across the whole organisation to [find its why](https://web.archive.org/web/20250803171139/https://www.redhat.com/en/blog/why-open-has-been-red-hat%E2%80%99s-compass-and-purpose-25-years): "Open unlocks the world's potential."
+
+{{ <youtube id="u4ZoJKF_VuA" title="Start with why -- how great leaders inspire action | Simon Sinek | TEDxPugetSound" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Start With Why practice with your team, customers or stakeholders.
 
-{{ <youtube id="u4ZoJKF_VuA" title="https://www.youtube.com/watch?v=u4ZoJKF_VuA" /> }}
-
-- [https://simonsinek.com/find-your-why/](https://simonsinek.com/find-your-why/)
-- [https://en.wikipedia.org/wiki/Start_With_Why](https://en.wikipedia.org/wiki/Start_With_Why)
-- ["Drive: The Surprising Truth About What Motivates Us"](https://en.wikipedia.org/wiki/Drive:_The_Surprising_Truth_About_What_Motivates_Us)
-- ["Large Stakes and Big Mistakes"](http://people.duke.edu/~dandan/webfiles/PapersUpside/Large%20Stakes%20Big%20Mistakes.pdf)
-- [Open Decision Framework](https://www.redhat.com/en/blog/why-open-has-been-red-hat%E2%80%99s-compass-and-purpose-25-years)
-- [Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework)
-- [https://www.freshworks.com/freshsales-crm/resources/summary-of-start-with-why-blog/](https://www.freshworks.com/freshsales-crm/resources/summary-of-start-with-why-blog/)
-- [https://www.freshworks.com/freshsales-crm/resources/summary-of-start-with-why-blog/](https://opensource.com/open-organization/18/6/explaining-your-why)
+- [Find your why](https://simonsinek.com/find-your-why/) by Simon Sinek
+- [Start With Why](https://en.wikipedia.org/wiki/Start_With_Why) on Wikipedia
+- [Drive: The Surprising Truth About What Motivates Us](https://en.wikipedia.org/wiki/Drive:_The_Surprising_Truth_About_What_Motivates_Us) on Wikipedia
+- [Large stakes and big mistakes](http://people.duke.edu/~dandan/webfiles/PapersUpside/Large%20Stakes%20Big%20Mistakes.pdf), the study by Dan Ariely and others (PDF)
+- [Why open has been Red Hat's compass and purpose for 25 years](https://web.archive.org/web/20250803171139/https://www.redhat.com/en/blog/why-open-has-been-red-hat%E2%80%99s-compass-and-purpose-25-years) (archived copy)
+- [Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework) on GitHub
+- [Summary of Start With Why](https://web.archive.org/web/20201124101813/https://www.freshworks.com/freshsales-crm/resources/summary-of-start-with-why-blog/) on Freshworks (archived copy)
+- [Explaining your why](https://opensource.com/open-organization/18/6/explaining-your-why) on Opensource.com
+- [Purpose to Practice (P2P)](/practice/purpose-to-practice-p2p/)
