@@ -2835,11 +2835,13 @@
       "path": "/practice/spaghetti-wall/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "value",
+        "ideate",
+        "culture"
       ],
-      "icon": "/images/wall-of-ideas.webp",
+      "icon": "/images/spaghetti-wall-illustration.webp",
       "people": "2+",
-      "time": "Constant",
+      "time": "Ongoing",
       "difficulty": "easy"
     },
     {
