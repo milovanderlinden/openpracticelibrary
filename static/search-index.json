@@ -3062,9 +3062,14 @@
       "path": "/practice/strategy-design/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "value",
+        "options",
+        "insight"
       ],
-      "icon": "/images/example_ecosystem.webp"
+      "icon": "/images/strategy-design-illustration.webp",
+      "people": "4+",
+      "time": "Several workshops, then a recurring cycle",
+      "difficulty": "hard"
     },
     {
       "title": "SWOT Analysis",

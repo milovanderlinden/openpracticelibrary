@@ -3,248 +3,171 @@ title: Strategy Design
 template: practice.html
 lang: en
 date: '2025-06-19T13:18:30.104000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Turn chaos into clarity
   authors:
   - operationalx
+  - milovanderlinden
+  contributors:
+  - author: operationalx
+    date: '2025-06-19'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
+  - options
+  - insight
   mobiusTag: discovery
-  icon: /images/example_ecosystem.webp
-  participants: []
+  icon: /images/strategy-design-illustration.webp
+  jumbotronAlt: A drawn forest on a strip of earth, with a large oak, a tall redwood with a blue map pin at its top, a red maple, a small flowering tree, ferns, mushrooms and flowers, under a rain cloud, a sun, a bee and a bird
+  people: 4+
+  time: Several workshops, then a recurring cycle
+  difficulty: hard
+  participants:
+  - Leadership team
+  - Strategy or portfolio leads
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Design an adaptive strategy that articulates your core beliefs, maps your competitive ecosystem, defines your unique position, and creates a dynamic execution rhythm to thrive in changing markets.
+Strategy Design helps an organisation build an adaptive strategy. It turns chaos into clarity by combining four parts:
 
-**Strategy Design is your playbook for turning chaos into clarity!** It combines:  
+- **Articulate beliefs:** what do we stand for?
+- **Map the ecosystem:** chart the "corporate forest" of competitors, disruptors and resources.
+- **Refine your position:** find your own place in that forest.
+- **Set a cadence:** build a strategic heartbeat that keeps pace with change.
 
-* 🧠 **Soul-Searching** (What do we stand for?)  
-* 🗺️ **Ecosystem Cartography** (Mapping the "Corporate Forest" of competitors, disruptors, and resources)  
-* 🎯 **Position Crafting** (Finding your unique spot in the jungle)  
-* 🔄 **Adaptive Rhythm** (Building a strategy heartbeat that keeps pace with change)
+## Why?
 
-## Why Do
+- **Purpose:** stop drifting. Define your legacy and rally your team behind it.
+- **Competitive clarity:** see hidden threats and opportunities in your ecosystem.
+- **Adaptation:** change course faster than start-ups, and outmanoeuvre the giants.
+- **Energy:** stop fighting momentum, and ride your organisation's natural enthusiasm instead.
 
-| Benefit | Outcome |  
-|---------|---------|  
-| ✨ **Purpose Power** | Stop drifting! Define your legacy and rally your team. |  
-| 🧭 **Competitive Clarity** | See hidden threats/opportunities (like spotting 🐯 in the forest!). |  
-| 🚀 **Dynamic Adaptation** | Pivot faster than startups and outmaneuver giants. |  
-| 🔋 **Energy Alignment** | Stop fighting momentum—*ride* your organization’s natural enthusiasm. |
+## In practice
 
-## How To
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/strategy-design-beliefs.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Beliefs</p>
 
-### ❓ Key Questions
+What we stand for
 
-- 🌍 What community impact do we create?
-- 📈 What development opportunities do we provide?
-- 🔓 What autonomy do we enable?
-- ✨ What positive influence do we have?
-- 🏛️ What legacy are we creating?
+</div>
+<div class="practice-stage">
+<img src="/images/strategy-design-ecosystem.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Ecosystem</p>
 
+The corporate forest
 
+</div>
+<div class="practice-stage">
+<img src="/images/strategy-design-position.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Position</p>
 
----
+Where we play
 
-## 🗺️ Map Ecosystem
+</div>
+<div class="practice-stage">
+<img src="/images/strategy-design-cadence.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Cadence</p>
 
-**Purpose:** Understand competitive landscape and identify strategic opportunities.
+Our strategic rhythm
 
-### 📋 Preparation
+</div>
+</div>
 
-- 🔍 **Prepare:** Collect competitor analysis, market research, customer journey maps, and industry trend reports 
-- 🗺️ Map current ecosystem using the Corporate Forest metaphor 
-- 📊 Identify landscape characteristics and competitive positioning 
-- 🔄 Analyse movement patterns and emerging opportunities
+<div class="practice-example">
+<img src="/images/strategy-design-canvas.webp" alt="The Strategy Design canvas on a dark background: an area titled articulate beliefs with boxes for aims, expeditions and objectives; a cadence column with rows for every five years, annually, quarterly and monthly; and a large empty area titled ecosystem map" loading="lazy">
+<div class="practice-example__body">
 
-**🎯 Outcomes:** Comprehensive ecosystem map and competitive positioning analysis.
+### The canvas
 
-### 🌲 The Corporate Forest
+The canvas has room for your beliefs (aims, expeditions and objectives), your cadence and your ecosystem map. You can [download it and the guide](https://github.com/operationalX/organisational_methods/tree/main/Strategy%20Design).
 
-Apply the Corporate Forest metaphor to understand your competitive landscape through multiple interconnected layers. Add or extend the metaphor as needed:
+</div>
+</div>
 
-#### 🏢 Companies
-- 🌳 **Giant Oak:** Dominant incumbent (Amazon, Microsoft, Woolworths)
-- 🌲 **Fast Redwood:** Rising challenger (Tesla, TikTok, Shopify)
-- 🍁 **Maple Tree:** Adaptable player that changes strategies seasonally
-- 🌸 **Dogwood:** Specialised niche player with premium offerings
-- 🌻 **Wildflowers:** Fast-growing startups (most die, few survive)
-- 🌿 **Ferns:** Service providers/consultants
+### 1. Articulate your beliefs
 
-#### 🤝 Relationship
-- 🐝 **Bees:** Loyal customers who pollinate/spread word
-- 🐦 **Birds:** Big customers who can carry you to new markets
-- 🍄 **Mushrooms:** Investors/VCs (feed on dead companies, help new growth)
+Start by asking what your organisation stands for:
 
-#### ⚡ Disruptors
-- 🌿 **Invasive Kudzu:** Disruptors that change everything
-- 🔥 **Fire:** Economic crashes/major disruptions
-- 🌴 **Strangler Fig:** Platform businesses (starts small, eventually dominates)
+- What impact do we have on our community?
+- What development opportunities do we offer?
+- What autonomy do we enable?
+- What positive influence do we have?
+- What legacy are we creating?
 
-#### 🌱 Resources
-- ☀️ **Revenue (Sunlight):** Customer attention/market share
-- 🌧️ **Market Awareness (Rainfall):** Brand visibility distribution
-- 🌱 **Soil Quality:** Talent, capital, strategic assets
+### 2. Map the ecosystem
 
-### 🤔 Hypothesise your position
-- 📍 Where are you in the forest? (e.g. Giant Oak, Fern etc)
-- 🔧 What leverage do you have access to?
-- 📦 What resources do you need?
+Understand the competitive landscape, and spot strategic opportunities. Prepare by collecting competitor analyses, market research, customer journey maps and industry trend reports. Then map your current ecosystem as a forest, describe the landscape and who is where, and look at how things move and where new opportunities appear.
 
+<div class="practice-example practice-example--wide">
+<img src="/images/strategy-design-forest.webp" alt="A drawn forest: a large oak, a tall redwood, a red maple, a small tree with pink blossoms, a smaller oak with a vine climbing it, ferns, mushrooms and wildflowers, bees, birds and a small fire, under a sun and rain clouds, on a wide band of soil" loading="lazy">
+<div class="practice-example__body">
 
+### The corporate forest
 
----
+Use the forest as a metaphor, and extend it as you need:
 
-## 🎯 Refine Position
+- **Companies:** the *giant oak* is the dominant incumbent; the *fast redwood* a rising challenger; the *maple* an adaptable player that changes strategy with the seasons; the *dogwood* a niche player with premium offerings; *wildflowers* are fast-growing start-ups (most die, a few survive); *ferns* are service providers and consultants.
+- **Relationships:** *bees* are loyal customers who spread the word; *birds* are big customers who can carry you to new markets; *mushrooms* are investors, who feed on dead companies and help new growth.
+- **Disruptors:** *kudzu* is a disruptor that changes everything; *fire* is an economic crash or other major disruption; the *strangler fig* is a platform business that starts small and ends up dominating.
+- **Resources:** *sunlight* is revenue: customer attention and market share; *rain* is market awareness; *soil* is talent, capital and strategic assets.
 
-**Purpose:** Define where in the competitive landscape the organisation will play and determine the strategic capabilities required for success.
+</div>
+</div>
 
-### 📋 Preparation
-**Purpose:** Define where in the competitive landscape you will play.
+Then form a hypothesis about your position. Where are you in the forest: an oak, a fern? What leverage do you have? What resources do you need?
 
-**🎯 Outcomes:** Identify and validate strategic opportunities based on your positioning.
+### 3. Refine your position
 
-### 🧪 Strategic Position Testing Framework
+Decide where in the landscape you will play, and which capabilities you need to succeed. Before you commit, stress-test your position with at least three of these techniques:
 
-Before committing to a strategic position, stress-test your position using at least three of the options below:
+- **Work backwards:** start from the outcome you want, and trace the steps and milestones that lead to it. Define your five-year aim, then map the capabilities, partnerships and milestones it needs.
+- **Role reversal:** what if your customers were your suppliers, or your competitors your partners? Explore what happens when you reverse each key relationship.
+- **Industry borrowing:** pick three industries you admire, and ask how their core strategies could change yours. Banking borrowing from gaming, for example, with levels and progress bars for financial goals.
+- **Have it all:** list the trade-offs you assume, and challenge each. What would make them false choices?
+- **Boundary questions:** question what your organisation includes and excludes, and why. Why do we make things when we could orchestrate? Why serve this customer group and not that one?
+- **Attention audit:** compare where leadership attention actually goes, in calendars, agendas and budgets, with the stated priorities.
+- **Energy mapping:** find where enthusiasm in the organisation naturally flows, and align the strategy with that momentum.
+- **Obviously bad ideas:** list what competitors do that you deliberately avoid, and ask whether one of those "bad ideas" could become an advantage.
+- **Archetype flip:** name your current strategic stance, for example a defender, and explore what a fundamental switch, for example to a prospector, would make possible.
 
-#### 🔄 Work Backwards - Reverse Engineering Success
-Start with desired outcome, trace prerequisites and milestones needed to achieve it
-- **Netflix 2007:** "Own content creation by 2020" → invest in data analytics → understand viewing patterns → fund original series
-- **Tesla:** "Mass market EVs by 2025" → build battery gigafactory → develop Model 3 → prove luxury market first with Model S
+**Validate your intent.** Testing your position shows the constraints and opportunities, and the assumptions that still need checking. Then decide what to communicate:
 
-**🚀 Application:** Define your 5-year strategic aim, then map the specific capabilities, partnerships, and milestones required
+- **Direction:** why is this the strategy, and what is the direction and plan?
+- **Boundaries:** what must stay in place for the organisation to keep making coherent progress? What do we refuse to lose to achieve the strategy?
 
-#### 🔀 Role Reversal - Flipping Stakeholder Relationships
-Challenge traditional roles to uncover new business model possibilities
-- **Customer-Supplier Flip:** "What if our customers were our suppliers?" → Airbnb (guests become hosts), YouTube (viewers become creators)
-- **Competitor-Partner Flip:** "What if our competitors were our partners?" → Apple Pay (banks become distribution channels), Spotify (labels become content partners)
+**Test your assumptions.** Keep a list of assumptions and test them hard, to sharpen your strategy. Write each one as: "If [specific action], then [measurable outcome] will occur, because [underlying belief]." For example: "If we launch a free tier, then we'll gain 1,000 users in 90 days, because 73% of prospects are sensitive to price."
 
-**🚀 Application:** Map your key stakeholders and explore what happens when you reverse each relationship.
+### 4. Set the cadence
 
-#### 🌐 Industry Borrowing - Cross-Pollination Strategy
-Apply successful patterns from unrelated domains to your sector
-- **Banking adopts Gaming:** Gamification, levels, achievements, progress bars for financial goals
-- **Healthcare adopts Hospitality:** Ritz-Carlton patient experience protocols, concierge medicine models
+<div class="practice-example">
+<img src="/images/strategy-design-cadence-rings.webp" alt="Four drawn nested circular arrows around a red centre: a large dark blue ring, a green ring, an orange ring and a small red ring" loading="lazy">
+<div class="practice-example__body">
 
-**🚀 Application:** Identify 3 industries you admire and explore how their core strategies could transform your approach
+### Four rhythms
 
-#### 🎯 Have-It-All Strategy - Eliminating False Trade-offs
-Search for positions that deliver multiple benefits simultaneously rather than forcing trade-offs
-- **Amazon:** Low prices AND fast delivery AND wide selection (platform economics avoid usual retail trade-offs)
-- **Patagonia:** Premium pricing AND environmental mission AND customer loyalty (values alignment eliminates price sensitivity)
+Design, carry out and adapt the strategy in four nested cycles:
 
-**🚀 Application:** List your assumed trade-offs and challenge each one - what would make them false choices?
+- **Every five years, direction:** define your beliefs and your role in society, and set the main strategic expeditions. Tie this to capital planning, board retreats and long-term budgets.
+- **Every year, strategy design:** review and adjust the expeditions, keeping the direction consistent while adapting. Tie this to annual budgets, performance reviews and the board calendar.
+- **Every quarter, planning:** set measurable [objectives and key results](/practice/objectives-key-results-okrs/), and review feedback and market changes.
+- **Every month, measurement:** track progress, forecast how likely you are to succeed, and intervene where needed.
 
-#### 📏 Boundary Questions - Organisational Scope Challenge
-Challenge what your organisation includes, excludes, and why
-- "Why do we manufacture when we could orchestrate?" → Nike (design/marketing), Uber (mobility without cars)
-- "Why do we serve this customer segment but not that one?" → Stripe (developers first, then enterprises), Tesla (luxury first, then mass market)
+</div>
+</div>
 
-**🚀 Application:** Question every aspect of your current business model - what if you did the opposite?
-
-#### 👀 Attention Audit - Leadership Focus Reality Check
-Track where leadership focus actually goes versus stated strategic priorities
-- **CEO Calendar Mismatch:** 60% internal meetings, 40% customer/market → strategic priority claims "customer-first"
-- **Board Meeting Disconnect:** 80% financial review, 20% future growth → strategic goal is "digital transformation"
-
-**🚀 Application:** Audit leadership calendars, meeting agendas, and resource allocation against strategic priorities
-
-#### ⚡ Energy Mapping - Following Organisational Momentum
-Follow where organisational enthusiasm naturally flows to find strategic momentum
-- **Engineer Enthusiasm:** Team gravitates toward AI projects → pivot from consulting to AI-powered products
-- **Sales Energy:** Team excited about international prospects → geographic expansion becomes growth vector
-
-**🚀 Application:** Map where your organisation's energy naturally flows and align strategy with momentum
-
-#### 🚫 Obviously Bad Ideas - Competitive Avoidance Analysis
-Catalogue what competitors do that you deliberately avoid and examine why
-- **Southwest Airlines:** "We don't do assigned seating, meal service, or hub-and-spoke routing"
-- **Tesla:** "We don't do dealers, advertising, or annual model refreshes"
-
-**🚀 Application:** List what you deliberately don't do and explore whether these "bad ideas" could become strategic advantages
-
-#### 🔄 Strategic Archetype Flip - Fundamental Stance Change
-Fundamentally change your organisational stance and competitive approach
-- **From Defender to Prospector:** IBM (mainframes → cloud services), Disney (theme parks → streaming platforms)
-- **From Analyser to Prospector:** Microsoft (software licensing → cloud-first innovation), Amazon (books → everything platform)
-
-**🚀 Application:** Identify your current strategic archetype and explore what a fundamental flip would enable
-
-### ✅ Validate Intent
-
-Testing your position in the corporate forest will define the constraints and opportunities to succeed, or highlight the assumptions that require further validation. Then define what needs to be communicated.
-
-#### 🧭 Strategic Direction:
-- 🤔 Why is this the strategy?
-- 📍 What is the direction and plan?
-
-#### 🚧 Boundary Conditions:
-- ⚖️ What is necessary to maintain coherent progress within the company?
-- 🛡️ What do we refuse to lose in order to achieve the strategy?
-
-### 🧪 Assumption Testing
-
-Establish a catalogue of assumptions, aggressively test them to sharpen your strategy.
-
-**📝 Template:** "If [specific action], then [measurable outcome] will occur, because [underlying belief]."
-
-**📚 Examples:**
-- "If we launch freemium, then we'll acquire 1,000 users in 90 days, because 73% show price sensitivity."
-- "If we partner with distributors, then we'll reduce acquisition costs by 40%, because direct sales requires unaffordable field teams."
-
----
-
-
-
-## 🔄 Strategic Cadence
-
-**Purpose:** Establish rhythm for strategic design, execution, and adaptation.
-
-### 📅 Strategic Cycle Design
-
-#### 🎯 Direction Setting (5-year)
-- Define core belief system and societal role
-- Set foundational strategic expeditions
-- **🔗 Integrate:** Capital planning, board retreats, long-term budgets
-
-#### 🎨 Strategy Design (Annual)
-- Review and adjust strategic expeditions
-- Maintain directional consistency while adapting
-- **🔗 Integrate:** Annual budget planning, performance reviews, board calendar
-
-#### 📋 Strategic Planning (Quarterly)
-- Set measurable objectives and key results
-- Review feedback and market changes
-- **🔗 Integrate:** QBRs, budget reviews, performance cycles
-
-#### 📊 Results Measurement (Monthly)
-- Track progress and inform interventions
-- Forecast achievement probability
-- **🔗 Integrate:** Financial reporting, operational reviews, management meetings
-
----
-
-
-
-## 🚀 Next Steps
-
-- ⚙️ Customise cycle timing to match organisational capabilities
-- 📈 Implement measurement systems leveraging existing infrastructure
-- 🏛️ Establish governance protocols integrating with existing management processes
-
----
-
-## Media
-
-![](/images/OPL-remoteAF-strateguydesign.webp)
-
-![](/images/example_ecosystem.webp)
+Finally, adjust the cycle times to what your organisation can handle, measure with the systems you already have, and fit the governance into your existing management processes.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Strategy Design practice with your team, customers or stakeholders.
 
-- [GitHub link to downloadable files](https://github.com/operationalX/organisational_methods/tree/main/Strategy%20Design)
+- [Strategy Design canvas and guide](https://github.com/operationalX/organisational_methods/tree/main/Strategy%20Design) on GitHub
+- [Objectives & Key Results (OKRs)](/practice/objectives-key-results-okrs/)
+- [Strategic Pre-Mortem](/practice/strategic-pre-mortem/)
+- [Wardley Mapping](/practice/wardley-mapping/)
