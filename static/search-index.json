@@ -2605,11 +2605,13 @@
       "path": "/practice/risk-issue-management/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "delivery",
+        "options"
       ],
-      "icon": "/images/img_1606.webp",
+      "icon": "/images/risk-management-illustration.webp",
       "people": "2+",
-      "time": "60 min",
+      "time": "60 minutes",
       "difficulty": "easy"
     },
     {
