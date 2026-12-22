@@ -2159,9 +2159,14 @@
       "path": "/practice/observability/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "insight",
+        "measure"
       ],
-      "icon": "/images/observability_original.webp"
+      "icon": "/images/observability-illustration.webp",
+      "people": "2+",
+      "time": "Ongoing, part of building and running the system",
+      "difficulty": "moderate"
     },
     {
       "title": "Offboarding",
