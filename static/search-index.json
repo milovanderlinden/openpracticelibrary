@@ -2092,16 +2092,17 @@
     },
     {
       "title": "Niko Niko Calendar",
-      "subtitle": "Are a visual tool that helps managers and teams measure happiness and motivation (Mood).",
+      "subtitle": "Track how the team feels, day by day.",
       "slug": "niko-niko-board",
       "path": "/practice/niko-niko-board/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "measure"
       ],
-      "icon": "/images/niko-niko-calendar.webp",
+      "icon": "/images/niko-niko-calendar-illustration.webp",
       "people": "3+",
-      "time": "5 minutes per day",
+      "time": "1 minute per person per day, plus a regular review",
       "difficulty": "easy"
     },
     {
