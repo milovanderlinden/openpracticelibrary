@@ -339,6 +339,15 @@
     @apply block text-lg text-primary dark:text-neutral-100;
   }
 
+  /* A grid of example photos */
+  .practice-gallery {
+    @apply mb-6 grid grid-cols-2 gap-3 md:grid-cols-3;
+  }
+
+  .prose-opl .practice-gallery img {
+    @apply m-0 aspect-[4/3] w-full rounded-lg object-cover;
+  }
+
   /* Alternatives next to each other */
   .practice-options {
     @apply mb-6 grid gap-4 md:grid-cols-2;

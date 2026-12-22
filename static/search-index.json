@@ -1722,7 +1722,7 @@
     },
     {
       "title": "Lego Labs",
-      "subtitle": "Experiment with processes for rapidly developing digital products. Go from problem to prototype with feedback and iterations while building a Colony on Mars (with legos)!",
+      "subtitle": "Experiment with ways of rapidly developing digital products. Go from problem to prototype, with feedback and iterations, while building a colony on Mars from LEGO bricks.",
       "slug": "lego-labs",
       "path": "/practice/lego-labs/",
       "mobiusTag": "foundation",
@@ -1731,8 +1731,9 @@
         "culture",
         "learn"
       ],
-      "icon": "/images/productcon_legolabs_010.webp",
-      "time": "90-120 min",
+      "icon": "/images/lego-labs-illustration.webp",
+      "people": "6+",
+      "time": "90-120 minutes",
       "difficulty": "moderate"
     },
     {
