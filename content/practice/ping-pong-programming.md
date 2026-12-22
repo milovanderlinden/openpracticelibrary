@@ -3,85 +3,120 @@ title: Ping-Pong Programming
 template: practice.html
 lang: en
 date: '2020-03-30T21:31:10.661000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Where Pair Programming meets TDD
   authors:
   - mabulgu
+  - milovanderlinden
+  contributors:
+  - author: mabulgu
+    date: '2020-03-30'
+  - author: milovanderlinden
+    date: '2026-12-22'
   area: foundation-culture-and-collaboration
   perspectives: []
-  icon: /images/ping-pong-programming-tile.webp
+  icon: /images/ping-pong-programming-illustration.webp
+  jumbotronAlt: Two developers on either side of one screen, with a dashed arc between them like the path of a ball; a red cross marks the failing test on one side of the arc and a green tick marks the passing test on the other; a second arc below shows the turn going back
   people: 2+
-  participants: []
+  time: The length of a coding session
+  difficulty: medium
+  participants:
+  - Developers
   tags:
   - culture
+  - delivery
   mobiusTag: foundation
 ---
 
-## What Is
+## Introduction
 
-Ping-Pong Programming (aka. Ping-Pong Pair Programming) is a kind of [Pair Programming](/practice/pair-programming/) that TDD ([Test Driven Development](/practice/test-driven-development/)) is included while in practice. In other words, it is a combination of Pair Programming and TDD.
+Ping-Pong Programming, also called Ping-Pong Pair Programming, combines [Pair Programming](/practice/pair-programming/) with [Test-Driven Development](/practice/test-driven-development/) (TDD). Two developers share one piece of work and take turns: one writes a failing test, the other writes just enough code to make it pass and then writes the next failing test. The work bounces back and forth like a ball over a table tennis net.
 
-![](/images/ping-pong-programming.webp)
+## Why?
 
-## Why Do
+On top of the benefits of [Pair Programming](/practice/pair-programming/) itself, Ping-Pong Programming:
 
-In addition to the [Pair Programming](/practice/pair-programming/)'s own benefits, Ping-Pong Pair Programming has the following advantages:
+- **Builds in TDD:** you can't skip the tests, because every turn starts with one. See the [three rules of TDD](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd).
+- **Gives a rhythm:** the clear handover makes it easy to find a pace, even right after switching pairs.
+- **Keeps the problem small:** each turn deals with one test, so both developers stay in sync and pick up the flow quickly.
+- **Balances the pair:** when one developer knows more than the other, taking turns at writing tests and making them pass keeps both at the keyboard and both learning.
+- **Makes it a game:** passing the ball back and forth adds a bit of fun and motivation.
 
-* [TDD](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd) :)
+## In practice
 
-* Easier to find the rhythm of the development flow which can be a problem when it comes to switching pairs.
+Say there are two developers, A and B.
 
-* A much smaller problem space needs to be managed, so this enables developers to sync with the flow quicker than other styles.
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/ping-pong-programming-red.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Red</p>
 
-* Avoids mismatched pair issues -like one developer knows more than the other- as each developer takes turns writing tests and making them pass.
+A writes a failing test.
 
-* The work is gamified, so it puts another kind of motivation for developers.
+</div>
+<div class="practice-stage">
+<img src="/images/ping-pong-programming-green.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Green</p>
 
-## How To
+B makes it pass.
 
-Let's say there are two developers, developer A and developer B. The development flow goes like the following:
+</div>
+<div class="practice-stage">
+<img src="/images/ping-pong-programming-next.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Serve back</p>
 
-* A writes a failing test.
+B writes the next failing test.
 
-* B makes the test pass writing only enough code to make the test pass.
+</div>
+<div class="practice-stage">
+<img src="/images/ping-pong-programming-refactor.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Refactor</p>
 
-* B writes the next test.
+Either tidies up, tests green.
 
-* A writes only enough code to make that test pass.
+</div>
+</div>
 
-* Continue until A and B both agree that there are no more tests for the unit they are currently working on.
+<div class="practice-steps">
 
-* Either developer can refactor the code only all tests stays "passing".
+1. **A writes a failing test.**
+2. **B makes it pass,** writing only enough code to do so.
+3. **B writes the next failing test.**
+4. **A makes that one pass,** again with only enough code.
+5. **Refactor when it helps.** Either developer can refactor, but only while all tests pass.
+6. **Keep going** until both agree there are no more tests to write for the unit you are working on.
 
-The optimal setup to work in this rhythm is two developers sitting side by side, a single computer with two input devices: That’s two monitors, two keyboards, and two mice. However, developers may do pairs remotely if they work in a remote environment via tools like [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) etc.
+</div>
 
-Ping-Pong programming can also be done in a group which is a form of [Mob Programming](/practice/mob-programming/). So it can be called Ping-Pong Mob Programming:
+The best setup is two developers side by side at one computer, with two monitors, two keyboards and two mice. Remote pairs can do the same with a shared editing tool, such as [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare).
 
-* A developer writes a failing unit test.
+<div class="practice-example">
+<img src="/images/ping-pong-programming-mob.webp" alt="Five drawn developers in a ring around one screen, with a dashed line passing from each to the next; red crosses and a green tick near some of them show failing and passing tests going round" loading="lazy">
+<div class="practice-example__body">
 
-* Another developer -maybe the one next to her/him- writes as little code as possible to make the test pass.
+### Ping-Pong Mob Programming
 
-* Another developer -maybe the one next to her/him- writes a failing unit test. And it continues like this...
+You can play Ping-Pong with a whole group too, as a form of [Mob Programming](/practice/mob-programming/):
 
-* Any developer can refactor any code when needed but only when the tests pass.
+- One developer writes a failing unit test.
+- The next developer, for example the one sitting beside them, writes as little code as possible to make it pass.
+- The developer after that writes the next failing test, and so it goes round.
+- Anyone can refactor any code when needed, but only while the tests pass.
+- When the person at the keyboard asks for help, the rest of the group helps out, without other interruptions.
 
-* When the driver asks for help, the rest of the group politely helps out without any other interruption.
-
-## Media
-
-![](/images/ping-pong-programming.webp)
-
-![](/images/Ping%20Pong%20Programming.webp)
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Ping-Pong Programming practice with your team, customers or stakeholders.
 
-- [http://wiki.c2.com/?PairProgrammingPingPongPattern](http://wiki.c2.com/?PairProgrammingPingPongPattern)
-- [https://dzone.com/articles/ping-pong-pair-programming](https://dzone.com/articles/ping-pong-pair-programming)
-- [https://www.agileconnection.com/article/ping-pong-programming-enhance-your-tdd-and-pair-programming-practices](https://www.agileconnection.com/article/ping-pong-programming-enhance-your-tdd-and-pair-programming-practices)
-- [https://anthonysciamanna.com/2015/04/18/ping-pong-pair-programming.html](https://anthonysciamanna.com/2015/04/18/ping-pong-pair-programming.html)
+- [Pair Programming Ping Pong Pattern](http://wiki.c2.com/?PairProgrammingPingPongPattern) on the C2 wiki
+- [Ping-Pong Pair Programming](http://web.archive.org/web/20211023085328/https://dzone.com/articles/ping-pong-pair-programming) on DZone (archived copy)
+- [Ping-Pong Programming: Enhance Your TDD and Pair Programming Practices](http://web.archive.org/web/20250327164324/https://www.agileconnection.com/article/ping-pong-programming-enhance-your-tdd-and-pair-programming-practices) on AgileConnection (archived copy)
+- [Ping-Pong Pair Programming](https://anthonysciamanna.com/2015/04/18/ping-pong-pair-programming) by Anthony Sciamanna
+- [The Three Rules of TDD](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd) by Robert C. Martin
 - [Pair Programming](/practice/pair-programming/)
 - [Mob Programming](/practice/mob-programming/)
-- [TDD](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
-- [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)
+- [Test-Driven Development](/practice/test-driven-development/)

@@ -2410,10 +2410,13 @@
       "path": "/practice/ping-pong-programming/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "delivery"
       ],
-      "icon": "/images/ping-pong-programming-tile.webp",
-      "people": "2+"
+      "icon": "/images/ping-pong-programming-illustration.webp",
+      "people": "2+",
+      "time": "The length of a coding session",
+      "difficulty": "medium"
     },
     {
       "title": "Plan Your Trip",
