@@ -3,117 +3,161 @@ title: Monte Carlo Simulation
 template: practice.html
 lang: en
 date: '2024-04-25T15:37:02.790000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Assess and manage project uncertainty and risk, enabling better decision-making and improving project outcomes.
   authors:
   - moimero
+  - milovanderlinden
+  contributors:
+  - author: moimero
+    date: '2024-04-25'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - insight
+  - measure
   mobiusTag: options
-  icon: /images/monte-carlo-jpeg.webp
+  icon: /images/monte-carlo-simulation-illustration.webp
+  jumbotronAlt: Two drawn dice on the left, with many coloured lines fanning out from one point to the right, ending in a blue histogram that is highest in the middle
   people: 2+
+  time: A few hours to set up, minutes to run
   difficulty: hard
   participants:
-  - Project Manager
-  - Subject Matter Experts
-  - Data Analysts/Modelers
-  - Risk Managers
-  - Financial Analysts
-  - Decision Makers/Stakeholders
-  - Project Team Members
+  - Project manager
+  - Subject matter experts
+  - Data analysts or modellers
+  - Risk managers
+  - Financial analysts
+  - Decision makers and stakeholders
+  - Project team members
   - Facilitator
 ---
 
-## What Is
+## Introduction
 
-A Monte Carlo simulation is a technique used to assess the impact of uncertainty and risk on project schedules, costs, or other key metrics. It involves running multiple simulations using random values for uncertain variables within specified ranges to model different possible outcomes for the project.
+A Monte Carlo simulation assesses how uncertainty and risk affect a project's schedule, cost or other key metrics. You run the project model many times, often thousands, each time with random values for the uncertain variables, drawn from ranges you define. Together, the runs show the range of possible outcomes and how likely each one is.
 
-It typically works:
+<div class="practice-example">
+<img src="/images/monte-carlo-simulation-illustration.webp" alt="Two drawn dice on the left, with many coloured lines fanning out from one point to the right, ending in a blue histogram that is highest in the middle" loading="lazy">
+<div>
 
-<ol>
-<li><strong>Identify uncertain variables</strong>: These could include factors such as task durations, resource availability, external dependencies, or market conditions that could affect the project.</li>
-<li><strong>Define probability distributions</strong>: Assign probability distributions to each uncertain variable. For example, task durations might follow a triangular distribution based on optimistic, most likely, and pessimistic estimates.</li>
-<li><strong>Run simulations</strong>: Using Monte Carlo simulation software or tools (Microsoft Excel, Palisade @RISK, Oracle Crystal Ball, Simul8, AnyLogic, Python, R), the project model is simulated numerous times (often thousands or more) with different random values drawn from the defined probability distributions for each uncertain variable.</li>
-<li><strong>Analyze results</strong>: The simulation generates a range of possible outcomes for the project, including potential completion dates, costs, or other metrics. Through statistical analysis of the simulation results, you can identify the likelihood of meeting project deadlines, staying within budget, or achieving other project objectives.</li>
-<li><strong>Risk mitigation</strong>: Based on the simulation results, teams can identify high-risk areas and develop strategies to mitigate those risks. This might involve adjusting project plans, allocating additional resources, or implementing contingency plans.</li>
-</ol>
+#### Many possible futures
 
-## Why Do
+Each line is one run of the simulation with different random values. Counting where all the runs end gives a histogram of possible outcomes: most land in the middle, a few at the extremes.
 
-Monte Carlo simulation is a valuable practice for several reasons:
+</div>
+</div>
 
-<ol>
-<li><strong>Accounting for uncertainty</strong>: Projects are inherently uncertain, with various factors such as task durations, resource availability, and external dependencies subject to change. Monte Carlo simulation allows project managers to incorporate this uncertainty into their planning and decision-making process, leading to more realistic project schedules, budgets, and risk assessments.</li>
-<li><strong>Quantifying risk</strong>: By running multiple simulations with different sets of random values for uncertain variables, Monte Carlo simulation provides a range of possible outcomes for the project. This allows teams to quantify the likelihood of meeting project deadlines, staying within budget, or achieving other project objectives, helping them better understand and manage project risk.</li>
-<li><strong>Identifying critical areas</strong>: Monte Carlo simulation highlights areas of the project that are most sensitive to uncertainty and risk. By analyzing the simulation results, teams can identify high-risk tasks, resources, or dependencies that may need closer attention or additional mitigation strategies.</li>
-<li><strong>Optimizing resource allocation</strong>: Understanding the range of possible project outcomes enables teams to optimize resource allocation and contingency planning. They can allocate resources more effectively to critical tasks or areas of the project with higher uncertainty, ensuring that resources are used efficiently and effectively.</li>
-<li><strong>Enhancing decision-making</strong>: Monte Carlo simulation provides teams with valuable insights into the potential impacts of different decisions and strategies on project outcomes. Armed with this information, teams can make more informed decisions, prioritize actions, and communicate project risks and uncertainties more effectively to stakeholders.</li>
-</ol>
+## Why?
 
-## How To
+- **Account for uncertainty.** Task durations, resource availability and external dependencies all change. A Monte Carlo simulation builds that uncertainty into planning and decisions, leading to more realistic schedules, budgets and risk assessments.
+- **Quantify risk.** The range of outcomes shows how likely you are to meet a deadline, stay within budget or reach other objectives.
+- **Find the critical areas.** The results show which parts of the project are most sensitive to uncertainty: the tasks, resources or dependencies that need closer attention.
+- **Allocate resources better.** Knowing the range of outcomes helps you put resources and contingency where the uncertainty is highest.
+- **Make better decisions.** You see the likely effect of different decisions and strategies, and can explain risks and uncertainty to stakeholders more clearly.
 
-### Step 1: Identify Uncertain Variables
+## In practice
 
-Identify the key uncertain variables in your project. These could include:
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/monte-carlo-simulation-variables.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Variables</p>
 
-* Task durations
-* Resource availability
-* External dependencies
-* Market conditions
-* Any other factors that could impact project outcomes.
+What is uncertain?
 
-### Step 2: Define Probability Distributions
+</div>
+<div class="practice-stage">
+<img src="/images/monte-carlo-simulation-distribution.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Distributions</p>
 
-For each uncertain variable, define the probability distribution that represents its uncertainty. Common distributions include:
+How uncertain is it?
 
-* Triangular distribution: Useful for representing variables with three-point estimates (optimistic, most likely, pessimistic).
-* Normal (Gaussian) distribution: Appropriate for variables where the data follows a bell-shaped curve.
-* Uniform distribution: Suitable for variables with equal likelihood across a range of values.
+</div>
+<div class="practice-stage">
+<img src="/images/monte-carlo-simulation-run.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Run</p>
 
-For example, task durations might be represented using a triangular distribution based on optimistic, most likely, and pessimistic estimates.
+Thousands of times.
 
-### Step 3: Set Up the Simulation
+</div>
+<div class="practice-stage">
+<img src="/images/monte-carlo-simulation-analyse.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Analyze</p>
 
-Use Monte Carlo simulation software or tools (Microsoft Excel, Palisade @RISK, Oracle Crystal Ball, Simul8, AnyLogic, Python, R), to set up the simulation model. Input the uncertain variables along with their defined probability distributions.
+The range of outcomes.
 
-### Step 4: Define Simulation Parameters
+</div>
+<div class="practice-stage">
+<img src="/images/monte-carlo-simulation-mitigate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Act</p>
 
-Define the parameters for the simulation, including:
+Mitigate and optimize.
 
-* Number of iterations: Determine the number of simulations to run. A larger number of iterations will result in more accurate and reliable results but will require more computational resources.
-* Confidence level: Specify the confidence level for the simulation results, typically set at 90% or 95%.
+</div>
+<div class="practice-stage">
+<img src="/images/monte-carlo-simulation-communicate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Communicate</p>
 
-### Step 5: Run the Simulation
+Share with stakeholders.
 
-Execute the Monte Carlo simulation using the defined parameters. The software will randomly sample values from the probability distributions for each uncertain variable and calculate the resulting project outcomes for each iteration.
+</div>
+</div>
 
-### Step 6: Analyze Results
+<div class="practice-steps">
 
-Once the simulation is complete, analyze the results to understand the range of possible project outcomes. Key analysis tasks include:
+1. **Identify the uncertain variables.** Find the key uncertain variables in your project, such as task durations, resource availability, external dependencies, market conditions, or anything else that could affect the outcome.
+2. **Define probability distributions.** For each variable, choose the distribution that represents its uncertainty, see the panel below.
 
-* Calculating summary statistics: Compute mean values, standard deviations, percentiles, and other relevant metrics for project performance indicators such as duration, cost, and resource utilization.
-* Creating visualizations: Use charts, graphs, histograms, and probability distributions to visualize the simulation results and gain insights into the variability and uncertainty of project outcomes.
+</div>
 
-### Step 7: Identify Risks and Opportunities
+<div class="practice-example">
+<img src="/images/monte-carlo-simulation-distributions.webp" alt="Three cards with distribution curves: an orange triangle with its peak left of centre, a blue bell curve, and a green flat rectangle" loading="lazy">
+<div>
 
-Based on the simulation results, identify areas of the project that are most sensitive to uncertainty and risk. Assess the potential impact of these risks on project objectives and identify opportunities to mitigate or exploit them.
+#### Common distributions
 
-### Step 8: Optimize Project Plans
+- **Triangular** (orange): for three-point estimates, optimistic, most likely and pessimistic. Task durations are often modelled this way.
+- **Normal or Gaussian** (blue): for data that follows a bell-shaped curve.
+- **Uniform** (green): for values that are equally likely anywhere in a range.
 
-Use the insights gained from the simulation analysis to optimize project plans and resource allocation. Adjust project schedules, budgets, or contingency plans as needed to account for uncertainty and mitigate identified risks. Consider alternative strategies or scenarios to improve project outcomes.
+</div>
+</div>
 
-### Step 9: Communicate Results
+<div class="practice-steps" style="--step-start: 2">
 
-Communicate the findings of the Monte Carlo simulation to project stakeholders. Clearly communicate the level of uncertainty and risk associated with the project and the implications for project planning and decision-making. Use visualizations such as charts, graphs, or probability distributions to effectively communicate complex information.
+3. **Set up the simulation.** Build the model in a simulation tool, such as Microsoft Excel, Palisade @RISK, Oracle Crystal Ball, Simul8, AnyLogic, Python or R. Enter the uncertain variables with their distributions.
+4. **Define the parameters.**
+   - **Number of iterations.** More iterations give more accurate and reliable results, but need more computing power.
+   - **Confidence level.** Usually 90% or 95%.
+5. **Run the simulation.** The tool samples random values for each variable and calculates the outcome of every iteration.
+6. **Analyze the results.** Calculate summary statistics, such as the mean, standard deviation and percentiles of duration, cost and resource use. Visualize the results in charts and histograms to see how variable and uncertain the outcomes are.
 
-## Media
+</div>
 
-![](/images/monte-carlo.webp)
+<div class="practice-example">
+<img src="/images/monte-carlo-simulation-results.webp" alt="A drawn histogram of simulation results. A red dashed line cuts off the grey bars on the left; the blue bars to the right of it are highlighted, with a red arrow pointing right to a green tick" loading="lazy">
+<div>
 
-{{ <youtube id="F507_UiCOyU" /> }}
+#### Reading the results
+
+The highlighted bars to the right of the dashed line are the runs that reach a given result, for example 25 or more items finished in the next 20 days. If they make up 95% of all runs, you can say: "There is a 95% chance the team will finish 25 or more items in the next 20 days."
+
+</div>
+</div>
+
+<div class="practice-steps" style="--step-start: 6">
+
+7. **Identify risks and opportunities.** Find the parts of the project most sensitive to uncertainty and risk. Assess their impact on the objectives, and look for ways to mitigate or exploit them.
+8. **Optimize the plans.** Use the insights to adjust schedules, budgets, resource allocation or contingency plans. Consider alternative strategies or scenarios.
+9. **Communicate the results.** Share the findings with stakeholders: the level of uncertainty and risk, and what it means for planning and decisions. Charts and histograms help explain complex information.
+
+</div>
+
+{{ <youtube id="F507_UiCOyU" title="Monte Carlo Simulation Explained" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Monte Carlo Simulation practice with your team, customers or stakeholders.
 
-- [In this video, PST Thomas Schissler and Glaudia Califano explain Monte Carlo Simulation. Monte Carlo Simulations can be used to make probabilistic forecasts. This video explains how it can be used in the context of product delivery.](https://www.scrum.org/resources/monte-carlo-forecasting-explained)
+- [Monte Carlo forecasting explained](https://www.scrum.org/resources/monte-carlo-forecasting-explained) on Scrum.org: Thomas Schissler and Glaudia Califano explain how to use Monte Carlo simulations for probabilistic forecasts in product delivery.

@@ -1930,10 +1930,12 @@
       "path": "/practice/monte-carlo-simulation/",
       "mobiusTag": "options",
       "tags": [
-        "insight"
+        "insight",
+        "measure"
       ],
-      "icon": "/images/monte-carlo-jpeg.webp",
+      "icon": "/images/monte-carlo-simulation-illustration.webp",
       "people": "2+",
+      "time": "A few hours to set up, minutes to run",
       "difficulty": "hard"
     },
     {
