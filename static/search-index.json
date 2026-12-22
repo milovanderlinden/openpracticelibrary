@@ -2910,9 +2910,13 @@
       "mobiusTag": "discovery",
       "tags": [
         "validate",
-        "value"
+        "value",
+        "insight"
       ],
-      "icon": "/images/stakeholdermapping.webp"
+      "icon": "/images/stakeholder-mapping-illustration.webp",
+      "people": "3+",
+      "time": "45 to 90 minutes",
+      "difficulty": "easy"
     },
     {
       "title": "Stakeholder RACI Map",
