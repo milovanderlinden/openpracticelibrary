@@ -3,6 +3,7 @@ title: Retrospectives
 template: practice.html
 lang: en
 date: '2017-11-21T05:00:00+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Reflect, inspect and adapt ways of working to drive continuous team improvement
   authors:
@@ -13,98 +14,157 @@ extra:
   - noelo
   - ilaria66
   - mvmaestri
-  tags: []
+  - milovanderlinden
+  contributors:
+  - author: tdbeattie
+    date: '2017-11-21'
+  - author: mtakane
+    date: '2017-11-21'
+  - author: heyjerrybecker
+    date: '2017-11-21'
+  - author: jonathanjohnston
+    date: '2017-11-21'
+  - author: noelo
+    date: '2017-11-21'
+  - author: ilaria66
+    date: '2017-11-21'
+  - author: mvmaestri
+    date: '2017-11-21'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - learn
+  - culture
+  - delivery
   mobiusTag: delivery
-  icon: /images/retrooriginal.webp
-  jumbotron: /images/heroes-journey-retro.webp
+  icon: /images/retrospectives-illustration.webp
+  jumbotronAlt: A drawn board with three columns of sticky notes, two groups of people in front of it, and green arrows on both sides that form a loop
   area: delivery-measure-and-learn
-  perspectives:
-  - facilitation-tips-for-remote-sessions
+  perspectives: []
+  people: 2+
+  time: 30 to 60 minutes for a one-week sprint
+  difficulty: easy
+  participants:
+  - The team
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Retrospectives provide opportunities for groups to reflect, inspect and adapt their ways of working. They often take place at the end of sprints but can be scheduled at any time. There are a myriad of types of retrospectives you can run with your team, and it's good to mix things up to keep things from getting stale which leads to decline in involvement. You might run something like in the header image (The Heroes Journey), then maybe try this sailboat retro the next time:
-![](/images/pirate-retro.webp)
+A retrospective is a short, regular meeting in which a team looks back on how they have been working, and agrees how to improve. Retrospectives often happen at the end of a sprint, but you can hold one at any time.
 
-## Why Do
+There are countless formats. Mix them up, so retrospectives don't go stale and people stay involved: one time a Hero's Journey, the next a sailboat, then perhaps a [Realtime Retrospective](/practice/realtime-retrospective/) or a [Plus, Minus, Interesting](/practice/pmi/) retro.
 
-Retrospectives facilitate continuous improvement. Rather than wait until the end of a project to run a full "lessons learned" exercise for the entire delivery, we encourage taking short time boxes during delivery for the team to course correct and find ways to improve their way of working. This should come in the form of  actions agreed by the team with owners and estimated time due dates, allowing for tracking and helping to ensure their completion.
+## Why?
 
-## How To
+- **Continuous improvement:** instead of waiting for a "lessons learned" session at the end of a project, the team takes short timeboxes during delivery to correct course.
+- **Owned actions:** a retrospective ends with improvement actions that the team agrees on, each with an owner and a due date, so you can track them and make sure they get done.
+- **A safe moment to reflect:** the whole team gets a regular, set time to talk about how things are going.
 
-## Who do you need?
-* Facilitator
-* The Team
+## In practice
 
-## Suggested Time
-* Varies based on the duration of the time period the retrospective is covering. We recommend allowing 30-60 minutes for a one week sprint retrospective.
+Many retrospectives follow five phases, as described by Esther Derby and Diana Larsen:
 
-## Difficulty
-* Facilitator: Easy
-* Participants: Easy
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/retrospectives-set.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Set the stage</p>
 
-## Facilitation Materials Needed
+Welcome everyone and check in.
 
-There are lots of different formats retrospectives can take (see the references for links to some excellent resources which provide ideas). Typical materials used during facilitation include:
-* Flat space which will hold sticky notes
+</div>
+<div class="practice-stage">
+<img src="/images/retrospectives-gather.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Gather data</p>
 
-* Stickies (preferably a wide variety)
+What happened?
 
-* Sharpie pens
+</div>
+<div class="practice-stage">
+<img src="/images/retrospectives-insights.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Generate insights</p>
 
-* White-board pens if using a white board or MagicWhiteboard paper
+Why did it happen?
 
-* Clock for time boxing
+</div>
+<div class="practice-stage">
+<img src="/images/retrospectives-decide.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Decide what to do</p>
 
-## Advice
-* Be careful not to dwell too heavily on things outside of the teams control. Ensure you track them and raise them to the relevant owners but value can rarely be found in a one hour ranting session.
+Actions with an owner and a date.
 
-* Retro's are within reason whatever a team needs to be. They can be broad and encompass multiple issues and problems, or with the teams permission can drill down into specific issues using techniques such as the 5 whys.
+</div>
+<div class="practice-stage">
+<img src="/images/retrospectives-close.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Close</p>
 
-* Locations can play a major role in the outcome of a Retrospective. Changing a Retro location to a Cafe, pub or even using techniques such as the walking retro can help to drive out different problems/issues that might not have come up otherwise
+Thank everyone and wrap up.
 
-## Tips for remote working
+</div>
+</div>
 
-* This event can be completed quite easily remotely.
+<div class="practice-steps">
 
-* Use a virtual whiteboarding tool or another tool that suits the purpose.
+1. **Prepare.** Choose a format, and set up a flat surface that will hold sticky notes, such as a wall or a whiteboard.
+2. **Review earlier actions.** Start by checking the improvement actions from the previous retrospective.
+3. **Run the format.** Let the team add their notes, group them, and talk about what stands out.
+4. **Agree on actions.** Decide together what to improve, who owns each action, and when it is due. Agree on their priority before they go into the [backlog](/practice/backlog-refinement/), and who will add them.
+5. **Close.** Thank everyone, and celebrate what went well.
 
-* Prep virtual retro board beforehand.
+</div>
 
-* Rotate on retrospective formats among the multiple available, to collect different aspects and engage more with the people.
+You'll need sticky notes, preferably in many colours, markers, whiteboard markers if you use a whiteboard or whiteboard sheets, and a clock for timeboxing.
 
-* Everyone has cameras on.
+<div class="practice-example">
+<img src="/images/retrospectives-heroes-journey-photo.webp" alt="Photo of a whiteboard split into four areas for heroes, inventory, treasure and quests, each full of sticky notes, with a column of action items on the right" loading="lazy">
+<div class="practice-example__body">
 
-* Everyone co-edits the board.
+### A Hero's Journey
 
-* Ask different participants to playback the different topics.
+This team told the story of their sprint as a quest: who were the heroes, what was in the inventory, what treasure did they find, and which quests are still open? The actions on the right came out of the discussion.
 
-* Ensure everyone has a chance to contribute.
+</div>
+</div>
 
-* Ensure improvement actions are tracked and monitored:
-> * agree on their prioritisation among the team before the are fed back into the backlog.
-> * agree who is in charge of feeding them back to the backlog.
-> * review improvement actions from previous retrospectives.
+<div class="practice-example">
+<img src="/images/retrospectives-sailboat.webp" alt="A drawn sailboat on the sea, heading for an island with a palm tree; wind blows from behind, an anchor hangs from the boat, and rocks stick out of the water; a sticky note sits near each" loading="lazy">
+<div class="practice-example__body">
 
-* Encourage a social element such as bring your own drink or food or add in a fun game for celebrating the hard work done by the team.
+### A sailboat
 
-* You can consider a rotational responsibility to organise the social event among the team.
+The team is the boat, sailing towards an island: its goal. What is the wind that helps you along? What is the anchor that holds you back? Which rocks, or risks, are ahead?
 
-**Want to run this practice remotely? See the Mural Template below! 💻🙏**
+</div>
+</div>
 
-## Media
-{{ <youtube id="DOByIy9I8rc" /> }}
+### Advice
+
+- **Focus on what you can change.** Don't dwell on things outside the team's control. Note them, and raise them with the right people, but a one-hour rant rarely adds value.
+- **Fit it to the team.** A retrospective can be broad and cover many issues, or, with the team's agreement, go deep into one issue with techniques such as the [5 Whys](/practice/five-whys-5-whys/).
+- **Change the location.** A café, a park or a walking retrospective can bring up issues that would not come up in the usual room.
+
+### Remote retrospectives
+
+Retrospectives work well remotely too.
+
+- Prepare the board on an online whiteboard before you start, and let everyone edit it.
+- Ask people to keep their cameras on, and ask different people to play back the topics.
+- Make sure everyone gets a chance to contribute.
+- Rotate between formats to look at the work from different angles and keep people engaged.
+- Track the improvement actions, and review them in the next retrospective.
+- Add something social, such as bringing your own drink or food, or a game to celebrate the team's work. You can take turns organizing it.
+
+{{ <youtube id="DOByIy9I8rc" title="How to Run a Retrospective for a Design Team" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Retrospectives practice with your team, customers or stakeholders.
 
-- [Retrospectives Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/Retrospectives-w-Mary-Provinciatto-eh6acr)
-- ["Agile Retrospectives: Makings Good Teams Great" by Esther Derby and Diana Larsen](http://amzn.eu/is9H7Az)
-- [Fun Retrospectives](http://www.funretrospectives.com/)
-- [Retrospective Coaching Cards by Geoff Watts](https://www.amazon.co.uk/Retrospective-Coaching-Cards-Geoff-Watts/dp/0957587473/ref=sr_1_16?ie=UTF8&qid=1523958717&sr=8-16&keywords=retrospectives)
-- [Retromat: Retro ideas](https://retromat.org/en/?id=122-64-55-48-71)
+- [Agile Retrospectives: Making Good Teams Great](https://pragprog.com/titles/dlret/agile-retrospectives/), the book by Esther Derby and Diana Larsen
+- [Fun Retrospectives](https://www.funretrospectives.com/), ideas and activities
+- [Retromat](https://retromat.org/en/?id=122-64-55-48-71), a generator of retrospective plans
+- [Retrospective Coaching Cards](https://www.amazon.co.uk/dp/0957587473), by Geoff Watts
+- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef), an Open Practice Library podcast episode
+- [Journey retro template](https://app.mural.co/template/d246d203-18d4-46c5-ab80-0a92f528c1b0/1c7943fa-954c-46b1-a8c2-dc92983dfb76) on Mural
+- [Facilitation tips for remote sessions](/blog/facilitation-tips-for-remote-sessions/)
 - [Realtime Retrospective](/practice/realtime-retrospective/)
-- [Mural Journey Retro Template](https://app.mural.co/template/d246d203-18d4-46c5-ab80-0a92f528c1b0/1c7943fa-954c-46b1-a8c2-dc92983dfb76)
-- [Remote Facilitation Tips](/blog/facilitation-tips-for-remote-sessions/)

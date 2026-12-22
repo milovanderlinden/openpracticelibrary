@@ -2588,8 +2588,15 @@
       "slug": "retrospectives",
       "path": "/practice/retrospectives/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/retrooriginal.webp"
+      "tags": [
+        "learn",
+        "culture",
+        "delivery"
+      ],
+      "icon": "/images/retrospectives-illustration.webp",
+      "people": "2+",
+      "time": "30 to 60 minutes for a one-week sprint",
+      "difficulty": "easy"
     },
     {
       "title": "Risk Management",
