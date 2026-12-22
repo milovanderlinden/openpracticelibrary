@@ -1071,18 +1071,18 @@
       "path": "/practice/expand-and-contract-pattern/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/expand-contract-pattern.webp"
+      "icon": "/images/expand-and-contract-pattern-illustration.webp"
     },
     {
       "title": "Experience Mapping for Agile",
-      "subtitle": "Understand individuals' actual experience through a process, to identify priorities from a new prespective",
+      "subtitle": "Understand individuals' actual experience through a process, to identify priorities from a new perspective",
       "slug": "experience-mapping",
       "path": "/practice/experience-mapping/",
       "mobiusTag": "discovery",
       "tags": [
         "validate"
       ],
-      "icon": "/images/customer_experience_journey_map_graphic.webp",
+      "icon": "/images/experience-mapping-illustration.webp",
       "difficulty": "moderate"
     },
     {

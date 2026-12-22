@@ -3,71 +3,176 @@ title: Experience Mapping for Agile
 template: practice.html
 lang: en
 date: '2021-07-23T11:06:26.808000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Understand individuals' actual experience through a process, to identify priorities from a new prespective
+  subtitle: Understand individuals' actual experience through a process, to identify priorities from a new perspective
   authors:
   - karenbatt
+  - milovanderlinden
+  contributors:
+  - author: karenbatt
+    date: '2021-07-23'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/customer_experience_journey_map_graphic.webp
-  time: ''
+  icon: /images/experience-mapping-illustration.webp
+  jumbotronAlt: A drawn experience map. Three bars for phases above a row of yellow sticky notes, a row of green, yellow and red faces under them, and below that a line graph that rises, falls below the middle line and rises again
   difficulty: moderate
   participants:
-  - team members or customers that use the process you want to understand in terms of their experience step by step
+  - Team members or customers who use the process you want to understand
 ---
 
-## What Is
+## Introduction
 
-Experience Mapping or Journey Mapping is used to create a graphical representation of a process and the journey that someone takes through that, focusing on the emotional responses (their thoughts or feelings) through each phase of the process, and at specific key steps, from the perspective of an individual or a team. This practice is used heavily in UX design, in hypothetical scenarios to evaluate potential customer experience, and has a lot of value for Agile project work too, when involving the actual people and teams that use existing processes.
+An experience map, or journey map, is a picture of a process and of the journey someone takes through it. It focuses on their emotional response, what they think and feel, in each phase and at each key step, seen from the point of view of a person or a team.
 
-## Why Do
+Designers use journey maps a lot, often for imagined scenarios, to predict how customers will experience something. Experience Mapping is just as valuable in agile work, when you involve the real people and teams who use an existing process.
 
-Mapping the emotional experiences of people and teams through a process, from start to end, is a way to identify risk areas and pain points to be addressed, and may provide helpful information or uncover incorrect assumptions that can be used when evaluating priorities.  It also helps to identify opportunities.  The visual map that this practice creates enables the agile team and stakeholders to see at a glance what specific things may need to be addressed to improve the quality of the process experience, and improves cross-functional alignment and focus.  It provides important input information to prioritisation and decision-making practices.
+<div class="practice-example practice-example--wide">
+<img src="/images/experience-mapping-graph.webp" alt="A graph with a horizontal middle line, a green area above it and a red area below it. A line runs through six points: it rises, drops far below the middle line and rises again. Next to each point is a face: smiling above the line, neutral near it and frowning below it" loading="lazy">
+<div>
 
-## How To
+#### The experience map
 
-Just like in Value Slicing, start by describing each key step of the process taken, from start to finish, from left to right.
+The map ends in a simple graph. The steps of the process run from left to right. Positive experiences are plotted above the middle line, neutral ones on it and negative ones below it. At a glance you can see where the process works well and where it hurts.
 
-If the process is long and complex, it can be helpful to aggregate or group steps in the process that naturally form a phase of the process, for example “creating a new user”, as is done in Value Slicing and Event Storming Practices. Creating phase groupings makes reading the map clearer for people who have not directly participated in the activity, for example, during a Walk the Walls, or a Sprint Review later. It also allows the feedback part of this practice to be more easily split into different sessions across a day, if required.
+</div>
+</div>
 
-Once you have mapped the steps, and grouped them together in phases as required, go back, and for each individual step, list the Experience (emotional responses ie thoughts and feelings) each person has had. Giving feedback on individual Experience can be done in a number of ways, depending on the process, how many people are involved, the culture and context this practice is being done in, and how problematic the process is for individuals/team members:
+## Why?
 
-* 1 word answers
-* Short sentence answers
-* Emojis (limited selection or larger selection of options)
-* Numbers (1-4 or 1-6 where 1 is negative and 4 or 6 is positive. Using an even number for the range forces people to choose either more positive or more negative responses)
+- **It finds the pain points.** Mapping people's experience through a process, from start to finish, shows the risky areas and the problems to fix.
+- **It challenges assumptions.** It can give helpful information, or show that assumptions were wrong, when you set priorities.
+- **It shows opportunities.** The high points are worth keeping or building on.
+- **Everyone sees the same picture.** The team and stakeholders can see at a glance what needs to improve, which helps cross-functional alignment and focus.
+- **It feeds decisions.** It gives important input for prioritisation and decision-making practices.
 
-For Experience Mapping to work best, invite the actual people that use the process to participate, rather than just guessing. Removing our own personal bias from the equation is really important for this to be an effective practice in Agile. Asking a developer team how someone feels when using their solution isn’t necessarily going to give you an accurate evaluation of the experience for others.
+## In practice
 
-Complete the activity of giving feedback for the entire process before discussing any of the responses. It’s good to take a short break at this point, after giving feedback in writing, as you want people to be fully present and alert for the next stage of the activity, which is to go back as a group and review responses step by step. Depending on the process that is being mapped, this practice may bring up a lot of discussion. Creating a safe space for people to share their experience openly and without blame or shame is vital to the success of this practice, as it takes a lot of courage to speak out and be vulnerable in front of others, and the power of this should not be underestimated.
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/experience-mapping-s-steps.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Map the steps</p>
 
-Once a step has been discussed, it is important for the facilitator to summarise the feedback. Use a large post-it, and place it below all the things that have been shared. How you do this depends on the feedback Experience format you have chosen. This can be done with a summarising word/short phrase, an emoji, a colour or a number (the average from all responses).
+Describe each key step of the process, from start to finish, from left to right.
 
-The Experience Map is drawn at the bottom of the whiteboard, to show visually how experiences change throughout the process, and even within subsets of the process. This is done by creating a simple graph, with the X axis bisecting the Y axis at the halfway point. The Y axis values show the range of emotions experienced, with positive responses plotted above the X axis, neutral emotional responses plotted at the X axis intersect point, and negative responses plotted below it. The X axis indicates the individual steps taken over time.
+</div>
+<div class="practice-stage">
+<img src="/images/experience-mapping-s-phases.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Group into phases</p>
 
-When using word/s to summarise the thoughts and feelings shared for a specific step, it can be difficult to place them accurately on a graph, although it is vital to be decisive with this essential element of map creation.
+Group steps that naturally belong together into phases.
 
-The Experience Map can be created incrementally as feedback is given, after each step, although it is often more impactful to create it at the end of each subset or session. It is important for the participants to record their feedback before the graph is introduced, in order to obtain comments on thoughts and feelings that are as unbiased as possible.
+</div>
+<div class="practice-stage">
+<img src="/images/experience-mapping-s-feedback.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Write experiences</p>
 
-A NOTE ON TIMING
+For each step, everyone writes down what they thought and felt.
 
-It is really difficult to be able to estimate how much time you might need for this practice, as it depends on the following factors:
+</div>
+<div class="practice-stage">
+<img src="/images/experience-mapping-s-break.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Take a break</p>
 
-* Number of steps and complexity of the process
-* Number of people involved in sharing their Experiences
-* Strength of Experiences themselves
+Finish the whole process in writing before any discussion, then take a short break.
 
-Processes that bring up strong emotional responses will require more time for discussion, extra breaks especially after discussing particularly painful subsets, and great tact and leadership to facilitate this effectively. However, it is exactly these processes that benefit the most from this practice.
+</div>
+<div class="practice-stage">
+<img src="/images/experience-mapping-s-discuss.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Discuss and summarise</p>
 
-A NOTE ON Journey Mapping
+Go through the responses step by step, and summarise each step on a large sticky note.
 
-Journey Mapping often includes more information about how someone interacts at each step with the process, for example, stating if the process is undertaken via email, via pull request etc. These are known as Touchpoints.  Journey Mapping may also record quotes from customers under the graph to help give more detail to a specific feedback point.  
+</div>
+<div class="practice-stage">
+<img src="/images/experience-mapping-s-graph.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Draw the graph</p>
 
-As with most things in Agile, focusing on what information is most important is key to being effective.
+Plot the summaries on a graph at the bottom of the wall.
 
-## Media
+</div>
+</div>
 
-![](/images/customer_experience_journey_map_graphic.webp)
+<div class="practice-example">
+<img src="/images/experience-mapping-steps.webp" alt="Eight yellow sticky notes in a row, joined by small arrows, with three coloured bars above them that group the notes into phases. Below them a person at the start of a long arrow" loading="lazy">
+<div>
 
-![](/images/1-ZsUu8nEGbxRCMaHE6fDanQ.webp)
+#### Steps and phases
+
+As in Value Slicing, start by describing each key step of the process, from start to finish, from left to right.
+
+If the process is long and complex, group steps that naturally form a phase, for example "creating a new user", as you would in Value Slicing and [Event Storming](/practice/event-storming/). Phases make the map easier to read for people who weren't there, for example during a Walk the Walls or a Sprint Review. They also let you split the feedback into several sessions during a day.
+
+</div>
+</div>
+
+### Collecting experiences
+
+Once the steps and phases are in place, go back to the first step. For each step, everyone writes down their experience: what they thought and felt.
+
+<div class="practice-example">
+<img src="/images/experience-mapping-formats.webp" alt="Four cards. The first has short lines for one-word answers, the second longer lines for short sentences, the third smiling, neutral and frowning faces, and the fourth rows of four dots, some filled, for a score" loading="lazy">
+<div>
+
+#### Ways to give feedback
+
+Choose a format that suits the process, the number of people, the culture and how painful the process is:
+
+- one-word answers;
+- short sentences;
+- emojis, from a small or a larger choice;
+- scores, for example from 1 to 4 or from 1 to 6, where 1 is negative. An even number of options makes people choose between more positive and more negative.
+
+</div>
+</div>
+
+Invite the people who actually use the process, instead of guessing. Keeping your own bias out of it is essential. A development team asked how someone feels about using their solution won't necessarily give an accurate picture of how others experience it.
+
+Let everyone give feedback on the whole process before you discuss any of it. Then take a short break: people need to be fully alert for the next part, when the group goes back through the responses step by step.
+
+<div class="practice-example">
+<img src="/images/experience-mapping-safe.webp" alt="Six people in a circle around a green shield with a tick, on a light blue background" loading="lazy">
+<div>
+
+#### A safe space
+
+This can lead to a lot of discussion. A safe space, where people can share their experience openly and without blame or shame, is vital. It takes courage to speak out and be vulnerable in front of others. Don't underestimate the power of that.
+
+</div>
+</div>
+
+When a step has been discussed, the facilitator summarises the feedback on a large sticky note, below everything that was shared: a word or short phrase, an emoji, a colour or a number (the average of all responses).
+
+### Drawing the map
+
+Draw the experience map at the bottom of the wall. It shows how experiences change through the process, and even within parts of it. Draw a simple graph, with the horizontal axis crossing the vertical axis halfway up. Positive responses go above the horizontal axis, neutral ones on it and negative ones below it. The horizontal axis shows the steps over time.
+
+When you summarise a step in words, it can be hard to place it precisely on the graph, but be decisive: this is the essential part of the map.
+
+You can build the graph step by step as the feedback is given, but it often has more impact to draw it at the end of each phase or session. Make sure people write down their feedback before you show the graph, so their thoughts and feelings are as unbiased as possible.
+
+### How long does it take?
+
+It's hard to estimate. It depends on:
+
+- the number of steps and the complexity of the process;
+- the number of people sharing their experiences;
+- how strong those experiences are.
+
+Processes that cause strong emotions need more time for discussion, extra breaks (especially after painful parts) and a lot of tact to facilitate well. But it is exactly those processes that benefit most from this practice.
+
+### Experience maps and journey maps
+
+A journey map often adds more detail on how someone interacts with each step, for example by email or through a pull request. These are called touchpoints. A journey map may also include quotes from customers under the graph, to give more detail on a feedback point. As with most things in agile, focus on the information that matters most. See also [Emotional Journey](/practice/emotional-journey/).
+
+## Links we love
+
+Check out these great links which can help you dive a little deeper into running the Experience Mapping for Agile practice with your team, customers or stakeholders.
+
+- [Emotional Journey](/practice/emotional-journey/)
+- Value Slicing
+- [Event Storming](/practice/event-storming/)
+- [Nielsen Norman Group: Journey Mapping 101](https://www.nngroup.com/articles/journey-mapping-101/)
