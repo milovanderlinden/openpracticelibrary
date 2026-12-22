@@ -3340,10 +3340,13 @@
       "slug": "the-big-picture",
       "path": "/practice/the-big-picture/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/big-pic.webp",
+      "tags": [
+        "foundation",
+        "delivery"
+      ],
+      "icon": "/images/the-big-picture-illustration.webp",
       "people": "3+",
-      "time": "60mins",
+      "time": "60 minutes",
       "difficulty": "easy"
     },
     {
