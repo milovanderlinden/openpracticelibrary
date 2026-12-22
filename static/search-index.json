@@ -2563,6 +2563,22 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Reliance Mapping",
+      "subtitle": "Sequence outcomes by how they depend on each other, in a colour-coded map the whole room can read.",
+      "slug": "reliance-mapping",
+      "path": "/practice/reliance-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "ideate",
+        "methods"
+      ],
+      "icon": "/images/reliance-mapping-illustration.webp",
+      "people": "5 to 30",
+      "time": "2 hours, or two sessions of 1 hour",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Backlog Filter",
       "subtitle": "Identify and action high complexity backlog items in any context.",
       "slug": "remote-af-backlog-filter",
@@ -3204,6 +3220,22 @@
       "people": "3+",
       "time": "Ongoing",
       "difficulty": "easy"
+    },
+    {
+      "title": "Team Net Value",
+      "subtitle": "Measure how much of a team's potential value is actually realised, and improve it.",
+      "slug": "team-net-value",
+      "path": "/practice/team-net-value/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure",
+        "culture"
+      ],
+      "icon": "/images/team-net-value-illustration.webp",
+      "people": "5+",
+      "time": "A 12-minute survey per member, plus a team debrief",
+      "difficulty": "moderate"
     },
     {
       "title": "Team Sentiment",
