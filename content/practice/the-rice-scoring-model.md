@@ -3,71 +3,122 @@ title: The RICE Scoring Model
 template: practice.html
 lang: en
 date: '2024-06-29T16:44:52.243000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: The RICE Scoring Model is used for prioritizing projects or decisions.
   authors:
   - moimero
+  - milovanderlinden
+  contributors:
+  - author: moimero
+    date: '2024-06-29'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - measure
+  - options
+  - discovery
   mobiusTag: discovery
-  icon: /images/rice-scoring-method-2x-1024x536.webp
+  icon: /images/the-rice-scoring-model-illustration.webp
+  jumbotronAlt: A formula drawn with symbols, a group of people times a lightning bolt times a gauge, divided by a weight, with an arrow to a ranked set of bars
   people: 2+
-  participants: []
+  time: 1 to 2 hours
+  difficulty: easy
+  participants:
+  - Product Owner
+  - Team
+  - Stakeholders
 ---
 
-## What Is
+## Introduction
 
-The RICE s is a simple technique used to scoring Model **prioritize projects or decisions**. It stands for:
+The RICE Scoring Model is a simple technique to prioritise projects, features or decisions. It scores every option on four factors:
 
-* **R - Reach:** This refers to the number of people who will be impacted by the decision or project.
-* **I - Impact:** This considers the severity or importance of the effect the decision or project will have.
-* **C - Confidence:** This estimates the level of effort, time, and resources required to implement the decision or project. It's essentially your level of certainty about the outcome.
-* **E - Effort:** This represents the urgency or importance of the decision or project compared to others.
+- **Reach:** how many people the option will affect in a given period, for example the number of customers per quarter.
+- **Impact:** how much the option will affect each person, for example on a scale from minimal to massive.
+- **Confidence:** how sure you are about your estimates of reach and impact, as a percentage.
+- **Effort:** how much work the option takes, for example in person-months.
 
-## Why Do
+The RICE score is reach times impact times confidence, divided by effort. The higher the score, the more value you get for the effort.
 
-**Simplicity:** Easy to understand and apply, even for those without extensive decision-making experience.
+## Why?
 
+- **Simplicity.** The model is easy to understand and apply, even without much experience in decision-making.
+- **Transparency.** The scores make the choices clear, and help explain and discuss priorities.
+- **Honesty about uncertainty.** The confidence factor keeps exciting but uncertain ideas from jumping to the top.
+- **Flexibility.** You can adapt the scales to your situation.
 
-**Transparency:** The scoring and comparison process is clear, promoting communication and understanding of prioritization choices.
+## In practice
 
+<div class="practice-example">
+<img src="/images/the-rice-scoring-model-formula.webp" alt="A formula drawn with symbols: a group of people, times a lightning bolt, times a gauge, above a line, and a weight below the line" loading="lazy">
+<div class="practice-example__body">
 
-**Flexibility:** Adaptable to different situations by adjusting the relative importance of each criterion.
+### The formula
 
-## How To
+Reach, impact and confidence are multiplied, and the result is divided by effort:
 
-**Step 1: Define Your Projects or Decisions**
+RICE score = (Reach × Impact × Confidence) ÷ Effort
 
-* List all the projects or decisions you need to prioritize. Be clear and concise in describing each option.
+An option that reaches many people with a big impact, and that you are confident about, scores high. A lot of effort brings the score down.
 
-**Step 2: Establish Scoring Criteria**
+</div>
+</div>
 
-* Decide on a scoring system for each of the RICE factors (Reach, Impact, Confidence, and Effort). This can be a simple scale like 1-5 (low to high) or a more nuanced system with decimals.
-* Clearly define what each score on the scale represents for each criterion. For example, a score of "5" for Reach might represent impacting thousands of people, while a score of "1" might represent impacting a small team.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/the-rice-scoring-model-list.webp" alt="" loading="lazy">
+<p class="practice-stage__label">List</p>
 
-**Step 3: Assign Scores**
+The options
 
-* Work through each project or decision on your list and assign a score for each RICE factor.
-* Discuss and agree on the scores as a team if possible, considering different perspectives.
+</div>
+<div class="practice-stage">
+<img src="/images/the-rice-scoring-model-scale.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Define</p>
 
-**Step 4: Calculate RICE Scores**
+The scales
 
-* Once you have assigned individual scores for Reach, Impact, Confidence, and Effort, multiply these scores together for each project or decision. This will give you a total RICE score.
+</div>
+<div class="practice-stage">
+<img src="/images/the-rice-scoring-model-score.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Score</p>
 
-**Step 5: Compare and Prioritize**
+Each factor
 
-* Compare the total RICE scores for all your projects or decisions.
-* Generally, projects or decisions with higher RICE scores are considered more important and should be prioritized higher.
+</div>
+<div class="practice-stage">
+<img src="/images/the-rice-scoring-model-calculate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Calculate</p>
 
-## Media
+The RICE score
 
-![](/images/rice-formula.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/the-rice-scoring-model-compare.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Compare</p>
 
-![](/images/rice-scoring-method-2x-1024x536.webp)
+And prioritise
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **List the options.** Write down all the projects, features or decisions you need to prioritise, each with a clear, short description.
+2. **Define the scales.** Agree how to score each factor. Reach is a number of people or events in a set period. Impact often uses a fixed scale, such as 3 for massive, 2 for high, 1 for medium, 0.5 for low and 0.25 for minimal. Confidence is a percentage, such as 100% for high, 80% for medium and 50% for low. Effort is an estimate in person-weeks or person-months.
+3. **Score each option.** Go through the list and score each factor. Discuss and agree on the scores as a team where you can, so that different perspectives are heard.
+4. **Calculate the RICE scores.** Multiply reach, impact and confidence, and divide the result by effort.
+5. **Compare and prioritise.** Sort the options by their score. Options with higher scores generally deserve a higher priority. Use the ranking as input for a conversation, not as the final answer.
+
+</div>
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the The RICE Scoring Model practice with your team, customers or stakeholders.
+Check out these great links which can help you dive a little deeper into running the RICE Scoring Model practice with your team, customers or stakeholders.
 
-- [Rice Scoring Model Post](https://www.productplan.com/glossary/rice-scoring-model/)
-- [Microsoft Post](https://www.microsoft.com/en-us/microsoft-365-life-hacks/organization/understanding-the-rice-model-and-its-framework)
+- [RICE: Simple prioritization for product managers](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/) by Intercom, where the model was introduced
+- [RICE Scoring Model](https://www.productplan.com/glossary/rice-scoring-model/) by ProductPlan
+- [Understanding the RICE model and its framework](https://www.microsoft.com/en-us/microsoft-365-life-hacks/organization/understanding-the-rice-model-and-its-framework) by Microsoft
+- [Weighted Shortest Job First](/practice/weighted-shortest-job-first/)
+- [Impact & Effort Prioritization (Matrix)](/practice/impact-effort-prioritization-matrix/)
