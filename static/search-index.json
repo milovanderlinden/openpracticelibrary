@@ -1422,16 +1422,16 @@
     },
     {
       "title": "Idea Cyclone",
-      "subtitle": "Generate a massive volume of ideas in a structured, time-bound manner. ",
+      "subtitle": "Generate a massive volume of ideas in a structured, time-bound manner.",
       "slug": "idea-cyclone",
       "path": "/practice/idea-cyclone/",
       "mobiusTag": "discovery",
       "tags": [
         "validate"
       ],
-      "icon": "/images/gemini_generated_image_93ayif93ayif93ay.webp",
-      "people": "4to30",
-      "time": "60 to 75 mins",
+      "icon": "/images/idea-cyclone-illustration.webp",
+      "people": "4 to 30",
+      "time": "60 to 75 minutes",
       "difficulty": "moderate"
     },
     {
