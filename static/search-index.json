@@ -2336,10 +2336,12 @@
       "mobiusTag": "foundation",
       "tags": [
         "methods",
-        "culture"
+        "culture",
+        "delivery"
       ],
-      "icon": "/images/pairprogramming_original.webp",
+      "icon": "/images/pair-programming-illustration.webp",
       "people": "2",
+      "time": "From an hour to a whole day, with breaks",
       "difficulty": "easy"
     },
     {

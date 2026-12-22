@@ -3,6 +3,7 @@ title: Pair Programming
 template: practice.html
 lang: en
 date: '2019-05-09T21:15:43.697000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Increasing the knowledge sharing and communication between team members
   authors:
@@ -13,73 +14,144 @@ extra:
   - mvmaestri
   - ilaria66
   - jonathanjohnston
+  - milovanderlinden
+  contributors:
+  - author: syvanen
+    date: '2019-05-09'
+  - author: trncb
+    date: '2019-05-09'
+  - author: mabulgu
+    date: '2019-05-09'
+  - author: hsavolai
+    date: '2019-05-09'
+  - author: mvmaestri
+    date: '2019-05-09'
+  - author: ilaria66
+    date: '2019-05-09'
+  - author: jonathanjohnston
+    date: '2019-05-09'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
   - culture
+  - delivery
   mobiusTag: foundation
-  icon: /images/pairprogramming_original.webp
+  icon: /images/pair-programming-illustration.webp
+  jumbotronAlt: Two drawn people at one desk with one screen showing code brackets; the person on the left has the keyboard, next to the person on the right is a compass, and an arrow above the screen shows them swapping
   people: '2'
+  time: From an hour to a whole day, with breaks
   participants:
-  - The Team
+  - Two team members
   area: foundation-culture-and-collaboration
-  perspectives:
-  - facilitation-tips-for-remote-sessions
+  perspectives: []
   difficulty: easy
 ---
 
-## What Is
+## Introduction
 
-* An agile practice where two team members work together on one workstation (one keyboard and mouse) to implement a feature.
+In pair programming, two team members work together on one task at one workstation: one screen, one keyboard and mouse. One of them types, the other thinks ahead and reviews, and they swap roles often.
 
-## Why Do
+## Why?
 
-* Enable knowledge sharing between team members.
-* Increased quality of work as it is reviewed and improved simultaneously.
-* Building of trust between team members.
+- **Knowledge sharing:** what one person knows, the other learns as they go, so knowledge doesn't sit with one person.
+- **Higher quality:** the work is reviewed and improved while it is being done.
+- **Trust:** working this closely builds trust between team members.
+- **Faster flow:** there is no waiting for a review afterwards. Review happens as the code is written, so work is finished sooner.
 
-It is not for:
+<div class="practice-example practice-example--wide">
+<img src="/images/pair-programming-async-vs-pair.webp" alt="Two drawn timelines. At the top, two people with one long bar each: short pieces of work bounce back and forth between them with dashed lines, with long waits in between, and a long double arrow underneath. At the bottom, a group works on one bar without interruption, with a short double arrow and a green tick" loading="lazy">
+<div>
 
-* Teaching domain
-* Mentorship
-* Showing code
-* Getting confirmation
-* Finding bugs
+#### Waiting for reviews, or pairing
 
-## How To
+At the top, one person writes code and asks the other for a review. Every question and change bounces back and forth, with waiting in between, so the work takes a long time to finish. At the bottom, the pair reviews while they work, and finishes much sooner.
 
-* The team member behind the keyboard and mouse is the *driver*. The *driver* is focused on performing the actual work.
-* The other team member is the *navigator* or *observer.* The *navigator* is focused on the strategic outcome of the work being performed.
-* The *navigator* reviews the work being performed by the *driver* as it is done.
-* While reviewing, the *navigator* keeps in mind the end goal and ensures the current task is working towards it.
-* Switch the roles often, for example every 15 minutes, for the team members to experience the different aspects of the work.
+</div>
+</div>
 
-### Tips for remote pairing
+## In practice
 
-* Both pair and mob can be applicable to programming and also other kind of documents
-* Easy to apply if the team can use the same tools for documents and whiteboard
-* We activate our cameras all the time
-* A very simple way of a continuous open video conference with Video/Audio to be in the same room.
-* Video Conferencing based pairing and mobbing is possible with BlueJeans using breakout sessions feature as described in the instructions.
-* For documentation at the beginning it can be very useful to allow the team to go through a diverging phase, adding all ideas on an empty document, then you can move to a converging phase where the structure of the document is agreed and the work divided among the team
-* If the team needs to distribute the workload to create the documentation, for the converging phase you can also  track who is in charge of which part, and this is also easier to keep track of the status
-* For a documentation mob, everyone can initially type in a document simultaneously, which is different to a programming mob that has only 1 person at the keyboard
-* Should rotate role for leading the sessions to increase the team engagement with less passive behaviours and reduce tiredness on a single person acting as lead
-* One facilitator shares the primary screen, showing the tool to allow everyone to understand where is the focus
-* If the tool you are using allows you to see where are the people in the room, it is very helpful to be focused on the same topic
-* Short rotation periods keep everyone concentrated and every opinion in the mix
-* It’s ok to have periods of silence where people are thinking and working. Someone doesn’t need to be talking throughout the session.
+<div class="practice-example">
+<img src="/images/pair-programming-driver-navigator.webp" alt="Two drawn people at a desk with one screen. Above the person on the left, who has the keyboard, a bubble with code brackets; above the person on the right, a bubble with a compass, a flag and a dotted route" loading="lazy">
+<div>
 
-## Media
+#### Driver and navigator
 
-![](/images/driver_navigator.webp)
+- **The driver** (left) has the keyboard and mouse, and focuses on the work at hand: writing the code.
+- **The navigator** (right) focuses on the bigger picture: reviewing the code as it is written, keeping the goal in mind, and making sure the current task works towards it.
 
-![](/images/asynchronous-reviews.webp)
+</div>
+</div>
+
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/pair-programming-task.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Pick a task</p>
+
+One at a time.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pair-programming-roles.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Take roles</p>
+
+Driver and navigator.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pair-programming-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Review</p>
+
+As you go.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pair-programming-switch.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Switch</p>
+
+Every 15 minutes or so.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pair-programming-integrate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Integrate</p>
+
+Small, often.
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Pick a task** together, and agree on what done looks like.
+2. **Take roles.** One person drives, at the keyboard; the other navigates.
+3. **Review as you go.** The navigator reviews the work while it is done, asks questions, and keeps the goal in view.
+4. **Switch roles often**, for example every 15 minutes, so both experience both sides of the work.
+5. **Integrate often.** Commit and integrate small changes; the review has already happened.
+
+</div>
+
+### What pairing is not
+
+Pairing is about working on the task together, as equals. It is not one person teaching the domain, mentoring, showing their code, asking for confirmation, or hunting for bugs in finished code. For those, other practices fit better, such as [Mentorship](/practice/mentorship/) or a [Code Review](/practice/code-review/).
+
+### Pairing remotely
+
+- **Share the same tools,** for code, documents and a whiteboard, so switching is easy.
+- **Keep cameras on,** and use a continuous video call, so it feels like being in the same room. Breakout rooms work well for several pairs.
+- **One shared screen:** whoever drives shares their screen, so it's clear where the focus is.
+- **Rotate often:** short rotations keep both people engaged.
+- **Silence is fine:** you don't have to talk all the time. Periods of quiet thinking and working are normal.
+
+With more than two people, see [Mob Programming](/practice/mob-programming/).
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Pair Programming practice with your team, customers or stakeholders.
 
-- [Wikipedia entry for Pair Programming](https://en.wikipedia.org/wiki/Pair_programming)
-- [The Last Unicorn Developer](https://medium.com/@springdo/the-last-unicorn-developer-pairing-and-mobbing-c2caaa29b54)
-- [The Unwritten Manual for Pair Programming](https://speakerdeck.com/lemiorhan/unwritten-manual-for-pair-programming)
-- [Dragan Stepanovic's blog](https://dragan-stepanovic.github.io/)
+- [Pair programming](https://en.wikipedia.org/wiki/Pair_programming) on Wikipedia
+- [The last unicorn developer: pairing and mobbing](https://medium.com/@springdo/the-last-unicorn-developer-pairing-and-mobbing-c2caaa29b54) on Medium
+- [The unwritten manual for pair programming](https://speakerdeck.com/lemiorhan/unwritten-manual-for-pair-programming) on Speaker Deck
+- [Dragan Stepanovic's blog](https://draganstepanovic.com/), on pairing, mobbing and asynchronous code reviews
+- [Mob Programming](/practice/mob-programming/)
