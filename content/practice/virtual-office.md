@@ -3,98 +3,119 @@ title: Virtual Office
 template: practice.html
 lang: en
 date: '2021-10-23T10:35:39.833000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Identify pre-existing dynamics and build team spirit when forming a new team
+  subtitle: Uncover existing dynamics and build team spirit when a new team forms.
   authors:
   - j-sutter
+  - milovanderlinden
+  contributors:
+  - author: j-sutter
+    date: '2021-10-23'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - foundation
   mobiusTag: foundation
-  icon: /images/virtual-office_cover.webp
+  icon: /images/virtual-office-illustration.webp
+  jumbotronAlt: A drawn sailing ship on the sea with coloured sticky notes placed around it - in the crow's nest, on the sail, on the hull, by the steering wheel and one in the water
+  people: 4 to 20
+  time: 30 to 60 minutes
   difficulty: easy
-  participants: []
+  participants:
+  - The team
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Building a Virtual Office when working remotely is a blend of introduction round, ice breaker and team builder while providing valuable insights into pre-existing dynamics, individual sentiments and functional expertise.  
+A Virtual Office is a picture of an imaginary place where every team member chooses where they belong. It blends an introduction round, an ice breaker and a team builder in one exercise, and it was designed for teams that work remotely.
 
-The Virtual Office acts as a strong navigator for future collaboration between groups of people and individuals in your newly formed team.
+While people place themselves, you learn about existing dynamics, how people feel and what expertise they bring. That makes the Virtual Office a strong guide for how people and groups in a new team will work together.
 
-## Why Do
+## Why?
 
-The Virtual Office fosters the building of team spirit while at the same time allows gathering of both functional and emotional circumstances of the people you're going to work with. 
+The Virtual Office builds team spirit, and at the same time shows you both the practical and the emotional circumstances of the people you will work with. That makes it especially valuable the first time you come together with a new team.
 
-As such, it is especially valuable when you come together with your future team for the first time. 
+- It works as an introduction round.
+- It breaks the ice with a fun game that still has meaning, so you start with a positive experience.
+- Everyone takes part in a safe way from the start, because there are no wrong answers. That makes it easier to speak up later.
+- It builds team spirit by giving the team a shared story.
+- Because the areas are abstract, people think about the value they bring to the team, not only about their functional expertise.
+- It gives insight into dynamics, feelings, moods and motivation. Where do people see themselves: in control, enabling others, active or in the background? Do people join their direct peers, or do they break away? Is anyone reluctant to take part?
 
-* It serves as an introduction round
-* It breaks the ice by being a fun game (in a meaningful way), hence you kick-off ideally with an emotionally positive experience
-* It makes everyone actively interact in a safe way (there's no wrong) from the very beginning, hence decreases the hurdles to also interact at a later stage
-* It builds team spirit by providing a connecting story 
-* By abstracting the office areas, it makes people think of the value they will provide to the team rather than focusing on their functional expertise
-* It provides valuable insights into existing dynamics, sentiments, moods, motivation:
+## In practice
 
-  * Where do people see themselves? Controlling, enabling, active, passive, ...?
-  * Do people place themselves where their direct peer already is or do they break out? Eg. all storage people group in the same area?
-  * Are there people who grumpily deny doing this exercise?
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/virtual-office-picture.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Pick a picture</p>
 
-## How To
+One that ties back to a story
+
+</div>
+<div class="practice-stage">
+<img src="/images/virtual-office-areas-stage.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Add areas</p>
+
+Places where people can stand
+
+</div>
+<div class="practice-stage">
+<img src="/images/virtual-office-place.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Place yourself</p>
+
+Introduce yourself and explain why
+
+</div>
+<div class="practice-stage">
+<img src="/images/virtual-office-return.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Come back</p>
+
+When the team or its dynamics change
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/virtual-office-areas.webp" alt="A drawn sailing ship on the sea with dashed red circles marking areas: the crow's nest, the sail, the steering wheel, two parts of the hull and a spot in the water" loading="lazy">
+<div class="practice-example__body">
 
 ### Prepare the Virtual Office
 
-<ol>
-<li>Find a picture which represents your Virtual Office and which ties back to a story: </li>
-</ol>
+Find a picture for the office that ties back to a story. Is there a project name you can relate to, such as a myth or a planet? In which business does the team work, such as chemicals or transport? Is the team based in a city or country with a well-known landmark? A ship, a submarine, a harbour or a castle all work well.
 
-   * Is there already a project name to which you can relate? Eg. a greek saga, a planet, ...
-   * In which business does the team operate? Eg chemicals, transportation, ...
-   * Is the team based in a special city, country? Eg. with a special landmark, ...
-   * ...
-<ol>
-<li>Add areas to the Virtual Office where people can place themselves:</li>
-</ol>
+Then mark areas in the picture where people can place themselves. Be creative. It can help to think of the roles people will have in the team, but don't be surprised if people choose differently than you expected: that is a good thing. It can also help to think of opposites, such as high and low, inside and outside, calm and busy, or technical and non-technical.
 
-   * DO's - Be creative! 
+Avoid functional areas such as security, marketing, storage or network. They stop people from thinking about the value they bring, and you lose valuable insight into dynamics and feelings.
 
-     * It can help to think of the different roles people will have in the team. But don't be surprised if they don't place themselves where you actually expected them to (and that's a good thing!)! 
-     * It can help to think of opposites to complete your picture: high-low, inside-outside, calm-busy, technical-non technical, ...
-   * DONT's - Try to avoid functional areas like Security, Marketing, Storage, Network, ... because that will hinder people to think of the actual value they bring to the team and will deprive you of valuable insights about dynamics and sentiments.
+</div>
+</div>
 
-
+<div class="practice-example">
+<img src="/images/virtual-office-team.webp" alt="The same drawn sailing ship with coloured sticky notes placed in the marked areas: two in the crow's nest, one on the sail, one by the steering wheel, several on the hull and one in the water" loading="lazy">
+<div class="practice-example__body">
 
 ### Run the Virtual Office
 
-<ol>
-<li>Bring your team to the virtual office. This can be done at the very beginning of your gathering, so you can combine introduction round, ice breaker and expectation gathering in one exercise.</li>
-</ol>
+Bring the team to the Virtual Office at the very start of your first meeting. That way, you combine the introduction round, the ice breaker and gathering expectations in one exercise.
 
-<ol>
-<li>Go one after the other:</li>
-</ol>
-   * Let people place their name on a sticky.
-   * Let people introduce themselves (functional area, why they are here, ...).
-   * Let people place themselves in the area where they see themselves most and ask them to explain why.
+Take turns. Each person puts their name on a sticky note, introduces themselves, for example their area of work and why they are here, and then places the note in the area where they see themselves most. Ask them to explain why.
 
-<ol>
-<li>Come back to this space </li>
-</ol>
-   * whenever a new member joins the team later / leaved the team,
-   * to ring in a specific collaboration time later in the project and highlight the virtual gathering,
-   * when you feel like your Virtual Office needs redecoration,
-   * when you want to check whether everyone still see's him/herself in the same area or if dynamics have changed.
+Watch for surprises, such as someone who places themselves outside the ship.
 
-## Media
+</div>
+</div>
 
-![](/images/Virtual-Office_1.webp)
+<div class="practice-steps">
 
-![](/images/Virtual-Office_3.webp)
+1. **Pick a picture.** Choose a picture that ties back to a story the team recognises, and put it on a shared online whiteboard.
+2. **Add areas.** Mark areas in the picture where people can place themselves. Avoid functional areas.
+3. **Introduce and place.** One by one, each person adds a sticky note with their name, introduces themselves, places the note and explains their choice.
+4. **Reflect.** Talk about what the team sees: groups, gaps and surprises.
+5. **Come back.** Return to the Virtual Office when someone joins or leaves the team, to mark a special moment in the project, when the office needs redecorating, or to check whether people still see themselves in the same place.
 
-![](/images/Virtual-Office_4.webp)
+</div>
 
-![](/images/Virtual-Office_5.webp)
-
-![](/images/Virtual-Office_6.webp)
-
-![](/images/Virtual_Office_2.webp)
-
-![](/images/Virtual-Office_7.webp)
+Other ways to start a new team well are [Ice Breakers](/practice/ice-breakers/), [Check-ins](/practice/check-ins/) and a [Social Contract](/practice/social-contract/).

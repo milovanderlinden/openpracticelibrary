@@ -3565,14 +3565,17 @@
     },
     {
       "title": "Virtual Office",
-      "subtitle": "Identify pre-existing dynamics and build team spirit when forming a new team",
+      "subtitle": "Uncover existing dynamics and build team spirit when a new team forms.",
       "slug": "virtual-office",
       "path": "/practice/virtual-office/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/virtual-office_cover.webp",
+      "icon": "/images/virtual-office-illustration.webp",
+      "people": "4 to 20",
+      "time": "30 to 60 minutes",
       "difficulty": "easy"
     },
     {
