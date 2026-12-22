@@ -3310,10 +3310,13 @@
       "path": "/practice/test-driven-development/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "foundation",
+        "delivery"
       ],
-      "icon": "/images/testdrivendevelopment_original.webp",
+      "icon": "/images/test-driven-development-illustration.webp",
       "people": "1+",
+      "time": "Minutes per cycle, ongoing",
       "difficulty": "moderate"
     },
     {
