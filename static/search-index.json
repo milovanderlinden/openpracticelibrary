@@ -3279,9 +3279,13 @@
       "mobiusTag": "delivery",
       "tags": [
         "value",
-        "methods"
+        "methods",
+        "delivery"
       ],
-      "icon": "/images/Tech debt Radar.webp"
+      "icon": "/images/technical-debt-illustration.webp",
+      "people": "2+",
+      "time": "1 hour, then ongoing",
+      "difficulty": "moderate"
     },
     {
       "title": "Test Automation",
