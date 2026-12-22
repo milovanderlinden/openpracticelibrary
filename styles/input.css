@@ -641,6 +641,70 @@
     @apply inline-flex rounded-full border-2 border-transparent px-3 py-1 text-xs font-bold uppercase tracking-wide text-white no-underline shadow-sm hover:border-primary hover:text-white;
   }
 
+  .blog-card {
+    @apply h-full overflow-hidden rounded-[10px] border border-neutral-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-neutral-700 dark:bg-neutral-900;
+  }
+
+  .blog-card__link {
+    @apply flex h-full flex-col text-inherit no-underline;
+  }
+
+  .blog-card__media {
+    @apply aspect-[16/10] overflow-hidden border-b-4 border-primary bg-neutral-100 dark:bg-neutral-800;
+  }
+
+  .blog-card__media img {
+    @apply h-full w-full object-cover transition duration-300;
+  }
+
+  .blog-card:hover .blog-card__media img {
+    @apply scale-[1.03];
+  }
+
+  .blog-card__body {
+    @apply flex flex-1 flex-col p-5;
+  }
+
+  .blog-card__eyebrow {
+    @apply mb-2 text-xs font-bold uppercase tracking-wider text-primary dark:text-primary-light;
+  }
+
+  .blog-card__title {
+    @apply text-lg font-bold leading-snug text-secondary dark:text-neutral-100;
+  }
+
+  .blog-card__excerpt {
+    @apply mt-2 flex-1 text-sm text-neutral-600 dark:text-neutral-400;
+  }
+
+  .blog-card__meta {
+    @apply mt-4 text-xs text-neutral-500;
+  }
+
+  .blog-card__more {
+    @apply mt-4 text-sm font-semibold text-primary dark:text-primary-light;
+  }
+
+  .blog-card--featured .blog-card__link {
+    @apply md:flex-row;
+  }
+
+  .blog-card--featured .blog-card__media {
+    @apply md:aspect-auto md:w-1/2 md:border-b-0 md:border-r-4;
+  }
+
+  .blog-card--featured .blog-card__body {
+    @apply justify-center p-6 md:w-1/2 md:p-10;
+  }
+
+  .blog-card--featured .blog-card__title {
+    @apply text-2xl md:text-3xl;
+  }
+
+  .blog-card--featured .blog-card__excerpt {
+    @apply flex-none text-base;
+  }
+
   .practice-card__tag {
     @apply inline-flex rounded-full border-2 border-neutral-400 bg-white px-3 py-1 text-xs font-semibold lowercase text-neutral-800 no-underline shadow-sm transition hover:border-primary hover:text-primary dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-200 dark:hover:border-primary-light dark:hover:text-primary-light;
   }

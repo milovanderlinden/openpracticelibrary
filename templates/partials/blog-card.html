@@ -1,0 +1,22 @@
+{# Expects `post`, and `featured` (true for the large first card). #}
+{%- set img = post.extra.jumbotron | default(value="/images/opl-logo.webp") -%}
+{%- if img is starting_with(pat="http") -%}{%- set img_url = img -%}{%- else -%}{%- set img_url = get_url(path=img | trim_start(pat="/")) -%}{%- endif -%}
+{%- if post.extra.subtitle -%}{%- set excerpt = post.extra.subtitle -%}{%- elif post.summary -%}{%- set excerpt = post.summary | striptags -%}{%- else -%}{%- set excerpt = "" -%}{%- endif -%}
+<article class="blog-card{% if featured %} blog-card--featured{% endif %}">
+  <a href="{{ post.permalink | safe }}" class="blog-card__link">
+    <div class="blog-card__media">
+      <img src="{{ img_url | safe }}" alt="{{ post.extra.jumbotronAlt | default(value='') }}" loading="lazy">
+    </div>
+    <div class="blog-card__body">
+      {% if featured %}<p class="blog-card__eyebrow">Latest post</p>{% endif %}
+      {% if featured %}<h2 class="blog-card__title">{{ post.title }}</h2>{% else %}<h3 class="blog-card__title">{{ post.title }}</h3>{% endif %}
+      {% if excerpt %}<p class="blog-card__excerpt">{{ excerpt | truncate(length=260 if featured else 160) }}</p>{% endif %}
+      <p class="blog-card__meta">
+        {% if post.date %}<time datetime="{{ post.date | date(format='%Y-%m-%d') }}">{{ post.date | date(format="%B %-d, %Y") }}</time>{% endif %}
+        {% if post.date and post.reading_time %}<span aria-hidden="true"> · </span>{% endif %}
+        {% if post.reading_time %}<span>{{ post.reading_time }} min read</span>{% endif %}
+      </p>
+      {% if featured %}<span class="blog-card__more">Read the post <span aria-hidden="true">→</span></span>{% endif %}
+    </div>
+  </a>
+</article>
