@@ -24,7 +24,7 @@ extra:
   - methods
   mobiusTag: foundation
   icon: /images/continuous-delivery-illustration.webp
-  jumbotronAlt: A change moves along a line from Commit through Build, Test and Stage, each with a green tick, and ends as a package marked Release ready, next to a big orange Deploy button. Above it reads Every change is a release candidate
+  jumbotronAlt: A commit line leads to a build gear, a flask for the tests and an orange package, each with a green tick, and on to a big orange release button
   participants:
   - Team members
   area: foundation-technical
@@ -44,12 +44,22 @@ A true delivery is more than a file that happens to work. It is properly package
 What comes out at the end is a release that is ready to go. Whether it goes to production, and when, is a business decision; doing it is a matter of pressing a button.
 
 <div class="practice-example practice-example--wide">
-<img src="/images/continuous-delivery-pipeline.webp" alt="A delivery pipeline of seven steps: Commit, Build, Unit tests, Publish a versioned artifact, Deploy to test, Acceptance tests, and Ready to release. A bracket over the first three reads Continuous Integration; a bracket over all seven reads Continuous Delivery. From Ready to release, a person presses a button to go to Production" loading="lazy">
+<img src="/images/continuous-delivery-pipeline.webp" alt="A pipeline of seven cards in two rows. In blue: a commit line, a gear for the build and a flask for the unit tests. In orange: a signed package, a test server and a clipboard with ticks for the acceptance tests. In green: a release button, which a person presses to send the change to a production server" loading="lazy">
 <div>
 
 #### The delivery pipeline
 
-Every change goes through the same steps, automatically. The first steps are Continuous Integration. Continuous Delivery adds the rest: package and sign one versioned artifact, deploy it to a test environment, and run the acceptance tests against it. The same artifact goes on to production; it isn't built again. If any step fails, the change stops there and the team fixes it first.
+Every change goes through the same steps, automatically:
+
+1. Commit the change to the main branch.
+2. Build it.
+3. Run the unit tests.
+4. Package and sign one versioned artifact.
+5. Deploy it to a test environment.
+6. Run the acceptance tests against it.
+7. It's ready to release: a person presses the button.
+
+The blue steps are Continuous Integration; Continuous Delivery adds the orange ones. The same artifact goes on to production; it isn't built again. If any step fails, the change stops there and the team fixes it first.
 
 </div>
 </div>
@@ -65,7 +75,7 @@ Every change goes through the same steps, automatically. The first steps are Con
 - **Ready for push-button deployments.** The next step is [Continuous Deployment](/practice/continuous-deployment/), where every change that passes goes to production on its own.
 
 <div class="practice-example practice-example--wide">
-<img src="/images/continuous-delivery-vs-deployment.webp" alt="Two pipelines compared. Continuous Delivery: a change passes the pipeline, then someone presses a button to send it to production; it could go live any time, people choose when. Continuous Deployment: a change passes the pipeline and goes to production automatically; every change that passes goes live" loading="lazy">
+<img src="/images/continuous-delivery-vs-deployment.webp" alt="Two pipelines. Top: a commit goes through the pipeline, then a person presses a button to send it to production. Bottom: a commit goes through the pipeline, and a green gear sends it to production automatically" loading="lazy">
 <div>
 
 #### Delivery or deployment?
@@ -124,7 +134,7 @@ The practice needs automation that runs on a server, such as [Jenkins](https://j
 ### Package, sign and attest
 
 <div class="practice-example practice-example--wide">
-<img src="/images/continuous-delivery-package.webp" alt="Left: one orange package, labelled registry.example.com/team/my-app:1.4.2, holding container images, deployment config, an SBOM and a provenance attestation, with a green seal reading Signed, cosign. Right: a full audit trail from Commit (who changed what), Build (in the pipeline, from that commit), Package (SBOM and provenance added), Sign (signature in a transparency log), Verify (signature checked before deploy) to Deploy (which version, where, when)" loading="lazy">
+<img src="/images/continuous-delivery-package.webp" alt="Left: one orange package with a green seal, holding container images, a deployment document, a bill of materials with ticks, and gears for the provenance. Right: a timeline of six steps: commit, build, package, sign, verify and deploy" loading="lazy">
 <div>
 
 #### What makes a delivery trustworthy
@@ -133,6 +143,8 @@ The practice needs automation that runs on a server, such as [Jenkins](https://j
 - **A software bill of materials (SBOM).** A list of every component and version inside, so you can tell straight away whether a newly found vulnerability affects you. See [SBOM](https://www.cisa.gov/sbom) at CISA.
 - **A provenance attestation.** A signed statement of how, where and from which source the package was built, for example [SLSA provenance](https://slsa.dev/spec/v1.0/provenance) in the [in-toto](https://in-toto.io/) format.
 - **A signature.** The package is signed, for example with [Sigstore cosign](https://docs.sigstore.dev/cosign/signing/overview/), and the signature is recorded in a [transparency log](https://docs.sigstore.dev/logging/overview/). The deployment refuses a package whose signature doesn't check out.
+
+Together they give a full audit trail, as on the right of the drawing: who committed what, how it was built, what went into the package, who signed it, that the signature was checked, and which version was deployed where and when.
 
 </div>
 </div>

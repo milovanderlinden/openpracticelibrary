@@ -21,7 +21,7 @@ extra:
   - methods
   mobiusTag: foundation
   icon: /images/continuous-deployment-illustration.webp
-  jumbotronAlt: A team sends a change through a pipeline with three green ticks, then automatically into production, shown as a screen with live graphs. A dotted arrow runs from production back to the team, labelled Feedback from real use, within minutes. Above it reads Every change that passes goes live
+  jumbotronAlt: Two team members send a change through a pipeline with three green ticks and an automatic green gear, straight into production, shown as a screen with a rising graph. A dotted arrow runs from production back to the team
   people: 1+
   difficulty: moderate
   participants:
@@ -36,7 +36,7 @@ With Continuous Deployment (CD), every change that passes the automated pipeline
 That only works when the software can be released at any moment. So the development team keeps the code and its configuration deployable at all times, and the configuration of the software and the orchestration of its deployment become part of the team's work.
 
 <div class="practice-example">
-<img src="/images/continuous-deployment-loop.webp" alt="A loop of five circles around the words Continuous Deployment, automated end to end: Develop, Build, Test, Deploy and Monitor, with arrows from each to the next and from Monitor back to Develop" loading="lazy">
+<img src="/images/continuous-deployment-loop.webp" alt="A loop of five circles with arrows between them: code brackets for develop, a gear for build, a flask for test, a rocket for deploy and a rising line for monitor, which leads back to develop" loading="lazy">
 <div>
 
 #### A loop without a hand-off
@@ -101,12 +101,14 @@ Watch it, and roll back when it misbehaves.
 </div>
 
 <div class="practice-example practice-example--wide">
-<img src="/images/continuous-deployment-monitoring.webp" alt="A monitoring screen with two graphs, Response time and Errors. Right after a dashed line marked Deploy v1.5, both graphs rise; at a second dashed line marked Rolled back, both drop to normal again. A panel on the right reads: Alert, errors above the threshold after v1.5, back to v1.4 automatically" loading="lazy">
+<img src="/images/continuous-deployment-monitoring.webp" alt="A monitoring screen with two graphs, response time on top and errors below. Right after a blue dashed line, the deployment, both graphs rise; at an orange dashed line, the rollback, both drop to normal again. On the right, an alert bell leads to a green rollback arrow" loading="lazy">
 <div>
 
 #### Watch every deployment
 
 Continuous Deployment needs good monitoring of the application. Make the monitoring visible, and mark each deployment on it, so that a change in response times or in the ratio of errors to successes is spotted as soon as a new version is rolled out. Better still, let an alert trigger the rollback.
+
+In the drawing, the blue dashed line marks a deployment. Response times (top) and errors (bottom) go up right after it, an alert fires, and the orange dashed line marks the automatic rollback to the previous version.
 
 </div>
 </div>

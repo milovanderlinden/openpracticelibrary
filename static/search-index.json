@@ -608,7 +608,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/continuousintegration_original.webp",
+      "icon": "/images/continuous-integration-illustration.webp",
       "people": "1+",
       "time": "Minutes",
       "difficulty": "moderate"
@@ -620,7 +620,7 @@
       "path": "/practice/contract-first-development/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/contract-first-api-development.webp",
+      "icon": "/images/contract-first-development-illustration.webp",
       "people": "2+",
       "time": "2+ hours",
       "difficulty": "moderate"
@@ -634,7 +634,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/crazy-8s-1.webp",
+      "icon": "/images/crazy-8s-illustration.webp",
       "people": "3+",
       "time": "30 min",
       "difficulty": "easy"
@@ -648,7 +648,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/creativity-warmups.webp",
+      "icon": "/images/creativity-warmups-illustration.webp",
       "people": "1-100+",
       "time": "10-30 min",
       "difficulty": "easy"
@@ -662,7 +662,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/cynefin18feb2021.webp",
+      "icon": "/images/cynefin-framework-illustration.webp",
       "people": "2+",
       "difficulty": "moderate"
     },
@@ -675,7 +675,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/dailystanduporiginal.webp",
+      "icon": "/images/daily-standup-illustration.webp",
       "people": "2+",
       "time": "15 minutes",
       "difficulty": "moderate"
@@ -689,7 +689,7 @@
       "tags": [
         "insight"
       ],
-      "icon": "/images/darklaunchesoriginal.webp",
+      "icon": "/images/dark-launches-illustration.webp",
       "people": "2+",
       "time": "2-10 weeks",
       "difficulty": "moderate"
@@ -715,7 +715,7 @@
       "path": "/practice/defence-in-depth/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/julia-joppien-g51k-d_klte-unsplash.webp"
+      "icon": "/images/defence-in-depth-illustration.webp"
     },
     {
       "title": "Definition of Done",
@@ -726,7 +726,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/definitionofdone_original.webp",
+      "icon": "/images/definition-of-done-illustration.webp",
       "people": "2+",
       "time": "15 minutes",
       "difficulty": "easy"
@@ -740,7 +740,7 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/dor.webp",
+      "icon": "/images/definition-of-ready-illustration.webp",
       "people": "2+",
       "time": "15 minutes",
       "difficulty": "easy"
@@ -754,7 +754,7 @@
       "tags": [
         "learn"
       ],
-      "icon": "/images/design-retro-active.webp",
+      "icon": "/images/design-retro-active-illustration.webp",
       "people": "5+",
       "time": "1 hour",
       "difficulty": "hard"
@@ -766,7 +766,7 @@
       "path": "/practice/design-of-experiments/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/designofexperimentsoriginal.webp",
+      "icon": "/images/design-of-experiments-illustration.webp",
       "people": "2+",
       "time": "60+ min",
       "difficulty": "hard"
