@@ -2067,11 +2067,12 @@
       "path": "/practice/network-mapping/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/networkmapping_original.webp",
+      "icon": "/images/network-mapping-illustration.webp",
       "people": "4+",
-      "time": "15min",
+      "time": "15 to 30 minutes",
       "difficulty": "easy"
     },
     {
