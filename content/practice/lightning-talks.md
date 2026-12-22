@@ -3,101 +3,156 @@ title: Lightning Talks
 template: practice.html
 lang: en
 date: '2021-03-12T16:53:09.861000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Short, highly focused presentations
+  subtitle: Short, highly focused presentations.
   authors:
   - karenbatt
+  - milovanderlinden
+  contributors:
+  - author: karenbatt
+    date: '2021-03-12'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
   - learn
   - insight
   mobiusTag: delivery
-  icon: /images/lightning-talks.webp
+  icon: /images/lightning-talks-illustration.webp
+  jumbotronAlt: A drawn speaker in orange pointing at a slide with a yellow lightning bolt on an easel, with an orange stopwatch next to it
   people: 2+
-  time: minimum 5 mins, can be up to 90 minutes for a Lightning talk event
+  time: 5-10 minutes per talk, up to 90 minutes for an event
   difficulty: easy
-  participants: []
+  participants:
+  - Speakers
+  - Delivery team
+  - Product Owner and stakeholders
 ---
 
-## What Is
+## Introduction
 
-Lightning talks are short, highly focused and effective presentations.  When they are done well, they are a great way to get your point across in a limited period of time. The time restriction forces speakers to edit the message, and only the critically important elements remain. They have been used a lot by scientists and tech groups to switch the focus from “look at everything I know” to “what is the most important thing for you to know right now?”
+Lightning talks are short, highly focused presentations. Done well, they get your point across in a very short time. The time limit forces speakers to edit their message until only the essential parts remain. Scientists and tech communities use them a lot, to switch the focus from "look at everything I know" to "what is the most important thing for you to know right now?"
 
-Lightning talks have a specific format and recommended structure, that make them stand out from other short talks.
+<div class="practice-example">
+<img src="/images/lightning-talks-illustration.webp" alt="A drawn speaker in orange pointing at a slide with a yellow lightning bolt on an easel, with an orange stopwatch next to it" loading="lazy">
+<div>
 
-For your Lightning talk there are 3 main formats to choose from: 1) Lightning talk, 2) PechaKucha® and 3) Ignite.
+#### Short and to the point
 
-**1) Lightning talk**
+Lightning talks have a fixed format and a recommended structure, which make them different from other short talks.
 
-* A lightning talk is usually 5 minutes long, or can be up to 10 (predetermined limit)
-* Slide use is optional
-* The number of slides used is also optional
-* Slides are advanced by the speaker, and there is no restriction on how long a slide can be displayed
+</div>
+</div>
 
-**2) PechaKucha®**
+## Why?
 
-PechaKucha® means “chit chat” in Japanese, and this style of talk came from a desire to "talk less, show more”. It is different to a traditional Lightning talk in the following ways:
+- **Introduce a new topic,** present a challenge or a call to action, or share knowledge and experience.
+- **Fresh status updates.** A lightning talk is a refreshing way to give an update.
+- **Share across Scrum teams.** Teams share their experience with each other, about the challenges of the current sprint or about the project in general.
+- **Feedback and vision.** At the end of a sprint, the team can use lightning talks to give feedback to the Product Owner and other stakeholders. The Product Owner can use them to share the vision and business needs for the coming sprints.
+- **Lunch and learns.** Team members present solutions, ideas and other content related to the sprint or the project.
+- **Start a debate.** Present a topic, then discuss it together. Don't forget to timebox the discussion too!
 
-* It requires the use of 20 slides
-* Slides advance automatically every 20 seconds
-* Talk time is always 6 minutes 40 seconds
+## In practice
 
-**3) Ignite**
+### Choose a format
 
-Ignite talks are similar to PechaKucha® talks in concept, and also require 20 slides. There are 2 differences:
+<div class="practice-example practice-example--wide">
+<img src="/images/lightning-talks-formats.webp" alt="Three cards, each with a stopwatch above a slide. The orange card has one slide with a play button. The blue and green cards each have a stack of slides with an arrow, and their stopwatches are almost full and three-quarters full" loading="lazy">
+<div>
 
-* Slides advance automatically every 15 seconds
-* Talk time is always 5 minutes exactly
+#### Lightning talk, PechaKucha and Ignite
 
-## Why Do
+- **Lightning talk** (orange): usually 5 minutes, at most 10, agreed in advance. Slides are optional, and so is their number. The speaker moves on to the next slide, with no limit on how long a slide is shown.
+- **PechaKucha** (blue): Japanese for "chit chat", from the wish to "talk less, show more". It uses exactly 20 slides, which move on automatically every 20 seconds, so the talk always takes 6 minutes 40 seconds.
+- **[Ignite](https://www.ignitetalks.io/)** (green): like PechaKucha, with 20 slides, but they move on every 15 seconds, so the talk always takes exactly 5 minutes.
 
-Lightning talks are really useful for introducing a new topic, for presenting a challenge/call to action, for sharing knowledge/experience and can be a refreshing way to provide status updates.
+</div>
+</div>
 
-Lightning talks are a great way for scrum teams to share their experience with each other either specifically about the current sprint challenges or the project more generally.  The team can also use them to give feedback to the product owner and other stakeholders at the end of a sprint. Even the product owner can use this format to share their vision/business needs with the scrum team/s for upcoming sprints.
+### Structure your talk
 
-Lightning Talks are often used in “lunch and learns” where the team listens to different members presenting solutions, ideas and other relevant content related to the sprint or larger project. You can also use lightning talks as a way to present a topic, and then debate together what has been presented, just don’t forget to time box this part too!
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/lightning-talks-format.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Format</p>
 
-## How To
+Which format, and how long?
 
-Here’s how to structure your talk to make it a Lightning talk, rather than anything else:
+</div>
+<div class="practice-stage">
+<img src="/images/lightning-talks-destination.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Conclusion</p>
 
-* Confirm what Format your Lightning talk will follow, and the required length
-* Write your Title
-* Write your Conclusion (think of this as marking your destination on your map)
-* What is the Idea you want to get across? (keep this to ONE line only)
-* What is the Main objection to this idea/ main problem faced? (again, just ONE line)
-* Bring the Idea+Main objection together (this is often a balance, so acknowledge the tension between the 2 elements, and focus on the outcome you want to achieve)
-* Now go back and develop what else is absolutely crucial to say (only this, nothing more). Think about your Idea, your Main Objection, and how they come together.
+Mark your destination.
 
+</div>
+<div class="practice-stage">
+<img src="/images/lightning-talks-idea.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Idea</p>
 
+One line only.
 
-I find it helpful to think of this like mapping out the landlarks on your journey, focusing on the most important elements needed to guide the audience from the start to their destination, without getting lost along the way.
+</div>
+<div class="practice-stage">
+<img src="/images/lightning-talks-objection.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Main objection</p>
 
+One line only.
 
+</div>
+<div class="practice-stage">
+<img src="/images/lightning-talks-balance.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Bring them together</p>
 
-If you are going to use slides...
+Acknowledge the tension.
 
-* Then choose the words for your slides (only use them when absolutely necessary, and use as few as possible!)
+</div>
+<div class="practice-stage">
+<img src="/images/lightning-talks-landmarks.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Landmarks</p>
 
-**Tips for presenting:**
+Only what is crucial.
 
-Once you have created your content, the final challenge is to get to the stage where you can give your whole presentation **with your eyes closed**. I mean this literally. When you are able to do your presentation without looking at your notes, without even using your slides, then you are ready.
+</div>
+</div>
 
+This structure makes your talk a lightning talk, rather than anything else.
 
+<div class="practice-steps">
 
-This way, on the day of your presentation, even if you have a last minute logistical nightmare (which can happen despite your best planning and preparation), you can provide value to your audience/team/customer, by communicating the most important thing for them to know now.
+1. **Confirm the format** your talk will follow, and the time you have.
+2. **Write your title.**
+3. **Write your conclusion.** Think of it as marking your destination on a map.
+4. **Write your idea.** What is the one idea you want to get across? Keep it to one line.
+5. **Write the main objection.** What is the main objection to the idea, or the main problem it faces? Again, one line.
+6. **Bring the idea and the objection together.** There is often a tension between them. Acknowledge it, and focus on the outcome you want.
+7. **Add only what is crucial.** Go back and work out what else you absolutely must say, and nothing more. Think of it as mapping the landmarks on a journey: the most important points that guide the audience from the start to the destination, without getting lost on the way.
+8. **Choose the words for your slides,** if you use slides. Use words only when you really need them, and as few as possible.
 
-## Media
+</div>
 
-![](/images/SF_LightningTalks_edited.webp)
+### Present it with your eyes closed
 
-{{ <youtube id="aCHyrkPCol8" /> }}
+Once your content is ready, the final challenge is to be able to give the whole talk **with your eyes closed**, literally: without looking at your notes, and even without your slides. Then you are ready. Even if something goes badly wrong on the day, which can happen despite the best preparation, you can still give your audience what matters most: the most important thing for them to know right now.
 
-{{ <youtube id="OALMiiNu2qM" /> }}
+<div class="practice-example">
+<img src="/images/SF_LightningTalks_edited.webp" alt="A photo of a speaker with a microphone in front of a seated audience in a bright room with large windows" loading="lazy">
+<div>
+
+#### A lightning talk event
+
+A speaker gives a lightning talk to a full room.
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Lightning Talks practice with your team, customers or stakeholders.
 
-- [Ted Talks - 5 minute talks](https://www.youtube.com/results?search_query=ted+5+minute+talks)
+- [TED: 5-minute talks](https://www.youtube.com/results?search_query=ted+5+minute+talks) on YouTube
 - [PechaKucha videos](https://www.pechakucha.com/categories/videos)
+- [Ignite talks](https://www.ignitetalks.io/)
+- [Knowledge Sharing](/practice/knowledge-sharing/) and [Lean Coffee](/practice/lean-coffee/)
