@@ -1607,16 +1607,17 @@
     },
     {
       "title": "Leaders Eat Last",
-      "subtitle": "Building Trust Between Leaders and Teams",
+      "subtitle": "Build trust between leaders and teams.",
       "slug": "leaders-eat-last",
       "path": "/practice/leaders-eat-last/",
       "mobiusTag": "foundation",
       "tags": [
         "culture"
       ],
-      "icon": "/images/jehyun-sung-486247-unsplash.webp",
-      "people": "1",
-      "time": "N/A"
+      "icon": "/images/leaders-eat-last-illustration.webp",
+      "people": "1+",
+      "time": "Ongoing",
+      "difficulty": "hard"
     },
     {
       "title": "Leadership Launch",
