@@ -3,6 +3,7 @@ title: Showcase
 template: practice.html
 lang: en
 date: '2018-08-27T18:27:14.023000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: An event to demonstrate and show the outputs and outcomes of a team's work over a recent time period
   authors:
@@ -11,75 +12,127 @@ extra:
   - mvmaestri
   - noelo
   - ilaria66
+  - milovanderlinden
+  contributors:
+  - author: tdbeattie
+    date: '2018-08-27'
+  - author: jonathanjohnston
+    date: '2018-08-27'
+  - author: mvmaestri
+    date: '2018-08-27'
+  - author: noelo
+    date: '2018-08-27'
+  - author: ilaria66
+    date: '2018-08-27'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
+  - delivery
+  - validate
   mobiusTag: delivery
-  icon: /images/showcaseoriginal.webp
+  icon: /images/showcase-illustration.webp
+  jumbotronAlt: A drawn presenter pointing at a large screen showing a product, in front of an audience of six people; two of them have speech bubbles with feedback
   difficulty: easy
   participants:
-  - Product Owner
-  - Team Members
+  - Product owner
+  - Team members
   - Stakeholders (business and technical)
   area: delivery-measure-and-learn
   people: 2+
   time: 1 hour
 ---
 
-## What Is
+## Introduction
 
-* An event where stakeholders and interested parties are given a demonstration of recent work performed by a team.
+A showcase is an event where the team shows stakeholders and other interested people what it has recently built. The team demonstrates the latest increment of the product, with its new features, and also reviews its other work, including progress on things users don't see, such as performance or security.
 
-* The latest increment of the product with new features built by the the team is showcased.
+Showcases often happen at the end of an iteration, where they are known as a Sprint Review or iteration demo. You can also hold one at a key milestone, or at any time when feedback would help.
 
-* The event also provides an opportunity to review all other work (including non-functional progress) performed by the team.
+## Why?
 
-* It is often performed at the end of an iteration (and known as a Sprint Review or Iteration Demo) but can be performed at key milestones in the life of the product and, indeed, can be scheduled at any time where feedback would be useful.
+- **A fast feedback loop:** stakeholders react to features while they are being built. They suggest improvements and new ideas, and catch problems and defects early.
+- **An open forum:** feedback from stakeholders flows to the people who lead the product, so priorities and future work can change accordingly.
+- **Regular collaboration:** everyone involved meets regularly, and talks about where the product is going.
 
-## Why Do
+## In practice
 
-* This provides a critical feedback loop for products being incrementally and iteratively built as stakeholders can feed back on the features as they are being built into the product, suggest improvements, new ideas for features and catch problems or defects with the product early.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/showcase-prepare.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Prepare</p>
 
-* It provides an open forum for channeling feedback from stakeholders into the product leadership so that the prioritisation and future work can be adapted accordingly.
+Agenda, roles and timebox.
 
-* It enables collaboration across all interested parties on a regular basis and facilitates conversation on the future direction of the product.
+</div>
+<div class="practice-stage">
+<img src="/images/showcase-demo.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Demonstrate</p>
 
-## How To
+The latest increment.
 
-## Advice
+</div>
+<div class="practice-stage">
+<img src="/images/showcase-try.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Let them try</p>
 
-* Where possible avoid scripting the showcase give stakeholders/end users the ability to play around with the new product. Showcases should be as interactive as possible, aiding the team in collecting real world feedback
+Hands on, not scripted.
 
-* Showcases should be a comfortable and open environment for people to speak freely. Encourage negative as well as positive feedback, this is the only way to ensure that you're building the right thing
+</div>
+<div class="practice-stage">
+<img src="/images/showcase-feedback.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Collect feedback</p>
 
-## Tips for remote working
+Positive and negative.
 
-* Works quite well remotely but preparation is essential.
+</div>
+<div class="practice-stage">
+<img src="/images/showcase-adapt.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Adapt</p>
 
-* The showcase is particularly important in a remote delivery as it is the primary if not the only opportunity to show the value that has been delivered during the sprint in the absence of the team being co-located.
+Feed it into the backlog.
 
-* Agree agenda and demo roles with the team, and use a timer to ensure you timebox the presentation.
+</div>
+</div>
 
-* Use available online tools and emulators where possible.
+<div class="practice-steps">
 
-* Facilitator is key to allow the team complete the demo uninterrupted and then allow stakeholders to give feedback and ask questions.
+1. **Prepare.** Agree on the agenda and who demonstrates what, and timebox the presentation.
+2. **Demonstrate** the new features in the latest increment, and summarize the other work done.
+3. **Let people try it.** Where you can, don't script the showcase: let stakeholders and end users play with the product themselves. The more interactive, the more real feedback you collect.
+4. **Collect feedback.** Make it a comfortable, open space where people speak freely. Ask for negative feedback as well as positive: it's the only way to be sure you're building the right thing. Leave enough time for questions.
+5. **Adapt.** Bring the feedback to the product owner, and update the [backlog](/practice/backlog-refinement/) and priorities.
 
-* Be sure the is enough time for Q&A
+</div>
 
-* Recommend doing a virtual “walk the walls” event using the virtual whiteboard tool to playback the sprint journey.
+<div class="practice-example">
+<img src="/images/showcase-room-photo.webp" alt="Photo of a showcase in a meeting room: a presenter stands next to a large screen while a group of people, some seated and some standing, watch and listen" loading="lazy">
+<div class="practice-example__body">
 
-* Record the session and create showcase video.
+### A showcase in the room
 
-* Create a summary of the increment and share broadly, with links to all available material.
+A team presents to a room full of stakeholders. Everyone can see the screen, and there is space for people to ask questions and join the conversation.
 
-## Media
+</div>
+</div>
 
-![](/images/Showcase.webp)
+### Remote showcases
+
+Showcases work well remotely, but preparation is essential. In a remote team, the showcase may be the main, or only, chance to show the value delivered during the sprint.
+
+- Agree on the agenda and the demo roles, and use a timer.
+- Use online tools and emulators where possible.
+- The facilitator lets the team finish the demo without interruptions, then opens the floor for feedback and questions.
+- Consider a virtual "walk the walls" on an online whiteboard, to play back the sprint's journey.
+- Record the session to make a showcase video.
+- Share a summary of the increment widely, with links to all the material.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Showcase practice with your team, customers or stakeholders.
 
-- [Scrum Guide: Events Review](https://www.scrumguides.org/scrum-guide.html#events-review)
-- [Sprint Review Meeting by Mountain Goat Software](https://www.mountaingoatsoftware.com/agile/scrum/meetings/sprint-review-meeting)
-- [System Demo by Scaled Agile Framework](https://www.scaledagileframework.com/system-demo/)
-- [Remote Facilitation Tips](/blog/facilitation-tips-for-remote-sessions/)
+- [The Scrum Guide](https://scrumguides.org/scrum-guide.html), on the Sprint Review
+- [Sprint Review](https://www.mountaingoatsoftware.com/agile/scrum/meetings/sprint-review) by Mountain Goat Software
+- [System Demo](https://framework.scaledagile.com/system-demo/) in the Scaled Agile Framework
+- [Facilitation tips for remote sessions](/blog/facilitation-tips-for-remote-sessions/)
+- [Scrum](/practice/scrum/)

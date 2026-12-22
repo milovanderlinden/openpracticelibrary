@@ -2773,9 +2773,11 @@
       "path": "/practice/showcase/",
       "mobiusTag": "delivery",
       "tags": [
-        "methods"
+        "methods",
+        "delivery",
+        "validate"
       ],
-      "icon": "/images/showcaseoriginal.webp",
+      "icon": "/images/showcase-illustration.webp",
       "people": "2+",
       "time": "1 hour",
       "difficulty": "easy"
