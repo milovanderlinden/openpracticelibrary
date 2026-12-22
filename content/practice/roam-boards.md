@@ -3,84 +3,112 @@ title: ROAM Boards
 template: practice.html
 lang: en
 date: '2021-03-24T17:42:58.673000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: A Foundational Practice for Risk Management
   authors:
   - willowmck
   - mattnapro
+  - milovanderlinden
+  contributors:
+  - author: willowmck
+    date: '2021-03-24'
+  - author: mattnapro
+    date: '2021-03-24'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
+  - delivery
   mobiusTag: foundation
-  icon: /images/arboretum.webp
-  time: 30-60 minutes
+  icon: /images/roam-boards-illustration.webp
+  jumbotronAlt: A drawn board with a red column of uncategorized sticky notes on the left and four white squares on the right, marked with a tick, a person, a thumbs-up and a shield; a dashed arrow moves a note from the red column into the squares
+  people: 3+
+  time: 30 to 60 minutes
   difficulty: moderate
   participants:
   - Project or program stakeholders
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-ROAM Boards are a simple visualization for categorizing project or program risks into four categories:
+A ROAM board is a simple way to sort the risks of a project or program into four categories:
 
-* **R**esolved
-* **O**wned
-* **A**ccepted
-* **M**itigated
+- **Resolved:** the risk is gone. This is the goal, but not the only useful outcome.
+- **Owned:** someone takes ownership of the risk, and of the conversation about it.
+- **Accepted:** the risk is too hard to tackle right now, given the state of the project or the resources available. It may, for example, be a technical shortcoming that a later upgrade of a product will solve.
+- **Mitigated:** the team has already taken action to reduce its effect.
 
-**Resolved** risks are the goal of this exercise, but it's not the only end state categorization that is useful.  
+## Why?
 
-Risks that are **Accepted** may be too tough to tackle given the current state of the project or given the resources that we have available.  It may also be a shortcoming of a technical aspect of the project that will be resolved in the future via an upgrade to a certain product in use.
+- **Collaboration:** many projects track risks in status meetings, bug reports or a tracking page, but rarely with the brainpower of all stakeholders together. A ROAM board makes it a shared effort, for the whole life of the program.
+- **Creative solutions:** people think together about how to solve or reduce problems.
+- **Shared responsibility:** everyone helps uncover the hard problems that could block success.
+- **Scalable:** it works for a single team as well as for a large program of work.
 
-**Mitigated** risks are those that we can lessen the effect of by taking some action.  Note that categorization of risks as mitigated means that we have already taken that action.
+## In practice
 
-Finally, **Owned** risks require someone to own them.  More on that in *How to do ROAM Boards*.
+Run it near the end of a project kickoff, after planning, as a way to check the plan and adjust it. You need an empty whiteboard, lots of sticky notes, pens or markers and a timer.
 
-## Why Do
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/roam-boards-brainwrite.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Brainwrite</p>
 
-Often when we start projects we are well aware that not everything will go according to plan and we may even have a methodology or process for risk tracking as we go throughout the program.  This may be as status meetings, bug reports or simply a tracking page.  However, it's often not taken as a collaborative effort with the brainpower of all stakeholders involved.  
+Every risk on a sticky note, in silence.
 
-The impact of ROAM boards is defined through a collaborative effort throughout the lifetime of the program.  This encourages those involved to think creatively about how not only to solve or mitigate those problems, but also creates a sense of shared responsibility needed to uncover the hard problems that may end up being roadblocks to program success.
+</div>
+<div class="practice-stage">
+<img src="/images/roam-boards-readout.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Read out</p>
 
-ROAM boards are scalable and can be used for individual teams as well as large programs of work.
+Clarify and group.
 
-## How To
+</div>
+<div class="practice-stage">
+<img src="/images/roam-boards-sort.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Categorize</p>
 
-This activity should be done at the project kickoff as one of the final activities.  It should come after planning as a way to assess the overall plan and make adjustments.
+Resolved, owned, accepted or mitigated.
 
-**Tools Needed**
+</div>
+<div class="practice-stage">
+<img src="/images/roam-boards-plan.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Revise the plan</p>
 
-Begin this practice with an empty whiteboard, lots of sticky notes, pens or markers and a timer.  
+And keep tracking.
 
-**First Step: Brainwriting**
+</div>
+</div>
 
-*Time: 5-7 minutes*
+<div class="practice-steps">
 
-First, explain that we are going to be silent for 5 minutes and write down any risks you see to the plan no matter how insignificant.  Once the timer goes off, please bring your stickies to the board.
+1. **Brainwrite.** *5 to 7 minutes.* Explain that everyone will spend five minutes in silence, writing down every risk they see in the plan, however small. When the timer goes off, everyone brings their sticky notes to the board. See [Silent Brainstorming](/practice/silent-brainstorming-brainwriting/).
+2. **Read out.** The facilitator reads each note aloud and asks for clarification. Watch the time: stop discussions that dive into solving the problem, and remind the team that the aim is only to understand each note. Use [Affinity Mapping](/practice/affinity-mapping/) to put related notes together and remove duplicates, based on the team's feedback.
+3. **Categorize.** Go through each group of notes and ask which category it belongs in. At the start of a project, nothing should be *Resolved* yet.
+4. **Name owners.** *Owned* notes need one owner, and this can be a point of contention. Make clear that putting your name on a note doesn't mean you have to solve it: you own the conversation from now on, and track progress. One owner is better than several, so that someone really keeps track.
+5. **Record the reasons.** For *Accepted* and *Mitigated* notes, write down why the risk is accepted for now, or how it is reduced. Put this on a project board or website, as a visible reminder of the decisions.
+6. **Revise the plan.** With the risks in mind, the team may bring forward work to investigate solutions, or remove or delay work in the *Accepted* category.
+7. **Keep it up.** Agree how to review the risks every week or two, for example during sprint planning, [Backlog Refinement](/practice/backlog-refinement/), or a scrum of scrums for larger teams.
 
-**Second Step: Readouts**
+</div>
 
-The facilitator should read back the cards and ask for clarity.  Note that time management is key as you should guard for any discussions that take a deep dive into problem solving.  Remind the team that we are not trying to solve these problems, only to clarify what is stated on the card.  Use affinity mapping to place related cards together or eliminate duplicates base on the team's feedback.
+<div class="practice-example">
+<img src="/images/roam-boards-board.webp" alt="A drawn ROAM board: a red column on the left with three uncategorized sticky notes, and four grey squares on the right with notes in each; the squares are marked with a green tick for resolved, a person for owned, a thumbs-up for accepted and a green shield for mitigated" loading="lazy">
+<div class="practice-example__body">
 
-**Third Step: Categorization**
+### The board
 
-Go through each set of affinity mapped cards and ask which category they should land in.  At the outset of the project there should not be any cards in the **Resolved** category.  
+Keep a column on the left for new, uncategorized risks, and four areas for resolved, owned, accepted and mitigated risks. During each review, move notes as risks change, and add new ones to the left column.
 
-**Owned** cards need an owner and this can be a point of contention.  Make sure that the team knows that putting your name on the card does not mean you have to solve it, it just means you own the conversation going forward and tracking progress.  A single owner is preferred to limit the chance that no one keeps track of the work.
-
-For both the **Accepted** and **Mitigated** cards an explanation should be recorded of the reason this risk is being accepted at this time or how it is being mitigated.  This should then be transferred to some project board or website that is a visible reminder of the decisions made.
-
-**Fourth Step: Revise the Plan**
-
-After taking the risks into account, teams may choose to alter their plan to move forward some work for investigation into possible solutions or may choose to remove or delay work that is in the **Accepted** category.  
-
-Lastly, the team should now have a way to keep up with the risks on a weekly or bi-weekly cadence.  This could be done during sprint planning or backlog refinement or even during scrum of scrums if the team is large enough.
-
-## Media
-
-![](/images/ROAM_Analysis.webp)
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the ROAM Boards practice with your team, customers or stakeholders.
 
-- [Miro Template](https://miro.com/templates/safe-roam-board/)
+- [ROAM board template](https://miro.com/templates/safe-roam-board/) on Miro
+- [Risk Management](/practice/risk-issue-management/)
+- [Risk Radar](/practice/risk-radar-monitoring-and-controlling-risks/)
