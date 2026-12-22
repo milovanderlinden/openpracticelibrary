@@ -20,8 +20,11 @@ extra:
   icon: /images/experience-mapping-illustration.webp
   jumbotronAlt: A drawn experience map. Three bars for phases above a row of yellow sticky notes, a row of green, yellow and red faces under them, and below that a line graph that rises, falls below the middle line and rises again
   difficulty: moderate
+  people: 3+
+  time: 1 hour or more
   participants:
   - Team members or customers who use the process you want to understand
+  - For a process across many teams, at least one representative of each department or team involved
 ---
 
 ## Introduction
@@ -104,7 +107,7 @@ Plot the summaries on a graph at the bottom of the wall.
 
 As in Value Slicing, start by describing each key step of the process, from start to finish, from left to right.
 
-If the process is long and complex, group steps that naturally form a phase, for example "creating a new user", as you would in Value Slicing and [Event Storming](/practice/event-storming/). Phases make the map easier to read for people who weren't there, for example during a Walk the Walls or a Sprint Review. They also let you split the feedback into several sessions during a day.
+If the process is long and complex, group steps that naturally form a phase, for example "creating a new user", as you would in Value Slicing and [Event Storming](/practice/event-storming/). Phases make the map easier to read for people who weren't there, for example during a Sprint Review or a Walk the Walls: an event where stakeholders are invited to review the team's information radiators, which also introduces stakeholders who are new to agile to the way the team works. They also let you split the feedback into several sessions during a day.
 
 </div>
 </div>
@@ -164,9 +167,18 @@ It's hard to estimate. It depends on:
 
 Processes that cause strong emotions need more time for discussion, extra breaks (especially after painful parts) and a lot of tact to facilitate well. But it is exactly those processes that benefit most from this practice.
 
+Plan at least an hour. One hour is enough when the process is simple and well understood, is easy to map, and people's experiences of it don't differ strongly. Involve at least three or four people; for a process that crosses many teams, invite at least one representative of each department or team involved.
+
 ### Experience maps and journey maps
 
-A journey map often adds more detail on how someone interacts with each step, for example by email or through a pull request. These are called touchpoints. A journey map may also include quotes from customers under the graph, to give more detail on a feedback point. As with most things in agile, focus on the information that matters most. See also [Emotional Journey](/practice/emotional-journey/).
+A journey map often adds more detail on how someone interacts with each step, for example by email or through a pull request. These are called touchpoints. A journey map may also include quotes from customers under the graph, to give more detail on a feedback point. As with most things in agile, focus on the information that matters most.
+
+### Experience Mapping and Emotional Journey
+
+[Emotional Journey](/practice/emotional-journey/) looks similar, and the activity itself is much the same, but the two practices start and end in different places:
+
+- **Emotional Journey** doesn't need the people who go through the process to be present. It is based on assumptions, and is often used for design.
+- **Experience Mapping** brings together the people who really go through an existing process. They give feedback on it, to find where it needs to improve.
 
 ## Links we love
 
