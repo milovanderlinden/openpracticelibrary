@@ -1579,16 +1579,16 @@
     },
     {
       "title": "Kano Model",
-      "subtitle": "Easily visualize and explain the impact and priority of different features",
+      "subtitle": "Visualise and explain the impact and priority of different features.",
       "slug": "kano-model",
       "path": "/practice/kano-model/",
       "mobiusTag": "discovery",
       "tags": [
         "validate"
       ],
-      "icon": "/images/kano.webp",
+      "icon": "/images/kano-model-illustration.webp",
       "people": "2+",
-      "time": "60 min",
+      "time": "60 minutes",
       "difficulty": "easy"
     },
     {

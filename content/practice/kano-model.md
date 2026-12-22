@@ -3,72 +3,138 @@ title: Kano Model
 template: practice.html
 lang: en
 date: '2018-12-18T18:52:22.120000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Easily visualize and explain the impact and priority of different features
+  subtitle: Visualise and explain the impact and priority of different features.
   authors:
   - valyonchev
+  - milovanderlinden
+  contributors:
+  - author: valyonchev
+    date: '2018-12-18'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/kano.webp
+  icon: /images/kano-model-illustration.webp
+  jumbotronAlt: A drawn Kano chart with a happy face at the top and a sad face at the bottom of the vertical axis, and three curves, a green one rising steeply at the right, a straight blue diagonal, and a dark one that rises to just below the horizontal axis
   participants:
   - Product Owner
-  - DevOps Team
-  - Business Stakeholders (e.g. Product managers)
+  - Delivery team
+  - Business stakeholders, such as product managers
   area: discovery-loop-outcomes
   people: 2+
-  time: 60 min
+  time: 60 minutes
   perspectives:
   - product-ownership
   difficulty: easy
 ---
 
-## What Is
+## Introduction
 
-The Kano model is derived from the work of professor Noriaki Kano on product development and customer satisfaction.\
-\
-The Kano Model is a way to assess how much you should work on each feature and improve it. It is a helpful guide for classifying the type of features you want to add. There are three types of features- ones that fulfill basic needs, ones that fulfill performance needs, and ones we call “Delighters.”
+The Kano model is based on the work of Professor Noriaki Kano on product development and customer satisfaction. It helps you decide how much to work on each feature, and how far to improve it, by sorting features into types: features that meet basic needs, features that meet performance needs, and features that delight.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/kano-model-illustration.webp" alt="A drawn Kano chart with a happy face at the top and a sad face at the bottom of the vertical axis, and three curves, a green one rising steeply at the right, a straight blue diagonal, and a dark one that rises to just below the horizontal axis" loading="lazy">
+<div>
 
-* The Kano Model is widely used in Product Management for prioritisation of product features. It allows for easy visualisation and explanation of the impact and priority of different features.
-* It can involve the whole product team in the decision-making and help increase transparency of product decisions.
-* Developing new products goes hand in hand with generation of ideas, hypothesis and their testing/validation. Unfortunately, it is mostly impossible to test and evaluate all ideas and hypothesis we can come up with, which requires us to filter and prioritize work on them.
-* It is a simple, easy to understand and very visual and can include the whole team in the process of transparent selection of ideas/hypothesis to work on first.
-* Helps the Product Managers (Product Owners) in prioritisation, building the product roadmap/backlog and explaining priorities to stakeholders.
-* It helps identify directions and ideas for pivoting.
+#### Satisfaction against implementation
 
-## How To
+The horizontal axis shows how well a feature is implemented, from not at all (left) to fully (right). The vertical axis shows customer satisfaction, from dissatisfied (the sad face) to satisfied (the happy face). Each type of feature follows its own curve.
 
-Prof. Kano argues that customer preferences can be classified in five categories:
+</div>
+</div>
 
-<ol>
-<li><strong>Must Have / Must-be</strong> (aka Musts, Basic Needs, Dissatisfiers) - covers product/feature expectations (requirements) which are taken for granted by the customers. When done well, customers are neutral, when not present or done poorly customers are very disappointed</li>
-<li><strong>One dimensional</strong> (aka Wants, Satisfiers, Wow factors) - covers product/feature expectations which are leading to satisfaction when present and dissatisfaction when not present</li>
-<li><strong>Attractive</strong> (aka Delighters)- covers product/feature expectations which provide satisfaction when realised, but do NOT cause dissatisfaction if not present</li>
-<li><strong>Indifferent</strong> (aka Neutrals) - covers product/feature expectations which are neither good nor bad in terms of impact on satisfaction. Often these are overlooked features or such that are of no importance to customer decisions and satisfaction regardless of their presence or lack of</li>
-<li><strong>Reverse</strong> - covers product/feature expectations which when realised well will cause dissatisfaction with some customers, who may appreciate better simplicity</li>
-</ol>
+## Why?
 
+- **Prioritise.** The Kano model is widely used in product management to prioritise features. It makes it easy to visualise and explain the impact and priority of each feature.
+- **Choose what to test.** New products come with many ideas and hypotheses, and you can't test and evaluate them all. The model helps you filter them and choose which to work on first.
+- **Involve the whole team.** It is simple, visual and easy to understand, so the whole product team can take part in the decision. That makes product decisions transparent.
+- **Support the Product Owner** in building the roadmap and the backlog, and in explaining priorities to stakeholders.
+- **Find directions to pivot.**
 
+## In practice
 
-When deciding what to build, it's good to ensure your product has a combination of these categories
+Professor Kano classifies customer preferences in five categories.
 
-* Include all Must-have needs. These are mandatory.
-* Include a satisfactory level of One-dimensional and Attractive features and optimize them just enough. It’s okay if customers are asking for more- you don’t have to optimize these features right away if customers still find value in the product. You can optimize on the next few iterations
-* If you are in a very competitive environment, consider including a Delighter that makes your product stand out. Hopefully your Basic Needs and Performance Needs help set you apart from the crowd, but if not, then you’ll need something to win customers over. If your product can speak for itself using just Basic and Performance needs, then you should probably skip the Delighters altogether and get your product out the door as soon as possible. Add Delighters in a later release.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/kano-model-must.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Must-be</p>
 
-The Kano Matrix is used to easily plot the product features and have a discussions within the team about the correct category of a feature.
+Expected. Missing means disappointment.
 
-## Media
+</div>
+<div class="practice-stage">
+<img src="/images/kano-model-performance.webp" alt="" loading="lazy">
+<p class="practice-stage__label">One-dimensional</p>
 
-![](/images/kano.webp)
+Better means more satisfied.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kano-model-attractive.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Attractive</p>
+
+Delights, but isn't missed.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kano-model-indifferent.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Indifferent</p>
+
+Makes no difference.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kano-model-reverse.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Reverse</p>
+
+Some customers dislike it.
+
+</div>
+</div>
+
+1. **Must-be** (also called musts, basic needs or dissatisfiers): features that customers take for granted. When they are done well, customers are neutral. When they are missing or done poorly, customers are very disappointed.
+2. **One-dimensional** (also called wants, performance needs or satisfiers): features that lead to satisfaction when present, and to dissatisfaction when absent. The better they are, the happier the customer.
+3. **Attractive** (also called delighters or exciters): features that satisfy when present, but don't cause dissatisfaction when absent.
+4. **Indifferent** (also called neutrals): features that make no difference to satisfaction either way. They are often overlooked features, or features that don't matter to customers' decisions.
+5. **Reverse:** features that, done well, make some customers dissatisfied. These customers may prefer something simpler.
+
+Plot the features on a Kano chart, and discuss in the team which category each feature belongs to.
+
+<div class="practice-example">
+<img src="/images/kano-model-whiteboard.webp" alt="The original hand-drawn Kano chart on a whiteboard, with the axes Satisfied, Dissatisfied, Not implemented and Fully implemented, and the curves Musts/Basic, Wants/Performance, Exciters/Delighters and Reverse" loading="lazy">
+<div>
+
+#### Drawn on a whiteboard
+
+A Kano chart drawn by hand, with four curves: musts or basic needs (black), wants or performance (blue), exciters or delighters (green), and reverse (red).
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/kano-model-what-to-build.webp" alt="A drawn release box holding four dark squares with ticks, three blue squares and one dashed empty square, and a large yellow star" loading="lazy">
+<div>
+
+#### Decide what to build
+
+Make sure your product has a good mix of the categories:
+
+- **Include all must-be needs** (the dark squares with ticks). They are mandatory.
+- **Include enough one-dimensional and attractive features** (the blue squares), and optimise them just enough. It's fine if customers ask for more: if they still find value in the product, you can improve these features in the next iterations.
+- **Consider a delighter** (the star) in a very competitive market, to make your product stand out. If your basic and performance features already set you apart, skip the delighters, get the product out as soon as possible, and add them in a later release.
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Kano Model practice with your team, customers or stakeholders.
 
-- [How Now Wow Prioritization Matrix](/practice/how-now-wow-prioritization-matrix/)
-- [Impact Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/)
+- [The Kano model](https://en.wikipedia.org/wiki/Kano_model) on Wikipedia
+- [How-Now-Wow Prioritization Matrix](/practice/how-now-wow-prioritization-matrix/)
+- [Impact & Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/)
 - [Whole Product Plotting](/practice/whole-product-plotting/)
-- [The Kano model on Wikipedia](https://en.wikipedia.org/wiki/Kano_model)
