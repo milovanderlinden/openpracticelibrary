@@ -3492,9 +3492,13 @@
       "path": "/practice/user-persona/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "discovery",
+        "insight"
       ],
-      "icon": "/images/screenshot-2023-11-27-at-3.23.30-pm.webp",
+      "icon": "/images/user-persona-illustration.webp",
+      "people": "3+",
+      "time": "Several days of research, then 2 to 4 hours of workshops",
       "difficulty": "moderate"
     },
     {
