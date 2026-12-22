@@ -2885,14 +2885,17 @@
     },
     {
       "title": "Stakeholder Map",
-      "subtitle": "Create a stakeholders map to build a communication plan",
+      "subtitle": "Map your stakeholders to build a communication plan.",
       "slug": "stakeholder-map",
       "path": "/practice/stakeholder-map/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/stakeholder-map-1.webp",
+      "tags": [
+        "discovery",
+        "insight"
+      ],
+      "icon": "/images/stakeholder-map-illustration.webp",
       "people": "2+",
-      "time": "~1h of preparation to identify the attendees and prepare the canvas before the session. ~1 Hours to facilitate the session",
+      "time": "About 1 hour to prepare, and about 1 hour for the session",
       "difficulty": "moderate"
     },
     {
