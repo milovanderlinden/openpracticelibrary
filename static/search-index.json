@@ -1120,7 +1120,7 @@
       "path": "/practice/fire-drills/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/emergency-prep-openclipart.webp",
+      "icon": "/images/fire-drills-illustration.webp",
       "people": "5+ (2 Persons to facilitate and at least a team of 3+ to experience the Fire Drill.)",
       "time": "3 days (minimum)",
       "difficulty": "hard"
@@ -1134,7 +1134,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/fivewhys.webp",
+      "icon": "/images/five-whys-5-whys-illustration.webp",
       "people": "1+",
       "difficulty": "easy"
     },
