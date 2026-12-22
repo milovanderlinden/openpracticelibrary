@@ -2616,12 +2616,18 @@
     },
     {
       "title": "Risk Radar",
-      "subtitle": "Keep risks in view for effective monitoring and control ",
+      "subtitle": "Keep risks in view for effective monitoring and control",
       "slug": "risk-radar-monitoring-and-controlling-risks",
       "path": "/practice/risk-radar-monitoring-and-controlling-risks/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/istockphoto-1330287885-612x612.webp"
+      "tags": [
+        "measure",
+        "learn"
+      ],
+      "icon": "/images/risk-radar-illustration.webp",
+      "people": "2+",
+      "time": "A short review every iteration",
+      "difficulty": "moderate"
     },
     {
       "title": "ROAM Boards",

@@ -3,51 +3,126 @@ title: Risk Radar
 template: practice.html
 lang: en
 date: '2022-01-14T21:16:23.177000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: 'Keep risks in view for effective monitoring and control '
+  subtitle: Keep risks in view for effective monitoring and control
   authors:
   - daveesra
+  - milovanderlinden
+  contributors:
+  - author: daveesra
+    date: '2022-01-14'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - measure
+  - learn
   mobiusTag: delivery
-  icon: /images/istockphoto-1330287885-612x612.webp
-  participants: []
+  icon: /images/risk-radar-illustration.webp
+  jumbotronAlt: A drawn radar screen with a bright sweep and coloured blips, one of them red, with a group of people on each side
+  people: 2+
+  time: A short review every iteration
+  difficulty: moderate
+  participants:
+  - Project team
+  - Product owner
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-This practice ensures the team continues to update their risk log, analysis, and strategies as the project progresses and the environment changes.
+Risk Radar is about keeping an eye on risks for the whole length of a project. Once the team has identified its risks with [Risk Management](/practice/risk-issue-management/), it keeps updating the list, the analysis and the responses as the project moves on and the world around it changes.
 
-## Why Do
+It is the last step of risk management: checking that your responses work, and watching for new or growing risks.
 
-Complacency is a top killer for projects. If a team becomes complacent and fails to monitor risks (or identify new ones), a project can suffer.
+## Why?
 
-## How To
+- **Beat complacency:** complacency kills projects. A team that stops watching its risks, or stops looking for new ones, is in for surprises.
+- **See the trend:** regular reviews show whether the team is really reducing its risk, and how fast.
+- **Learn and improve:** reviewing how you manage risk helps the team get better at it.
 
-The last step in the process is monitoring and controlling the risk management process by making sure our strategies are effective, continually looking for new or escalating risks and ways to improve.
+## In practice
 
-Risk Burn-Down Graphs
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/risk-radar-watch.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Watch</p>
 
-Risk burn-down graphs are a great way of showing the project's cumulative risk position and trends over time. They are stacked area graphs of risk severity that allow trends, along with new and escalating risks to be easily identified.
+Keep the risks in view.
 
-Risk retrospectives are periodic reviews of the risk and opportunity log and risk management processes being used on the project. Just as we review the evolving product and team processes throughout the project, so should we be evaluating the effectiveness of the risk management plan and processes being used by the team.
+</div>
+<div class="practice-stage">
+<img src="/images/risk-radar-new.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Spot changes</p>
 
-What are some types of questions we could/should be asking when we regularly review our risk management approach?
+New or growing risks.
 
-<ol>
-<li>Are we eliminating or reducing our risks?</li>
-<li>How is our remaining Risk EMV burning down?</li>
-<li>What is our Risk EMV Reduction Velocity per iteration?</li>
-<li>When will our remaining Risk EMV be zero?</li>
-<li>Do we have any new or escalating risks?</li>
-<li>What are the root causes of our risks and can we eliminate any of them?</li>
-<li>Which risk avoidance or elimination strategies are working and which are not?</li>
-<li>For risks that we chose to transfer, how are the third parties managing them?</li>
-<li>What can we learn from them, or would we be better bringing them back internally?</li>
-<li>How are our team risk management capabilities developing?</li>
-<li>Where do we still need mentoring and support</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/risk-radar-burn.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Burn down</p>
 
-Finally, reviewing is not enough — we need to update our risk management artifacts, update our risk lists and EMV scores, and groom the backlog with new features and new risk responses; and always rebalancing the priorities. Update the risk information radiator graphs (like our risk burn-down graphs), and make sure people are not only looking at the impacts of new work in terms of estimates, but potential risks, too.
+Show the trend over time.
 
-## Media
+</div>
+<div class="practice-stage">
+<img src="/images/risk-radar-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Review</p>
 
-![](/images/untitled.webp)
+Hold a risk retrospective.
+
+</div>
+<div class="practice-stage">
+<img src="/images/risk-radar-update.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Update</p>
+
+Lists, scores and backlog.
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/risk-radar-burn-down.webp" alt="A drawn stacked area chart over time, with red, orange and yellow layers that shrink from left to right; a purple layer appears halfway as a new risk, marked with an exclamation mark, and then shrinks too" loading="lazy">
+<div class="practice-example__body">
+
+### Risk burn-down graph
+
+A risk burn-down graph shows the project's total risk, and how it changes over time. It is a stacked area graph of risk severity: each layer is a risk, and its height is how severe it is. You can see at a glance whether risk is going down, and spot new or growing risks, such as the purple layer here.
+
+A common way to score severity is the **expected monetary value (EMV)**: the probability of a risk times the cost of its impact.
+
+</div>
+</div>
+
+### Risk retrospectives
+
+Hold regular risk retrospectives: reviews of the risk log, including opportunities, and of how you manage risk. Just as you review the product and the team's way of working, review how well your risk management works. Useful questions:
+
+- Are we removing or reducing our risks?
+- How is our remaining risk, in EMV, burning down? How much do we reduce it per iteration, and when will it reach zero?
+- Do we have any new or growing risks?
+- What are the root causes of our risks, and can we remove any of them?
+- Which ways of avoiding or removing risks work, and which don't?
+- For risks we handed over to third parties: how are they managing them? What can we learn from them? Would we be better off bringing them back in-house?
+- How are the team's risk management skills developing? Where do we still need mentoring and support?
+
+### Update everything
+
+Reviewing alone is not enough.
+
+<div class="practice-steps">
+
+1. **Update the risk artifacts:** the risk list and the EMV scores.
+2. **Update the backlog** with new features and new risk responses, and rebalance the priorities. See [Backlog Refinement](/practice/backlog-refinement/).
+3. **Update the information radiators,** such as the risk burn-down graph.
+4. **Look at risks in new work.** When the team discusses new work, look not only at its size, but also at the risks it brings.
+
+</div>
+
+## Links we love
+
+Check out these great links which can help you dive a little deeper into running the Risk Radar practice with your team, customers or stakeholders.
+
+- [Risk Management](/practice/risk-issue-management/)
+- [Plan Your Trip](/practice/plan-your-trip/)
+- [Retrospectives](/practice/retrospectives/)
