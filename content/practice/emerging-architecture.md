@@ -3,6 +3,7 @@ title: Emerging Architecture
 template: practice.html
 lang: en
 date: '2025-06-23T08:09:37.219000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Capture enough information to get started, build something, learn and iterate.
   authors:
@@ -11,78 +12,135 @@ extra:
   - tdbeattie
   - ilaria66
   - kattekrab
+  - milovanderlinden
+  contributors:
+  - author: eformat
+    date: '2025-06-23'
+  - author: springdo
+    date: '2025-06-23'
+  - author: tdbeattie
+    date: '2025-06-23'
+  - author: ilaria66
+    date: '2025-06-23'
+  - author: kattekrab
+    date: '2025-06-23'
+  - author: milovanderlinden
+    date: '2026-12-22'
   mobiusTag: foundation
-  icon: /images/emergingarchitecture_original.webp
+  icon: /images/emerging-architecture-illustration.webp
+  jumbotronAlt: Four stacks of coloured blocks on a line, growing from one block to four, with orange arrows between them and a green flag on top of the tallest stack
   participants: []
 ---
 
-## What Is
+## Introduction
 
-Emerging architecture is the practice of having just enough of an architecture so that the product developments keep moving forward, but is flexible enough that architecture changes can be made as more information becomes available.\
-\
-Architecture is a critical concern when building software systems. Flexibility, adaptability, and the willingness to change are key to success in dynamic environments. Emerging Architecture means experimenting and adapting the architecture as business, customer, or regulatory needs change.
+Emerging Architecture is the practice of having *just enough* architecture to keep product development moving, while staying flexible enough to change the architecture as more information becomes available.
 
-## Why Do
+Architecture is a critical concern when building software. In a changing environment, flexibility, adaptability and the willingness to change are key to success. Emerging Architecture means experimenting with the architecture, and adapting it as business, customer or regulatory needs change.
 
-Software architecture has to work well from multiple perspectives, not just from the
-design and build viewpoint. Different teams/personas will have different perspectives,
-for example, deployment, testing, and operational management. A good software
-architecture will try to address as many of these concerns as possible. \
-\
-Getting it right is a continuous balancing act of reviewing current and potential future requirements and assessing how the architecture fits those requirements.\
+## Why?
 
-A certain degree of upfront architecture and design work is always needed, and it
-should be accompanied by flexibility and honesty to ensure that the initial architecture
-can change as answers to uncertain questions are discovered and more information is
-added to the collective understanding of the problems at hand. The ability to constantly
-improve the architecture throughout the product life cycle is another important goal.\
-\
-The idea behind emerging architecture is that we get just enough knowledge and shared understanding of a business domain with just enough understanding of the logical architecture needed to deliver high-business value features. The major architectural approaches can be decided at this stage, such as decoupled services, event-driven architecture, APIs, and streaming applications – and subsequently, this will be refined in the following iterations.\
+- **Many perspectives.** Software architecture has to work from more than the design and build viewpoint. Deployment, testing and operational management all have their own concerns, and a good architecture tries to address as many as it can.
+- **A continuous balancing act.** Getting it right means reviewing current and possible future requirements again and again, and checking how well the architecture fits them.
+- **Some design up front, with honesty.** A certain amount of up-front architecture and design is always needed. Pair it with the flexibility and honesty to change the initial architecture as answers to uncertain questions are found.
+- **Improve throughout the life cycle.** The architecture can keep getting better for as long as the product lives.
+- **No wasted work.** You don't spend time on a comprehensive architecture that doesn't add business value yet. The product's direction may change, or features may be re-prioritised, so that part of the architecture would never have been used.
 
-By taking an emerging architecture approach, we do not invest time in building a
-comprehensive architecture that is not yet going to add business value. It may be that
-the future direction of the product or re-prioritization of features means that this
-architecture is actually never used and therefore time is not wasted.
+The idea is to get just enough knowledge and shared understanding of the business domain, and just enough of the logical architecture, to deliver high-value features. The major architectural approaches, such as decoupled services, event-driven architecture, APIs and streaming applications, can be decided at this stage, and then refined in the following iterations.
 
-## How To
+## In practice
 
-### Technical design group-think
+<div class="practice-example practice-example--wide">
+<img src="/images/emerging-architecture-sprints.webp" alt="On the left, a column of pink and yellow sticky notes for the components found during Event Storming. In the middle, Sprint 1: two pink components, a sign-on service and a front end, with arrows going both ways between them. On the right, Sprint 2: the same two components, plus two new services, each with a database, that the front end calls" loading="lazy">
+<div>
 
-W﻿hen technical leaders set direction rather than provide descriptions of what to do, the team can seek the information they need to get started, and collaborate to iterate.
+#### Example: two sprints of a learning platform
 
-One way to help achieve this is an exercise in parallel thinking, whereby everyone contributes their ideas collaboratively and at the same time, rather than just following the one way of thinking from the most senior in the team. The emphasis is on what can be, not what is, helps everyone design a way forward. It is not about who is right and who is wrong. 
+The team used [Event Storming](/practice/event-storming/) to find the components of a learning platform: notification, search, payments, topics, courses and more. They built only what the next features needed.
 
-### People are your most valuable assets
+**Sprint 1.** The front end and the single sign-on service.
 
-In knowledge-based work, humans are usually the most expensive resource. So, it
-makes sense to strive to reduce toil or undifferentiated manual work. This is a never-
-ending trend to automate all the things, which allows much better quality and feedback
-for our products.
+1. The front end registers a new user with the sign-on service.
+2. After a successful registration, the user returns to the landing page.
+
+**Sprint 2.** Two new services, each with its own database: one for courses and one for course topics.
+
+1. Register a new user with the sign-on service.
+2. After a successful registration, the user returns to the onboarding page.
+3. The front end gets the catalogue of all courses for the landing page.
+4. The front end gets the topics while a new user is onboarding.
+
+</div>
+</div>
+
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/emerging-architecture-just-enough.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Just enough</p>
+
+Enough to deliver the next features.
+
+</div>
+<div class="practice-stage">
+<img src="/images/emerging-architecture-together.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Design together</p>
+
+Everyone contributes in parallel.
+
+</div>
+<div class="practice-stage">
+<img src="/images/emerging-architecture-automate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Automate the toil</p>
+
+People are the most valuable asset.
+
+</div>
+<div class="practice-stage">
+<img src="/images/emerging-architecture-data.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Data matters</p>
+
+Use it, and don't lose it.
+
+</div>
+<div class="practice-stage">
+<img src="/images/emerging-architecture-iterate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Iterate</p>
+
+Refine in every sprint.
+
+</div>
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/emerging-architecture-groupthink.webp" alt="Five people stand in front of a whiteboard covered in linked sticky notes in four colours, all contributing to the same design" loading="lazy">
+<div>
+
+#### Technical design group-think
+
+When technical leaders set a direction, instead of describing what to do, the team can find the information it needs to get started, and collaborate to iterate.
+
+One way to get there is parallel thinking: everyone contributes their ideas together and at the same time, instead of following the way of thinking of the most senior person in the room. The emphasis is on what *can be*, not on what *is*. It's not about who is right or wrong; it helps everyone design a way forward.
+
+</div>
+</div>
+
+### People are your most valuable asset
+
+In knowledge work, people are usually the most expensive resource. So it makes sense to reduce toil, the undifferentiated manual work. Automating all the things is a never-ending trend, and it gives much better quality and feedback for the products.
 
 ### Data matters
 
-In tech, we are flooded with data. But do we make the best use of all the data available
-in our applications and systems? When architecting, we have to consider carefully the
-quantity and quality of data available within our applications and infrastructure. Often,
-engineering decisions and trade-offs must be made that move data processing nearer
-edge devices just because sending all that data back to a central processing core is not
-physically possible because of bandwidth or latency restrictions, or it is just too costly
-to move all that data around (think cloud!). 
+In tech, we are flooded with data. But do we make the best use of the data in our applications and systems? When you design the architecture, consider the quantity and quality of the data in the applications and infrastructure. Engineering trade-offs often move data processing closer to edge devices, because sending all the data back to a central core isn't possible, given bandwidth or latency, or is simply too expensive. Think of the cloud.
 
-We often forget to think about how much data is lost – the lost data can be a massive
-source of lost opportunity for our business. This happens in cloud, IoT, industrial, and
-even mobile web use cases with processing data on our mobile phones.\
-\
-See [E﻿vent Storming](/practice/event-storming/) and [Big Picture](/practice/the-big-picture/) for more detail on how to adopt an Emerging Architecture practice.
+We often forget how much data is *lost*. Lost data can be a massive lost opportunity for the business. It happens in cloud, IoT, industrial and even mobile web use cases, where data is processed on our phones.
 
-## Media
-
-![](/images/emergingarchitecture-sprint1and2.webp)
+See [Event Storming](/practice/event-storming/) and [The Big Picture](/practice/the-big-picture/) for more on how to adopt Emerging Architecture. Record important decisions as you go with [Architectural Decision Records](/practice/architectural-decision-records-adr/).
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Emerging Architecture practice with your team, customers or stakeholders.
 
+- [DevOps Culture and Practice with OpenShift](https://developers.redhat.com/e-books/devops-culture-and-practice-openshift) by Tim Beattie, Mike Hepburn, Noel O'Connor, Donal Spring and Ilaria Doria (Packt, 2021), which has a section on Emerging Architecture
 - [Martin Fowler's books](https://martinfowler.com/books/)
-- [Microservices by Chris Richardson](https://microservices.io/)
+- [Microservices](https://microservices.io/) by Chris Richardson
 - [Sam Newman's books](https://samnewman.io/books/)

@@ -921,7 +921,7 @@
       "tags": [
         "ideate"
       ],
-      "icon": "/images/eisenhower2.avif",
+      "icon": "/images/eisenhower-box-or-urgent-important-matrix-illustration.webp",
       "people": "1 - 10",
       "time": "Individual 10-25 mins / Team Session 30-45 mins",
       "difficulty": "easy"
@@ -946,7 +946,7 @@
       "path": "/practice/emerging-architecture/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/emergingarchitecture_original.webp"
+      "icon": "/images/emerging-architecture-illustration.webp"
     },
     {
       "title": "Emotional Journey",
@@ -958,7 +958,7 @@
         "value",
         "validate"
       ],
-      "icon": "/images/jordi-s-board-journey-map-1-1-.webp",
+      "icon": "/images/emotional-journey-illustration.webp",
       "people": "2+",
       "time": "1+ hours",
       "difficulty": "easy"
@@ -972,7 +972,7 @@
       "tags": [
         "insights"
       ],
-      "icon": "/images/empathymap-brainstorm.webp",
+      "icon": "/images/empathy-mapping-illustration.webp",
       "people": "2+",
       "time": "30 minutes",
       "difficulty": "easy"
@@ -984,7 +984,7 @@
       "path": "/practice/establish-shared-principles/",
       "mobiusTag": "foundation",
       "tags": [],
-      "icon": "/images/establish-shared-principles.webp",
+      "icon": "/images/establish-shared-principles-illustration.webp",
       "people": "1+",
       "time": "1 hour+",
       "difficulty": "hard"

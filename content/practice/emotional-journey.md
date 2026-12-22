@@ -3,16 +3,26 @@ title: Emotional Journey
 template: practice.html
 lang: en
 date: '2022-01-17T09:19:28.996000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: How users feel at each stage of the experience
   authors:
   - jordiolive
   - angelsdimitri
+  - milovanderlinden
+  contributors:
+  - author: jordiolive
+    date: '2022-01-17'
+  - author: angelsdimitri
+    date: '2022-01-17'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
   - validate
   mobiusTag: discovery
-  icon: /images/jordi-s-board-journey-map-1-1-.webp
+  icon: /images/emotional-journey-illustration.webp
+  jumbotronAlt: A light blue band with a dashed line across the middle. A grey curve rises and falls through it, with a face at each point, smiling at the peaks and frowning at the lows
   people: 2+
   time: 1+ hours
   difficulty: easy
@@ -24,77 +34,142 @@ extra:
   - End Users
 ---
 
-## What Is
+## Introduction
 
-Emotional Journey is a powerful research practice to **identify and visualize how users feel** at each stage of the experience while they are using a product or service.
+The Emotional Journey is a research practice to **identify and visualise how users feel** at each stage of an experience, while they use a product or service. Mapping these feelings helps the team understand, test and deliver a positive experience.
 
-Mapping these metrics help the team to **understand, test and** **deliver a positive experience for the users**.
+You can show the user's emotions with dots, emoji, pictures, colours, curves or other shapes that represent how they feel at each moment of the journey. The Emotional Journey is usually an add-on to a User Journey Map or a [Service Blueprint](/practice/service-blueprint/).
 
-The emotions of the user can be captured by dots, emojis, pictures, colours, curves or other forms and shapes that **represent the level of sentiment** from each moment of the journey.
+<div class="practice-example practice-example--wide">
+<img src="/images/emotional-journey-cinema.webp" alt="A row of four pink action cards: a lock for logging in, a film strip for choosing a movie, a payment card for buying tickets, and a phone with a barcode for downloading the tickets. Below, a light blue band with a happy face at the top and a sad face at the bottom. A grey curve with sticky notes and small faces goes up and down through the four actions" loading="lazy">
+<div>
 
-The Emotional Journey is usually used asan **add-on to a User Journey Map or [Service Blueprint](/practice/service-blueprint/)** practices.
+#### Example: buying cinema tickets in an app
 
-## Why Do
+1. **Log in.** "Happy to plan to go to the cinema."
+2. **Decide which movie to watch.** "There are a lot of options, but I would like to see customised recommendations." Then lower: "I would like to see others' opinions."
+3. **Buy the tickets** and fill in the name, card details and seat. A high point: "I really like the moment I choose the seats; it makes me feel like I'm already there." Then the lowest point: "It takes a lot of time."
+4. **Download the tickets.** "I hope I don't run out of battery when I have to show the ticket."
+
+</div>
+</div>
+
+## Why?
 
 **Craft a better user experience:**
 
-* Understand users point of view
-* Bring more humanity
-* Identify faster the gaps on the journey where to improve the experience
-* Reveal the ideal experience through the user’s eyes
-* Understand what the users feel rather than what you think they feel
-* Find new opportunities
-* Empathise with the users
-* Analyse the peaks and lows of the emotional rollercoaster
+- Understand the users' point of view, and bring more humanity into the work.
+- Find the gaps in the journey faster, and see where to improve the experience.
+- Reveal the ideal experience through the user's eyes.
+- Understand what users *feel*, rather than what you think they feel, and empathise with them.
+- Analyse the peaks and lows of the emotional rollercoaster, and find new opportunities.
 
 **Improve business performance:**
 
-* Ensure systems are customer focused
-* Knowledge of customers behaviours and needs
-* Drive ideation and innovation
-* Decide what should be the top priorities
-* Introduce metrics for what matters most for the customers
-* Eliminate where customer experience is most likely to fail
-* Imagine future service experience
-* Reflect customers needs and expectations while your business changes
+- Make sure systems are customer focused, based on knowledge of customers' behaviour and needs.
+- Drive ideation and innovation, and decide on the top priorities.
+- Introduce metrics for what matters most to customers.
+- Remove the moments where the customer experience is most likely to fail.
+- Imagine the future service experience, and keep reflecting customers' needs as your business changes.
 
-  ![EmotionalJourneyMap](/images/jordi-s-board-journey-map-1-1-.webp)
+## In practice
 
-## How To
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/emotional-journey-define.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1 · Define the experience</p>
 
-<ol>
-<li>Define what experience you want to map. <a href="/practice/user-story-mapping/">User Stories</a> and <a href="/practice/impact-effort-prioritization-matrix/">Prioritisation Matrix</a> are useful practices that may help you to identify the user experience you want to address.</li>
-<li>Collect information from research and assumptions. It’s recommended to build a <a href="/practice/proto-persona/">Persona</a> or/and <a href="/practice/empathy-mapping/">Empathy Map</a> in order to visualise all the insights from the user perspective like their blockers, opportunities, needs, expectations, etc.</li>
-<li>If you identified more than one Personas then make sure you build an emotional journey for each of them because their journey and experience may be different.</li>
-<li>Start mapping the actions of the user during the journey in chronological order. It doesn’t have to be the entire journey, it may be just a part of it that you want to focus on during the experience.</li>
-<li>Use a line or curve graph to represent how the user feels during the journey.(↑Happy ↓Sad). It’s highly recommended to add a comment on what the user is feeling or thinking during the actions of the journey for a better understanding. You can add more than one comment per user action.</li>
-<li>Analyse the map and improve where it is needed based on the peaks and lows.</li>
-</ol>
+What will you map?
 
-## Notes & Observations
+</div>
+<div class="practice-stage">
+<img src="/images/emotional-journey-research.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2 · Collect information</p>
 
+Research and assumptions.
 
+</div>
+<div class="practice-stage">
+<img src="/images/emotional-journey-personas.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3 · One per persona</p>
 
-* There are many different ways to build an emotional journey depending on the approach and the quality of the research.
-* You can first build the Emotional Journey and then use it to make the User Journey Map with Touchpoints, Pain points, Opportunities etc. or you can create it based on an existing Journey Map. The order of the practices doesn’t affect the final result.
-* Adding an horizontal line in the middle of the Emotional Journey will help you to see faster where the opportunity is.
-* It’s recommended to have one Emotional Journey per user. In case you’re using it for a [Service Blueprint](/practice/service-blueprint/) where different actors are involved then you can use the same space to represent the Emotional Journey for each of them. If this is the case, remember to use dissimilar colours to represent the different actors. (See the following example)
+Journeys may differ.
 
-  ![EmotionalJourneyServiceBlueprint](/images/service-blueprint-frame-6-1-.webp)
-* Having the User Story/Scenario, the [Persona](/practice/proto-persona/) and his/her goal near the board helps to have a clear and common understanding of what the Emotional Journey is representing.
-* Emotional Journey can be used as a metric to compare As-is with To-be or Ideal User Journey experiences
-* It can also be used as a low fidelity experience prototype to test with users.
+</div>
+<div class="practice-stage">
+<img src="/images/emotional-journey-actions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4 · Map the actions</p>
 
-## Media
+In chronological order.
 
-![](/images/51824897407_04571b0233_k.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/emotional-journey-curve.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5 · Draw the curve</p>
 
-![](/images/51824909717_93ad5ad0b6_k.webp)
+Up is happy, down is sad.
+
+</div>
+<div class="practice-stage">
+<img src="/images/emotional-journey-analyse.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6 · Analyse</p>
+
+Improve at the peaks and lows.
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Define the experience you want to map.** [User Story Mapping](/practice/user-story-mapping/) and the [Impact and Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/) can help you choose the experience to address.
+2. **Collect information from research and assumptions.** Build a [Proto-Persona](/practice/proto-persona/) or an [Empathy Map](/practice/empathy-mapping/), or both, to see the insights from the user's perspective: blockers, opportunities, needs, expectations.
+3. **Make one emotional journey per persona.** If you found more than one persona, build a journey for each, because their journey and experience may differ.
+4. **Map the user's actions in chronological order.** It doesn't have to be the entire journey; you can focus on one part of it.
+5. **Draw how the user feels**, as a line or curve: up is happy, down is sad. Add comments on what the user feels or thinks at each action, for a better understanding. You can add more than one comment per action.
+6. **Analyse the map**, and improve where it's needed, based on the peaks and lows.
+
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/emotional-journey-map.webp" alt="A full user journey map. On the left, a persona face with two cards for the scenario and the goal. Five rows: touchpoints with four screens, actions with the lock, film strip, card and phone icons, the emotional journey with a curve of small faces, pain points with two red crosses, and opportunities with three light bulbs" loading="lazy">
+<div>
+
+#### Inside a User Journey Map
+
+The emotional journey sits in the middle of the map, between the actions and the pain points. In the cinema example:
+
+- **Persona:** Tessa, a movie enthusiast. **Scenario:** as a movie enthusiast, I want to go to the cinema and watch movies in a relaxed and good environment, so that I can focus on the movie and take notes. **Goal:** show relevant information while buying a ticket.
+- **Phases:** login, selection and purchase.
+- **Pain points:** doubts about which movie to watch; buying the ticket takes a lot of time.
+- **Opportunities:** recommendations based on the movie or on friends' tastes; saving details and time and seat preferences for future purchases; another way to identify the user, so they don't need to show a ticket.
+
+</div>
+</div>
+
+### Notes and observations
+
+- There are many ways to build an emotional journey, depending on the approach and the quality of the research.
+- You can build the Emotional Journey first and then use it for the User Journey Map, with touchpoints, pain points and opportunities, or build it on an existing journey map. The order doesn't change the result.
+- A horizontal line across the middle helps you see quickly where the opportunities are.
+- Keep the user story or scenario, the [persona](/practice/proto-persona/) and their goal near the board, so everyone has the same understanding of what the journey represents.
+- Use it as a metric to compare the as-is journey with the to-be or ideal journey.
+- Use it as a low-fidelity experience prototype to test with users.
+
+<div class="practice-example practice-example--wide">
+<img src="/images/emotional-journey-blueprint.webp" alt="A light blue band with dashed lines, a happy face at the top and a sad face at the bottom. Three coloured lines with circles at four moments cross each other: pink for the customer, orange for the frontstage and purple for the backstage. Two speech bubbles in orange and purple hold comments" loading="lazy">
+<div>
+
+#### Several actors in a Service Blueprint
+
+Make one Emotional Journey per user. In a [Service Blueprint](/practice/service-blueprint/), where several actors are involved, you can show the journeys of all of them in the same space. Use clearly different colours for each actor, for example the customer, the frontstage staff and the backstage staff.
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Emotional Journey practice with your team, customers or stakeholders.
 
-- [Emotional Journey MediaLAB Amsterdam](https://www.sessionlab.com/methods/emotional-journey)
-- [Emotional Journey Service Design Tools](https://servicedesigntools.org/tools/emotional-journey)
-- [Emotional Journey Design Method Toolkit](https://toolkits.dss.cloud/design/method-card/emotional-journey/)
+- [Emotional Journey](https://www.sessionlab.com/methods/emotional-journey), by MediaLAB Amsterdam, on SessionLab
+- [Emotional Journey](https://servicedesigntools.org/tools/emotional-journey), Service Design Tools
+- [Emotional Journey](https://toolkits.dss.cloud/design/method-card/emotional-journey/), Design Method Toolkit

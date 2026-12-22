@@ -131,7 +131,7 @@ Write down what you see in the column where it fits. The guiding question at the
 </div>
 
 <div class="practice-example">
-<img src="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in the centre surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left" loading="lazy">
+<img src="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left" loading="lazy">
 <div>
 
 #### Or as an empathy map

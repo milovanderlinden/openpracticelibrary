@@ -3,18 +3,28 @@ title: Empathy Mapping
 template: practice.html
 lang: en
 date: '2018-09-09T11:16:56.080000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: A collaborative tool for gaining insight about humans (customers, users, stakeholders, etc.).
   authors:
   - tdbeattie
   - valyonchev
   - darcief
+  - milovanderlinden
+  contributors:
+  - author: tdbeattie
+    date: '2018-09-09'
+  - author: valyonchev
+    date: '2018-09-09'
+  - author: darcief
+    date: '2018-09-09'
+  - author: milovanderlinden
+    date: '2026-12-22'
   area: discovery-loop-why
   tags:
   - insights
-  icon: /images/empathymap-brainstorm.webp
-  jumbotron: /images/empathymap-brainstorm.webp
-  jumbotronAlt: Empathy Map Brainstorm
+  icon: /images/empathy-mapping-illustration.webp
+  jumbotronAlt: A drawn head in profile, with an ear, an eye and a nose. Inside the head, a heart and a star on either side of a line. Coloured sticky notes are placed around it
   people: 2+
   time: 30 minutes
   difficulty: easy
@@ -25,64 +35,147 @@ extra:
   mobiusTag: discovery
 ---
 
-## What Is
+## Introduction
 
-An empathy map is a collaborative tool used to develop insight into customers, users, etc.. It is often a starting point for gaining empathy for the people a team is solving problems for. Like a persona, an empathy map can represent a group of people, such as a user or customer segment.
-* A way to form a better understanding of users and build personas
-* The information is captured as a brainstorm for a team to develop assumptions about the people
-* The information can also be directly added from interviews, observation and other facilitated conversation exercises
-* Senses captured can include what the person is seeing, thinking, doing and feeling with information captured on a big visible chart
+An empathy map is a collaborative tool to gain insight into people: customers, users, stakeholders. It's often the starting point for gaining empathy with the people a team is solving problems for. Like a persona, an empathy map can represent a group of people, such as a user or customer segment.
 
-The Empathy map has been created as a practice by Dave Gray of [XPLANE](http://www.xplane.com/)
+- It helps you understand users better, and build personas.
+- A team can fill it in as a brainstorm, to bring out its assumptions about the people.
+- You can also fill it in directly from interviews, observation and other conversations.
+- It captures what the person sees, hears, says, does, thinks and feels, on a big visible chart.
 
-## Why Do
+The Empathy Map was created by Dave Gray of [XPLANE](https://www.xplane.com/).
 
-Empathy maps should be used throughout any UX process to establish common ground among team members and to understand and prioritize user needs. In user-centered design, empathy maps are best used from the very beginning of the design process.
-Both the process of making an empathy map and the finished artifact have important benefits for the organization:
-* Capture who a user or persona is.
-  The empathy-mapping process helps distill and categorize your knowledge of the user into one place. It can be used to:
+<div class="practice-example practice-example--wide">
+<img src="/images/empathy-mapping-canvas.webp" alt="The Empathy Map Canvas redrawn: a rectangle divided by diagonal lines, with a large head in profile in the middle. In the grey top band, a person for who we empathise with, and a flag for what they need to do. Around the head: an eye for what they see, a speech bubble for what they say, a hand for what they do, and an ear for what they hear. Inside the head, a lightning bolt for pains and a star for gains" loading="lazy">
+<div>
 
-  - Categorize and make sense of qualitative research (research notes, survey answers, user-interview transcripts)
-  
-  - Discover gaps in your current knowledge and identify the types of research needed to address it. A sparse empathy map indicates that more research needs to be done.
-  
-  - Create personas by aligning and grouping empathy maps covering individual users
+#### The Empathy Map Canvas
 
-* Communicate a user or persona to others
+Fill in the canvas in this order:
 
-  - An empathy map is a quick, digestible way to illustrate user attitudes and behaviors. Once created, it should act as a source of truth throughout a project and protect it from bias or unfounded assumptions.
-  
-* Collect data directly from the user. When empathy maps are filled in directly by users, they can act as a secondary data source and represent a starting point for a summary of the user session. Moreover, the interviewer may glean feelings and thoughts from the interviewee that otherwise would have remained hidden.
+1. **Who are we empathising with?** Who is the person, what situation are they in, and what is their role in it?
+2. **What do they need to do?** What do they need to do differently, which jobs or decisions, and how will we know they were successful? Together with the first question, this is the goal.
+3. **What do they see?** In the marketplace, in their environment, in what others say and do, and in what they watch and read.
+4. **What do they say?** What have we heard them say, and what can we imagine them saying?
+5. **What do they do?** Today, in the behaviour we observed, and in what we can imagine them doing.
+6. **What do they hear?** From others, friends and colleagues, and second-hand.
+7. **What do they think and feel?** Their *pains*: fears, frustrations and anxieties. Their *gains*: wants, needs, hopes and dreams. And what other thoughts and feelings might drive their behaviour?
 
-## How To
+</div>
+</div>
 
-### When to use it?
-This tool can be used at various times in the product lifecycle. If there is a need to gain new understanding about people that have an impact on the growth or use of an application, this may be a good time to consider an empathy map. Particularly when first learning about new customers, users, or stakeholders.
-* A tool to identify pain points, opportunities and starts to form a basis for improvement and optimization
-* Captures information and learning directly from the end user or customer effected by the system/application/solution in question
-* Enables a direct connection between important stakeholders and the product team (for example, developers of an application can learn directly from end users using it)
-### Facilitation Tips
-Prepare the team by letting them know this activity seeks to gain empathy for the 'human' solving a particular problem for. Let everyone know they are there to step into the shoes of the user, customer, etc..
-* For an immersive activity, use large craft paper or a whiteboard to draw the map
-* Have everyone write on sticky notes to develop their assumptions around the map
-* Make sure to use different color sticky notes to represent different ideas from the team
-* If using to collect feedback from a interview session, the same can be done with sticky notes
-* Make sure to include a representation of the face in the middle of the map (this should differ based on the pain points)
-* Give your empathy map a name! Similar to a persona it is easier to make a human connection when a name is added
+<p class="practice-credit">The canvas is redrawn from the <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> by Dave Gray, XPLANE (2017), where you can download the original.</p>
+
+## Why?
+
+Use empathy maps throughout any UX process, to find common ground in the team and to understand and prioritise user needs. In user-centred design, they're most useful at the very start. Both making the map and the finished map are valuable:
+
+- **Capture who a user or persona is.** The map brings your knowledge of the user together in one place. Use it to:
+  - categorise and make sense of qualitative research, such as research notes, survey answers and interview transcripts;
+  - find gaps in your knowledge and the research needed to fill them: a sparse map means more research is needed;
+  - create personas, by aligning and grouping the maps of individual users.
+- **Communicate a user or persona to others.** An empathy map shows user attitudes and behaviour quickly. Once made, it acts as a source of truth during the project, and protects it from bias and unfounded assumptions.
+- **Collect data directly from the user.** When users fill in the map themselves, it becomes a secondary data source and a starting point for a summary of the session. The interviewer may also pick up thoughts and feelings that would otherwise have stayed hidden.
+
+## In practice
+
+### When to use it
+
+Use it whenever you need new understanding of the people who affect the growth or use of an application, especially when you first learn about new customers, users or stakeholders.
+
+- It identifies pain points and opportunities, and forms a basis for improvement.
+- It captures learning directly from the end users or customers affected by the system.
+- It connects important stakeholders directly with the product team: for example, developers learn directly from the people who use their application.
+
+### Facilitation tips
+
+Prepare the team: this activity is about gaining empathy for the person the team is solving a problem for. Everyone is there to step into that person's shoes.
+
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/empathy-mapping-paper.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Go big</p>
+
+Large paper or a whiteboard.
+
+</div>
+<div class="practice-stage">
+<img src="/images/empathy-mapping-notes.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Sticky notes</p>
+
+Everyone writes their assumptions.
+
+</div>
+<div class="practice-stage">
+<img src="/images/empathy-mapping-colours.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Colours</p>
+
+Different colours for different ideas.
+
+</div>
+<div class="practice-stage">
+<img src="/images/empathy-mapping-face.webp" alt="" loading="lazy">
+<p class="practice-stage__label">A face</p>
+
+Drawn to fit the pain points.
+
+</div>
+<div class="practice-stage">
+<img src="/images/empathy-mapping-name.webp" alt="" loading="lazy">
+<p class="practice-stage__label">A name</p>
+
+It makes the human connection.
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. For an immersive activity, draw the map on large craft paper or a whiteboard.
+2. Have everyone write on sticky notes to build up their assumptions on the map. If you use it to collect feedback from an interview, do the same.
+3. Use different colours of sticky notes for different ideas from the team.
+4. Draw a face in the middle of the map. Its expression should reflect the pain points.
+5. Give your empathy map a name. As with a persona, a name makes it easier to make a human connection.
+
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/empathymap-brainstorm.webp" alt="A photo of an empathy map on a large sheet of paper, covered in colourful sticky notes. In the middle, a drawn face with blue hair, named Ada. The sections are labelled tasks, feelings, influences, pain points and overall goal" loading="lazy">
+<div>
+
+#### Example: Ada books meeting rooms
+
+A team mapped Ada, who books meeting rooms for her boss and for large meetings. Her **tasks** include seeing all open rooms, viewing everyone's schedules and booking up to 30 days ahead. Her **feelings**: she wants ease of use, feels successful when she gets the room, and annoyed or stressed when her booking gets bumped. Her **influences**: emails about desired times, her workload, and her slow internet when she works from home. Her **pain points**: the current system is hard to use, there is no user manual, and she wants to know when she gets bumped. Her **overall goal**: an easy scheduling system to organise meetings and events for many people.
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left" loading="lazy">
+<div>
+
+#### A printable empathy map
+
+When you observe people at work, use this empathy map from the [AEIOU Observation Framework](/practice/aeiou-observation-framework/). It puts the person in the middle, with what you observe around them (environment, activities, interactions, objects and users) and room for their pains and goal. For the classic canvas with see, hear, say, do, think and feel, download Dave Gray's [Empathy Map Canvas](https://gamestorming.com/empathy-map/).
+
+<p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Download the empathy map for printing <span>PDF · black and white · A4 landscape</span></a></p>
+
+</div>
+</div>
 
 ## Media
-{{ <youtube id="N8fxzeZh4Kc" /> }}
 
-![](/images/empathymap-brainstorm.webp)
-
-![](/images/empathy%20mapping.webp)
+{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams | Red Hat" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Empathy Mapping practice with your team, customers or stakeholders.
 
-- [Dave Gray's explanation of Empathy Mapping](https://gamestorming.com/empathy-mapping/)
-- [What is an Empathy Map?](https://www.solutionsiq.com/resource/blog-post/what-is-an-empathy-map/)
-- [The Practical Guide to Empathy Maps: 10-Minute User Personas](https://www.uxpin.com/studio/blog/the-practical-guide-to-empathy-maps-creating-a-10-minute-persona/)
-- [Empathy Mapping: A Guide to Getting Inside a User’s Head](https://www.uxbooth.com/articles/empathy-mapping-a-guide-to-getting-inside-a-users-head/)
-- [How to Run an Empathy & User Journey Mapping Workshop](https://medium.com/@harrybr/how-to-run-an-empathy-user-journey-mapping-workshop-813f3737067)
+- [Empathy Mapping](https://gamestorming.com/empathy-mapping/), Dave Gray's explanation on Gamestorming
+- [Empathy Map Canvas](https://gamestorming.com/empathy-map/), to download the canvas
+- [What is an Empathy Map?](https://web.archive.org/web/20201028115545/https://www.solutionsiq.com/resource/blog-post/what-is-an-empathy-map/), SolutionsIQ (archived)
+- [The Practical Guide to Empathy Maps: 10-Minute User Personas](https://www.uxpin.com/studio/blog/the-practical-guide-to-empathy-map-creating-a-10-minute-persona/), UXPin
+- [Empathy Mapping: A Guide to Getting Inside a User's Head](https://web.archive.org/web/20250511143126/https://uxbooth.com/articles/empathy-mapping-a-guide-to-getting-inside-a-users-head/), UX Booth (archived)
+- [How to Run an Empathy & User Journey Mapping Workshop](https://medium.com/@harrybr/how-to-run-an-empathy-user-journey-mapping-workshop-813f3737067), Harry Brignull
+- [Proto-Persona](/practice/proto-persona/) and [Emotional Journey](/practice/emotional-journey/)
