@@ -3,110 +3,161 @@ title: Objectives & Key Results (OKRs)
 template: practice.html
 lang: en
 date: '2023-08-07T14:08:25.440000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Align people around a shared ambitious goal and then maintain focus through measuring progress regularly
   authors:
   - stellabella2022
+  - milovanderlinden
+  contributors:
+  - author: stellabella2022
+    date: '2023-08-07'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
   - measure
   - culture
   mobiusTag: discovery
-  icon: /images/okr-triangle-1-.webp
-  people: 1+
-  time: Typically 3 months cycles, that run back-to-back
+  icon: /images/okrs-illustration.webp
+  jumbotronAlt: A drawn pyramid of five coloured layers, each with a white symbol; from the bottom up a heart, a compass, a flag, a gauge and three small squares
+  people: 3+
+  time: Half a day to set, in cycles of usually three months that run back to back
   difficulty: hard
-  participants: []
+  participants:
+  - The team
+  - Leadership
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-OKRs are a collaborative goal-setting framework for organisations, teams and individuals to set challenging, ambitious goals with measurable results. 
+OKRs are a collaborative way for organizations, teams and individuals to set challenging, ambitious goals with measurable results. An OKR has two parts:
 
-O﻿KRs have two parts:
+- **The Objective** is the *what*: the outcome you are striving to achieve.
+- **The Key Results** are the *how*: the measures that show your progress towards that outcome.
 
-<ol>
-<li><strong>T﻿he Objective</strong> - The what. The definition of the outcome that you are striving to achieve.</li>
-<li><strong>T﻿he Key Result</strong> - The how. The success criteria used to measure progress towards your outcome.</li>
-</ol>
+OKRs usually run in cycles of about three months, back to back.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/okrs-illustration.webp" alt="A drawn pyramid of five coloured layers, each with a white symbol; from the bottom up a heart, a compass, a flag, a gauge and three small squares" loading="lazy">
+<div>
 
-Communication - OKRs connect strategy and execution by enabling the communication of your strategy to every person
+#### Where OKRs fit
 
-**Focus** - Prioritising less, so you make big progress on less things, versus slight progress on lots of things.
+From the bottom up:
 
-**Align** - Have everyone moving in the same direction as a team, aiming for the same Objectives and measureing progress with the same Key Results. They also help teams know what is happening around them (up, down and sideways), so teams can align and collaborate more easily. 
+- **Mission and vision** (the heart): why you exist, and what value you provide.
+- **Strategy** (the compass): how you will get to your vision.
+- **Objectives** (the flag): the prioritised goals that realize the strategy.
+- **Key Results** (the gauge): how you will measure success.
+- **Execution** (the squares): the projects and tasks.
 
-**C﻿ommitment -** When you are part of a team defining the problem you are going to solve, and there is clarity on how success is defined. You have the ingredients for autonomy and empowerment. People will naturally commit.
+</div>
+</div>
 
-**Track** - Know how you are doing, so you can change if you need to. This transparency also fosters accountability... there are no locked cupboards or water melon reports
+## Why?
 
-**R﻿esults** - S﻿etting stretch goals and maintaining focus on them, will inspire and motivate people to do great work.  I﻿ndeed, teams that consistently used goal setting frameworks can achieved a 3X increase in productivity in 12 months (Source: Align)
+- **Communication:** OKRs connect strategy and execution by making the strategy clear to everyone.
+- **Focus:** you prioritise fewer things, and make big progress on a few rather than a little on many.
+- **Alignment:** everyone moves in the same direction, towards the same Objectives, measured by the same Key Results. Teams also see what happens around them, above, below and beside them, so they can align and work together more easily.
+- **Commitment:** when a team helps define the problem it will solve, and success is clearly defined, it has what it needs for autonomy. People commit naturally.
+- **Tracking:** you know how you are doing, so you can change course. That openness also builds accountability: no hidden problems, and no "watermelon" reports that are green outside and red inside.
+- **Results:** stretch goals, and the focus to keep working on them, inspire people to do great work.
 
-## How To
+## In practice
 
-Writing OKRs should be a bottom-up (80%) and top-down (20% process).  So thinking about the top-down, you should definitely make sure you have sight of the draft OKRs at the level above your team so you can align. If it's not clear, then have a chat with someone or ideally get them to present to your team as it's really key that your team all understand what bigger outcomes your team is working towards. 
+Writing OKRs is mostly bottom-up (about 80%) and partly top-down (about 20%). For the top-down part, make sure your team sees the draft OKRs of the level above, so you can align. If they are unclear, talk to someone, or better, ask them to present to your team: everyone needs to understand the bigger outcomes the team contributes to.
 
-## Step 1
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/okrs-ideas.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Ideas</p>
 
-For bottom-up input, have a think about your plans and goals as a team for the year. Ideally, g﻿et all people in the team together on a virtual call or in a room. S﻿tart by restating your mission and vision. (If you don't know this, you need to figure it out first, or get enough clarity that you're all pointing in roughly the same direction!)
+What do we want to achieve?
 
-Think about what you want to acheive as a team in the medium to long term. I recommend using post-its, [1-2-4 ](/practice/1-2-4-all/ "https\://openpracticelibrary.com/practice/1-2-4-all/")to avoid groupthink and [dot voting](/practice/dot-voting/ "https\://openpracticelibrary.com/practice/dot-voting/") to keep momentum forward.  At this stage don't worry about expressing things as objectives, just capture the ideas. 
+</div>
+<div class="practice-stage">
+<img src="/images/okrs-prioritise.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Prioritise</p>
 
-## Step 2
+The top three to five.
 
-When you have prioritised to a list of 5-8 ideas. It's worth thinking about blockers for success and just checking that doesn't raise any other key objective areas. Next, you need to identify your top 3-5 ideas. This is prioritisation and I recommend practice like [priority sliders](/practice/priority-sliders/ "https\://openpracticelibrary.com/practice/priority-sliders/") or the [$100 game](https://medium.com/devlix-blog/prioritization-100-dollar-method-and-scale-9c3ccfcfe9f1 "https\://medium.com/devlix-blog/prioritization-100-dollar-method-and-scale-9c3ccfcfe9f1") to do this. 
+</div>
+<div class="practice-stage">
+<img src="/images/okrs-objectives.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Objectives</p>
 
-## Step 3
+Inspiring outcomes.
 
+</div>
+<div class="practice-stage">
+<img src="/images/okrs-key-results.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Key Results</p>
 
+Measure each one.
 
-F﻿or your top 3-5 "outcomes", i﻿terate on the wording to rephrase these as Objectives. A good Objective should be designed to get people jumping out of bed in the morning with excitement.  It tells everyone, "*what are we aiming to achieve?*"
+</div>
+<div class="practice-stage">
+<img src="/images/okrs-share.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Own and share</p>
 
-#### **G﻿ood Objectives Guidance**
+Visible to all.
 
-<ol>
-<li>Outcome Focussed - Focus on the destination not how to get there, a task list or a predetermined solution. Leave space for learning, adapting and innovation</li>
-<li>Inspiring - Describe an important and/or worthwhile goal that inspires people to act </li>
-<li>Ambitious but Achievable - Objectives should be ambitious and challenging but still achievable</li>
-<li>Qualitative - Describe the goal or problem. Numbers come later with KRs.</li>
-<li>Time Bound - Set a target date so things don’t drift and you know if you’re on track.</li>
-<li>Clear and Memorable - Remove the jargon. Expressed so all can understand</li>
-<li>Limit to 5 - To enable focus on the highest priorities and keep tracking effort sensible</li>
-<li>Owned by Team - The team who are part of defining their Objectives will be motivated and take accountability</li>
-<li>Support your company mission - It should be clear and understood how Objectives support your organisation’s mission</li>
-</ol>
+</div>
+</div>
 
-## Step 4
+<div class="practice-steps">
 
-For each Objective, brainstorm key results.  Use dot voting and 1-2-4-All practices to iterate to a set of 3-5 Key Results. Key Results take all the inspirational language in your Objective and quantify it. To create, ask: “*How would we know if we met our Objective?*” Generally ideate as a group for KRs, iterate to final wording and numbers solo or in a pair.
+1. **Gather ideas.** Bring the whole team together, in a room or on a call. Start by restating your mission and vision; if you don't know them, get enough clarity first that you all point in roughly the same direction. Then think about what you want to achieve as a team in the medium to long term. Use sticky notes, [1-2-4-All](/practice/1-2-4-all/) to avoid groupthink, and [Dot Voting](/practice/dot-voting/) to keep momentum. Don't word them as objectives yet; just capture the ideas.
+2. **Prioritise.** Once you have a list of five to eight ideas, think about what could block success, and check whether that brings up other key areas. Then choose the top three to five, for example with [Priority Sliders](/practice/priority-sliders/) or [$100 Prioritisation](/practice/100-prioritisation/).
+3. **Write the Objectives.** Rephrase each of your top outcomes as an Objective, and iterate on the wording. A good Objective gets people jumping out of bed in the morning. It tells everyone what you are aiming to achieve.
+4. **Write the Key Results.** For each Objective, brainstorm Key Results by asking: *how would we know we met our Objective?* Use Dot Voting and 1-2-4-All to get to three to five. Ideate as a group; work out the final wording and numbers alone or in pairs.
+5. **Assign owners and share.** Give every Objective and Key Result an owner, who iterates, finalizes and writes them down where everyone can see them.
 
-#### G﻿ood Key Results Guidance
+</div>
 
-<ol>
-<li>Q﻿uantitative measurement of value - Measure desired outcomes and impact, i.e. results, not tasks completed.  Consider how your stakeholders/customers/users measure success. </li>
-<li>Necessary and Sufficient - Taken together, your KRs should be necessary and sufficient to achieve the related Objective. Mix leading and lagging indicators.</li>
-<li>Stretch (within reason) - Each KR should be a challenge but not so difficult that it becomes demotivating. The rule of thumb is that over time, you should average 50-70%.</li>
-<li>Specific & Measurable - There should be no room for debate on how to score a KR. This will help surface assumptions and misalignments.</li>
-<li>Limit to 5 - To enable focus on the highest priorities and keep tracking efforts sensible.</li>
-<li>Owned by team - Teams should define their own Key Results to create a culture and environment where people are empowered to do amazing innovative work.</li>
-<li>Easily understandable - Remove the jargon and describe your KRs in a way anyone can understand</li>
-</ol>
+### Good Objectives
 
-P﻿S - You can also use AI tools to help you generate ideas for KRs, like [this one](https://www.stellafai.com/product-page/coaching-and-ai).
+- **Outcome-focused:** describe the destination, not the route, a task list or a set solution. Leave room to learn, adapt and innovate.
+- **Inspiring:** an important, worthwhile goal that moves people to act.
+- **Ambitious but achievable.**
+- **Qualitative:** describe the goal or problem. The numbers come with the Key Results.
+- **Time-bound:** set a date, so things don't drift and you know if you are on track.
+- **Clear and memorable:** no jargon, so everyone understands.
+- **At most five:** to focus on the highest priorities and keep tracking manageable.
+- **Owned by the team:** a team that helps define its Objectives is motivated and takes responsibility.
+- **Supporting the mission:** it is clear how each Objective supports the mission of the organization.
 
-Last of all, don't forget to assign owners for all Objectives and Key Results, those responsible for iterating, finalising and writing your OKRs down somewhere where everyone can see them. 
+<div class="practice-example">
+<img src="/images/okrs-objective-key-results.webp" alt="A drawn card with a flag on the left, linked to three cards on the right, each with a gauge: the first almost full and green, the second about two thirds and green, the third about one third and orange" loading="lazy">
+<div>
 
-N﻿B - OKRs are simple but hard. Consider getting support from someone in your team with experince or an external expert.
+#### One Objective, three Key Results
 
-## Media
+Key Results take the inspiring language of the Objective and put a number on it. Stretch goals mean you rarely reach 100%: over time, an average of 50 to 70% is about right.
 
-![](/images/Stellafai%20KR%20rules.webp)
+</div>
+</div>
+
+### Good Key Results
+
+- **A measure of value:** measure outcomes and impact, results rather than tasks completed. Think about how your stakeholders, customers and users measure success.
+- **Necessary and sufficient:** together, the Key Results should be necessary and enough to meet the Objective. Mix leading and lagging indicators.
+- **A stretch, within reason:** challenging, but not so hard that it demotivates.
+- **Specific and measurable:** no debate about how to score it. That brings assumptions and misalignment to the surface.
+- **At most five.**
+- **Owned by the team:** teams define their own Key Results, so they are empowered to do great, innovative work.
+- **Easy to understand:** no jargon.
+
+OKRs are simple, but hard to do well. Consider getting help from someone with experience, in your team or from outside.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Objectives & Key Results (OKRs) practice with your team, customers or stakeholders.
 
-- [The website of the godfather of OKRs](https://www.whatmatters.com/)
-- [Stellafai Medium page](https://medium.com/@stellafai)
+- [What Matters](https://www.whatmatters.com/), the website of John Doerr, who brought OKRs to many organizations
+- [Stellafai on Medium](https://medium.com/@stellafai), articles by the author of this page
+- [NCTs (Narrative, Commitment, Task)](/practice/ncts-narrative-commitment-task/)
+- [North Star Framework](/practice/north-star-framework/)
+- [MBOs](/practice/mbos-management-by-objective/)
