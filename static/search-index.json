@@ -3231,11 +3231,12 @@
       "path": "/practice/team-spaces/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/teamworkspaces_original.webp",
+      "icon": "/images/team-spaces-illustration.webp",
       "people": "1+",
-      "time": "4 weeks (lead time), 1 day (setup)",
+      "time": "4 weeks lead time, 1 day to set up",
       "difficulty": "moderate"
     },
     {
