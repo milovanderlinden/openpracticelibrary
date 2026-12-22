@@ -3201,9 +3201,12 @@
       "path": "/practice/team-identity/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/teamidentity_original.webp",
+      "icon": "/images/team-identity-illustration.webp",
+      "people": "3+",
+      "time": "Ongoing",
       "difficulty": "easy"
     },
     {
