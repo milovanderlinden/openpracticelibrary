@@ -1692,15 +1692,15 @@
     },
     {
       "title": "Lean UX Workshop",
-      "subtitle": "Solve real problems for real users",
+      "subtitle": "Solve real problems for real users.",
       "slug": "lean-ux-workshop",
       "path": "/practice/lean-ux-workshop/",
       "mobiusTag": "discovery",
       "tags": [
         "ideate"
       ],
-      "icon": "/images/img_20190402_114951.webp",
-      "people": "3 per group",
+      "icon": "/images/lean-ux-workshop-illustration.webp",
+      "people": "3+",
       "time": "1 hour",
       "difficulty": "moderate"
     },
