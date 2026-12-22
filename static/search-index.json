@@ -1986,15 +1986,19 @@
     },
     {
       "title": "Motivation Mapping",
-      "subtitle": "Understanding the motivation",
+      "subtitle": "Understand the motivations behind the outcomes, for yourself or your customer.",
       "slug": "motivation-mapping",
       "path": "/practice/motivation-mapping/",
       "mobiusTag": "discovery",
       "tags": [
         "validate",
-        "value"
+        "value",
+        "discovery"
       ],
-      "icon": "/images/motivationmapping.webp"
+      "icon": "/images/motivation-mapping-illustration.webp",
+      "people": "3+",
+      "time": "1-2 hours",
+      "difficulty": "moderate"
     },
     {
       "title": "Moving Motivators",
