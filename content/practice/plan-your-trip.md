@@ -3,50 +3,135 @@ title: Plan Your Trip
 template: practice.html
 lang: en
 date: '2021-12-15T17:38:05.761000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: 'Manage risks by considering the 4Cs: Costs, Consequences, Context, and Choices.'
   authors:
   - daveesra
+  - milovanderlinden
+  contributors:
+  - author: daveesra
+    date: '2021-12-15'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
+  - options
   mobiusTag: foundation
-  icon: /images/woodland-trail-1229089.webp
-  time: 10 minutes
+  icon: /images/plan-your-trip-illustration.webp
+  jumbotronAlt: A drawn landscape with two snowy mountains, a rain cloud and a meadow with pine trees and a winding path; in front, a backpack, a water bottle and a jacket wait to be packed
+  people: 3+
+  time: 15 to 30 minutes
   difficulty: easy
   participants:
-  - Project Team
+  - Project team
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-The name of the exercise “Plan your trip” speaks to the goal of determining the appropriate level of rigor. Most people can associate with planning for a walk or hike and this is the context we use for the activity called the 4Cs. Early in any collaborative workshop, get people working. If you let them spectate for too long, some will retreat into “observer” rather than “participator” mode.
+Plan Your Trip helps a team decide how much effort to put into risk management for their project. Instead of starting with theory, it starts with something everyone knows: packing for a walk. What you take depends on where you go and who goes with you, and the same holds for how carefully you manage risk.
 
-## Why Do
+The exercise uses the **4Cs**: the Costs of being prepared, the Consequences of not being prepared, the Context you are in, and the Choices you make by weighing them. It works well early in a workshop, because it gets people doing something straight away instead of watching.
 
-Collaborative, visual, activities can break down barriers to effective risk management. Facilitators should help the team identify the level of rigor used to effectively manage risk for their unique project. Outputs of risk management activities for the project team should be updated project documents and stories for the project backlog.
+## Why?
 
-This practice is about deciding and defining how to conduct risk management activities for the project. Goals are:
+- **Fit the effort to the project:** the type, depth and visibility of risk management should match both the risks and how important the project is to the organization. Too little leaves you exposed; too much is a burden.
+- **Teach risk basics:** not everyone is familiar with risk concepts or words. A hiking trip makes them easy to grasp.
+- **Get everyone involved:** a collaborative, visual activity breaks down barriers to talking about risk, and keeps people participating instead of observing.
+- **Build support:** when the team understands *why* a level of rigor was chosen, they are more willing to follow it.
 
-   1. Tailored risk management process - to ensure that the degree, type, and visibility of risk management are commensurate with both the risks and the importance of the project to the organization
+The outputs are updated project documents and new items for the [backlog](/practice/backlog-refinement/).
 
-   2. Teach some risk basics to the team - since they may not be familiar with the concepts or terminology
+## In practice
 
-## How To
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/plan-your-trip-costs.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Costs</p>
 
-Working individually (again to encourage active engagement and avoid groupthink) ask the team to consider what they would pack for a two-mile hike in the country on a warm day. Give them a couple of minutes to create lists on Post-it notes and review their responses as a group. Some will suggest taking nothing, or just a bottle of water; others will suggest rain jackets, bear spray (I live near the Rocky Mountains in Canada) and all sorts of other things. Then review the pros and cons of these items. They are useful if you need them, but a burden to carry. We then repeat the exercise, changing some parameters such as making it a ten-mile hike, or multi-day trip, in the mountains, in the winter time. Now the lists get longer as people prepare for more eventualities.
+Everything you bring has to be carried.
 
-For each situation review the 4Cs—the Costs, Consequences, Context and Choices. What we bring (and how we prepare for risk management) varies based on the Cost of bringing/using it, the Consequence of not having it (rain coat — get wet, warm jacket — cold/hypothermia). Examine the Context talked about, preparations for elite ultra-marathoners who are hardy, capable, and resourceful or a kids' group who need more protection. Finally, the Choices we make should be an informed balance of Cost versus Consequence in the frame of the Context.
+</div>
+<div class="practice-stage">
+<img src="/images/plan-your-trip-consequences.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Consequences</p>
 
-Another tool to relate the need to tailor the process appropriately is to ask the team to consider the decision rigor they put into their purchases. They way we consider buying a Coffee (US$2), a Couch (US$2,000), a Car (US$20,000), or a Condo (US$200,000) vary as the figures involved escalate.
+What happens if you don't have it?
 
-For a coffee, we probably just find something close, maybe at our favorite coffee-brand store. For a couch, people will shop around and likely buy the one they like the best without much further research. When it gets up to car territory, safety, economy and resale factors are routinely examined. For a condo purchase the stakes are so high that most people engage professional help from home inspectors and condo document review companies. We need to do the same for our projects, asking what is appropriate for the endeavor.
+</div>
+<div class="practice-stage">
+<img src="/images/plan-your-trip-context.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Context</p>
 
-Finally, if the team is new to risk management, then a discussion on trade off between business value and risks might be necessary. We undertake projects usually for the potential upside (or for compliance projects to avoid the downside). Getting business value out of a project is like receiving deposits into our bank account; we want them as often as possible, and preferably as large as possible. Given the uncertainty in the world, we want the biggest gains as soon as possible, before anything changes that may threaten future deposits.
+Where you go and who goes along.
 
-In this bank analogy risks are like withdrawals; or bank fees, should they occur, set the project back, take away resources from delivering business value, and threaten the delivery of future value. So, to get the most out of a project we need to maximize business value while avoiding or reducing risks.
+</div>
+<div class="practice-stage">
+<img src="/images/plan-your-trip-choices.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Choices</p>
 
-These exercises and discussions aim to get the team thinking about the appropriate level of risk management for the project and gain consensus and support for the strategy that is agreed upon. Without this shared understanding of “why?” we will not get people invested in the process.
+Weigh the cost against the consequence.
 
-## Media
+</div>
+</div>
 
-![](/images/5JRLM5D7BZGW5G6X2ZK7LLUQBA.webp)
+<div class="practice-example">
+<img src="/images/plan-your-trip-two-trips.webp" alt="Two drawn trips side by side: on the left a short, sunny walk through a meadow with only a water bottle; an arrow leads to the right, where snowy mountains need a big backpack, a water bottle, a map and two jackets" loading="lazy">
+<div class="practice-example__body">
+
+### Pack for a walk
+
+<div class="practice-steps">
+
+1. **Pack alone.** Ask everyone to think, on their own, about what they would pack for a short walk in the country on a warm day. Working alone keeps everyone engaged and avoids groupthink. Give them a couple of minutes to write their items on sticky notes.
+2. **Compare as a group.** Some people take nothing, or just a bottle of water. Others bring rain jackets, bear spray and more.
+3. **Discuss the pros and cons.** Every item is useful if you need it, but a burden to carry.
+4. **Change the trip.** Make it a long hike, a trip of several days, in the mountains, in winter. The lists get longer as people prepare for more things that could go wrong.
+
+</div>
+</div>
+</div>
+
+<div class="practice-steps" style="--step-start: 4">
+
+5. **Review the 4Cs for each trip.** What you bring depends on the **cost** of bringing it and the **consequence** of not having it: no rain coat means getting wet; no warm jacket can mean hypothermia. Then look at the **context**: experienced, resourceful long-distance runners need less than a group of children. The **choices** you make are an informed balance of cost and consequence, in that context.
+6. **Bring it back to the project.** Ask the team which kind of trip their project is, and what they should pack for it.
+
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/plan-your-trip-purchases.webp" alt="A drawn row of four purchases from cheap to expensive: a coffee cup, a couch, a car and a house; above each, a growing row of coins shows the price and a growing row of magnifying glasses shows how much research goes into the choice" loading="lazy">
+<div class="practice-example__body">
+
+### Coffee, couch, car or condo
+
+Another way to show why the process should fit the project is to ask how much thought people put into a purchase. Think of a coffee (about US$2), a couch (US$2,000), a car (US$20,000) and a condo (US$200,000).
+
+For a coffee, most people go to the nearest place, or their favourite. For a couch, they shop around and buy the one they like best. For a car, they look at safety, running costs and resale value. For a condo, the stakes are so high that most people hire professionals, such as home inspectors. A project needs the same question: what is appropriate for this one?
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/plan-your-trip-bank.webp" alt="A drawn bank account in the middle; on the left, gold coins flow in along a green arrow, marked with a tick; on the right, faded coins flow out along a red arrow, marked with a cross" loading="lazy">
+<div class="practice-example__body">
+
+### Value in, risk out
+
+If the team is new to risk management, talk about the trade-off between business value and risk. We usually start projects for the upside, or, for compliance work, to avoid a downside.
+
+Business value is like deposits into a bank account: we want them as often and as large as possible, and as early as possible, before something changes that could threaten future deposits. Risks are like withdrawals or bank fees. When they happen, they set the project back, take resources away from delivering value, and threaten value still to come. To get the most out of a project, maximize value while avoiding or reducing risk.
+
+</div>
+</div>
+
+These exercises and discussions help the team agree on the right level of risk management for their project, and support the approach they choose. Capture what you agree on, and turn the actions into backlog items.
+
+## Links we love
+
+Check out these great links which can help you dive a little deeper into running the Plan Your Trip practice with your team, customers or stakeholders.
+
+- [Backlog Refinement](/practice/backlog-refinement/)
+- [Risk Management](/practice/risk-issue-management/)
+- [Risk Radar](/practice/risk-radar-monitoring-and-controlling-risks/)

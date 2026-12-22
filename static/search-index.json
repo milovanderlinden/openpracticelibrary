@@ -2425,10 +2425,12 @@
       "path": "/practice/plan-your-trip/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "options"
       ],
-      "icon": "/images/woodland-trail-1229089.webp",
-      "time": "10 minutes",
+      "icon": "/images/plan-your-trip-illustration.webp",
+      "people": "3+",
+      "time": "15 to 30 minutes",
       "difficulty": "easy"
     },
     {
