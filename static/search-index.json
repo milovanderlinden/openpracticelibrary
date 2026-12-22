@@ -3261,10 +3261,13 @@
       "path": "/practice/team-success-beacon/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation",
+        "insight"
       ],
-      "icon": "/images/screen-shot-2021-09-20-at-2.46.35-pm.webp",
-      "time": "30 mins",
+      "icon": "/images/team-success-beacon-illustration.webp",
+      "people": "3+",
+      "time": "30 minutes",
       "difficulty": "easy"
     },
     {
