@@ -1,125 +1,136 @@
 ---
-title: 'Team Story '
+title: Team Story
 template: practice.html
 lang: en
 date: '2023-07-25T10:52:29.516000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Tracing the evolution of your teams.
   authors:
   - shabnoorshah
   - maryprovinciatto
   - jordiolive
+  - milovanderlinden
+  contributors:
+  - author: shabnoorshah
+    date: '2023-07-25'
+  - author: maryprovinciatto
+    date: '2023-07-25'
+  - author: jordiolive
+    date: '2023-07-25'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - foundation
+  - learn
   mobiusTag: foundation
-  icon: /images/screenshot-2023-07-25-at-13.19.36.webp
+  icon: /images/team-story-illustration.webp
+  jumbotronAlt: A timeline arrow with six circles holding a star, scattered dots, a lightning bolt, a gear, a rocket and a flag, with green sticky notes above it next to a tick and pink sticky notes below it next to a cross
   people: 2+
-  time: 30-90 mins (depends on the team size)
+  time: 30 to 90 minutes, depending on group size
   difficulty: hard
   participants:
-  - 2+
+  - Team
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Team Story: Tracing the Evolution of Teams, is an engaging exercise designed to explore the evolution of teams within your organization. Participants are asked to recount the story of a specific team, from its inception to its present status, by incorporating significant events that have shaped its journey.
+Team Story is an exercise to explore how teams in your organisation evolve. Participants tell the story of a specific team, from the moment it was created to where it is now, and add the important events that shaped its journey along the way.
 
-## Why Do
+The story follows the stages of team development: how the team was created, and then forming, storming, norming, performing and adjourning.
 
-The purpose of this exercise is to encourage participants to reflect on the process of team formation and development within their organization. By recounting the journey from a team's inception to its current state, participants will gain insights into the dynamics of successful team building and effective collaboration. Moreover, this exercise aims to foster a deeper understanding of how teams operate within the broader ecosystem of their organization, promoting a sense of interconnectedness and cohesion among teams.
+## Why?
 
-By engaging in this exercise, participants will:
+The exercise invites participants to reflect on how teams form and develop in their organisation. By retelling a team's journey, they learn what makes team building and collaboration succeed, and how teams work within the wider ecosystem of the organisation.
 
-* Gain insights into successful team formation and development, learning from past experiences and challenges faced by the chosen team.
-* Develop a deeper appreciation for the interdependencies and connections between teams within the organization, recognizing the importance of cross-functional collaboration.
-* Discover effective strategies for managing team workflows and responsibilities, drawing inspiration from the experiences of their chosen team.
-* Foster a culture of knowledge-sharing and mutual learning, as participants can draw lessons from various team stories shared during the exercise.
-* Strengthen their abilities to analyze team dynamics, identify areas for improvement, and apply the knowledge gained to enhance their own team-building efforts.
+Participants:
 
-## How To
+- learn about successful team formation and development, from the experiences and challenges of the chosen team
+- see the dependencies and connections between teams, and why collaboration across teams matters
+- discover ways to manage the work and responsibilities of a team
+- share knowledge and learn from each other's team stories
+- get better at analysing team dynamics, finding areas to improve, and using what they learn in their own teams
 
-**Materials Needed:**
+## In practice
 
-* Wall space or a large board for displaying posters
-* Posters with the following sections: a) Team Creation Process, b) Forming, c) Storming, d) Norming, e) Performing, f) Adjourning
-* Marker pens or sticky notes for participants to write their team stories
+<div class="practice-example">
+<img src="/images/team-story-stages.webp" alt="A winding path with six circles: a star for the creation of the team, scattered dots for forming, a lightning bolt for storming, a gear for norming, a rocket for performing, and a flag for adjourning" loading="lazy">
+<div class="practice-example__body">
 
-**Step 1: Set up the Wall**
+### The stages of the story
 
-<ol>
-<li>Find an appropriate wall or board in a well-lit and easily accessible area.</li>
-<li>C﻿reate a flip chart , slide or poster with the following question on easy display <strong>"Tell us how you form a new team by adding events from when the team was created to where it is now.</strong></li>
-</ol>
+- **Team creation:** how and why was the team formed?
+- **Forming:** the early days, the first challenges, and team members getting to know each other.
+- **Storming:** the conflicts and struggles as the team started to work together.
+- **Norming:** team norms, better communication and growing cohesion.
+- **Performing:** the team's achievements, good collaboration and high productivity.
+- **Adjourning:** how the team ended or changed, and what it learned.
 
-   (﻿say or write: Think of a team in your org, tell us the story, how this team came to be, where are they now, how they manage their work, and how they operate within the other teams ecosystem)
-<ol>
-<li>Arrange the posters in a linear manner, following the order of team development stages: Team Creation Process, Forming, Storming, Norming, Performing, and Adjourning.</li>
-<li>R﻿emember to create two quadrants/ that sections with the Title Poster on top : "Things that are working well" a﻿nd the Title Poster at the bottom : Things that are not working well</li>
-</ol>
+</div>
+</div>
 
-**Step 2: Introduce the Exercise**
+<div class="practice-example">
+<img src="/images/team-story-board-template.webp" alt="A digital board for Team Story: a question across the top, six columns for team creation, forming, storming, norming, performing and adjourning, a row of green sticky notes above a timeline arrow and a row of pink sticky notes below it" loading="lazy">
+<div class="practice-example__body">
 
-<ol>
-<li>Gather the participants and explain the purpose of the exercise: to explore the evolution of teams within the organization, their journey from inception to the present, and their role within the organizational ecosystem.</li>
-<li>Emphasize the significance of learning from each other's experiences and fostering a collaborative environment.</li>
-</ol>
+### The wall
 
-**Step 3: Start Exercise** 
+Put the stages in order along a timeline. Above the timeline goes what is working well, and below it what is not working well. At the top, display the question: "Tell us how you form a new team, by adding events from when the team was created to where it is now."
 
-<ol>
-<li>Allow each participant some time for individual reflection.</li>
-<li>Encourage them to capture their thoughts and observations related to a specific team within the organization on separate sticky notes.</li>
-<li>Instruct participants to place each sticky note under the relevant section on the posters. It is okay if they do not have thoughts or observations for every section.</li>
-<li>Cluster any common themes or topics under each section</li>
-</ol>
+You need wall space or a large board, a poster for each stage, and markers and sticky notes.
 
-**Step 4: Recall Team Journey**
+</div>
+</div>
 
-<ol>
-<li>Instruct participants to recall the team's journey from its creation to its current state.</li>
-<li>Encourage them to think about significant events, challenges, and achievements the team experienced during each stage (Forming, Storming, Norming, Performing, and Adjourning).</li>
-<li>Participants should also consider the team's role within the larger organizational context and how it interacts with other teams.</li>
-</ol>
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/team-story-setup.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Set up</p>
 
-**Step 5: Write Key words or short sentences**
+Build the timeline
 
-<ol>
-<li>Provide marker pens or sticky notes to each participant.</li>
-<li>Ask them to write keywords  for each stage on the corresponding posters.</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/team-story-reflect.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Reflect</p>
 
-   * For the "Team Creation Process" poster, they can describe how the team was formed and the reasons behind its creation.
-   * For the "Forming" poster, they can outline the early stages of the team's development, initial challenges, and the process of familiarization among team members.
-   * For the "Storming" poster, they can highlight conflicts and struggles the team faced as it started to work together.
-   * For the "Norming" poster, they can describe the development of team norms, improved communication, and the emergence of team cohesion.
-   * For the "Performing" poster, they can showcase the team's accomplishments, successful collaboration, and high productivity.
-   * For the "Adjourning" poster, they can share how the team managed its conclusion or transformation, and the lessons learned from the experience.
+Recall the journey
 
-**Step 6: Display Team Stories**
+</div>
+<div class="practice-stage">
+<img src="/images/team-story-share.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Share</p>
 
-<ol>
-<li>Invite participants to come forward one by one and stick their written summaries on the respective posters.</li>
-<li>Encourage participants to share their team stories with the group, highlighting any unique experiences or valuable lessons learned.</li>
-</ol>
+Tell the story
 
-**Step 7: Group Discussion**
+</div>
+<div class="practice-stage">
+<img src="/images/team-story-discuss.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Discuss</p>
 
-<ol>
-<li>Facilitate a group discussion after all team stories have been displayed.</li>
-<li>Encourage participants to ask questions, seek clarifications, and share insights gained from other team stories.</li>
-<li>Prompt discussions about similarities and differences between various teams' journeys and how they operated within the organizational ecosystem.</li>
-</ol>
+Learn together
 
-**Step 8: Reflection and Closing**
+</div>
+</div>
 
-<ol>
-<li>Conclude the exercise by emphasizing the importance of learning from past experiences and fostering collaboration among teams.</li>
-<li>Encourage participants to apply the knowledge gained from this exercise to their own teams and team-building efforts.</li>
-<li>Thank the participants for their active participation and contribution to the exercise.</li>
-</ol>
+<div class="practice-steps">
+
+1. **Set up the wall.** Choose a well-lit, easy-to-reach wall or board. Put up the question, and arrange the stage posters in order: team creation, forming, storming, norming, performing and adjourning. Mark an area for things that work well above the timeline, and for things that do not work well below it.
+2. **Introduce the exercise.** Explain the purpose: to explore how teams in the organisation evolved, from their start to now, and their role in the wider organisation. Stress the value of learning from each other's experiences. You can say: "Think of a team in your organisation. Tell us how this team came to be, where it is now, how it manages its work, and how it works with the other teams around it."
+3. **Reflect.** Give everyone time to think on their own about a specific team. Ask them to recall its journey: the important events, challenges and achievements in each stage, and how the team worked with other teams.
+4. **Write it down.** Participants write keywords or short sentences on sticky notes, one thought per note, and place each note under the right stage, above or below the timeline. They do not need a note for every stage.
+5. **Cluster.** Group common themes and topics under each stage.
+6. **Share the stories.** Invite participants, one by one, to walk the group through their team's story, highlighting unique experiences and lessons learned.
+7. **Discuss.** Ask questions, compare the journeys, and talk about the similarities and differences, and about how the teams worked within the organisation.
+8. **Close.** Sum up the lessons, encourage everyone to use them in their own teams, and thank the participants.
+
+</div>
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the Team Story  practice with your team, customers or stakeholders.
+Check out these great links which can help you dive a little deeper into running the Team Story practice with your team, customers or stakeholders.
 
-- [Tuckman’s Model and Team Longevity - Tom Geraghty](https://psychsafety.co.uk/psychological-safety-88-tuckmans-model/)
+- [Tuckman's model and team longevity](https://psychsafety.co.uk/psychological-safety-88-tuckmans-model/) by Tom Geraghty
+- [Team Identity](/practice/team-identity/)

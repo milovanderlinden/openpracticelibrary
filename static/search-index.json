@@ -3239,17 +3239,19 @@
       "difficulty": "moderate"
     },
     {
-      "title": "Team Story ",
+      "title": "Team Story",
       "subtitle": "Tracing the evolution of your teams.",
       "slug": "team-story-tracing-the-evolution-of-teams",
       "path": "/practice/team-story-tracing-the-evolution-of-teams/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation",
+        "learn"
       ],
-      "icon": "/images/screenshot-2023-07-25-at-13.19.36.webp",
+      "icon": "/images/team-story-illustration.webp",
       "people": "2+",
-      "time": "30-90 mins (depends on the team size)",
+      "time": "30 to 90 minutes, depending on group size",
       "difficulty": "hard"
     },
     {
