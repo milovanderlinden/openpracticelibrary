@@ -96,36 +96,32 @@ What will you do?
 </div>
 </div>
 
-### G: Goal
+<div class="practice-steps practice-steps--grow">
 
-Agree on what the coachee wants to get out of the session, and out of the longer term. Questions you can ask:
+1. **Goal.** Agree on what the coachee wants to get out of the session, and out of the longer term. Questions you can ask:
 
-- What would you like to achieve?
-- What would success look like? How would you know you got there?
+   - What would you like to achieve?
+   - What would success look like? How would you know you got there?
 
-### R: Reality
+2. **Reality.** Explore the current situation without judging it. Questions you can ask:
 
-Explore the current situation without judging it. Questions you can ask:
+   - What is happening now?
+   - What have you tried so far, and what happened?
+   - Who else is involved? What is in your way?
 
-- What is happening now?
-- What have you tried so far, and what happened?
-- Who else is involved? What is in your way?
+3. **Options.** Help the coachee find as many options as possible before choosing. Questions you can ask:
 
-### O: Options
+   - What could you do? What else?
+   - What has worked for you before, or for others?
+   - Who could help you? What resources do you have?
 
-Help the coachee find as many options as possible before choosing. Questions you can ask:
+4. **Way forward.** Turn the best option into a commitment. Questions you can ask:
 
-- What could you do? What else?
-- What has worked for you before, or for others?
-- Who could help you? What resources do you have?
+   - What will you do, and when?
+   - What might get in the way, and how will you deal with that?
+   - On a scale of 1 to 10, how committed are you? How will I know you did it?
 
-### W: Way forward
-
-Turn the best option into a commitment. Questions you can ask:
-
-- What will you do, and when?
-- What might get in the way, and how will you deal with that?
-- On a scale of 1 to 10, how committed are you? How will I know you did it?
+</div>
 
 <div class="practice-example">
 <img src="/images/grow-model-for-1-1-coaching-skills.webp" alt="Four cards: a green shield with a tick, an ear with sound waves, an orange question mark and a pause symbol" loading="lazy">

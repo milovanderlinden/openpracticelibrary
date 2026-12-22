@@ -324,6 +324,11 @@
     content: counter(step);
   }
 
+  /* Letters instead of numbers, e.g. the GROW model */
+  .practice-steps--grow > ol > li::before {
+    content: counter(step, grow-letters);
+  }
+
   .practice-steps > ol > li:not(:last-child)::after {
     @apply absolute bottom-0 left-4 top-8 w-px bg-neutral-200 dark:bg-neutral-700;
     content: "";
@@ -1089,4 +1094,9 @@
   .footer-social__icon {
     @apply h-5 w-5;
   }
+}
+
+@counter-style grow-letters {
+  system: fixed;
+  symbols: "G" "R" "O" "W";
 }
