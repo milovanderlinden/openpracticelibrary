@@ -3,128 +3,124 @@ title: Team Canvas
 template: practice.html
 lang: en
 date: '2023-08-17T15:09:14.659000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Achieve better team alignment, collaboration, and productivity.
   authors:
   - moimero
+  - milovanderlinden
+  contributors:
+  - author: moimero
+    date: '2023-08-17'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
   - methods
+  - foundation
   mobiusTag: foundation
-  icon: /images/team-canvas.webp
-  time: 1.5 Hours
+  icon: /images/team-canvas-illustration.webp
+  jumbotronAlt: A drawn canvas divided into sections with a heart in a circle at its centre, small symbols in the sections and many colourful sticky notes, with a group of people on each side
+  people: 3+
+  time: 1.5 hours
   difficulty: moderate
   participants:
   - Team
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Team Canvas is a collaborative framework that visually outlines roles, goals, rules, and communication strategies within a team. It improves alignment, communication, and productivity by providing a structured format for team members to work together effectively.\
-\
-*Attribution: I﻿nspired by Alex Osterwalder's Business Model Canvas, the Team canvas was originally created by Alex Ivanov and Mitya Voloshchuk.*
+The Team Canvas is a one-page framework that helps a team talk about what matters most for working together: who is on the team and in which role, what they want to achieve, what they value, and how they will work. Filling it in together gives the team a shared picture, and improves alignment, communication and productivity.
 
-## Why Do
+The Team Canvas was created by Alex Ivanov and Mitya Voloshchuk, inspired by Alex Osterwalder's Business Model Canvas.
 
-Using Team Canvas offers several benefits for teams:
+## Why?
 
-<ol>
-<li><strong>Alignment:</strong> Team members gain a shared understanding of roles, goals, and processes, reducing misunderstandings and keeping everyone on the same page.</li>
-<li><strong>Clear Communication:</strong> Clearly defined communication strategies prevent information gaps and enhance effective information exchange.</li>
-<li><strong>Collaboration:</strong> Collaborative canvas creation fosters engagement, ownership, and diverse perspectives, promoting better teamwork.</li>
-<li><strong>Efficiency:</strong> Defined roles and processes streamline task execution, boosting overall team efficiency and productivity.</li>
-<li><strong>Conflict Resolution:</strong> Established rules and guidelines minimize conflicts by providing structured approaches to addressing issues.</li>
-<li><strong>Adaptability:</strong> The canvas can be adjusted as the project evolves, ensuring the team remains adaptable and responsive to changes.</li>
-<li><strong>Accountability:</strong> Team members' involvement in creating the canvas increases accountability for project success.</li>
-<li><strong>Visual Representation:</strong> The canvas provides a visual snapshot of team dynamics, helping identify strengths, weaknesses, and opportunities.</li>
-</ol>
+- **Alignment:** team members share an understanding of roles, goals and ways of working, which reduces misunderstandings.
+- **Clear communication:** agreeing how to communicate prevents information gaps.
+- **Collaboration and ownership:** creating the canvas together brings in different perspectives, and gives everyone a sense of ownership.
+- **Fewer conflicts:** agreed rules give the team a way to deal with issues before they escalate.
+- **Accountability:** people who helped shape the canvas feel more responsible for the team's success.
+- **A visual snapshot:** the canvas shows the team's dynamics at a glance, including strengths, weaknesses and risks.
+- **Adaptability:** the team can update the canvas as the work changes.
 
-Using Team Canvas ultimately leads to improved collaboration, better decision-making, and successful project outcomes.
+## In practice
 
-## How To
+<div class="practice-example">
+<img src="/images/team-canvas-sections.webp" alt="A drawn canvas layout: a top row with sections marked by a person, a target, a gem and a checklist; a middle area with a flag and a speech bubble around a central circle with a heart; and a bottom row with a green up arrow and a red exclamation mark" loading="lazy">
+<div class="practice-example__body">
 
-<ol>
-<li><strong>Step 1: Access the Team Canvas Template</strong></li>
-</ol>
+### The sections
 
-   1. Get a copy of the Team Canvas template, or create one yourself.
-   2. Create a new canvas or select an existing template to work with.
+- **People and roles:** who is on the team, and what are their roles, responsibilities and expertise?
+- **Common goals:** what do we want to achieve together? Make the goals measurable and time-bound.
+- **Personal goals:** what does each person want to achieve, for themselves?
+- **Purpose:** at the heart of the canvas: why are we doing this?
+- **Values:** what do we stand for, and what guides our behaviour?
+- **Needs and expectations:** what does each person need from the others, to be at their best?
+- **Rules and activities:** how do we make decisions, resolve conflicts and communicate? Which meetings and rituals do we keep?
+- **Strengths and assets:** what skills and resources do we bring?
+- **Weaknesses and risks:** what could get in our way?
 
-   **Step 2: Familiarize Yourself with Sections**
+</div>
+</div>
 
-   1. The complete Team Canvas typically includes sections like "People," "Goals," "Roles," "Rules," "Events," and "Communication."
-   2. Familiarize yourself with each section's purpose before proceeding.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/team-canvas-prepare.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Prepare</p>
 
-   **Step 3: Populate the Sections:**
+Get the canvas
 
-   **People:**
+</div>
+<div class="practice-stage">
+<img src="/images/team-canvas-fill.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Fill in</p>
 
-   1. In the "People" section, list all team members' names.
-   2. Specify their roles, responsibilities, and areas of expertise.
+Section by section
 
-   **Goals:**
+</div>
+<div class="practice-stage">
+<img src="/images/team-canvas-discuss.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Discuss</p>
 
-   1. Move to the "Goals" section.
-   2. Outline the specific objectives the team aims to achieve.
-   3. Make goals measurable and time-bound for clarity.
+Everyone contributes
 
-   **Roles:**
+</div>
+<div class="practice-stage">
+<img src="/images/team-canvas-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Review</p>
 
-   1. Navigate to the "Roles" section.
-   2. Assign team members to specific roles based on their strengths.
-   3. Clarify the responsibilities and tasks associated with each role.
+Agree together
 
-   **Rules:**
+</div>
+<div class="practice-stage">
+<img src="/images/team-canvas-revisit.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Revisit</p>
 
-   1. Go to the "Rules" section.
-   2. Define guidelines for decision-making, conflict resolution, and overall team behavior.
-   3. Establish communication norms and preferred tools.
+Keep it current
 
-   **Events:**
+</div>
+</div>
 
-   1. Proceed to the "Events" section.
-   2. Schedule essential milestones, meetings, and deadlines.
-   3. Specify dates, times, and descriptions for each event.
+<div class="practice-steps">
 
-   **Communication:**
+1. **Get the canvas.** Print the template large, draw it on a wall, or use a digital template.
+2. **Explain the sections.** Walk the team through the purpose of each section before you start.
+3. **Fill it in.** Work through the sections one at a time. Everyone writes on sticky notes, then puts them on the canvas and reads them aloud.
+4. **Discuss.** Encourage open discussion in each section, so that everyone's ideas and perspectives are heard.
+5. **Review and adjust.** Look at the whole canvas together, and adjust it until everyone agrees.
+6. **Save and share.** Keep the completed canvas where the whole team can see it.
+7. **Revisit it.** Check regularly whether the canvas still reflects the team, and update it when roles, goals or other things change.
 
-   1. Reach the "Communication" section.
-   2. Detail communication strategies, channels, and expected frequency.
-   3. Ensure everyone knows how to effectively exchange information.
-
-   **Step 4: Collaborate and Input:**
-
-   1. Invite team members to collaborate on the canvas.
-   2. Encourage open discussions and input in each section.
-   3. Allow everyone to contribute their ideas and perspectives.
-
-   **Step 5: Review and Adjust:**
-
-   1. Review the filled-out canvas as a team.
-   2. Make any necessary adjustments to ensure accuracy and alignment.
-
-   **Step 6: Save and Share:**
-
-   1. Save the completed Team Canvas.
-   2. Share the canvas with team members to keep everyone informed.
-
-   **Step 7: Regular Updates:**
-
-   1. Periodically revisit the canvas to ensure it reflects the team's current status.
-   2. Update roles, goals, and other sections as needed.
-
-   By following these steps, you can effectively populate a complete Team Canvas template with your team, fostering collaboration, alignment, and successful project execution.
-
-## Media
-
-![](/images/2-canvases.webp)
-
-![](/images/team-canvas.webp)
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Team Canvas practice with your team, customers or stakeholders.
 
-- [Team Canvas Official Site](https://www.theteamcanvas.com/)
-- [Miro Template](https://miro.com/miroverse/the-team-canvas/)
-- [Session Lab](https://www.sessionlab.com/templates/team-canvas/)
+- [The Team Canvas](https://www.theteamcanvas.com/), the official site with the templates
+- [The Team Canvas template](https://miro.com/miroverse/the-team-canvas/) on Miroverse
+- [Team Canvas template](https://www.sessionlab.com/templates/team-canvas/) on SessionLab
+- [Social Contract](/practice/social-contract/)

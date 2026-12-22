@@ -3171,10 +3171,12 @@
       "mobiusTag": "foundation",
       "tags": [
         "culture",
-        "methods"
+        "methods",
+        "foundation"
       ],
-      "icon": "/images/team-canvas.webp",
-      "time": "1.5 Hours",
+      "icon": "/images/team-canvas-illustration.webp",
+      "people": "3+",
+      "time": "1.5 hours",
       "difficulty": "moderate"
     },
     {
