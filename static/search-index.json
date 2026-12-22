@@ -3723,7 +3723,7 @@
     },
     {
       "title": "Where to Start",
-      "subtitle": "Solve the problem of choosing properly which product should be treated in a digital transformation journey",
+      "subtitle": "Choose which system or product to tackle first in a digital transformation.",
       "slug": "where-to-start",
       "path": "/practice/where-to-start/",
       "mobiusTag": "discovery",
@@ -3732,9 +3732,9 @@
         "value",
         "culture"
       ],
-      "icon": "/images/where-to-start.webp",
+      "icon": "/images/where-to-start-illustration.webp",
       "people": "5+",
-      "time": "1+",
+      "time": "1 to 3 hours",
       "difficulty": "moderate"
     },
     {
