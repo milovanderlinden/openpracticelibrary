@@ -3739,16 +3739,18 @@
     },
     {
       "title": "Whole Product Plotting",
-      "subtitle": "A visual approach for scoping the most important features of a product/service.",
+      "subtitle": "A visual way to scope the most important features of a product or service.",
       "slug": "whole-product-plotting",
       "path": "/practice/whole-product-plotting/",
       "mobiusTag": "discovery",
       "tags": [
-        "ideate"
+        "ideate",
+        "options",
+        "value"
       ],
-      "icon": "/images/whole-product.webp",
+      "icon": "/images/whole-product-plotting-illustration.webp",
       "people": "2+",
-      "time": "60 min",
+      "time": "60 minutes",
       "difficulty": "easy"
     },
     {

@@ -3,58 +3,121 @@ title: Whole Product Plotting
 template: practice.html
 lang: en
 date: '2018-11-08T15:09:19.857000+00:00'
+updated: '2026-12-22'
 extra:
-  participants:
-  - Product Owner/Manager
-  - UXD
-  - team members
-  - stakeholders and even real customers
-  subtitle: A visual approach for scoping the most important features of a product/service.
+  subtitle: A visual way to scope the most important features of a product or service.
   authors:
   - valyonchev
+  - milovanderlinden
+  contributors:
+  - author: valyonchev
+    date: '2018-11-08'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - ideate
-  icon: /images/whole-product.webp
+  - options
+  - value
+  icon: /images/whole-product-plotting-illustration.webp
+  jumbotronAlt: Four drawn concentric circles - dark blue in the centre, then light blue, green and orange - with coloured sticky notes placed in each ring
   area: discovery-loop-why
-  time: 60 min
+  time: 60 minutes
   people: 2+
   perspectives:
   - product-ownership
   difficulty: easy
-  jumbotronAlt: Whole Product Plot
   mobiusTag: discovery
+  participants:
+  - Product owner or product manager
+  - User experience designers
+  - Team members
+  - Stakeholders, and even real customers
 ---
 
-## What Is
+## Introduction
 
-A visual approach for scoping the most important features of a product/service. It is a drawing of multiple concentric circles, each of which represents an additional layer of details for the product/service. At the core are the generic product/service characteristics (features), followed by minimal conditions circle (must haves), an augmented product circle, a potential circle (differentiations and customer retention features) and additional circles if required.
+Whole Product Plotting is a visual way to scope the most important features of a product or service. You draw several concentric circles, each adding a layer of detail to the product.
 
-## Why Do
+At the core are the generic characteristics of the product. Around them is the expected product: the minimal conditions, or must-haves. Next is the augmented product, and then the potential product, with the features that set it apart and keep customers coming back. You can add more circles if you need them.
 
-* Opens up the product development for the whole team
-* Identifies what matters and get everyone on the team to understand the design and prioritisation of features 
-* Provides transparency in prioritisation and strategy/vision alignment
-* Helps move the focus on the important / differentiating features
-* When used for existing products/services allows for uncovering options for pivoting
+## Why?
 
-## How To
+Whole Product Plotting:
 
-* This practice could be used in combination with practices as [Impact Mapping](/practice/impact-mapping/), Lean Canvas, Value Proposition in order to build a vision for a product/service and translate that vision into actionable and prioritized set of features.
-* The output from the practice may invoke User Research, Usability Reviews (for existing products/services)
-* It can also serve as prioritisation tool for the Product Backlog
+- opens up product development to the whole team
+- shows what matters, and helps everyone in the team understand the design and the priority of features
+- makes prioritisation transparent, and aligns it with strategy and vision
+- shifts the focus to the important, differentiating features
+- for an existing product or service, uncovers options to pivot
 
-## Media
+## In practice
 
-![](/images/whole-product.webp)
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/whole-product-plotting-generic.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Generic</p>
+
+The core of the product
+
+</div>
+<div class="practice-stage">
+<img src="/images/whole-product-plotting-expected.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Expected</p>
+
+The minimum customers expect
+
+</div>
+<div class="practice-stage">
+<img src="/images/whole-product-plotting-augmented.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Augmented</p>
+
+More than customers expect
+
+</div>
+<div class="practice-stage">
+<img src="/images/whole-product-plotting-potential.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Potential</p>
+
+What could set it apart in future
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/whole-product-plotting-whiteboard-photo.webp" alt="A photo of four concentric circles drawn on a whiteboard in black, blue, green and red, labelled from the centre outwards generic, expected, augmented and potential" loading="lazy">
+<div class="practice-example__body">
+
+### Draw the plot
+
+Draw four circles on a whiteboard or a large sheet of paper. Label them, from the centre outwards: generic, expected, augmented and potential.
+
+Then write features on sticky notes, and place each one in the circle where it belongs.
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Draw the circles.** Draw and label the four circles.
+2. **Start at the core.** Add the generic characteristics: what the product or service basically is.
+3. **Add the must-haves.** In the expected circle, add the minimum that customers expect.
+4. **Add what goes beyond.** In the augmented circle, add features that go beyond what customers expect.
+5. **Imagine the potential.** In the potential circle, add the features that would set the product apart and keep customers loyal in future.
+6. **Discuss and prioritise.** Talk about where each feature belongs, and use the plot to decide what to work on.
+
+</div>
+
+### How it fits
+
+Use Whole Product Plotting with practices such as [Impact Mapping](/practice/impact-mapping/) and the [Lean Canvas](/practice/lean-canvas/) to build a vision for a product or service, and to turn that vision into a prioritised set of features you can act on.
+
+The outcome can lead to user research, or to usability reviews of an existing product or service. You can also use it to prioritise the product backlog.
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the Whole Product Plotting practice with your team, customers or stakeholders.
-
-- [Impact Mapping](/practice/impact-mapping/)
 - [Kano Model](/practice/kano-model/)
-- [Impact Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/)
-- [How Now Wow Prioritization Matrix](/practice/how-now-wow-prioritization-matrix/)
-- [Design Of Experiments](/practice/design-of-experiments/)
-- [Marketing Success Through Differentiation—of Anything](https://hbr.org/1980/01/marketing-success-through-differentiation-of-anything)
-- [Whole Product Game](https://gamestorming.com/whole-product-game/)
+- [Impact & Effort Prioritization (Matrix)](/practice/impact-effort-prioritization-matrix/)
+- [How-Now-Wow Prioritization (Matrix)](/practice/how-now-wow-prioritization-matrix/)
+- [Design of Experiments](/practice/design-of-experiments/)
+- [Marketing success through differentiation, of anything](https://hbr.org/1980/01/marketing-success-through-differentiation-of-anything) by Theodore Levitt, Harvard Business Review, 1980
+- [Whole Product Game](https://gamestorming.com/whole-product-game/) on Gamestorming
