@@ -2364,9 +2364,13 @@
       "slug": "personal-user-manuals",
       "path": "/practice/personal-user-manuals/",
       "mobiusTag": "foundation",
-      "tags": [],
-      "icon": "/images/manual-3684460_1280.webp",
-      "people": "1",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/personal-user-manuals-illustration.webp",
+      "people": "1+",
+      "time": "5 minutes to start, then keep adding",
       "difficulty": "easy"
     },
     {
