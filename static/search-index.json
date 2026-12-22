@@ -2469,10 +2469,13 @@
       "slug": "proto-persona",
       "path": "/practice/proto-persona/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/persona1.webp",
+      "tags": [
+        "discovery",
+        "insight"
+      ],
+      "icon": "/images/proto-persona-illustration.webp",
       "people": "2+",
-      "time": "30 min - 1 hour depends on the complexity",
+      "time": "30 minutes to 1 hour, depending on the complexity",
       "difficulty": "easy"
     },
     {
