@@ -1528,14 +1528,14 @@
     },
     {
       "title": "Jobs to be Done",
-      "subtitle": "Focus on your customers underlying desires and motivation.",
+      "subtitle": "Focus on your customers' underlying desires and motivation.",
       "slug": "jobs-to-be-done",
       "path": "/practice/jobs-to-be-done/",
       "mobiusTag": "discovery",
       "tags": [
         "validate"
       ],
-      "icon": "/images/jtbd2.webp",
+      "icon": "/images/jobs-to-be-done-illustration.webp",
       "people": "2+",
       "difficulty": "moderate"
     },
