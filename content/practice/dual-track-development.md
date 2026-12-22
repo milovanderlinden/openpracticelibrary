@@ -121,17 +121,6 @@ Pick one and begin.
 </div>
 </div>
 
-<div class="practice-example practice-example--wide">
-<img src="/images/dual-track-delivery-team.webp" alt="Four people, two designers and two developers, stand in front of one shared board with three columns. Pink cards for design tasks and yellow cards for delivery tasks are mixed in the same columns" loading="lazy">
-<div>
-
-#### One team, one backlog
-
-Designers and developers work as one team, from one shared board. Design tasks (pink) and delivery tasks (yellow) sit side by side in the same columns.
-
-</div>
-</div>
-
 <div class="practice-steps">
 
 1. **Form one team.** Combine the design and development teams. Sit together, and set up spaces for collaboration, ideally with wall space and whiteboards.
@@ -141,6 +130,17 @@ Designers and developers work as one team, from one shared board. Design tasks (
 5. **Share time.** Delivery team members spend 10% of their time each sprint collaborating with the designers on the stories in the design Kanban.
 6. **Just start.** Or pick one of the steps above, and get started!
 
+</div>
+
+<div class="practice-example practice-example--wide">
+<img src="/images/dual-track-delivery-team.webp" alt="Four people, two designers and two developers, stand in front of one shared board with three columns. Pink cards for design tasks and yellow cards for delivery tasks are mixed in the same columns" loading="lazy">
+<div>
+
+#### One team, one backlog
+
+Designers and developers work as one team, from one shared board. Design tasks (pink) and delivery tasks (yellow) sit side by side in the same columns.
+
+</div>
 </div>
 
 <p class="practice-credit">The timeline drawing is redrawn from a diagram signed @kristysachse.</p>
