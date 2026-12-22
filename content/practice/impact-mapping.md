@@ -3,6 +3,7 @@ title: Impact Mapping
 template: practice.html
 lang: en
 date: '2017-09-06T05:00:00+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: An engaging, graphical, strategic planning technique
   authors:
@@ -10,123 +11,179 @@ extra:
   - mtakane
   - rdebeasi
   - valyonchev
+  - milovanderlinden
+  contributors:
+  - author: sherl0cks
+    date: '2017-09-06'
+  - author: mtakane
+    date: '2017-09-06'
+  - author: rdebeasi
+    date: '2017-09-06'
+  - author: valyonchev
+    date: '2017-09-06'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
   mobiusTag: discovery
-  icon: /images/impact-mapping.webp
+  icon: /images/impact-mapping-illustration.webp
+  jumbotronAlt: A drawn impact map. A red target on the left branches to three people, each person branches to green arrows for impacts, and each arrow branches to orange packages for deliverables
   participants:
   - Facilitator
-  - Product Owner
-  - Project Sponsor
-  - Technical and business Architects
+  - Product owner
+  - Project sponsors, technical and business
+  - Architects
   area: discovery-loop-why
   people: 2+
-  time: '2-4 hours of prep to establish a goal or problem statement before the session. This is important, or your session will go sideways! optionally - 2 hours before the session to create an outline of the Impact Map based on your current understanding, as a way to introduce the subject to participants ~4 Hours to facilitate the session, not including breaks Facilitate in small sessions @ around 60-90 minutes each Session can be done on different days For the executive level session format, see the Impact Mapping book1:'
+  time: About 4 hours, in sessions of 60 to 90 minutes, plus preparation
   perspectives:
   - domain-driven-design
   - facilitation-tips-for-remote-sessions
   difficulty: moderate
 ---
 
-## What Is
+## Introduction
 
-Impact Mapping is an engaging, graphical, strategic planning technique. It was introduced by Gojko Adzic in 2012. At the end of the impact map, you should have:
+Impact Mapping is an engaging, graphical technique for strategic planning. Gojko Adzic introduced it in 2012. It builds a mind map that answers four questions: why, who, how and what.
 
-* A shared understand of your effort's goal or problem statement
-* An inventory of human behavioral changes that must occur (or not occur) for your project to be successful. These are the impact from which the technique gets it name
-* Optionally, an inventory of project scope that could be delivered to achieve the aforementioned impacts
-* Some sort of prioritization of scope and/or impacts
-* A physical or digital diagram with the above information
+<div class="practice-example">
+<img src="/images/impact-mapping-map.webp" alt="A drawn impact map. A red target on the left branches to three people. Each person branches to one or two green arrows, and each arrow branches to one or more orange packages" loading="lazy">
+<div>
 
-## Why Do
+#### Four levels
 
-* Most planning activities revolve around juggling a "shopping list of features," as Gojko calls them. Even though the features are delivered, often the business objective is not achieved. Impact Mapping reorients us towards delivering value, not delivering features.
-* Impact Mapping introduces a very simple human centered design process, and as such, it is a great way to put lightweight design thinking techniques into practice
-* It's a graphical mind map, which reduces the barrier to entry for participants and facilitators alike
-* The technique is highly adaptable, because the core mind map is so simple. Gojko's original text describes a ~4 week executive level strategic planning workshop. It can also be run in a 4-6 hour session with Project Sponsors in the early stages of product development planning. These are just two of endless possible variations of the technique.
-* It is an excellent way to allow leadership and autonomous teams to have a conversation around strategic priorities and how they translate into the work of the team.
-* The focus on Impacts for key actors translates well into outcomes.
-* Impact Mapping is a way for leaders to practice leadership by intent (ref [David Marquet](https://www.davidmarquet.com/))
+- **Goal: why?** Why are we doing this? (the target)
+- **Actors: who?** Who can help us reach the goal, or get in the way? (the people)
+- **Impacts: how?** How should the actors' behaviour change? (the arrows)
+- **Deliverables: what?** What can we build or do to support those impacts? (the packages)
 
-## How To
+</div>
+</div>
 
-### Who do you need?
+At the end of an Impact Mapping session, you have:
 
-* Facilitator
-* Product Owner
-* Project Sponsor, both technical and business
-* Architects
+- a shared understanding of the goal or problem statement;
+- a list of changes in people's behaviour that must happen (or must not happen) for the effort to succeed: these are the *impacts* that give the technique its name;
+- optionally, a list of deliverables that could achieve those impacts;
+- some form of prioritisation of the deliverables and impacts;
+- a physical or digital map with all of this.
 
-### Suggested Time
+## Why?
 
-For the shortened variation:
+- **Value, not features.** Most planning juggles a "shopping list of features", as Gojko calls it. The features get delivered, but the business objective often isn't reached. Impact Mapping turns the focus to delivering value.
+- **Human-centred design made simple.** It is a lightweight way to put design thinking into practice.
+- **Easy to join.** It is a graphical mind map, so it is easy for participants and facilitators to start.
+- **Adaptable.** The core is so simple that the technique has endless variations. Gojko's book describes an executive-level strategic planning workshop of about four weeks. You can also run it in a 4 to 6 hour session with project sponsors early in product development.
+- **A conversation about strategy.** Leaders and autonomous teams can discuss strategic priorities and how they translate into the team's work. The focus on impacts for key actors translates well into outcomes.
+- **Leadership by intent.** Leaders state the intent, and teams find the way (see [David Marquet](https://www.davidmarquet.com/)).
 
-* 2-4 hours of prep to establish a goal or problem statement *before* the session. This is important, or your session will go sideways!
-* optionally - 2 hours before the session to create an outline of the Impact Map based on your current understanding, as a way to introduce the subject to participants
-* ~4 Hours to facilitate the session, not including breaks
-* Facilitate in small sessions @ around 60-90 minutes each
-* Session can be done on different days
+## In practice
 
-*For the executive level session format, see the Impact Mapping book in the links section below.*
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/impact-mapping-goal.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Goal</p>
 
-### Difficulty
+Why are we doing this?
 
-* Facilitator: Moderate
-* Participants: Easy
+</div>
+<div class="practice-stage">
+<img src="/images/impact-mapping-actors.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Actors</p>
 
-### Facilitation Materials Needed
+Who can help or obstruct us?
 
-Digital Variation:
+</div>
+<div class="practice-stage">
+<img src="/images/impact-mapping-impacts.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Impacts</p>
 
-* a tool capability of building mind map like visualisations, for example Miro, Mural or Coggle (check the links section below).
+How should their behaviour change?
 
-Physical Variation:
+</div>
+<div class="practice-stage">
+<img src="/images/impact-mapping-deliverables.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Deliverables</p>
 
-* a large whiteboard
-* whiteboard markers
-* sticky notes
-* markers for stickies
+What can we do to support that?
 
-### How does it fit?
+</div>
+<div class="practice-stage">
+<img src="/images/impact-mapping-prioritise.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Prioritise</p>
 
-* Typically done in the Why area of the Discovery of the Open Practice Library
+Find the shortest path.
+
+</div>
+</div>
+
+### Prepare
+
+Spend 2 to 4 hours *before* the session to establish the goal or problem statement. This is important, or your session will go sideways! Optionally, spend another 2 hours drafting an outline of the map based on what you know, to introduce the subject to the participants.
+
+Invite a facilitator, the product owner, the project sponsors (technical and business) and architects. Facilitating is moderately difficult; taking part is easy.
+
+### Run the session
+
+The short variation takes about 4 hours, not counting breaks. Split it into sessions of 60 to 90 minutes; they can be on different days. For the executive-level format, see the Impact Mapping book under Links we love.
+
+Work from left to right: agree on the goal, then list the actors, the impacts for each actor and the deliverables for each impact.
+
+<div class="practice-example">
+<img src="/images/impact-mapping-shortest-path.webp" alt="The same impact map, with one path highlighted in green: from the target to the first person, to one impact and to one package. All other branches are faded" loading="lazy">
+<div>
+
+#### Find the shortest path
+
+Don't implement the whole map. Prioritise the impacts and deliverables, and look for the shortest way to your goal (the green path). The rest of the map shows the options you can come back to.
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/impact-mapping-questions.webp" alt="A photo of a hand-drawn flipchart titled Impact Mapping, credited to Adzic. It shows a map from why to who to how to what, with the questions: why do we do this, who can help or obstruct us, how will their behaviour change, and what will the product do to support the desired impacts. A speech bubble says: don't implement the whole map, find the shortest way to your objective" loading="lazy">
+<div>
+
+#### The questions on a flipchart
+
+A flipchart with the four questions helps participants during the session.
+
+</div>
+</div>
+
+### Materials
+
+- **Remote:** a tool for mind-map-like visuals, such as [Miro](https://www.miro.com), [Mural](https://www.mural.co) or [Coggle](https://coggle.it).
+- **In the room:** a large whiteboard, whiteboard markers, sticky notes and markers for the sticky notes.
+
+Impact Mapping usually fits in the Why area of the Discovery loop.
 
 ### Tips for remote sessions
 
-Remote facilitation doesn’t differ much from the face to face, but you need to be more clear on the preparation of the draft GOAL done by your Product Owner.
+Remote facilitation is not very different from facilitating in the room, but the product owner must prepare the draft goal even more clearly.
 
-It works well if you have stakeholders and a multifunctional team, but it could be difficult to gather all data in one session. You can evaluate to running the practice 2 to 3 times with an interval between each iteration to allow people to review and fill the gaps.
+- With stakeholders and a cross-functional team, it can be hard to gather everything in one session. Consider running the practice 2 or 3 times, with time in between for people to review the map and fill the gaps.
+- If the facilitator is the only person who updates the map, they become a single point of failure.
+- You will probably need more time than in the room.
+- Make sure everyone knows how to move several sticky notes at once in a large map.
 
-The facilitator will become a single point of failure if he/she is the only one updating the map.
+See also [Facilitation Tips for Remote Sessions](/blog/facilitation-tips-for-remote-sessions/).
 
-You probably need more time than the one it takes for a face-to face session.
+### Related practices
 
-Be sure everyone is aware of commands to move multiple sticky-notes in a large map.
+[Start At The End](/practice/start-at-the-end/) leads to similar outputs. Compared with Start At The End, Impact Mapping gives a deeper understanding of the domain, but is harder to facilitate. In general, Impact Mapping fits better when you build products or services, and Start At The End fits better for organisational change or other vague efforts. Use [How Might We](/practice/hmw/) questions to look for deliverables.
 
-### Related Practices
+{{ <youtube id="pmSS69Dh71Q" title="Impact Mapping for Graphical Strategic Mapping" /> }}
 
-* [Start At The End](/practice/start-at-the-end/) is another practice which leads to the same outputs. Compared to Start At The End, Impact Mapping produces a higher fidelity understanding of the domain, but at the cost of increased complexity for facilitation. Generally speaking, Impact Mapping is the better fit when building products or services, and Start At The End is a better fit when discussing organizational change or other generally nebulous efforts.
-
-## Media
-{{ <youtube id="pmSS69Dh71Q" /> }}
-
-{{ <youtube id="N8fxzeZh4Kc" /> }}
-
-![](/images/Impact%20Mapping.webp)
-
-![](/images/impact-mapping-questions.webp)
+{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Impact Mapping practice with your team, customers or stakeholders.
 
-- [Gojko Adzic's Original Book](https://www.impactmapping.org/book.html)
-- [Coggle](https://coggle.it)
-- [Double Diamond design model](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)
-  {{ <youtube id="pmSS69Dh71Q" title="Short Video Introduction to Impact Mapping" /> }}
-- [Impact Mapping Organization](https://www.impactmapping.org/)
-- [Gojko's Facilitation Games](https://github.com/impactmapping/open-impact-mapping-workshop/tree/master/facilitation-games)
-- [Using Impact Mapping to foster innovation](https://opensource.com/open-organization/17/6/experiment-impact-mapping)
-- [Remote Facilitation Tips](/blog/facilitation-tips-for-remote-sessions/)
-- [Miro - Virtual Collaboration Tool](https://www.miro.com)
-- [Mural - Virtual Collaboration Tool](https://www.mural.co)
+- [Impact Mapping](https://www.impactmapping.org/), the website
+- [Impact Mapping](https://www.impactmapping.org/book.html), the book by Gojko Adzic
+- [Facilitation games](https://github.com/impactmapping/open-impact-mapping-workshop/tree/master/facilitation-games) from the open Impact Mapping workshop
+- [Using Impact Mapping to foster innovation](https://opensource.com/open-organization/17/6/experiment-impact-mapping) on Opensource.com
+- [How to apply a design thinking, HCD, UX or any creative process from scratch](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812), on the Double Diamond design model
+- [Facilitation Tips for Remote Sessions](/blog/facilitation-tips-for-remote-sessions/)
