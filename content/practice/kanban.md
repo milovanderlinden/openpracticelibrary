@@ -3,83 +3,164 @@ title: Kanban
 template: practice.html
 lang: en
 date: '2020-09-15T12:02:15.251000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Visualized workflow management method to maximize efficiency and become more agile.
+  subtitle: A visual method to manage the flow of work, to work more efficiently and become more agile.
   authors:
   - rmarting
+  - milovanderlinden
+  contributors:
+  - author: rmarting
+    date: '2020-09-15'
+  - author: milovanderlinden
+    date: '2026-12-22'
   mobiusTag: delivery
-  icon: /images/kanbanoriginal.webp
+  icon: /images/kanban-illustration.webp
+  jumbotronAlt: A drawn Kanban board with three columns of coloured cards, three dots above the middle column as its limit, an orange arrow moving a card into the middle column and a green tick in the last column
   people: 4+
   difficulty: moderate
   participants:
-  - Development Team
+  - Delivery team
   - Product Owner
+  - Stakeholders
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Kanban is a framework used to implement agile software development based in the following practices:
+Kanban is a method to manage and improve the flow of work. It is used a lot in agile software development, and rests on five practices:
 
-* Visualize the workflow
-* Limit Work in Progress (WIP)
-* Manage flow
-* Make Process Policies Explicit
-* Feedback loops
+- Visualise the workflow.
+- Limit the work in progress (WIP).
+- Manage the flow.
+- Make the process policies explicit.
+- Use feedback loops.
 
-Visualization is the key practice of this framework. Each Work Item (Kanban Card) is represented visually on a board (Kanban Board) allowing team members to see the status of every item across the process at any time. This frameworks helps to optimize and maximize the efficiency of the flow.
+<div class="practice-example">
+<img src="/images/kanban-illustration.webp" alt="A drawn Kanban board with three columns of coloured cards, three dots above the middle column as its limit, an orange arrow moving a card into the middle column and a green tick in the last column" loading="lazy">
+<div>
 
-**Kanban Board** represents the process with a set of columns representing the different step or stages of the flow. Each **Kanban Card** represents a work item (requested or already in progress) containing valuable information about the task and its status (e.g: summary, responsible person, deadline, ...). 
+#### The Kanban board
 
-**Work In Progress (WIP)** represent the number of work items that a team is currently working on in each stage. This limit frames the capacity of the teams's workflow at any moment and helps to identify bottlenecks. This value will help us to define a stable workflow and then a predictable delivery.
+The **Kanban board** shows the process as a set of columns, one for each step or stage of the flow. Each **Kanban card** is a work item, requested or already in progress. Everybody can see the status of every item, at any time.
 
-## Why Do
+The **work in progress (WIP)** is the number of items the team is working on in a stage. A WIP limit (the dots) caps it. This frames the capacity of the workflow, shows bottlenecks, and leads to a stable workflow and predictable delivery.
 
-Kanban applies in situations where work arrives in an unpredictable fashion and/or when work items should be deployed as soon as they are ready, rather than waiting for other work items.
+</div>
+</div>
 
-This framework helps you to:
+## Why?
 
-* Visually see work in progress
-* Identify bottlenecks or impediments and take steps to remove them
-* Improve team collaboration
-* Increase efficiency and productivity, reducing the time it takes to take a project or user story from start to finish.
-* Reduce waste
+Kanban fits situations where work arrives unpredictably, or where each work item should be deployed as soon as it is ready, without waiting for other items. It helps you:
 
-## How To
+- **See the work in progress.** Everybody sees the same picture of the work.
+- **Remove bottlenecks.** You can spot bottlenecks or impediments, and take steps to remove them.
+- **Collaborate.** A shared board improves collaboration in the team.
+- **Deliver faster.** Efficiency and productivity go up, and it takes less time to take a project or user story from start to finish.
+- **Reduce waste.**
 
-**Who do you need?**
+## In practice
 
-Kanban involves the whole team working on software development, delivery and/or deployment, Product Owners and other stakeholders with a knowledge about the process. Also a Facilitator could be useful if the team is new to this framework.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/kanban-visualize.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Visualise</p>
 
-**What do you need?**
+Put all the work on the board.
 
-* A process or workflow defined as a set of step or stages to conclude (develop, deploy, deliver) a work item.
-* Explicit Process Policies: Rules for how the team works and should be developed collaboratively. These rules describe when a work item could be moved from one column to other.
-* Kanban Board (virtual or physical) divided in a set of columns. Each column (step or stage of the process) is well-know for each member of the team.
-* Kanban Card Template: Identifies a work item with a set of properties, values or definitions to describe the task during the process. This template will help us to create the Kanban Cards.
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-limit-wip.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Limit WIP</p>
 
-**What will you get?**
+Cap the work in each stage.
 
-Kanban will provide you a set of metrics to measure your process. These metrics are very usefull to improve your flow and identify points of failure.
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-manage-flow.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Manage flow</p>
 
-* **Lead Time**: Measures how much time a task spends in the Kanban board, since get in and get out. A measure for our customers.
-* **Cycle Time**: Measures how much time a task spends going through the process, from when the task started.
-* **Throughput**: Measures the total amount of work delivered (completed work items).
+Keep the work moving.
 
-These metrics are connected by the Little's Law: **Cycle Time = WIP / Throughput**
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-policies.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Explicit policies</p>
 
-**Tips for remote Kanban**
+Agree how you work.
 
-* This framework can be applicable in remote teams.
-* Easy to apply if the team can use the same tools for documents and whiteboard.
-* One facilitator shares the primary screen, showing the tool to allow everyone to understan where is the focus.
-* If the tool you are using allows you to see where are the people in the room, it is very helpful to be focused on the same topic.
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-feedback.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Feedback loops</p>
 
-## Media
+Review and improve.
 
-![](/images/Simple-kanban-board-.webp)
+</div>
+</div>
+
+### Who do you need?
+
+The whole team that works on development, delivery and deployment, the Product Owner, and other stakeholders who know the process. A facilitator helps if the team is new to Kanban.
+
+### What do you need?
+
+- **A workflow.** The process as a set of steps or stages that a work item goes through to be done (developed, deployed, delivered).
+- **Explicit process policies.** The rules for how the team works, developed together. They describe, for example, when a work item can move from one column to the next.
+- **A Kanban board,** physical or virtual, with a column for each step of the process. Everybody in the team knows what each column means.
+- **A Kanban card template.** The properties that describe a work item during the process. The team uses it to create the cards.
+
+<div class="practice-example">
+<img src="/images/kanban-card.webp" alt="A large yellow card with a dark title bar, three grey lines of text, a person icon and an orange stopwatch" loading="lazy">
+<div>
+
+#### A Kanban card
+
+A card holds the useful information about a work item and its status: for example a summary, the person responsible and a deadline. Use the same template for every card, so everybody can read the board at a glance.
+
+</div>
+</div>
+
+### What will you get?
+
+Kanban gives you metrics to measure your process. They help you improve the flow, and find where it fails.
+
+<div class="practice-example">
+<img src="/images/kanban-metrics.webp" alt="A board with four columns holding a yellow, a blue and a green card and a parcel. Below it a long orange bar from the first column to the last, a shorter blue bar from the second column to the last, and a stopwatch" loading="lazy">
+<div>
+
+#### Lead time, cycle time and throughput
+
+- **Lead time** (the long orange bar): how long a task is on the board, from when it comes in until it goes out. This is the measure your customers notice.
+- **Cycle time** (the shorter blue bar): how long a task takes to go through the process, from the moment work on it starts.
+- **Throughput** (the parcel): the number of work items completed in a period.
+
+Little's Law connects these metrics: **cycle time = WIP / throughput**. With less work in progress, each item gets done sooner.
+
+</div>
+</div>
+
+### Kanban with a remote team
+
+<div class="practice-example">
+<img src="/images/kanban-remote.webp" alt="A monitor showing a shared Kanban board with an orange mouse pointer, with four people in video tiles around it" loading="lazy">
+<div>
+
+#### One shared board
+
+Kanban works for remote teams too.
+
+- It is easiest when the whole team uses the same tools for documents and the whiteboard.
+- One facilitator shares their screen with the board, so everybody knows where the focus is.
+- If the tool shows where everyone is on the board, use it to keep everybody on the same topic.
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Kanban practice with your team, customers or stakeholders.
 
-- [Kanban Picture](/practice/kanban-picture/)
+- [Kanban Picture](/practice/kanban-picture/) and [Kanban Priorities](/practice/kanban-priorities/)
+- [The Official Guide to The Kanban Method](https://kanban.university/kanban-guide/) by Kanban University
+- [What is Kanban?](https://www.atlassian.com/agile/kanban) by Atlassian

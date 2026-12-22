@@ -1568,12 +1568,12 @@
     },
     {
       "title": "Kanban",
-      "subtitle": "Visualized workflow management method to maximize efficiency and become more agile.",
+      "subtitle": "A visual method to manage the flow of work, to work more efficiently and become more agile.",
       "slug": "kanban",
       "path": "/practice/kanban/",
       "mobiusTag": "delivery",
       "tags": [],
-      "icon": "/images/kanbanoriginal.webp",
+      "icon": "/images/kanban-illustration.webp",
       "people": "4+",
       "difficulty": "moderate"
     },
