@@ -2293,9 +2293,13 @@
       "path": "/practice/organum/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "foundation"
       ],
-      "icon": "/images/speam-activities.webp"
+      "icon": "/images/organum-illustration.webp",
+      "people": "1+",
+      "time": "Ongoing",
+      "difficulty": "easy"
     },
     {
       "title": "Outcome Mapping",

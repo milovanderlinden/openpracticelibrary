@@ -3,75 +3,125 @@ title: The Organum
 template: practice.html
 lang: en
 date: '2023-08-10T06:21:03.759000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Structuring project knowledge to save time and reduce cognitive overload.
   authors:
   - berhauz
+  - milovanderlinden
+  contributors:
+  - author: berhauz
+    date: '2023-08-10'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
+  - foundation
   mobiusTag: foundation
-  icon: /images/speam-activities.webp
-  participants: []
+  icon: /images/organum-illustration.webp
+  jumbotronAlt: A mind map with a house in a yellow circle at the centre, branching to four circles with books, a box, a gear and a group of people, each with small green leaves
+  people: 1+
+  time: Ongoing
+  difficulty: easy
+  participants:
+  - Team
 ---
 
-## What Is
+## Introduction
 
-It is essential to structure knowledge in order to share it efficiently. Well documented code is just one aspect. Tasks, plans, reports, and project presentations are also much known. But there's much more, ranging from early sketches to specifications, deployment tips, knowledge route maps, training materials, test samples, operational procedures, project's organization, meeting notes, formal models, development techniques, and so forth.
+To share knowledge efficiently, you need to structure it. Well-documented code is only one part. Tasks, plans, reports and presentations are familiar too, but a project holds much more: early sketches, specifications, deployment tips, training materials, test samples, operating procedures, the project organisation, meeting notes, models, development techniques, and so on.
 
-How can you organize all that knowledge cleanly, notably using a wiki... so that it would not just be useful to developers and frustrate managers hardly finding the information they seek, or vice-versa ? How so many people with so different information requirements can all be satisfied at the same time?
+How do you organise all that knowledge, for example in a wiki, so that it helps developers without frustrating managers who cannot find what they need, or the other way round? How can so many people with such different needs all be served at the same time?
 
-W﻿iki's with rich **hyperlinked** pages definitely help providing multiple navigation paths into the same information. A good bunch of **tags and keywords** significantly accelerate searches. Yet a wiki is basically organized as a hierarchical set of pages whose structure is also often used to navigate.  
+Hyperlinked wiki pages help, because they offer several paths to the same information, and tags and keywords speed up searching. But a wiki is still a hierarchy of pages, and that hierarchy is often used to navigate. So which structure works best? The Organum is an answer: a simple, repeatable structure for all the knowledge about a project.
 
-W﻿hat kind of structure would be most efficient?
+## Why?
 
-## Why Do
+- **Save time.** Spend less time organising and structuring the information about a project.
+- **A sustainable structure.** Start with a structure that lasts, and that can hold new kinds of information as the project grows.
+- **Find things.** Stop wondering where a team or a colleague stored the information you are looking for.
+- **A common template.** Use the same clean, repeatable structure for every project.
+- **Less overload.** Find information faster when you join a project, or when a rich and complex project causes [cognitive overload](/practice/cognitive-loadometer/) and you keep having to refresh your knowledge.
 
-Save time organizing and structuring all kinds of information about a project. 
+## In practice
 
-Start with a structure that will be sustainable and can cleanly host new information categories as the project progresses. Stop wondering where the hell this team (or a colleague) has stored the kind of information you look for. Provide a clean - repeatable - project knowledge structure that can become a common template for all kinds of projects. 
+The Organum comes from the [Praxeme](https://en.wikipedia.org/wiki/Praxeme) method, whose Enterprise System Topology organises all information about a project, from design to delivery. The simplified [Organum](https://www.praxeme.org/thesaurus/organum/?lang=en) on this page is enough for most IT projects. Use it as inspiration when you add pages to your project's wiki.
 
-Foster considerable time savings when you search info about a project, either when you join it, either when the project is rich and complex and drives ["cognitive overloads"](/practice/cognitive-loadometer/) forcing you to permanently refresh your knowledge to be productive.
+<div class="practice-example">
+<img src="/images/organum-categories.webp" alt="A mind map with a house at the centre and four branches: books, a box, a gear and a group of people" loading="lazy">
+<div class="practice-example__body">
 
-## How To
+### The home page and four sections
 
-F﻿ollow the "Organum" structure illustrated further down as source of inspiration for adding pages to your project's wiki. The structure is borrowed from the methodology [Praxeme](https://en.wikipedia.org/wiki/Praxeme) whose *Enterprise System Topology* is supported by means to organize all the information about a project from design to delivery. A simplified [Organum](https://www.praxeme.org/thesaurus/organum/?lang=en) is proposed here that is sufficient for 90% of IT projects.
+At the root, the project's home page gives a short summary, a who's who contact list, milestones and progress, a sketch or architecture diagram, and quick links: recent activity, frequently asked questions, route maps for different roles, and abbreviations.
 
-## G﻿et Started:
+Below it, the knowledge is organised in four sections: the repository, the products, operations and the organisation.
 
-*(﻿follow the illustrated mind map)*
+</div>
+</div>
 
-A﻿t the root, your project's home page would typically provide a short project summary, a who's who contact list, summarize milestones and progress, a picturesque sketch or architecture diagram, and provide quick links (recent activities, FAQ, route maps for different profiles, abbreviations, ...)
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/organum-repository.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Repository</p>
 
-B﻿elow, we can organise knowledge in four categories:
+What you bring along
 
-<ol>
-<li>a﻿ "Repository" of all external source materials: client specs / initial statement / contract, links to 3rd party products or libraries used in the project, docs, test data samples, standards, regulations, methods, tips, market data, technologies, patterns, etc.</li>
-<li>a﻿ "Products" section hosting all project's productions from the vision/strategy to (links to) code, including, sketches, models, API design notes and links to API specs, coding practices, naming rules, available tools, etc.</li>
-<li>a﻿n "Operations" section holding all the bits of knowledge necessary to configure, build, test, deploy, and operate the application(s). Here we document the staging environments and provide manuals / tutorials for administrators, developers, testers, operators, and end users. </li>
-<li>a﻿n "Organisation" describing who does what (project organisation and management), why (decisions, meeting notes, quality plan, risks and mitigation), when (updated plans, time line) and resources / budget. This section will also archive all the project's presentations to the team or stakeholders / clients. </li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/organum-products.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Products</p>
 
-I﻿n other words, these four categories respectively hold:
+The what
 
-<ol>
-<li>a﻿ll the knowledge you shall bring along before starting; mostly as commented pointers, be it internal (e.g. the Enterprise Continuum of TOGAF) or external / generic;</li>
-<li>t﻿he "what" (current): up-to-date descriptions, specifications, statements;</li>
-<li>t﻿he "how" (current): up-to-date procedures and processes;</li>
-<li>t﻿he "who" "why" and "when" (with timeline/history), with all collaboration (meeting notes) and communication activities (presentations). </li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/organum-operations.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Operations</p>
 
-C﻿learly, there will be many hyperlinks between contents in different sections and to external platforms / information sources.
+The how
 
-## Reminder:
+</div>
+<div class="practice-stage">
+<img src="/images/organum-organisation.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Organisation</p>
 
-* T﻿he first purpose of a knowledge repository is to **save time**: finding the right information in minimum time.
-* A﻿void pure hierachical project pages in a wiki; i.e. 'empty' pages that only hold a path to (or group) child pages and contain no information but at most a listing of sub-pages. There is always something to tell about any level of information and surely helpful guidance and links to provide.
-* N﻿ever forget to **tag** wiki pages with keywords, and provide a cloud of tags elsewhere
-* N﻿ever forget that your wiki bears a complete history of all pages & attachment updates, built-in! so do not lose time maintaining inventories of versions/changes but for true chronological stuff like meeting notes, major releases (past and ahead) or key decisions.
-* **H﻿yperlink** your content. The page hierarchy is only your storage structure. Navigation is most efficient via hyperlinks that help navigate in all directions, not only top-down.
-* A﻿ **link** to the information is as useful as the information itself; henceforth avoid copying and duplicating but link it.
-* The Organum is not about a project wiki alone, but about everything that concerns a software project. Part of this global information is better hosted by specialized servers for source control and source code documentation (e.g. GitHub / GitLab), project management (e.g. JIRA), bug tracking, modelling (e.g. Modelio, Enterprise Architect, Mega), and of course API Management (e.g. Swagger, Postman, and many vendors). Do not duplicate this information but link it abundantly. The project's wiki will become the entry point to everything about a project.
+Who, why and when
 
-## Media
+</div>
+</div>
 
-![](/images/organum_bh2.webp)
+- **Repository.** All external source material, mostly as annotated links: the client's specifications, initial statement or contract, third-party products and libraries used, documents, test data samples, standards, regulations, methods, tips, market data, technologies and patterns. This is the knowledge you bring along before you start, from inside or outside the organisation.
+- **Products.** Everything the project produces, from the vision and strategy to links to the code: sketches, models, API design notes and links to the API specifications, coding practices, naming rules and available tools. This is the current "what": up-to-date descriptions and specifications.
+- **Operations.** Everything needed to configure, build, test, deploy and run the applications: the environments, and manuals and tutorials for administrators, developers, testers, operators and end users. This is the current "how": up-to-date procedures and processes.
+- **Organisation.** Who does what, and why and when: the project organisation and management, decisions, meeting notes, the quality plan, risks and mitigations, plans and timeline, resources and budget, and all presentations to the team, stakeholders and clients.
+
+There will be many links between the sections, and to external platforms and sources.
+
+<div class="practice-example">
+<img src="/images/organum-mind-map.webp" alt="A detailed mind map of the simplified Organum, with the project home page at the centre and four branches, Repository, Products, Operations and Organisation, each with many green leaf nodes for the kinds of information they hold, and notes explaining each branch" loading="lazy">
+<div class="practice-example__body">
+
+### The full mind map
+
+The complete simplified Organum, with all the kinds of information each section holds. Use it as a checklist when you set up your project's wiki.
+
+</div>
+</div>
+
+### Tips
+
+- **Save time.** The first purpose of a knowledge base is to find the right information as fast as possible.
+- **No empty pages.** Avoid pages that only group child pages. There is always something useful to say at every level, with guidance and links.
+- **Tag everything.** Tag wiki pages with keywords, and offer a tag cloud.
+- **Trust the history.** A wiki keeps the full history of every page and attachment. Do not maintain lists of versions and changes, except for truly chronological content such as meeting notes, major releases and key decisions.
+- **Link, link, link.** The page hierarchy is only how the information is stored. Links let people navigate in every direction, not just from the top down.
+- **Link instead of copying.** A link to information is as useful as the information itself, so avoid duplicates.
+- **Make the wiki the entry point.** Some project information lives better in specialised tools, for source control and code documentation, project management, bug tracking, modelling and API management. Do not duplicate it there, but link to it generously, so that the wiki becomes the entry point to everything about the project.
+
+## Links we love
+
+- [Organum](https://www.praxeme.org/thesaurus/organum/?lang=en) in the Praxeme thesaurus
+- [Praxeme](https://en.wikipedia.org/wiki/Praxeme) on Wikipedia
+- [Cognitive Loadometer](/practice/cognitive-loadometer/)
+- [Docs As Code](/practice/docs-as-code/)
