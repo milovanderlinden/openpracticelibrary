@@ -3,64 +3,140 @@ title: Futurespective
 template: practice.html
 lang: en
 date: '2021-04-09T09:16:07.537000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Looking to the future
   authors:
   - agrossi-21
+  - milovanderlinden
+  contributors:
+  - author: agrossi-21
+    date: '2021-04-09'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
   mobiusTag: discovery
-  icon: /images/silhouette-looking-to-the-future.webp
+  icon: /images/futurespective-illustration.webp
+  jumbotronAlt: A drawn team on the left, with a dashed orange arrow leaping to the same team on the right, celebrating at a green flag under falling confetti. A dashed blue arrow leads back from the future to the present
   time: '4 min. '
   difficulty: easy
   participants:
   - The Team
 ---
 
-## What Is
+## Introduction
 
-Futurespective is the exercise to place ourselves in the future by imagining that our goals have been reached. They start such a retrospectives by discussing the team goals to ensure that team members build a common understanding. The goals are formulated and written down so that they are visible for everybody. 
+A futurespective is an exercise in which the team imagines it is already in the future, and that its goals have been reached. From that point, the team looks back: what did we do to get here, and what got in our way?
 
-Optionally teams can write down which benefits they got from reaching their goals. If team like to party they can even do a small celebration for having reached the goals, which can help to make teams aware of the importance of reaching it.
+<div class="practice-example practice-example--wide">
+<img src="/images/futurespective-board.webp" alt="A timeline. On the left, a person at a dot that marks today. On the right, a green flag with confetti above it marks the goal. Coloured sticky notes sit between them, and a dashed arrow leads back from the flag to today" loading="lazy">
+<div>
 
-## Why Do
+#### Look back from the future
 
-This practice fit for every context. You can predict the future, a little bit. You can learn about your wounds and scars and negativity, as you can learn about your hopes and positivity and good experiences.
+Start by discussing the team's goals, so everyone shares the same understanding. Write the goals down where everybody can see them. Optionally, write down what the team gains by reaching them. If your team likes a party, celebrate having reached the goals: it helps people feel how much they matter.
 
-SMART Goals, first of all. Be careful to not have too many actions coming out of the futurespective. It helps when teams agree to only do the [](https://www.benlinders.com/2014/retrospective-exercise-vital-few-actions/) actions that are needed now to get started. There will be more retrospectives where teams can reflect and define those actions that will be most valuable to do at that time.
+Then look back from the goal to today, and fill in what happened in between.
 
-## How To
+</div>
+</div>
 
-How long are we looking ahead? Is up to you. With regards a typical agile project see below some advice:
+## Why?
 
-\- 1 sprint
+- **It fits any context.** You can use it for a sprint, a project, a milestone or a problem.
+- **You can predict the future, a little bit.** Imagining success helps the team see the steps that lead there.
+- **It brings up both sides.** You learn about fears, old wounds and negative experiences, as well as hopes and good experiences.
+- **It builds a shared goal.** Discussing the goals first gives the team a common understanding of where it is going.
 
-\- 1 project
+## In practice
 
-\- 1 milestone
+How far ahead do you look? That's up to you. For a typical agile project, look ahead:
 
-\- a pain
+<div class="practice-example">
+<img src="/images/futurespective-horizon.webp" alt="Four white circles: a circular arrow for a sprint, a yellow folder for a project, a flag on a road for a milestone, and a lightning bolt for a pain point" loading="lazy">
+<div>
 
-Close your eyes and imagine you are there.
+#### Choose the horizon
 
-Steps for a successful futurespective:
+- one sprint;
+- one project;
+- one milestone;
+- or to the moment a current pain has been solved.
 
-<ol>
-<li>Setup your board.</li>
-<li>Step forward.</li>
-<li>Look back at the past.</li>
-<li>Analyze the gap.</li>
-<li>Step forward into the future again.</li>
-<li>Look back at the past and find your improvements.</li>
-<li>Vote.</li>
-</ol>
+Then close your eyes, and imagine you are there.
+
+</div>
+</div>
+
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/futurespective-setup.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Set up the board</p>
+
+Draw a timeline from today to the goal.
+
+</div>
+<div class="practice-stage">
+<img src="/images/futurespective-forward.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Step forward</p>
+
+Imagine you have reached the goal.
+
+</div>
+<div class="practice-stage">
+<img src="/images/futurespective-lookback.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Look back</p>
+
+What happened on the way? What helped, and what got in the way?
+
+</div>
+<div class="practice-stage">
+<img src="/images/futurespective-gap.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Analyse the gap</p>
+
+Compare where you are today with where you want to be.
+
+</div>
+<div class="practice-stage">
+<img src="/images/futurespective-again.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Step forward again</p>
+
+Go back to the future, with the gap in mind.
+
+</div>
+<div class="practice-stage">
+<img src="/images/futurespective-improve.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Find improvements</p>
+
+Look back again and write down what you did to close the gap.
+
+</div>
+<div class="practice-stage">
+<img src="/images/futurespective-vote.webp" alt="" loading="lazy">
+<p class="practice-stage__label">7. Vote</p>
+
+Vote on the few improvements to start with.
+
+</div>
+</div>
+
+### Keep the actions few and smart
+
+Make the goals SMART: specific, measurable, achievable, relevant and time-bound. Be careful not to end up with too many actions. It helps when the team agrees to do only the [vital few actions](https://www.benlinders.com/2014/retrospective-exercise-vital-few-actions/) needed now to get started. There will be more [retrospectives](/practice/retrospectives/) where the team can reflect again and choose the actions that are most valuable at that time.
+
+A futurespective is related to [Start at the End](/practice/start-at-the-end/), which also starts from the goal, and to the [Backcasting / Pre-mortem](/practice/backcasting-pre-mortem-premortem/), which imagines that things went wrong instead.
 
 ## Media
-{{ <youtube id="KawR6XUYZt8" /> }}
+
+{{ <youtube id="KawR6XUYZt8" title="Running a Futurespective For Agile Teams" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Futurespective practice with your team, customers or stakeholders.
 
-- [Futurespective](https://www.funretrospectives.com/category/futurespective/)
-- [Speedcar abyss](https://www.funretrospectives.com/speed-car-abyss/)
+- [Fun Retrospectives: Futurespective (archived)](https://web.archive.org/web/20250119095848/https://www.funretrospectives.com/category/futurespective/)
+- [Fun Retrospectives: Speed Car Abyss (archived)](https://web.archive.org/web/20240721060937/https://www.funretrospectives.com/speed-car-abyss/)
+- [Ben Linders: Retrospective exercise, vital few actions](https://www.benlinders.com/2014/retrospective-exercise-vital-few-actions/)
+- [Retrospectives](/practice/retrospectives/)
+- [Start at the End](/practice/start-at-the-end/)
