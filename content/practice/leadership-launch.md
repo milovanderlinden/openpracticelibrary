@@ -152,9 +152,13 @@ The left bar shows the ideal division, the right bar the actual one.
 
 ### After the workshops
 
-- **Document and share.** Turn the results into a living document on the team's knowledge platform.
-- **Track actions.** Give each follow-up task an owner and a deadline.
-- **Revisit.** Schedule quarterly reviews to update the agreements and the metrics.
+<div class="practice-steps">
+
+1. **Document and share.** Turn the results into a living document on the team's knowledge platform.
+2. **Track actions.** Give each follow-up task an owner and a deadline.
+3. **Revisit.** Schedule quarterly reviews to update the agreements and the metrics.
+
+</div>
 
 ## Links we love
 
