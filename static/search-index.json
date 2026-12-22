@@ -3580,16 +3580,18 @@
     },
     {
       "title": "Vision Statement",
-      "subtitle": "Capture and define a strategic destination for strategy or enterprise engagement  ",
+      "subtitle": "Capture and define a strategic destination for an organisation or an engagement.",
       "slug": "vision-statement",
       "path": "/practice/vision-statement/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "discovery",
+        "foundation"
       ],
-      "icon": "/images/graphic-for-opl-vision-statement.webp",
+      "icon": "/images/vision-statement-illustration.webp",
       "people": "2+",
-      "time": "1-3 hours",
+      "time": "1 to 3 hours",
       "difficulty": "moderate"
     },
     {
