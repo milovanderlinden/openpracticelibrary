@@ -2651,11 +2651,12 @@
       "path": "/practice/rose-chart/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "learn"
       ],
-      "icon": "/images/rose-chart-example.webp",
-      "people": "1 - 100+",
-      "time": "30 min",
+      "icon": "/images/rose-chart-illustration.webp",
+      "people": "1 to 100+",
+      "time": "30 minutes",
       "difficulty": "easy"
     },
     {
