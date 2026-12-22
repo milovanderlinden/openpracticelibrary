@@ -1554,14 +1554,17 @@
     },
     {
       "title": "Kanban Priorities",
-      "subtitle": "Prioritise tasks on the board before daily standup to facilitate better communication and team work",
+      "subtitle": "Prioritise the tasks on the board before the daily stand-up, for better communication and teamwork.",
       "slug": "kanban-priorities",
       "path": "/practice/kanban-priorities/",
       "mobiusTag": "options",
       "tags": [
         "insight"
       ],
-      "icon": "/images/kanban-board.webp"
+      "icon": "/images/kanban-priorities-illustration.webp",
+      "people": "2+",
+      "time": "15 minutes",
+      "difficulty": "easy"
     },
     {
       "title": "Kanban",

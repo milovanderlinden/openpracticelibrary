@@ -3,36 +3,111 @@ title: Kanban Priorities
 template: practice.html
 lang: en
 date: '2021-10-07T10:17:30.178000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Prioritise tasks on the board before daily standup to facilitate better communication and team work
+  subtitle: Prioritise the tasks on the board before the daily stand-up, for better communication and teamwork.
   authors:
   - skriesch
+  - milovanderlinden
+  contributors:
+  - author: skriesch
+    date: '2021-10-07'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - insight
   mobiusTag: options
-  icon: /images/kanban-board.webp
-  participants: []
+  icon: /images/kanban-priorities-illustration.webp
+  jumbotronAlt: Two drawn panels, an evening panel with a moon where a person reorders the cards in a column, and a morning panel with a sun where a team looks at the column with the red card on top
+  participants:
+  - Product Owner
+  - Delivery team
+  people: 2+
+  difficulty: easy
+  time: 15 minutes
 ---
 
-## What Is
+## Introduction
 
-The team can be really diverse and you can have also introverted people.
+With Kanban Priorities, the Product Owner puts the tasks on the Kanban board in order of priority the evening before the daily stand-up. In the morning, everybody can see the most important tasks of the day, and pick up work in the right order.
 
-Agile principles can help with daily standups. Some people don't know which tasks should be taken first. Prioritizing in the evening before the next standup can help here.
+<div class="practice-example">
+<img src="/images/kanban-priorities-illustration.webp" alt="Two drawn panels, an evening panel with a moon where a person reorders the cards in a column, and a morning panel with a sun where a team looks at the column with the red card on top" loading="lazy">
+<div>
 
-## Why Do
+#### Ready for the morning
 
-Priorities of tasks can be changed daily with team meetings or finished tasks in neighbor teams. If all tasks in the Kanban board are ordered in the correct priority list in the morning, everybody can see and know the hot topics of the day. So all team members can pick up the tasks in the best possible order. That improves also the team work and the communication between all.
+In the evening, the Product Owner moves the cards into the right order. In the morning, the most urgent card is on top, and the team starts with it.
 
-## How To
+</div>
+</div>
 
-* The Product Owner is going through the Kanban board in the evening.
-* The Product Owner has got an eye on what has happened and new priorities.
-* The list of open tasks will be updated daily in the evening with the correct order of hot topics in the Kanban board.
-* Team members are up to date about latest updates of priorities in the morning.
-* Team members know about hot topics of the day and latest updates.
-* Tasks are chosen in the correct order with highest priorities.
+Teams can be very diverse, and some people are introverted. Not everyone speaks up in the stand-up to ask which task to take first. A clear order on the board answers that question for everybody.
 
-## Media
+## Why?
 
-![](/images/kanban%20color%20code.webp)
+- **Priorities change every day,** because of team meetings, or tasks that neighbouring teams have finished. If the tasks on the board are in the right order every morning, everybody knows the hot topics of the day.
+- **The right order.** Team members pick up the tasks in the best possible order, without waiting to be told.
+- **Better teamwork.** The shared view of the priorities improves teamwork, and the communication between everybody in the team.
+- **Inclusive.** People who are less likely to speak up in the stand-up still know where to start.
+
+## In practice
+
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/kanban-priorities-evening.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Review</p>
+
+In the evening, the Product Owner goes over the board.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-priorities-reorder.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Reorder</p>
+
+The open tasks are put in order of priority.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-priorities-morning.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Stand-up</p>
+
+The team sees the new order in the morning.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-priorities-pick.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Pick</p>
+
+Team members take the highest priority first.
+
+</div>
+</div>
+
+1. **Review the board.** In the evening, the Product Owner goes through the Kanban board, and looks at what has happened during the day and what the new priorities are.
+2. **Reorder.** The Product Owner updates the list of open tasks, with the hot topics at the top.
+3. **Stand-up.** In the morning, the team members see the latest priorities, and know the hot topics of the day.
+4. **Pick the work.** Team members choose tasks in order, starting with the highest priority.
+
+<div class="practice-example">
+<img src="/images/kanban-priorities-colour-code.webp" alt="A legend of four coloured squares, red, orange, green and blue, with four, three, two and one dark bars next to them, and a board with three columns of coloured cards" loading="lazy">
+<div>
+
+#### Use a colour code
+
+Colours make the priorities visible at a glance. For example:
+
+- **Red:** expedite.
+- **Orange:** normal priority.
+- **Green:** not critical.
+- **Blue:** low priority.
+
+Agree on the colours with the team, and post the legend next to the board.
+
+</div>
+</div>
+
+## Links we love
+
+- [Kanban](/practice/kanban/) and [Kanban Picture](/practice/kanban-picture/) in the Open Practice Library
+- [Daily Standup](/practice/daily-standup/) and [Backlog Refinement](/practice/backlog-refinement/)
