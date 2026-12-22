@@ -3,122 +3,122 @@ title: Security checklist
 template: practice.html
 lang: en
 date: '2021-04-24T00:19:05.345000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: 'Shift left security by running through a checklist during code review. '
+  subtitle: Shift left security by running through a checklist during code review.
   authors:
   - ladynerd
+  - milovanderlinden
+  contributors:
+  - author: ladynerd
+    date: '2021-04-24'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - learn
+  - delivery
   mobiusTag: delivery
-  icon: /images/glenn-carstens-peters-rlw-uc03gwc-unsplash.webp
-  participants: []
+  icon: /images/security-checklist-illustration.webp
+  jumbotronAlt: A drawn code editor window with coloured lines of code, next to a checklist with four ticked boxes and one empty one; a green shield with a tick sits between them
+  people: 2+
+  time: A few minutes per code review
+  difficulty: easy
+  participants:
+  - Code author
+  - Reviewers
+  - Testers
 ---
 
-## What Is
+## Introduction
 
-This Security Checklist from the team at [SafeStack.io](https://safestack.io) was created to improve security culture in dev teams and help them consistently check their code for common security risks. 
+The security checklist helps development teams check their code for common security risks, every time, as part of their [code review](/practice/code-review/). The team at [SafeStack](https://safestack.io) created it to improve the security culture in development teams.
 
-The earlier that vulnerabilities are discovered, the cheaper and easier they are to fix. The tool is intended for use as part of a software team’s code review process to improve security posture, and the quality of the code they release.
+The earlier you find a vulnerability, the cheaper and easier it is to fix. Running through the checklist during code review moves security "to the left": into everyday work, instead of a check at the end.
 
-### Introducing the Security Checklist
+The checklist has three phases: before the code is pushed, during the review, and before the review is marked complete.
 
-* Identify a core group of people who are enthusiastic about improving their code review culture. 
-* Start with a single system and expand incrementally. 
-* Identify key quality metrics and measure them. 
-* Integrate the checklist directly into your build-test-release workflow.
+## Why?
 
-The security checklist has three phases 
+- **Consistent security habits:** the team applies secure coding practices every time, not only when someone remembers.
+- **Better code review culture:** security becomes a normal part of reviewing code, and of the quality the team delivers.
+- **A starting point:** it is a good first step towards building security into the development process. Adapt it to your own practice.
 
-* Before code is pushed
-* During the code review 
-* Before the code review is marked complete
+It is not complete. It isn't meant as a teaching tool on its own, a way to hold people accountable, or a full guide to secure development.
 
-### Code Review Security Checklist
+## In practice
 
-#### Before pushing code to the team repository
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/security-checklist-push.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Before pushing</p>
 
-* Have all secrets been removed from the committed code?
+The author removes all secrets.
 
-  * Yes/No
+</div>
+<div class="practice-stage">
+<img src="/images/security-checklist-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">During review</p>
 
-#### Before completing the code review
+Reviewers and testers check the code.
 
-* Have unresolved risks been raised and documented?
+</div>
+<div class="practice-stage">
+<img src="/images/security-checklist-complete.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Before completing</p>
 
-  * Yes/No
+Open risks are raised and logged.
 
-#### During a review of the code (with author, reviewers, tester)
+</div>
+</div>
 
-* Have the right people been engaged to review the code?
+### Introduce it step by step
 
-  * Yes/No
-* Is the purpose of the change stated and understood by the reviewers?
+<div class="practice-steps">
 
-  * Yes/No
-* Is there debug functionality in the code?
+1. **Find enthusiasts.** Start with a core group of people who want to improve their code review culture.
+2. **Start small.** Begin with a single system, and expand step by step.
+3. **Measure.** Choose a few key quality metrics, and track them.
+4. **Build it in.** Add the checklist to your code review requests as a template, and set up the review tools to require it. Printed copies near the team's desks can help too.
 
-  * No
-  * Yes, and it can only run in test environments.
-* Is user-supplied data:
+</div>
 
-  * Validated before it is used or stored? 
-  * Escaped when it is passed to an interpreter?
-* Do log entries:
+### The checklist
 
-  * Cover all key events and states?
-  * Include enough information to uniquely identify the event?
-  * Exclude secrets and customers’ PII?
-* For frameworks, libraries, tools and other dependencies:
+**Before pushing code to the team repository** (the author):
 
-  * Are they being used effectively?
-  * Have new dependencies been vetted?
-  * Are they up-to-date?
-* Do response messages:
+- Have all secrets, such as real passwords, keys and tokens, been removed from the committed code?
 
-  * Make use of appropriate status codes? 
-  * Exclude information that should remain internal to the
-    system?
-  * Limit information to the correct level of authorization?
-* To testers:
+**During the review** (any reviewer other than the author, and testers):
 
-  * Is the test coverage sufficient?
-  * Are misuse cases represented?
+- Have the right people been asked to review the code?
+- Is the purpose of the change stated, and do the reviewers understand it?
+- Is there debug functionality in the code? If so, can it only run in test environments?
+- Is data supplied by users validated before it is used or stored, and escaped when it is passed to an interpreter?
+- Do log entries cover all key events and states, include enough information to identify each event, and leave out secrets and customers' personal data?
+- Are frameworks, libraries, tools and other dependencies used well, vetted when new, and up to date?
+- Do responses use the right status codes, leave out information that should stay internal, and limit information to the right level of authorization?
+- For testers: is the test coverage sufficient, and are misuse cases covered?
 
-See the [Code Review Security Checklist Implementation Manual](https://academy.safestack.io/wp-content/uploads/2022/03/secure_code_checklist_and_implementation_guide.pdf) for details.
+**Before completing the review:**
 
-## Why Do
+- Have risks that this review cannot fix been raised with the team, and logged somewhere they will be reviewed?
 
-Improve code review culture by consistently applying secure coding practices. 
+<div class="practice-example">
+<img src="/images/security-checklist-in-review.webp" alt="A drawn code editor window next to a checklist with seven boxes, five of them ticked" loading="lazy">
+<div class="practice-example__body">
 
-It is a good starting point for building better security practices in to the software development process. Additions and modifications to fit local practice are encouraged.
+### Change it to fit your team
 
-It is not comprehensive. It is not intended as a standalone teaching tool, an accountability mechanism, or as a complete guide to secure development.
+Teams should adapt the checklist to their needs, but never drop a safety step just because they can't or don't want to do it. Involve the whole team in changes, and test the new version on a single system first. A good checklist is focused, brief, actionable, collaborative, tested and built into the workflow.
 
-## How To
-
-The security checklist itself can be included as a template in a code review request and the review tools configured to require its completion. It may still be helpful to have physical copies visible around teams’ workstations. 
-
-The first phase takes place before the original author shares their code with the team and consists of the author verifying they haven’t included any real passwords, keys, tokens, or other secrets in their code. 
-
-The next phase happens during review and each item may be completed by any of the reviewers besides the original author. The reviewers confirm the right people have been tagged in and that they all understand the intended change. 
-
-They then check for the presence of debug code, the handling of untrusted data and response information, the correct use of tools, and that there is sufficient log and test coverage.
-
-Finally, if the code review has raised risks beyond the scope of the review to fix, the reviewers raise the risk to their team and ensure it is logged somewhere it will be reviewed. This can also be completed by any of the reviewers.
-
-### Modifying the security checklist 
-
-Teams should modify the checklist to suit their needs. They shouldn’t remove safety steps because they are unable or unwilling to perform them. The entire team should be involved in decisions to modify the checklist, and the modified checklist tested on a single system to ensure it works as intended. Changes should result in a checklist that is focused, brief, actionable, collaborative, tested, and integrated. 
-
-Cover photo by [Glenn Carstens-Peters](https://unsplash.com/@glenncarstenspeters?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/s/photos/checklist?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
-
-## Media
-
-![](/images/photo-1484480974693-6ca0a78fb36b.webp)
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Security checklist practice with your team, customers or stakeholders.
 
-- [Book: Agile Application Security: Enabling Security in a Continuous Delivery Pipeline](https://www.amazon.com.au/Agile-Application-Security-Rich-Smith/dp/1491938846)
-- [PDF - Secure code checklist & implementation guide](https://academy.safestack.io/wp-content/uploads/2022/03/secure_code_checklist_and_implementation_guide.pdf)
+- [Secure code checklist and implementation guide](http://web.archive.org/web/20220705182446/https://academy.safestack.io/wp-content/uploads/2022/03/secure_code_checklist_and_implementation_guide.pdf) by SafeStack (archived copy, PDF)
+- [Agile Application Security](https://www.oreilly.com/library/view/agile-application-security/9781491938836/), the book by Laura Bell, Michael Brunton-Spall, Rich Smith and Jim Bird
+- [Code Review](/practice/code-review/)
+- [Threat Modeling](/practice/threat-modeling/)

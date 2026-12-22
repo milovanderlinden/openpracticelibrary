@@ -2707,14 +2707,18 @@
     },
     {
       "title": "Security checklist",
-      "subtitle": "Shift left security by running through a checklist during code review. ",
+      "subtitle": "Shift left security by running through a checklist during code review.",
       "slug": "security-checklist",
       "path": "/practice/security-checklist/",
       "mobiusTag": "delivery",
       "tags": [
-        "learn"
+        "learn",
+        "delivery"
       ],
-      "icon": "/images/glenn-carstens-peters-rlw-uc03gwc-unsplash.webp"
+      "icon": "/images/security-checklist-illustration.webp",
+      "people": "2+",
+      "time": "A few minutes per code review",
+      "difficulty": "easy"
     },
     {
       "title": "Service Blueprint",
