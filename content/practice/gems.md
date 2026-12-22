@@ -112,37 +112,31 @@ Update the scorecard every week or sprint.
 </div>
 </div>
 
-### 1. Set a goal
+<div class="practice-steps">
 
-The goal must be relevant, and something the individual or team can influence. Make sure everyone understands why you want to reach it. Dream big: imagine the future. What do you want to see, hear, feel and do? The goal doesn't need measures yet. For example:
+1. **Set a goal.** The goal must be relevant, and something the individual or team can influence. Make sure everyone understands why you want to reach it. Dream big: imagine the future. What do you want to see, hear, feel and do? The goal doesn't need measures yet. For example:
 
-- increase the number of active users per month;
-- increase the revenue per customer;
-- improve the quality of the time spent with my children;
-- exercise more, to improve fitness and mental health.
+   - increase the number of active users per month;
+   - increase the revenue per customer;
+   - improve the quality of the time spent with my children;
+   - exercise more, to improve fitness and mental health.
 
-### 2. Think of experiments
+2. **Think of experiments.** Which experiments could you run to get closer to the goal? Practices such as [10 for 10](/practice/10-for-10/) and [Impact Mapping](/practice/impact-mapping/) help here. For example:
 
-Which experiments could you run to get closer to the goal? Practices such as [10 for 10](/practice/10-for-10/) and [Impact Mapping](/practice/impact-mapping/) help here. For example:
+   - **Goal:** increase the number of active users per month.
+   - **Possible experiments:** set up a referral scheme, run an advertising campaign, make registration easier, give points or cash back for usage, and do user research to understand what stops people using the platform.
 
-- **Goal:** increase the number of active users per month.
-- **Possible experiments:** set up a referral scheme, run an advertising campaign, make registration easier, give points or cash back for usage, and do user research to understand what stops people using the platform.
+3. **Sort your experiments.** Sort your ideas by impact and effort, for example with the [Impact & Effort Prioritization (Matrix)](/practice/impact-effort-prioritization-matrix/). How confident are you that you can carry out each experiment? If you set GEMs as a team, discuss this, and use a Fist to Five vote ([Confidence Voting](/practice/confidence-voting/)) or even [Dissent Cards](/practice/dissent-cards/) to choose the best options. There is no right or wrong: it's about choosing which experiments to run first.
 
-### 3. Sort your experiments
+4. **Define the measures.** Ask: how will we measure this? How will we know our actions were successful? As with any good experiment, you need to know what you're looking for, and how and when you'll collect the data. For example:
 
-Sort your ideas by impact and effort, for example with the [Impact & Effort Prioritization (Matrix)](/practice/impact-effort-prioritization-matrix/). How confident are you that you can carry out each experiment? If you set GEMs as a team, discuss this, and use a Fist to Five vote ([Confidence Voting](/practice/confidence-voting/)) or even [Dissent Cards](/practice/dissent-cards/) to choose the best options. There is no right or wrong: it's about choosing which experiments to run first.
+   - **Goal:** increase the number of active users per month.
+   - **Experiments:** set up a referral scheme, run an advertising campaign, make registration easier, give points or cash back for usage, and do user research.
+   - **Measures:** an average of two new referred users per quarter; sign-up time 30% shorter on average; 3 more transactions per user per month on average after introducing reward points; NPS 5 points higher for existing customers within 3 weeks of the changes recommended by the user research.
 
-### 4. Define the measures
+5. **Keep score.** Update the scorecard every week, at the end of each sprint, or after another short, logical period. Kathy Keating's original blog post has a template for tracking.
 
-Ask: how will we measure this? How will we know our actions were successful? As with any good experiment, you need to know what you're looking for, and how and when you'll collect the data. For example:
-
-- **Goal:** increase the number of active users per month.
-- **Experiments:** set up a referral scheme, run an advertising campaign, make registration easier, give points or cash back for usage, and do user research.
-- **Measures:** an average of two new referred users per quarter; sign-up time 30% shorter on average; 3 more transactions per user per month on average after introducing reward points; NPS 5 points higher for existing customers within 3 weeks of the changes recommended by the user research.
-
-### 5. Keep score
-
-Update the scorecard every week, at the end of each sprint, or after another short, logical period. Kathy Keating's original blog post has a template for tracking.
+</div>
 
 ## Links we love
 
