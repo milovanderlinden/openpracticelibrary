@@ -1219,14 +1219,14 @@
     },
     {
       "title": "Generative AI Cost Equation",
-      "subtitle": "Validate viability by calculating cost of AI tooling, adaptation, and supervision compared with manual efforts. ",
+      "subtitle": "Validate viability by calculating cost of AI tooling, adaptation, and supervision compared with manual efforts.",
       "slug": "generative-ai-cost-equation",
       "path": "/practice/generative-ai-cost-equation/",
       "mobiusTag": "discovery",
       "tags": [
         "validate"
       ],
-      "icon": "/images/genai-cost-ecuation.webp",
+      "icon": "/images/generative-ai-cost-equation-illustration.webp",
       "people": "2+",
       "difficulty": "moderate"
     },

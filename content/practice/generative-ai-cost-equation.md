@@ -3,125 +3,135 @@ title: Generative AI Cost Equation
 template: practice.html
 lang: en
 date: '2026-01-09T16:07:06.541000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: 'Validate viability by calculating cost of AI tooling, adaptation, and supervision compared with manual efforts. '
+  subtitle: 'Validate viability by calculating cost of AI tooling, adaptation, and supervision compared with manual efforts.'
   authors:
   - moimero
+  - milovanderlinden
+  contributors:
+  - author: moimero
+    date: '2026-01-09'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - validate
   mobiusTag: discovery
-  icon: /images/genai-cost-ecuation.webp
+  icon: /images/generative-ai-cost-equation-illustration.webp
+  jumbotronAlt: A drawn balance. On the left, three stacked blocks with a cloud, a gear and a magnifying glass. On the right, a person with papers and an hourglass. Above the balance, a warning triangle
   people: 2+
   difficulty: moderate
-  participants: []
+  participants:
+  - Process owner
+  - Finance
+  - Tech lead or AI engineer
+  - Subject matter experts
+  - Sponsor
 ---
 
-## What Is
+## Introduction
 
-T﻿his strategic framework was created by George Westerman, a Research Scientist in the MIT Initiative on the Digital Economy. It is used to determine if automating a specific task with generative AI is economically and practically viable compared to an existing manual process.
+Before you automate a task with generative AI, check that it pays off. The Generative AI Cost Equation is a short sum that answers this question. George Westerman, a research scientist at the MIT Initiative on the Digital Economy, made it.
 
-The equation evaluates viability by comparing the total costs of the AI implementation against the **Cost of the Manual Process** (the status quo). For an initiative to be sensible, the following condition should generally be met:
+The equation puts the AI solution on one side of a balance and the task as it is done today on the other:
 
-**(Cost of Using AI + Cost of Adaptation + Cost of Detecting and Fixing Errors) < Cost of Manual Process**
+**Cost of using AI + Cost of adaptation + Cost of detecting and fixing errors < Cost of the manual process**
 
-The three main cost components are defined as:
+<div class="practice-example">
+<img src="/images/generative-ai-cost-equation-balance.webp" alt="A drawn balance. On the left, three stacked blocks with a cloud, a gear and a magnifying glass. On the right, a person with a stack of papers and an hourglass" loading="lazy">
+<div>
 
-<ol>
-<li><strong>Cost of Using AI:</strong> The direct expenses involved in accessing the technology, such as API usage fees, subscriptions to providers (e.g., OpenAI, Azure), or the computing power required to run open-source models.</li>
-<li><strong>Cost of Adaptation:</strong> The investment of time, resources, and specialized expertise required to fine-tune or adapt the model to achieve the specific level of accuracy needed for the task.</li>
-<li><strong>Cost of Detecting and Fixing Errors:</strong> The cost of the necessary supervision process—often involving a "<a href="/practice/human-in-the-loop/">human-in-the-loop</a>" to review AI outputs and correct mistakes, acknowledging that generative AI is not perfect and can produce hallucinations</li>
-</ol>
+#### Three costs on the AI side
 
-## Why Do
+- **Cost of using AI** (the cloud): what you pay for the technology, such as API fees per token, subscriptions, or the servers to run an open model yourself.
+- **Cost of adaptation** (the gear): the time and expertise needed to make the model good enough for this task, such as prompt engineering, fine-tuning or retrieval-augmented generation (RAG).
+- **Cost of detecting and fixing errors** (the magnifying glass): generative AI makes mistakes and can hallucinate. Someone must check the output and correct it, often a [human in the loop](/practice/human-in-the-loop/).
 
-You should perform this practice to **validate the economic and practical viability** of a project before investing resources. Specifically, it helps you:
+On the other side is the manual process: people's time and the work they do today.
 
-• **Determine Economic Sense:** It ensures that the total investment in AI (usage fees + fine-tuning + human supervision) is actually lower than the **"Cost of the Manual Process"** (the status quo). It prevents you from spending more on automation than you save on labor,.
+</div>
+</div>
 
-• **Avoid the "Hype" Trap:** It provides a disciplined framework to look past the excitement of new technology. Instead of implementing AI just because it is trendy, this equation forces you to analyze if it truly solves a business problem efficiently.
+A separate check comes after the sum: the **cost of an error** that nobody catches.
 
-• **Uncover Hidden Costs:** It highlights costs that are often overlooked, specifically the **"Cost of Adaptation"** (hiring experts to fine-tune models) and the **"Cost of Detecting and Fixing Errors"** (the human time required to review AI outputs), which can be significant,.
+## Why?
 
-• **Assess Risk ("Cost of an Error"):** It compels you to evaluate the consequences of an AI hallucination. If the **"Cost of an Error"** is too high (e.g., a wrong medical diagnosis or a legal liability), the initiative may not be viable regardless of the implementation costs,.
+New technology is exciting, and it is easy to start an AI project because it is in fashion. The equation makes you check whether it solves a real problem at a lower cost.
 
-## How To
+- **It shows whether the project makes economic sense.** You spend less on the AI than you save on manual work.
+- **It brings hidden costs to light.** Adaptation and review are easy to overlook, but they can be large. If checking the output takes as long as doing the work, there is nothing to gain.
+- **It makes you think about risk.** Some mistakes are cheap and some are not.
 
-Phase 1: Establish the Baseline
+<div class="practice-example">
+<img src="/images/generative-ai-cost-equation-risk.webp" alt="Two cards. On the left, an envelope with a green tick. On the right, a medical cross with a red cross" loading="lazy">
+<div>
 
-**Step 1: Calculate the "Cost of the Manual Process"** Before looking at the technology, you must quantify the *status quo*.
+#### The cost of an error
 
-• **Action:** Determine exactly how much it costs to perform the task the way it is done today "by habit". This includes employee hours, salaries, and overhead associated with the manual workflow.
+A slightly clumsy marketing email (the envelope) costs little. A wrong medical diagnosis (the cross) or a legal mistake can cost far more than all the money you saved.
 
-• **Key Roles:**
+When the cost of an error is too high, the project is not viable, however low the other costs are.
 
-    ◦ **Process Owner/Business Analyst:** To map the current workflow and measure the time currently spent.
+</div>
+</div>
 
-    ◦ **Finance/HR:** To provide accurate data on labor costs associated with those hours.
+## In practice
 
-Phase 2: Calculate the "Cost of Executing" with AI
+Work through the steps with the people who know each cost. Use real figures where you have them and careful estimates where you do not.
 
-**Step 2: Determine the "Cost of Using AI"** Calculate the direct expenses of the technology itself.
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/generative-ai-cost-equation-manual.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Manual cost</p>
+</div>
+<div class="practice-stage">
+<img src="/images/generative-ai-cost-equation-usage.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Using AI</p>
+</div>
+<div class="practice-stage">
+<img src="/images/generative-ai-cost-equation-adapt.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Adaptation</p>
+</div>
+<div class="practice-stage">
+<img src="/images/generative-ai-cost-equation-errors.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Fixing errors</p>
+</div>
+<div class="practice-stage">
+<img src="/images/generative-ai-cost-equation-error-risk.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Cost of an error</p>
+</div>
+<div class="practice-stage">
+<img src="/images/generative-ai-cost-equation-compare.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Compare</p>
+</div>
+</div>
 
-• **Action:** Estimate the fees for accessing the technology. This could be API usage fees (e.g., tokens), monthly subscriptions to commercial providers (like OpenAI or Microsoft Azure), or the infrastructure costs to run open-source models on your own servers,.
+### 1. Calculate the cost of the manual process
 
-• **Key Roles:**
+Start with the status quo, before you look at any technology. Work out what the task costs when it is done the way it is done today: the hours people spend, their salaries, and the overhead. A process owner or business analyst maps the current workflow and measures the time. Finance or HR provides the labour costs.
 
-    ◦ **IT Architect/Tech Lead:** To select the right model and estimate compute/API consumption.
+### 2. Estimate the cost of using AI
 
-    ◦ **Procurement:** To handle vendor subscriptions or cloud budget allocation.
+Estimate what it costs to run the technology at the volume you expect: token or API fees, subscriptions to a provider, or the infrastructure for an open model on your own servers. A tech lead or architect chooses the model and estimates the usage. Procurement handles contracts and cloud budgets.
 
-**Step 3: Estimate the "Cost of Adaptation"** Generative AI is rarely perfect "out of the box" for specialized tasks.
+### 3. Estimate the cost of adaptation
 
-• **Action:** Calculate the investment required to fine-tune the model or engineer prompts to achieve the necessary level of accuracy. This is often the "hidden" cost involving specialized expertise and time.
+Generative AI is rarely good enough out of the box for a specialised task. Estimate the effort to reach the accuracy you need through prompt engineering, fine-tuning or a RAG setup. AI engineers do the technical work. Subject matter experts provide the examples and the "ground truth" to test against.
 
-• **Key Roles:**
+### 4. Estimate the cost of detecting and fixing errors
 
-    ◦ **Data Scientists/AI Engineers:** To perform the fine-tuning or Retrieval-Augmented Generation (RAG) setup.
+You cannot automate the task and forget about it. Estimate the time people need to review the output and correct mistakes. In software, the existing code review and testing may absorb much of this cost. Reviewing legal contracts, on the other hand, may need expensive lawyer hours. Subject matter experts do the reviews, and a project manager designs the workflow so the review stays efficient.
 
-    ◦ **Subject Matter Experts (SMEs):** To provide the "ground truth" data and examples needed to train/adapt the system.
+### 5. Assess the cost of an error
 
-**Step 4: Calculate the "Cost of Detecting and Fixing Errors" (Human-in-the-loop)** Because GenAI hallucinates, you cannot simply automate and forget.
+Some errors will get past the review. Ask what happens when the AI is wrong and nobody notices. If the consequences are small, you can go on. If they are serious, stop here, however much money the project would save. Legal or compliance assesses liability and regulation, and leadership decides whether the risk fits the organisation's appetite.
 
-• **Action:** Estimate the cost of the human supervision required to review the AI's output and correct mistakes,. If reviewing the AI output takes as long as doing the work manually, the project fails this test.
+### 6. Compare and decide
 
-    ◦ *Example:* In software, existing debugging processes might absorb this cost easily. In legal contracts, this might require expensive lawyer hours.
-
-• **Key Roles:**
-
-    ◦ **SMEs/Reviewers:** To act as the "curators" validating the output.
-
-    ◦ **Project Manager:** To design the workflow that integrates this review process efficiently.
-
-Phase 3: The Risk Assessment
-
-**Step 5: Assess the "Cost of an Error"** Even with supervision, errors may slip through. This is the "Go/No-Go" gate.
-
-• **Action:** Evaluate the consequences if the AI is wrong and the humans fail to detect it.
-
-    ◦ If the cost is low (e.g., a slightly imperfect marketing email), the project can proceed.
-
-    ◦ If the cost is high (e.g., a wrong medical diagnosis or a plane crash), the project may not be viable regardless of the financial savings,.
-
-• **Key Roles:**
-
-    ◦ **Legal/Compliance Officer:** To assess liability and regulatory risk.
-
-    ◦ **Senior Leadership:** To decide if the risk appetite aligns with the organization's strategy.
-
-Phase 4: The Final Decision
-
-**Step 6: Execute the Comparison**
-
-• **Action:** Sum the costs from Steps 2, 3, and 4. Compare them to Step 1.
-
-    ◦ If **Total AI Cost < Manual Cost** AND the **Cost of an Error** is manageable, the project is a candidate for implementation.
-
-• **Key Roles:**
-
-    ◦ **Decision Maker (Sponsor):** To give the final approval based on the economic logic and risk profile.
+Add up the costs from steps 2, 3 and 4 and compare the total with step 1. If the AI side is cheaper and the cost of an error is acceptable, the task is a good candidate for generative AI. The sponsor makes the final decision. Run the equation again when prices, models or volumes change.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Generative AI Cost Equation practice with your team, customers or stakeholders.
 
-- [Find the AI Approach That Fits the Problem You’re Trying to Solve](https://hbr.org/2024/02/find-the-ai-approach-that-fits-the-problem-youre-trying-to-solve)
+- [Find the AI Approach That Fits the Problem You're Trying to Solve](https://hbr.org/2024/02/find-the-ai-approach-that-fits-the-problem-youre-trying-to-solve) by George Westerman, Sam Ransbotham and Chiara Farronato in Harvard Business Review
