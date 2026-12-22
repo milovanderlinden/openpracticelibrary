@@ -1769,15 +1769,18 @@
     },
     {
       "title": "Manage Flow",
-      "subtitle": "Optimize the processing work items",
+      "subtitle": "Optimize how work items move through the system, not how busy people are.",
       "slug": "manage-flow",
       "path": "/practice/manage-flow/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "delivery",
+        "measure"
       ],
-      "icon": "/images/pullstuckcar.webp",
+      "icon": "/images/manage-flow-illustration.webp",
       "people": "2+",
+      "time": "Ongoing",
       "difficulty": "moderate"
     },
     {

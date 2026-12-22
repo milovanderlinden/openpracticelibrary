@@ -3,55 +3,115 @@ title: Manage Flow
 template: practice.html
 lang: en
 date: '2019-10-19T09:24:08.129000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Optimize the processing work items
+  subtitle: Optimize how work items move through the system, not how busy people are.
   authors:
   - rhdojun
+  - milovanderlinden
+  contributors:
+  - author: rhdojun
+    date: '2019-10-19'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - delivery
+  - measure
   mobiusTag: foundation
-  icon: /images/pullstuckcar.webp
+  icon: /images/manage-flow-illustration.webp
+  jumbotronAlt: Drawn work items move along a track towards a green tick; one large pink item is stuck with a red exclamation mark, and three people gather below it
   difficulty: moderate
   participants:
   - Product Owner
   - Team
-  jumbotron: /images/pullstuckcar.webp
   area: foundation-culture-and-collaboration
   people: 2+
+  time: Ongoing
 ---
 
-## What Is
+## Introduction
 
-Direct the focus of optimization on work items, e.g. tasks, problems, process steps, instead of the people. That means metrics also need to focus on work items, not on people.
+Managing flow means you focus optimization on the work items, such as tasks, problems and process steps, instead of on the people. That means your metrics also measure the work items, not the people.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/manage-flow-illustration.webp" alt="Drawn work items move along a track towards a green tick; one large pink item is stuck with a red exclamation mark, and three people gather below it" loading="lazy">
+<div>
 
-Everybody already experienced a few times in their life that it is totally possible that everybody is busy to the point of being overworked but the work gets done slower and slower.
+#### Watch the work, not the workers
 
-One could ask themselves, why is that? And what is more important? Is it better that everybody is busy or would it be better if more work gets done?
+When an item gets stuck, the team gathers around the item to get it moving again, instead of everyone starting something new.
 
-Usually in comparison it should be clear the second point is much more important: work needs to get done.
+</div>
+</div>
 
-But to get there one cannot track indirect metrics like utilization of employees. Instead one needs to track work item related metrics like how long a task stays work in progress. And one needs to make visible when tasks get stuck so the team can analyse together why it got stuck and how this could be avoided the next time.
+## Why?
 
-## How To
+Most of us have seen it happen: everybody is busy, even overworked, and yet the work gets done slower and slower. Why is that? And what matters more: that everybody is busy, or that more work gets done?
+
+<div class="practice-example">
+<img src="/images/manage-flow-busy-or-done.webp" alt="Left: a gauge in the red, three people each juggling a pile of cards, and a single green tick at the end of an arrow. Right: a gauge in the green, three people each with one card, and seven green ticks at the end of the arrow" loading="lazy">
+<div>
+
+#### Busy or done?
+
+Getting work done matters most. To get there, you can't steer on indirect measures such as how busy, or "utilized", people are.
+
+- **Track the work items,** for example how long a task stays in progress.
+- **Make stuck items visible,** so the team can work out together why an item got stuck and how to avoid it next time.
+
+</div>
+</div>
+
+## In practice
+
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/manage-flow-visualise.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Visualize</p>
+
+Show the work.
+
+</div>
+<div class="practice-stage">
+<img src="/images/manage-flow-limit.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Limit</p>
+
+Cap work in progress.
+
+</div>
+<div class="practice-stage">
+<img src="/images/manage-flow-track.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Track</p>
+
+Measure the time.
+
+</div>
+<div class="practice-stage">
+<img src="/images/manage-flow-improve.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Improve</p>
+
+Change the process.
+
+</div>
+</div>
 
 Typical activities for managing flow are:
-* visualize the work people do
-* limit the work in progress (so you can see where items get stuck and have enough free resources to handle that exception in a constructive way)
-* track how quick items go through the pipeline
-* think about how to modify your process so that stuck items won't get stuck again
 
-## Media
+<div class="practice-steps">
 
-![](/images/9-2.webp)
+1. **Visualize the work.** Make the work people do visible, for example on a [Kanban](/practice/kanban/) board, so everyone sees what is in progress.
+2. **Limit work in progress.** [Limit Work in Progress](/practice/limit-work-in-progress/) so you can see where items get stuck, and have enough free capacity to handle that exception constructively.
+3. **Track how fast items move.** Measure how quickly items go through the pipeline, for example the time from start to done.
+4. **Improve the process.** Think about how to change your process so that items that got stuck won't get stuck again.
 
-![](/images/Drag-and-Drop.webp)
+</div>
+
+{{ <youtube id="SFMlu87MkYI" title="LKNA16: Don´t optimize teams - Optimize Service Delivery - Klaus Leopold" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Manage Flow practice with your team, customers or stakeholders.
 
-- [Article on agile42](https://www.agile42.com/en/blog/2015/04/09/managing-flow/)
-  {{ <youtube id="SFMlu87MkYI" title="Example projects (video)" /> }}
-- ["SnowDay2_04"](https://www.flickr.com/photos/33549575@N04/4345634020)
+- [Managing flow](https://www.agile42.com/en/blog/managing-flow) on agile42
+- [Limit Work in Progress](/practice/limit-work-in-progress/) and [Kanban](/practice/kanban/)
