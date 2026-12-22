@@ -3,47 +3,112 @@ title: V2MOMs (Vision, Values, Methods, Obstacles, & Measures)
 template: practice.html
 lang: en
 date: '2024-03-26T14:35:23.915000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: 'Enable communication of strategy, especially when you need strong top-down alignment. '
+  subtitle: Communicate strategy, especially when you need strong top-down alignment.
   authors:
   - ellie-hill
+  - milovanderlinden
+  contributors:
+  - author: ellie-hill
+    date: '2024-03-26'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - discovery
+  - foundation
+  - value
   mobiusTag: discovery
-  icon: /images/diego-ph-fiq0tet6llw-unsplash.webp
-  participants: []
+  icon: /images/v2moms-illustration.webp
+  jumbotronAlt: A drawn one-page plan with five rows, each with an icon and lines of text - an eye, a heart, rising steps with an arrow, a rock and a gauge
+  people: 3+
+  time: 2 to 4 hours per V2MOM
+  difficulty: moderate
+  participants:
+  - Leadership team
+  - Functional leaders
+  - Teams
 ---
 
-## What Is
+## Introduction
 
-V2MOMs stand for Vision, Values, Methods, Obstacles, and Measures.
+V2MOM stands for Vision, Values, Methods, Obstacles and Measures. It is a one-page plan that answers five questions: what do we want, what matters to us, how will we get there, what is in the way, and how will we know we got there?
 
-A similar framework to MSPOT, V2MOMs work well to enable communication of strategy, especially when you need really strong top-down alignment.
+The framework was created at Salesforce, where it is used to align the whole company. It is similar to [MSPOTs (Mission, Strategy, Plays, Omissions & Targets)](/practice/mspots-mission-strategy-plays-omissions-targets/), and works well when you need to communicate a strategy and need strong top-down alignment.
 
-## Why Do
+## Why?
 
-V2MOMs can bring multiple benefits to an organisation:
+A V2MOM makes clear how each piece of work ties into the overall purpose. When teams write their own vision and values, they have to work out how their work fits into the organisation as a whole.
 
-* **Enhanced Clarity of Purpose:** By creating the vision for a particular goal, an understanding is created of how individual work ties into the overall purpose.
-* **Seamless Alignment Across the Organisation:** In creating the vision and values, you are forced to see how your individual and team's work fits into the organisation as a whole.
-* **Sharper Focus on Strategic Initiatives:** Leveraging this framework is a great way to stay on top of strategic initiatives. It helps teams link their strategic initiatives into documents that can be shared across the organisation.
+Because a V2MOM fits on one page, it is easy to share across the organisation. That makes it a good way to keep strategic initiatives in view and to see where teams pull in different directions.
 
-## How To
+## In practice
 
-The process of V2MOMs: The leadership team creates V2MOM for the company, and then functional leaders create V2MOMs for their teams.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/v2moms-vision.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Vision</p>
 
-* The five items are:
+What you want to achieve
 
-  * **Vision:** Big-picture goal
-  * **Values:** Things that are important to you
-  * **Methods:** Actions needed to achieve the goal, in priority order
-  * **Obstacles:** Challenges you need to overcome to achieve the goal
-  * **Measures:** Measurable results indicating progress toward the goal
+</div>
+<div class="practice-stage">
+<img src="/images/v2moms-values.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Values</p>
 
-![](/images/untitled-1-.webp)
+The principles that guide you
+
+</div>
+<div class="practice-stage">
+<img src="/images/v2moms-methods.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Methods</p>
+
+The actions, in priority order
+
+</div>
+<div class="practice-stage">
+<img src="/images/v2moms-obstacles.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Obstacles</p>
+
+What stands in the way
+
+</div>
+<div class="practice-stage">
+<img src="/images/v2moms-measures.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Measures</p>
+
+How you know you got there
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Vision.** Describe in a sentence or two what you want to do or achieve. Keep it big-picture and inspiring.
+2. **Values.** List the principles and beliefs that help you pursue the vision. They guide decisions when choices are hard.
+3. **Methods.** List the actions and steps needed to get the job done, in priority order. Keep the list short.
+4. **Obstacles.** Name the challenges you need to overcome. Be honest: an obstacle you name is one you can plan for.
+5. **Measures.** Add measurable results that show progress toward the vision, ideally one or more for each method.
+
+</div>
+
+<div class="practice-example">
+<img src="/images/v2moms-cascade.webp" alt="A drawn plan at the top, connected by lines to three smaller plans below it, each with the same five rows of icons" loading="lazy">
+<div class="practice-example__body">
+
+### From company to teams
+
+The leadership team writes the V2MOM for the company first. Functional leaders then write V2MOMs for their own teams, so that each team's vision and methods support the company's.
+
+Share the V2MOMs openly, so everyone can see how their work connects to the rest. Review them regularly, for example every quarter, and update the measures and obstacles as you learn.
+
+</div>
+</div>
+
+To decide on the one metric that shows whether you deliver value, combine a V2MOM with the [North Star Framework](/practice/north-star-framework/).
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the V2MOMs (Vision, Values, Methods, Obstacles, & Measures) practice with your team, customers or stakeholders.
-
-- [V2MOMs Template](https://www.cascade.app/blog/the-v2mom-framework)
-- [V2MOMs template by Salesforce](https://miro.com/templates/v2mom-salesforce/)
-- [What does the V2MOMs process look like?](https://visible.vc/blog/v2mom-salesforce/)
+- [The V2MOM framework](https://www.cascade.app/blog/the-v2mom-framework) by Cascade
+- [V2MOM template by Salesforce](https://miro.com/templates/v2mom-salesforce/) on Miro
+- [What does the V2MOM process look like?](https://visible.vc/blog/v2mom-salesforce/) by Visible
