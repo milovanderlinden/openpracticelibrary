@@ -95,25 +95,25 @@ Update tools, track actions, improve.
 </div>
 </div>
 
-### 1. Pre-planning
+<div class="practice-steps">
 
-- **Share the strategic inputs:** the updated roadmaps, OKRs and prioritised backlogs, with all teams.
-- **Collect the constraints:** known risks, assumptions, issues, dependencies and constraints (RAIDs), capacity limits and unfinished work.
-- **Prepare asynchronously:** use asynchronous channels to answer questions, so everyone is ready.
+1. **Pre-planning.**
 
-### 2. Planning
+   - **Share the strategic inputs:** the updated roadmaps, OKRs and prioritised backlogs, with all teams.
+   - **Collect the constraints:** known risks, assumptions, issues, dependencies and constraints (RAIDs), capacity limits and unfinished work.
+   - **Prepare asynchronously:** use asynchronous channels to answer questions, so everyone is ready.
 
-Each team develops its plan:
+2. **Planning.** Each team develops its plan:
 
-- a team roadmap that supports the group's OKRs;
-- a prioritised backlog, covering initiatives, compliance work and business-as-usual tasks;
-- the impact on capacity, such as holidays, skill gaps and budgets.
+   - a team roadmap that supports the group's OKRs;
+   - a prioritised backlog, covering initiatives, compliance work and business-as-usual tasks;
+   - the impact on capacity, such as holidays, skill gaps and budgets.
 
-Share the draft plans with stakeholders across the portfolio and the organisation, and ask for feedback.
+   Share the draft plans with stakeholders across the portfolio and the organisation, and ask for feedback.
 
-### 3. Synchronisation
+3. **Synchronisation.** Collate the team plans in a group plan canvas, with sections for now, next and later.
 
-Collate the team plans in a group plan canvas, with sections for now, next and later.
+</div>
 
 <div class="practice-example">
 <img src="/images/group-planning-sync.webp" alt="Four circles with a team each, blue, orange, green and grey-blue, linked to a shared board in the middle. On the board, a dashed red line joins a card in one column to a card in another, with a red exclamation mark above it" loading="lazy">
@@ -128,11 +128,15 @@ Write down every action, with an owner and a date.
 </div>
 </div>
 
-### 4. Post-planning
+<div class="practice-steps" style="--step-start: 3">
 
-- Update the backlogs, the workflow tools and the RAID logs.
-- Make sure the agreed actions are completed quickly.
-- Hold a [retrospective](/practice/retrospectives/) to improve the process for the next cycle.
+4. **Post-planning.**
+
+   - Update the backlogs, the workflow tools and the RAID logs.
+   - Make sure the agreed actions are completed quickly.
+   - Hold a [retrospective](/practice/retrospectives/) to improve the process for the next cycle.
+
+</div>
 
 <div class="practice-example practice-example--wide">
 <img src="/images/OPL-remoteaf-groupplan.webp" alt="Three grey canvases. Two are titled group plan: roadmap, one with eight week columns under now, the other with four month columns under next and three quarter columns under later. The canvas in the middle, group plan: context, has sections for group complications, action target and group landscape" loading="lazy">

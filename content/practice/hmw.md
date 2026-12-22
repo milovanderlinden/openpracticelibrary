@@ -95,17 +95,15 @@ Pick questions and ideate.
 </div>
 </div>
 
-### 1. Frame the challenge
+<div class="practice-steps">
 
-The challenge, or problem statement, is critical for good results, and it can take time to get right. It should not imply a solution, and it should not be too broad ("boiling the ocean").
+1. **Frame the challenge.** The challenge, or problem statement, is critical for good results, and it can take time to get right. It should not imply a solution, and it should not be too broad ("boiling the ocean").
 
-### 2. Choose a point of view
+2. **Choose a point of view.** Look at the challenge from the point of view of the key actors, such as a user or a customer. This helps you empathise with them.
 
-Look at the challenge from the point of view of the key actors, such as a user or a customer. This helps you empathise with them.
+3. **Ask many HMW questions.** Write several "How might we…?" questions, each on its own sticky note, to dig deeper into the challenge and uncover different perspectives.
 
-### 3. Ask many HMW questions
-
-Write several "How might we…?" questions, each on its own sticky note, to dig deeper into the challenge and uncover different perspectives.
+</div>
 
 <div class="practice-example">
 <img src="/images/hmw.webp" alt="A photo of a yellow sheet with a handwritten list of HMW perspectives: amplify the good, remove the bad, explore the opposite, question the assumption, go after adjectives, identify unexpected resources, create an analogy from need or context, play against the challenge, break PoV into pieces" loading="lazy">
@@ -127,9 +125,11 @@ Write several "How might we…?" questions, each on its own sticky note, to dig 
 </div>
 </div>
 
-### 4. Choose questions and generate ideas
+<div class="practice-steps" style="--step-start: 3">
 
-Choose the questions that open the most interesting directions, and use them to generate ideas, for example in a brainstorm.
+4. **Choose questions and generate ideas.** Choose the questions that open the most interesting directions, and use them to generate ideas, for example in a brainstorm.
+
+</div>
 
 ### Combine HMW with other practices
 

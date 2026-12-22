@@ -88,23 +88,21 @@ Keep the board and update it.
 </div>
 </div>
 
-### 1. Make it safe
+<div class="practice-steps">
 
-The exercise works best when everyone is open and honest. Make sure the setting is psychologically safe, so people dare to share and discuss their hopes and fears.
+1. **Make it safe.** The exercise works best when everyone is open and honest. Make sure the setting is psychologically safe, so people dare to share and discuss their hopes and fears.
 
-### 2. Split the board
+2. **Split the board.** Divide a whiteboard or an online whiteboard into two areas, one for hopes and one for fears.
 
-Divide a whiteboard or an online whiteboard into two areas, one for hopes and one for fears.
+3. **Write hopes and fears.** Give everyone a few minutes to write their hopes and fears on sticky notes, one per note. Sentence starters help, such as "I hope…", "Success looks like…", "I want to avoid…" and "I fear…".
 
-### 3. Write hopes and fears
+4. **Place the notes.** Everyone puts their notes in the right area of the board.
 
-Give everyone a few minutes to write their hopes and fears on sticky notes, one per note. Sentence starters help, such as "I hope…", "Success looks like…", "I want to avoid…" and "I fear…".
+5. **Play back and discuss.** Read the notes out loud, discuss them, and group them into themes. See "Find the themes" below.
 
-### 4. Place the notes
+6. **Keep it and revisit.** Keep the board visible, and come back to it regularly. See "Celebrate and address" below.
 
-Everyone puts their notes in the right area of the board.
-
-### 5. Play back and discuss
+</div>
 
 <div class="practice-example">
 <img src="/images/hopes-and-fears-themes.webp" alt="The hopes and fears board with sticky notes. A white dashed line circles two hopes on the left and two fears on the right" loading="lazy">
@@ -116,8 +114,6 @@ Read the notes out loud and discuss them. Group similar notes and look for the t
 
 </div>
 </div>
-
-### 6. Keep it and revisit
 
 <div class="practice-example">
 <img src="/images/hopes-and-fears-later.webp" alt="The same board later. Three hopes have a green tick. Two fears are faded. One fear has a red exclamation mark" loading="lazy">

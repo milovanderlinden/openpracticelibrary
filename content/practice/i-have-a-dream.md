@@ -66,11 +66,15 @@ Everyone explains their dream.
 </div>
 </div>
 
-### 1. Explain
+<div class="practice-steps">
 
-Tell the team that the practice is a way to get to know each other more deeply.
+1. **Explain.** Tell the team that the practice is a way to get to know each other more deeply.
 
-### 2. Write
+2. **Write.** Every team member writes two sticky notes: a dream, and what they have done to achieve it. See "Two things on sticky notes" below.
+
+3. **Share.** When everyone has finished, each team member explains their dream and what they have done for it.
+
+</div>
 
 <div class="practice-example">
 <img src="/images/i-have-a-dream-notes.webp" alt="Two green sticky notes. On the first, a large yellow star. On the second, a dark blue staircase with a green flag at the top" loading="lazy">
@@ -85,10 +89,6 @@ Ask every team member to write two things:
 
 </div>
 </div>
-
-### 3. Share
-
-When everyone has finished, each team member explains their dream and what they have done for it.
 
 <div class="practice-example">
 <img src="/images/i-have-a-dream-open-innovation-labs-wide.webp" alt="A photo of two green sticky notes on a dark table. One says I have a dream in large letters. The other says: I have a dream that technologists look at ethics and morals as the basis for everything that's done" loading="lazy">

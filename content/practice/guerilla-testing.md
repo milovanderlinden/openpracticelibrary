@@ -95,29 +95,35 @@ And offer a small reward.
 </div>
 </div>
 
-### 1. Prepare
+<div class="practice-steps">
 
-- **Agree on what you want to learn.** As a team, list the tasks you want to test.
-- **Write scenarios.** Make the tasks easy to read, understand and follow. For example: *Scenario: you are an administrator at a company and your daily job is… Task: add the company's details and submit them.*
-- **Create a prototype.** It can be anything from low fidelity to interactive.
-- **Decide who to test with.** Agree on the number of participants and their profile. Three to five people are usually enough, because you are looking for qualitative findings.
+1. **Prepare.**
 
-### 2. Choose a place and organise
+   - **Agree on what you want to learn.** As a team, list the tasks you want to test.
+   - **Write scenarios.** Make the tasks easy to read, understand and follow. For example: *Scenario: you are an administrator at a company and your daily job is… Task: add the company's details and submit them.*
+   - **Create a prototype.** It can be anything from low fidelity to interactive.
+   - **Decide who to test with.** Agree on the number of participants and their profile. Three to five people are usually enough, because you are looking for qualitative findings.
 
-- **Find a location** where people like your users are, ideally in the setting where they would use the product. If your app is for buying coffee, test in a coffee shop.
-- **Get permission** from the venue, and make sure the staff know what you are doing.
-- **Bring something to record with,** such as a camera or a phone.
-- **Work in pairs.** Bring someone to observe and take notes, while you run the session.
+2. **Choose a place and organise.**
 
-### 3. Approach people and explain
+   - **Find a location** where people like your users are, ideally in the setting where they would use the product. If your app is for buying coffee, test in a coffee shop.
+   - **Get permission** from the venue, and make sure the staff know what you are doing.
+   - **Bring something to record with,** such as a camera or a phone.
+   - **Work in pairs.** Bring someone to observe and take notes, while you run the session.
 
-Introduce yourself and ask whether they have 10 to 20 minutes. Check that they fit the profile you are looking for, for example: how comfortable are they with technology? Which devices do they use every day, and how often?
+3. **Approach people and explain.** Introduce yourself and ask whether they have 10 to 20 minutes. Check that they fit the profile you are looking for, for example: how comfortable are they with technology? Which devices do they use every day, and how often?
 
-Explain the purpose of the test and how the results will help. Make sure they know they are not being tested: *"We are not testing you. We are testing the flow of the application. Your feedback will help us improve our product."*
+   Explain the purpose of the test and how the results will help. Make sure they know they are not being tested: *"We are not testing you. We are testing the flow of the application. Your feedback will help us improve our product."*
 
-Ask permission before you film or photograph them, and ask how you may use the recordings: *"Is it OK if we take pictures and video during the test? May we use them internally, or also externally?"*
+   Ask permission before you film or photograph them, and ask how you may use the recordings: *"Is it OK if we take pictures and video during the test? May we use them internally, or also externally?"*
 
-### 4. Observe while they think out loud
+4. **Observe while they think out loud.** Ask the participant to do the tasks and say what goes through their mind, and watch what they do. See "Think out loud" below.
+
+5. **Capture and share the insights.** Write down what you saw for each task, score it, and share the results. See "Score each task" below.
+
+6. **Thank the participants.** Thank people for their time and, if it fits, give them a small reward, such as a coffee.
+
+</div>
 
 <div class="practice-example">
 <img src="/images/guerilla-testing-think-aloud.webp" alt="A participant holding a phone, with a thought bubble showing a light bulb and a question mark. Next to them, an observer with a yellow notepad and a pen, and a camera" loading="lazy">
@@ -135,8 +141,6 @@ Watch what they do and how they respond. If they get stuck, don't give the answe
 </div>
 </div>
 
-### 5. Capture and share the insights
-
 <div class="practice-example">
 <img src="/images/guerilla-testing-results.webp" alt="A grid with three columns, one per task. Each column has five rows with a green tick, a yellow exclamation mark or a red cross, and lines of notes" loading="lazy">
 <div>
@@ -153,10 +157,6 @@ The grid shows at a glance which tasks need work. Share it, with your notes, wit
 
 </div>
 </div>
-
-### 6. Thank the participants
-
-Thank people for their time and, if it fits, give them a small reward, such as a coffee.
 
 {{ <youtube id="0YL0xoSmyZI" title="Guerilla Testing with Usability Cafe" /> }}
 

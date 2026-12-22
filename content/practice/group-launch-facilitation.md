@@ -111,16 +111,19 @@ Each session fills in one canvas. You can [download the canvases as PDFs](https:
 </div>
 </div>
 
-### 1. Define the group's context
+<div class="practice-steps">
 
-- Map the relationships: internal and external customers and stakeholders.
-- Clarify the strategic intent, the unmet needs and where demand comes from.
-- Identify dependencies and risks to the flow of work.
-- Write a purpose statement that reflects the group's "edge": what it specialises in and what makes it different.
+1. **Define the group's context.**
 
-**Outcome:** a shared understanding of the group's role in the wider organisation.
+   - Map the relationships: internal and external customers and stakeholders.
+   - Clarify the strategic intent, the unmet needs and where demand comes from.
+   - Identify dependencies and risks to the flow of work.
+   - Write a purpose statement that reflects the group's "edge": what it specialises in and what makes it different.
 
-### 2. Design the group's work
+   **Outcome:** a shared understanding of the group's role in the wider organisation.
+
+
+</div>
 
 <div class="practice-example">
 <img src="/images/group-launch-facilitation-workflow.webp" alt="Three lanes of cards flowing to the right. A blue lane with a calendar holds four yellow cards. An orange lane with a lightning bolt holds two pink cards. A dark orange lane with a rocket holds a single card near the end" loading="lazy">
@@ -139,25 +142,29 @@ Map the stages for each category, and test them with real examples from the past
 </div>
 </div>
 
-Then define how you measure success, such as customer satisfaction or flow efficiency. Agree who decides what: the executive, the leader, the team or the individual, and what support or context each needs.
+<div class="practice-steps" style="--step-start: 1">
 
-**Outcome:** one workflow for the group, with measurable goals.
+2. **Design the group's work.** Then define how you measure success, such as customer satisfaction or flow efficiency. Agree who decides what: the executive, the leader, the team or the individual, and what support or context each needs.
 
-### 3. Make group agreements
+   **Outcome:** one workflow for the group, with measurable goals.
 
-- Create a social contract together, covering values, how to resolve conflict and how people support each other.
-- Map the team structure and the handoffs between teams to find tensions.
-- Build a backlog for continuous improvement, such as skills and tooling.
+3. **Make group agreements.**
 
-**Outcome:** a culture of accountability, and a way to resolve friction between teams.
+   - Create a social contract together, covering values, how to resolve conflict and how people support each other.
+   - Map the team structure and the handoffs between teams to find tensions.
+   - Build a backlog for continuous improvement, such as skills and tooling.
 
-### 4. Streamline the meetings
+   **Outcome:** a culture of accountability, and a way to resolve friction between teams.
 
-- List the existing meetings and drop the ones that overlap.
-- Design events for prioritising, planning, managing dependencies and improving.
-- Give each event an owner and a rhythm: weekly, every two weeks, monthly, quarterly or yearly. Decide what can move to asynchronous channels.
+4. **Streamline the meetings.**
 
-**Outcome:** a lean cadence of meetings that still keeps everyone aligned.
+   - List the existing meetings and drop the ones that overlap.
+   - Design events for prioritising, planning, managing dependencies and improving.
+   - Give each event an owner and a rhythm: weekly, every two weeks, monthly, quarterly or yearly. Decide what can move to asynchronous channels.
+
+   **Outcome:** a lean cadence of meetings that still keeps everyone aligned.
+
+</div>
 
 ### Follow up
 

@@ -106,29 +106,21 @@ Work through the steps with the people who know each cost. Use real figures wher
 </div>
 </div>
 
-### 1. Calculate the cost of the manual process
+<div class="practice-steps">
 
-Start with the status quo, before you look at any technology. Work out what the task costs when it is done the way it is done today: the hours people spend, their salaries, and the overhead. A process owner or business analyst maps the current workflow and measures the time. Finance or HR provides the labour costs.
+1. **Calculate the cost of the manual process.** Start with the status quo, before you look at any technology. Work out what the task costs when it is done the way it is done today: the hours people spend, their salaries, and the overhead. A process owner or business analyst maps the current workflow and measures the time. Finance or HR provides the labour costs.
 
-### 2. Estimate the cost of using AI
+2. **Estimate the cost of using AI.** Estimate what it costs to run the technology at the volume you expect: token or API fees, subscriptions to a provider, or the infrastructure for an open model on your own servers. A tech lead or architect chooses the model and estimates the usage. Procurement handles contracts and cloud budgets.
 
-Estimate what it costs to run the technology at the volume you expect: token or API fees, subscriptions to a provider, or the infrastructure for an open model on your own servers. A tech lead or architect chooses the model and estimates the usage. Procurement handles contracts and cloud budgets.
+3. **Estimate the cost of adaptation.** Generative AI is rarely good enough out of the box for a specialised task. Estimate the effort to reach the accuracy you need through prompt engineering, fine-tuning or a RAG setup. AI engineers do the technical work. Subject matter experts provide the examples and the "ground truth" to test against.
 
-### 3. Estimate the cost of adaptation
+4. **Estimate the cost of detecting and fixing errors.** You cannot automate the task and forget about it. Estimate the time people need to review the output and correct mistakes. In software, the existing code review and testing may absorb much of this cost. Reviewing legal contracts, on the other hand, may need expensive lawyer hours. Subject matter experts do the reviews, and a project manager designs the workflow so the review stays efficient.
 
-Generative AI is rarely good enough out of the box for a specialised task. Estimate the effort to reach the accuracy you need through prompt engineering, fine-tuning or a RAG setup. AI engineers do the technical work. Subject matter experts provide the examples and the "ground truth" to test against.
+5. **Assess the cost of an error.** Some errors will get past the review. Ask what happens when the AI is wrong and nobody notices. If the consequences are small, you can go on. If they are serious, stop here, however much money the project would save. Legal or compliance assesses liability and regulation, and leadership decides whether the risk fits the organisation's appetite.
 
-### 4. Estimate the cost of detecting and fixing errors
+6. **Compare and decide.** Add up the costs from steps 2, 3 and 4 and compare the total with step 1. If the AI side is cheaper and the cost of an error is acceptable, the task is a good candidate for generative AI. The sponsor makes the final decision. Run the equation again when prices, models or volumes change.
 
-You cannot automate the task and forget about it. Estimate the time people need to review the output and correct mistakes. In software, the existing code review and testing may absorb much of this cost. Reviewing legal contracts, on the other hand, may need expensive lawyer hours. Subject matter experts do the reviews, and a project manager designs the workflow so the review stays efficient.
-
-### 5. Assess the cost of an error
-
-Some errors will get past the review. Ask what happens when the AI is wrong and nobody notices. If the consequences are small, you can go on. If they are serious, stop here, however much money the project would save. Legal or compliance assesses liability and regulation, and leadership decides whether the risk fits the organisation's appetite.
-
-### 6. Compare and decide
-
-Add up the costs from steps 2, 3 and 4 and compare the total with step 1. If the AI side is cheaper and the cost of an error is acceptable, the task is a good candidate for generative AI. The sponsor makes the final decision. Run the equation again when prices, models or volumes change.
+</div>
 
 ## Links we love
 

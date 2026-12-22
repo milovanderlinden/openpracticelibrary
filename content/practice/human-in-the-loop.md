@@ -104,8 +104,6 @@ A living process.
 </div>
 </div>
 
-### 1. Classify workflows by risk
-
 <div class="practice-example">
 <img src="/images/human-in-the-loop-risk.webp" alt="Three rows. A high red bar chart leads to a loop with a person inside it. A medium yellow bar chart leads to a loop with a person and an eye beside it. A low green bar chart leads to a loop with a magnifying glass beside it" loading="lazy">
 <div>
@@ -121,27 +119,23 @@ Map your AI-assisted workflows into risk tiers:
 </div>
 </div>
 
-### 2. Define review gates
+<div class="practice-steps">
 
-For each workflow, decide exactly where a person must review, approve or reject the AI output before it moves on. Make these gates explicit in your process documentation and tooling, so nobody can skip them.
+1. **Classify workflows by risk.** Sort your AI-assisted workflows by how much harm an error can do, and match the level of human oversight to that risk. See "Match oversight to risk" above.
 
-There is a tension between flow and governance. Practices such as [Continuous Delivery](/practice/continuous-delivery/) and [Continuous Deployment](/practice/continuous-deployment/) rightly teach us to remove manual gates that slow delivery. HITL review gates are not a step back: they apply only where AI makes or influences decisions with real risk. For lower-risk AI tasks, rely on automated checks, [Test Automation](/practice/test-automation/), [Canary Release](/practice/canary-release/) and [Feature Flag](/practice/feature-toggles/) to keep work flowing. Keep human gates for where the cost of being wrong justifies the cost of slowing down.
+2. **Define review gates.** For each workflow, decide exactly where a person must review, approve or reject the AI output before it moves on. Make these gates explicit in your process documentation and tooling, so nobody can skip them.
 
-### 3. Give reviewers real authority
+   There is a tension between flow and governance. Practices such as [Continuous Delivery](/practice/continuous-delivery/) and [Continuous Deployment](/practice/continuous-deployment/) rightly teach us to remove manual gates that slow delivery. HITL review gates are not a step back: they apply only where AI makes or influences decisions with real risk. For lower-risk AI tasks, rely on automated checks, [Test Automation](/practice/test-automation/), [Canary Release](/practice/canary-release/) and [Feature Flag](/practice/feature-toggles/) to keep work flowing. Keep human gates for where the cost of being wrong justifies the cost of slowing down.
 
-Name the people who review, and give them the authority and the time to reject or override AI output. A review gate is meaningless if the reviewer feels pressure to rubber-stamp results, or lacks the expertise to judge them.
+3. **Give reviewers real authority.** Name the people who review, and give them the authority and the time to reject or override AI output. A review gate is meaningless if the reviewer feels pressure to rubber-stamp results, or lacks the expertise to judge them.
 
-### 4. Build on precedent to scale review
+4. **Build on precedent to scale review.** The number of AI-assisted decisions will only grow. Instead of reviewing every output from scratch, record earlier human judgements and treat them as precedent. When a reviewer approves a pattern or rejects an approach, capture the reasoning, so similar outputs can be reviewed quickly, or even automatically, in the future. This is how you scale human verification without scaling headcount.
 
-The number of AI-assisted decisions will only grow. Instead of reviewing every output from scratch, record earlier human judgements and treat them as precedent. When a reviewer approves a pattern or rejects an approach, capture the reasoning, so similar outputs can be reviewed quickly, or even automatically, in the future. This is how you scale human verification without scaling headcount.
+5. **Create feedback loops.** Give reviewers a way to report errors and patterns to the team that maintains the AI system. Track which types of errors occur, how often, and whether they decrease. Use this data to retrain models and refine prompts. Over time, these feedback loops grow into structured [Evals](/practice/evals/): systematic evaluations that measure the quality of AI output against criteria set by people, and show whether the system really gets better.
 
-### 5. Create feedback loops
+6. **Monitor and adapt.** Review your oversight model regularly. As the AI system matures and error rates change, you may be able to move some workflows from HITL to HOTL. If new kinds of failure appear, you may need to tighten oversight. The goal is a living process, not a one-time setup.
 
-Give reviewers a way to report errors and patterns to the team that maintains the AI system. Track which types of errors occur, how often, and whether they decrease. Use this data to retrain models and refine prompts. Over time, these feedback loops grow into structured [Evals](/practice/evals/): systematic evaluations that measure the quality of AI output against criteria set by people, and show whether the system really gets better.
-
-### 6. Monitor and adapt
-
-Review your oversight model regularly. As the AI system matures and error rates change, you may be able to move some workflows from HITL to HOTL. If new kinds of failure appear, you may need to tighten oversight. The goal is a living process, not a one-time setup.
+</div>
 
 ### Anti-patterns to avoid
 

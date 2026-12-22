@@ -90,27 +90,23 @@ Combine findings and suggest solutions.
 </div>
 </div>
 
-### 1. Prepare
+<div class="practice-steps">
 
-**Choose your heuristics.** Start from Nielsen and Molich's ten heuristics or Ben Shneiderman's eight golden rules of interface design. Combine them with other relevant design guidelines and with market research.
+1. **Prepare.** Choose the heuristics and the evaluators, and brief them.
 
-**Choose your evaluators carefully.** They should not be your end users. They are usually usability experts, preferably with knowledge of your product's domain. For example, someone evaluating a point-of-sale system for restaurants should understand how a restaurant works.
+   - **Choose your heuristics.** Start from Nielsen and Molich's ten heuristics or Ben Shneiderman's eight golden rules of interface design. Combine them with other relevant design guidelines and with market research.
+   - **Choose your evaluators carefully.** They should not be your end users. They are usually usability experts, preferably with knowledge of your product's domain. For example, someone evaluating a point-of-sale system for restaurants should understand how a restaurant works.
+   - **Brief the evaluators,** so they know exactly what to do and what to cover. Give every evaluator the same briefing, so you don't bias their evaluation. You can ask them to focus on certain tasks, or let them choose tasks based on their experience.
 
-**Brief the evaluators,** so they know exactly what to do and what to cover. Give every evaluator the same briefing, so you don't bias their evaluation. You can ask them to focus on certain tasks, or let them choose tasks based on their experience.
+2. **First pass: explore.** The first pass usually takes around two hours, depending on the size and complexity of the product. The evaluators use the product freely, to get a feel for how it works and what it covers. Then they pick the specific elements they want to evaluate.
 
-### 2. First pass: explore
+3. **Second pass: evaluate.** In the second pass, the evaluators go through the product again and apply the heuristics to the elements they chose. They look at each element in detail and at how well it fits the overall design.
 
-The first pass usually takes around two hours, depending on the size and complexity of the product. The evaluators use the product freely, to get a feel for how it works and what it covers. Then they pick the specific elements they want to evaluate.
+   Record every problem. The evaluators can write the problems down themselves, or you can record them while they work. Ask them to be as detailed and specific as possible, and to name the heuristic that each problem breaks.
 
-### 3. Second pass: evaluate
+4. **Debrief.** Bring the evaluators together to combine their findings into one complete list of problems. Encourage them to suggest solutions, based on the heuristics. Then prioritise the problems with the team, for example by how severe they are and how often users will meet them.
 
-In the second pass, the evaluators go through the product again and apply the heuristics to the elements they chose. They look at each element in detail and at how well it fits the overall design.
-
-Record every problem. The evaluators can write the problems down themselves, or you can record them while they work. Ask them to be as detailed and specific as possible, and to name the heuristic that each problem breaks.
-
-### 4. Debrief
-
-Bring the evaluators together to combine their findings into one complete list of problems. Encourage them to suggest solutions, based on the heuristics. Then prioritise the problems with the team, for example by how severe they are and how often users will meet them.
+</div>
 
 ## Links we love
 
