@@ -1600,9 +1600,10 @@
       "tags": [
         "culture"
       ],
-      "icon": "/images/knowledge-sharing-openpracticelibrary.webp",
-      "people": "This practice is effective to team sizes of 4 or more",
-      "time": "15 minutes"
+      "icon": "/images/knowledge-sharing-illustration.webp",
+      "people": "4+",
+      "time": "15 minutes",
+      "difficulty": "easy"
     },
     {
       "title": "Leaders Eat Last",

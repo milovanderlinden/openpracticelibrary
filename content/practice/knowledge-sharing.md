@@ -3,45 +3,130 @@ title: Knowledge Sharing
 template: practice.html
 lang: en
 date: '2021-10-19T08:01:59.370000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Share what we know, and what we wish to learn.
   authors:
   - shaypeleg
+  - milovanderlinden
+  contributors:
+  - author: shaypeleg
+    date: '2021-10-19'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
   mobiusTag: foundation
-  icon: /images/knowledge-sharing-openpracticelibrary.webp
-  people: This practice is effective to team sizes of 4 or more
+  icon: /images/knowledge-sharing-illustration.webp
+  jumbotronAlt: Two drawn people facing each other, with an open book above them, a green arrow from left to right over the top, and an orange arrow back from right to left under them past a light bulb
+  people: 4+
   time: 15 minutes
-  participants: []
+  difficulty: easy
+  participants:
+  - Team members
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-This is a tool for a team to collect topics: What we know, what we want to learn, and then prioritise among possible knowledge sharing topics.
+Knowledge Sharing is a simple board on which a team collects what its members know and can share, and what they want to learn. The team then prioritises the topics, and picks the next one to share in a session.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/knowledge-sharing-illustration.webp" alt="Two drawn people facing each other, with an open book above them, a green arrow from left to right over the top, and an orange arrow back from right to left under them past a light bulb" loading="lazy">
+<div>
 
-This is a practical way to quickly gather knowledge among the team and gauge what the team knows and where are the knowledge gaps other team members can fill. Done regularly, this will help the team to gain knowledge and create an open culture.
+#### Give and take
 
-## How To
+Everybody in a team knows something that others want to learn. The board makes this visible, so team members can fill each other's knowledge gaps.
 
-***Individually/asynchronous*** 
+</div>
+</div>
 
-<ol>
-<li>Select a column, fill in your name on top</li>
-<li>At the top section of your space, fill in sticky notes for topics you wish to share, can teach or recently learned about, worth sharing.</li>
-<li>At the bottom section of your space, fill in topics you are interested in learning more about</li>
-</ol>
+## Why?
 
-   ***During a team gathering***
-<ol>
-<li>Notice the small emoji next to your name. After each participant has added their wish list of topics they want to learn, review each topic. If you can share on the subject, please put your name+emoji on the sticker.</li>
-<li>Review the requested knowledge gaps topics, group together similar topics/stickers</li>
-<li>We will use voting to decide what will be the next topic. Each participant gets four dots to vote on a possible next topic to be shared/learned. The highest topic will be at the top of the agenda.</li>
-<li>Pull the topic to be discussed into the "next area" at the bottom of the chart. Items covered in previous sessions can be moved to the "done area".</li>
-</ol>
+- **Quick.** It is a practical way to quickly gather what the team knows.
+- **See the gaps.** It shows where the knowledge gaps are, and who in the team can fill them.
+- **Open culture.** Done regularly, it helps the team gain knowledge, and creates an open culture of learning from each other.
 
-Repeat the process. Any items that are covered or are no longer of interest can be pulled into the "discard area".
+## In practice
 
-![Knowledge Sharing board](/images/ks.webp)
+Set up a board with a column for each team member, a voting area, lanes for the next and done topics, and a discard area.
+
+<div class="practice-example">
+<img src="/images/knowledge-sharing-board.webp" alt="A drawn board with six columns, each topped by a round avatar. The upper half of each column is orange with yellow notes, the lower half light blue with white notes, some with magenta voting dots. Below are four spare voting dots, a green lane and a blue lane with white notes, and a red-orange arrow. On the right is a tall red-orange area with white notes" loading="lazy">
+<div>
+
+#### The board
+
+- **Your column** (one per team member, with an avatar or emoji on top): the orange upper part is for topics you can share; the blue lower part is for topics you want to learn.
+- **Voting dots** (magenta): four for each person.
+- **Done and next** (the green and blue lanes at the bottom): topics already covered, and topics coming up.
+- **Discard** (the red-orange area on the right): topics that are covered or no longer of interest.
+
+</div>
+</div>
+
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/knowledge-sharing-share.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Share</p>
+
+Add topics you can share.
+
+</div>
+<div class="practice-stage">
+<img src="/images/knowledge-sharing-learn.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Learn</p>
+
+Add topics you want to learn.
+
+</div>
+<div class="practice-stage">
+<img src="/images/knowledge-sharing-match.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Match</p>
+
+Put your avatar on topics you can teach.
+
+</div>
+<div class="practice-stage">
+<img src="/images/knowledge-sharing-group.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Group</p>
+
+Cluster similar topics.
+
+</div>
+<div class="practice-stage">
+<img src="/images/knowledge-sharing-vote.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Vote</p>
+
+Four dots each.
+
+</div>
+<div class="practice-stage">
+<img src="/images/knowledge-sharing-next.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Next</p>
+
+Pull the top topic into "next".
+
+</div>
+</div>
+
+### On your own, before the gathering
+
+1. **Pick a column,** and put your name or avatar on top.
+2. **Share.** In the upper part of your column, add sticky notes for topics you want to share, can teach, or recently learned about and are worth sharing.
+3. **Learn.** In the lower part, add topics you would like to learn more about.
+
+### During a team gathering
+
+4. **Match.** Go over the topics that people want to learn. If you can share something about a topic, put your name and avatar on that sticky note.
+5. **Group.** Review the requested topics, and group similar ones together.
+6. **Vote.** Each participant gets four dots to vote for the next topic to share or learn ([Dot Voting](/practice/dot-voting/)). The topic with the most votes goes to the top of the agenda.
+7. **Plan the next session.** Pull the topic into the "next" area at the bottom of the board. Move topics covered in earlier sessions to the "done" area.
+
+Repeat the process regularly. Move topics that are covered or no longer of interest to the discard area.
+
+## Links we love
+
+- [Dot Voting](/practice/dot-voting/)
+- [Lean Coffee](/practice/lean-coffee/)
