@@ -1,122 +1,141 @@
 ---
-title: MoSCow Method
+title: MoSCoW Method
 template: practice.html
 lang: en
 date: '2023-11-14T16:01:48.452000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: ' The objective of using the MoSCoW method is to prioritize and categorize requirements or features based on their importance and relevance to a project. '
+  subtitle: Agree together on what matters now, and what can wait.
   authors:
   - moimero
+  - milovanderlinden
+  contributors:
+  - author: moimero
+    date: '2023-11-14'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
   - methods
+  - options
   mobiusTag: discovery
-  icon: /images/moscow_matrix.webp
-  people: The number of people participating in a MoSCoW session can vary based on the complexity of the project, the number of stakeholders, and the level of detail required in the prioritization process.
-  time: 60 mins
+  icon: /images/moscow-method-illustration.webp
+  jumbotronAlt: A drawn square split into four coloured quadrants, dark blue, teal, orange and red, with the most sticky notes in the dark blue one and a new note being sorted in from the side
+  people: 3+, depending on the number of stakeholders and the complexity of the project
+  time: 60 minutes
   difficulty: moderate
   participants:
   - Stakeholders
+  - Product Owner or project manager
+  - Team members
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-The MoSCoW method is a prioritization technique used in project management and product development to categorize and prioritize requirements or features. The acronym "MoSCoW" represents four categories:
+The MoSCoW method is a prioritization technique, used in project management and product development, that sorts requirements or features into four categories. The name comes from their first letters: **M**ust, **S**hould, **C**ould and **W**on't.
 
-<ol>
-<li><strong>Must-haves (M):</strong> Essential requirements or features that are critical to the success of the project. These are non-negotiable and must be delivered for the project to be considered a success.</li>
-<li><strong>Should-haves (S):</strong> Important requirements or features that are not critical for the project's success but add significant value. These are prioritized after addressing must-haves.</li>
-<li><strong>Could-haves (C):</strong> Desirable requirements or features that would be nice to have but are not critical. These are considered if there is time and resources available after addressing must-haves and should-haves.</li>
-<li><strong>Won't-haves (W):</strong> Features or requirements that are explicitly out of scope for the current project. These are deferred to future phases or excluded entirely.</li>
-</ol>
+<div class="practice-example">
+<img src="/images/moscow-method-categories.webp" alt="A square of four coloured quadrants: a yellow star on dark blue, a white thumbs up on teal, a stopwatch on orange, and a red cross in a white circle on red" loading="lazy">
+<div>
 
-The MoSCoW method helps project teams and stakeholders prioritize and communicate effectively about the relative importance of different project elements. It allows for a shared understanding of priorities and aids decision-making when it comes to resource allocation and scope management. The method encourages collaboration and flexibility in adapting to changing project requirements.
+#### Four categories
 
-## Why Do
+- **Must have** (star): essential to the success of the project. Non-negotiable: without them the project fails.
+- **Should have** (thumbs up): important and adds significant value, but not critical. Next in line after the musts.
+- **Could have** (stopwatch): nice to have. Only if there is time and money left after the musts and shoulds.
+- **Won't have** (cross): explicitly out of scope for now. Deferred to a later phase, or dropped.
 
-The MoSCoW method is used for several reasons in project management and product development:
+</div>
+</div>
 
-<ol>
-<li><strong>Prioritization:</strong> The primary purpose of the MoSCoW method is to prioritize requirements or features based on their importance to the overall project or product. It helps stakeholders and team members understand what must be delivered first for the project to be successful.</li>
-<li><strong>Resource Allocation:</strong> By categorizing requirements into must-haves, should-haves, could-haves, and won't-haves, the method assists in effective resource allocation. It helps teams focus on delivering the most critical elements within the available time and resources.</li>
-<li><strong>Scope Management:</strong> MoSCoW is a valuable tool for managing project scope. It provides a structured approach to defining what is in scope (must-haves and should-haves) and what is out of scope (could-haves and won't-haves).</li>
-<li><strong>Communication:</strong> The method facilitates clear communication among project stakeholders, including team members, managers, and clients. It ensures that everyone has a shared understanding of priorities and expectations.</li>
-<li><strong>Decision-Making:</strong> MoSCoW aids decision-making by providing a framework for evaluating trade-offs between different requirements or features. It helps teams make informed decisions about where to allocate resources and effort.</li>
-<li><strong>Flexibility:</strong> The method allows for flexibility in adapting to changing project requirements. As the project progresses, priorities may shift, and the MoSCoW method provides a mechanism for adjusting the focus based on evolving needs.</li>
-<li><strong>Time Management:</strong> By identifying must-haves and should-haves, the MoSCoW method helps teams allocate time effectively to meet critical deadlines and milestones.</li>
-<li><strong>Risk Management:</strong> It contributes to risk management by ensuring that essential features are addressed early in the project. This reduces the risk of critical elements being neglected or delayed.</li>
-</ol>
+## Why?
 
-## How To
+- **A shared view of priorities.** Stakeholders and the team agree on what must be delivered first for the project to succeed, and can talk about it in the same words.
+- **Focus for time and resources.** The team spends its time and money on the most critical items first.
+- **Clear scope.** The categories draw a clear line between what is in scope and what is not, and help weigh trade-offs.
+- **Flexibility.** When priorities shift, you move items between categories instead of starting over.
+- **Less risk.** Essential features are handled early, so they are not neglected or delayed.
 
-Using the MoSCoW method involves a step-by-step process to prioritize requirements or features for a project. Here's a general guide:
+## In practice
 
-<ol>
-<li><strong>Identify Stakeholders:</strong></li>
-</ol>
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/moscow-method-stakeholders.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Gather</p>
 
-   * Gather key stakeholders, including project managers, team members, and any relevant decision-makers.
-<ol>
-<li><strong>Define Requirements:</strong></li>
-</ol>
+The key stakeholders.
 
-   * Clearly articulate and document all potential requirements or features for the project. These could be functionalities, features, or deliverables.
-<ol>
-<li><strong>Explain MoSCoW Categories:</strong></li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/moscow-method-requirements.webp" alt="" loading="lazy">
+<p class="practice-stage__label">List</p>
 
-   * Introduce the four MoSCoW categories (Must-haves, Should-haves, Could-haves, and Won't-haves) to the team. Explain the meaning and significance of each category.
-<ol>
-<li><strong>Hold a Requirements Workshop:</strong></li>
-</ol>
+All requirements.
 
-   * Facilitate a workshop or meeting with stakeholders to discuss and understand each requirement. Encourage open communication and ensure that everyone has a shared understanding of the project's goals.
-<ol>
-<li><strong>Categorize Requirements:</strong></li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/moscow-method-explain.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Explain</p>
 
-   * Ask participants to categorize each requirement into one of the MoSCoW categories based on its importance and criticality to the project's success.
-<ol>
-<li><strong>Prioritize Must-Haves:</strong></li>
-</ol>
+The four categories.
 
-   * Focus on prioritizing the Must-haves first. These are non-negotiable and represent the core elements necessary for project success.
-<ol>
-<li><strong>Discuss Should-Haves:</strong></li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/moscow-method-sort.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Sort</p>
 
-   * Once Must-haves are established, move on to the Should-haves. These are important elements that add significant value but are not critical for the project's success.
-<ol>
-<li><strong>Consider Could-Haves:</strong></li>
-</ol>
+Musts first.
 
-   * Address the Could-haves. These are desirable elements that can be considered if time and resources permit after addressing Must-haves and Should-haves.
-<ol>
-<li><strong>Identify Won't-Haves:</strong></li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/moscow-method-validate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Validate</p>
 
-   * Clearly identify and document the Won't-haves. These are features explicitly out of scope for the current project.
-<ol>
-<li><strong>Validate and Adjust:</strong></li>
-</ol>
+With stakeholders.
 
-    * Validate the prioritization with stakeholders to ensure alignment. Be prepared to make adjustments based on feedback and changing project circumstances.
-<ol>
-<li><strong>Document the MoSCoW List:</strong></li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/moscow-method-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Review</p>
 
-    * Document the final MoSCoW list, including the categorized requirements and their priorities. This document serves as a reference throughout the project.
-<ol>
-<li><strong>Review Regularly:</strong></li>
-</ol>
+As things change.
 
-    * Regularly review and update the MoSCoW list as the project progresses, priorities change, or new information becomes available.
+</div>
+</div>
 
-Remember, the MoSCoW method is a dynamic tool that can be adapted to the needs of your specific project. Regular communication and collaboration with stakeholders are crucial for its effectiveness.
+<div class="practice-steps">
+
+1. **Gather the stakeholders.** Bring together the key stakeholders: project managers, team members and the relevant decision makers.
+2. **List the requirements.** Clearly describe and document every possible requirement or feature: functionality, features or deliverables.
+3. **Explain the categories.** Introduce must, should, could and won't to the group, and what each one means.
+4. **Discuss each requirement.** In a workshop, talk through each requirement until everyone understands it and the goals of the project.
+5. **Sort the requirements.** Ask the participants to place each requirement in a category, by how important and critical it is. Work from the top down:
+   - **Musts first.** Agree on the non-negotiable core of the project.
+   - **Then the shoulds,** the items that add significant value.
+   - **Then the coulds,** which you do only if time and resources allow.
+   - **Name the won'ts.** Clearly identify and record what is out of scope this time.
+6. **Validate and adjust.** Check the result with the stakeholders to make sure everyone agrees, and adjust it based on their feedback.
+7. **Record the list.** Document the final MoSCoW list. It is your reference throughout the project.
+8. **Review it regularly.** Update the list as the project progresses, priorities change, or new information comes in.
+
+</div>
+
+<div class="practice-example">
+<img src="/images/moscow-method-illustration.webp" alt="A drawn square split into four coloured quadrants, dark blue, teal, orange and red, with the most sticky notes in the dark blue one and a new note being sorted in from the side" loading="lazy">
+<div>
+
+#### A living list
+
+The MoSCoW list is not fixed. New requirements get sorted in as they come up, and items move between categories when circumstances change. Keep talking with your stakeholders: that is what makes the method work.
+
+</div>
+</div>
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the MoSCow Method practice with your team, customers or stakeholders.
+Check out these great links which can help you dive a little deeper into running the MoSCoW Method practice with your team, customers or stakeholders.
 
-- [Miro Template and description](https://miro.com/templates/moscow-matrix/)
-- [Wikipedia](https://en.wikipedia.org/wiki/MoSCoW_method)
+- [MoSCoW matrix template](https://miro.com/templates/moscow-matrix/) on Miro
+- [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method) on Wikipedia
+- [Impact and Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/)

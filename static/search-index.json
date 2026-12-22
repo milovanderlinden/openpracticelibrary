@@ -1969,18 +1969,19 @@
       "difficulty": "easy"
     },
     {
-      "title": "MoSCow Method",
-      "subtitle": " The objective of using the MoSCoW method is to prioritize and categorize requirements or features based on their importance and relevance to a project. ",
+      "title": "MoSCoW Method",
+      "subtitle": "Agree together on what matters now, and what can wait.",
       "slug": "moscow-method",
       "path": "/practice/moscow-method/",
       "mobiusTag": "discovery",
       "tags": [
         "value",
-        "methods"
+        "methods",
+        "options"
       ],
-      "icon": "/images/moscow_matrix.webp",
-      "people": "The number of people participating in a MoSCoW session can vary based on the complexity of the project, the number of stakeholders, and the level of detail required in the prioritization process.",
-      "time": "60 mins",
+      "icon": "/images/moscow-method-illustration.webp",
+      "people": "3+, depending on the number of stakeholders and the complexity of the project",
+      "time": "60 minutes",
       "difficulty": "moderate"
     },
     {
