@@ -2439,10 +2439,13 @@
       "slug": "pmi",
       "path": "/practice/pmi/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/screenshot-2025-06-17-at-2.27.47-pm.webp",
+      "tags": [
+        "learn",
+        "insight"
+      ],
+      "icon": "/images/pmi-retro-illustration.webp",
       "people": "1+",
-      "time": "30 mins",
+      "time": "15 to 30 minutes",
       "difficulty": "easy"
     },
     {
