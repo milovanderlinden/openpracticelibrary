@@ -3326,11 +3326,12 @@
       "path": "/practice/the-art-gallery/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation"
       ],
-      "icon": "/images/abstract-art-artist-820673.webp",
+      "icon": "/images/the-art-gallery-illustration.webp",
       "people": "2+",
-      "time": "Ad Hoc",
+      "time": "Ad hoc",
       "difficulty": "easy"
     },
     {
