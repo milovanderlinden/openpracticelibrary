@@ -3372,11 +3372,13 @@
       "path": "/practice/the-matrix-of-principles/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation",
+        "insight"
       ],
-      "icon": "/images/2018-09-25-09.18.25.webp",
+      "icon": "/images/the-matrix-of-principles-illustration.webp",
       "people": "1+",
-      "time": "30 min",
+      "time": "30 minutes",
       "difficulty": "moderate"
     },
     {

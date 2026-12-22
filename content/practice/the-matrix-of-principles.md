@@ -3,57 +3,113 @@ title: The Matrix of Principles
 template: practice.html
 lang: en
 date: '2018-09-25T13:13:45.928000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: A reflection tool to capture how stakeholders understand Deming's 14 Management Principles.
   authors:
   - alexismonville
+  - milovanderlinden
+  contributors:
+  - author: alexismonville
+    date: '2018-09-25'
+  - author: milovanderlinden
+    date: '2026-12-22'
   area: foundation-culture-and-collaboration
-  icon: /images/2018-09-25-09.18.25.webp
-  jumbotron: /images/2018-09-25-09.18.25.webp
-  jumbotronAlt: 2x2 Matrix
+  icon: /images/the-matrix-of-principles-illustration.webp
+  jumbotronAlt: A drawn two-by-two matrix on a white board, with dots in four colours spread over the four quadrants
   people: 1+
-  time: 30 min
+  time: 30 minutes
   difficulty: moderate
   participants:
-  - The Team
+  - Team
+  - Facilitator
   tags:
   - culture
+  - foundation
+  - insight
   mobiusTag: foundation
 ---
 
-## What Is
+## Introduction
 
-A reflection tool to capture how the team members understand.
+The Matrix of Principles is a reflection tool. It captures how team members, or other stakeholders, understand W. Edwards Deming's 14 management principles: whether they agree with each principle, and whether it is applied in their organisation.
 
-## Why Do
+## Why?
 
-Reflecting on the management principles enables the team to share their beliefs on management, to share their views on where the organization is, and to identify areas for improvement.
+Reflecting on the management principles lets the team share their beliefs about management, share their views on where the organisation stands, and find areas to improve.
 
-## How To
+## In practice
 
-* Take a blank sheet of paper, or use a whiteboard.
+<div class="practice-example">
+<img src="/images/the-matrix-of-principles-quadrants.webp" alt="A two-by-two matrix: a horizontal axis from a red thumbs down on the left to a green thumbs up on the right, and a vertical axis from a crossed-out grey gear at the bottom to a green gear at the top. The top right quadrant is green, the top left orange, the bottom right yellow and the bottom left grey" loading="lazy">
+<div class="practice-example__body">
 
-* Draw a 2x2 matrix.
+### Reading the matrix
 
-* The horizontal axis represents your agreement with the principle. On the right, you agree; on the left, you disagree.
+- **The horizontal axis** shows whether you agree with the principle: disagree on the left, agree on the right.
+- **The vertical axis** shows whether the principle is applied in your organisation: not applied at the bottom, applied at the top.
 
-* The vertical axis represents how the principle is applied to your organization. "Applied" at the top, "not applied" at the bottom.
+Principles in the bottom right, where people agree but the organisation does not apply them, are often the best starting points for improvement.
 
-* You will now position Deming's 14 Management Principles by placing their numbers on a 2x2 matrix. Each team member uses a different color.
+</div>
+</div>
 
-* After placing each principle, the facilitator asks the outliers to explain their position.
+<div class="practice-example">
+<img src="/images/the-matrix-of-principles-whiteboard-photo.webp" alt="A whiteboard with two hand-drawn axes, and seven numbered green dots spread over the four quadrants" loading="lazy">
+<div class="practice-example__body">
 
-* The facilitator asks the group if it inspires some ideas for the team.
+### On a whiteboard
 
-You can use the tool as a self-reflection one. As a facilitator, it is useful to try the exercise first by yourself to be able to pick the principles that will most resonate with your team.
+One person's matrix: each number is one of Deming's principles, placed by agreement and by how well it is applied.
 
-## Media
+</div>
+</div>
 
-![](/images/2018-09-25-09.18.25.webp)
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/the-matrix-of-principles-draw.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Draw</p>
+
+A two-by-two matrix
+
+</div>
+<div class="practice-stage">
+<img src="/images/the-matrix-of-principles-place.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Place</p>
+
+One colour per person
+
+</div>
+<div class="practice-stage">
+<img src="/images/the-matrix-of-principles-outliers.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Explain</p>
+
+Hear the outliers
+
+</div>
+<div class="practice-stage">
+<img src="/images/the-matrix-of-principles-ideas.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Ideas</p>
+
+What can we change?
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Draw the matrix.** Take a blank sheet of paper or a whiteboard, and draw a two-by-two matrix. The horizontal axis is agreement with the principle, from disagree on the left to agree on the right. The vertical axis is how the principle is applied in your organisation, from not applied at the bottom to applied at the top.
+2. **Place the principles.** Each team member places the numbers of Deming's 14 principles on the matrix, in their own colour.
+3. **Explain the outliers.** After each principle is placed, the facilitator asks the people whose position stands out to explain it.
+4. **Look for ideas.** The facilitator asks the group whether the matrix inspires ideas for the team.
+
+</div>
+
+You can also use the matrix for self-reflection. As a facilitator, try it by yourself first, so that you can choose the principles that will resonate most with your team.
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the The Matrix of Principles practice with your team, customers or stakeholders.
+Check out these great links which can help you dive a little deeper into running the Matrix of Principles practice with your team, customers or stakeholders.
 
-- [Deming's 14 Management Principles](https://en.wikipedia.org/wiki/W._Edwards_Deming#Key_principles)
-- [Changing Your Team From The Inside](https://www.goodreads.com/book/show/40692351-changing-your-team-from-the-inside)
+- [Deming's key principles](https://en.wikipedia.org/wiki/W._Edwards_Deming#Key_principles) on Wikipedia
+- [Changing Your Team From The Inside](https://www.goodreads.com/book/show/40692351-changing-your-team-from-the-inside) by Alexis Monville
