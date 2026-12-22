@@ -1893,15 +1893,17 @@
     },
     {
       "title": "Mission Statements",
-      "subtitle": "Capture and define an inspirational purpose of an organization as the starting point of a strategy development process",
+      "subtitle": "Capture and define an inspirational purpose of an organization as the starting point of a strategy development process.",
       "slug": "mission-statements",
       "path": "/practice/mission-statements/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "foundation",
+        "value"
       ],
-      "icon": "/images/graphic-for-opl-mission-statement.webp",
-      "people": "2+ ",
+      "icon": "/images/mission-statements-illustration.webp",
+      "people": "2+",
       "time": "2-4 hours",
       "difficulty": "moderate"
     },
