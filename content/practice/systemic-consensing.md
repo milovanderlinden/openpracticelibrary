@@ -3,137 +3,162 @@ title: Systemic Consensing
 template: practice.html
 lang: en
 date: '2019-08-15T09:41:01.795000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: How to find minimal viable decisions in a group
   authors:
   - zene22
   - karstengresch
+  - milovanderlinden
+  contributors:
+  - author: zene22
+    date: '2019-08-15'
+  - author: karstengresch
+    date: '2019-08-15'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
   - ideate
   - value
   mobiusTag: foundation
-  icon: /images/20220216_180527.webp
+  icon: /images/systemic-consensing-illustration.webp
+  jumbotronAlt: A drawn board listing five coloured proposals, each with a grey bar for its resistance; the shortest bar is green and has a tick, above a row of five people
   participants:
-  - The group/team
+  - The group or team
+  - Facilitator
   area: foundation-culture-and-collaboration
   people: 3+
-  time: Quick Vote (arm gestures, scale 0-2) < 5 minutes, larger solution spaces  >= 30 minutes
+  time: A quick vote takes under 5 minutes; larger sets of options 30 minutes or more
   perspectives: []
   difficulty: moderate
 ---
 
-## What Is
+## Introduction
 
-A method helping to find the optimal decisions in groups of any size without conflict. 
+Systemic Consensing is a way for a group of any size to find the best possible decision, without conflict. It takes every voice into account, including those of quiet or reserved members.
 
-Systemic Consensing (SC) aims at the consideration of all voices of a group, including those of the reserved or silent group members. Focus are the objections of group members ("resistance") instead of their enthusiasm.
+Instead of asking who is *for* a proposal, it asks how much *resistance* each member feels. The group collects as many proposals as possible, and everyone rates their resistance to each one. The proposal with the least resistance wins. Nobody has to agree with it, or even prefer it: **consensus is reached by choosing the proposal with the least resistance.**
 
-For a defined problem, an initial proposal is given. The key question here is: "Are there any objections?". In small
-If there is no objection at all, the group easily can agree to consider the proposal as accepted. 
+Resistance shows the potential for conflict: the higher the resistance against a proposal, the less support it gets, and the more likely it is to fail. The proposal with the least resistance:
 
-The group members first develop as many suggestions as possible. 
+- causes the least dissatisfaction in the group;
+- is the easiest for everyone to accept;
+- has the least potential for conflict;
+- is therefore the most likely to work;
+- comes closest to consensus, with any number of proposals and any number of participants.
 
-After that, for each proposal its resistance is measured by the whole group. The proposals are sorted according to the resistance measurements. 
+"Consensing" is the creative process of getting as close as possible to consensus: the greatest possible agreement. It is "systemic" because the process itself leads everyone to constructive, cooperative behaviour, without relying on their goodwill. The method was developed by the Austrians Erich Visotschnig and Siegfried Schrotta, who described it in their 2005 book *Das SK-Prinzip*.
 
-Systemic Consensing does not require agreement, affirmation or even preference. **Consensus is reached by choosing the proposal with the least resistance.**
+## Why?
 
-The resistance indicates the **conflict potential**: The higher the resistance against a proposal, the higher the likeliness that it doesn't get support and might even fail.
+Group decisions are hard, and often lead to conflict. Common ways of deciding may leave potential untapped, or even lead to lose-lose outcomes:
 
-The proposal with the least resistance
+- **Decision by fatigue:** the group discusses the options until people give up in frustration, and the toughest people decide. This makes group decisions look bad, and people become less willing to take part next time.
+- **The boss decides:** someone takes charge and chooses a path, perhaps with a fist on the table. One person dominates the group, even if many are relieved the endless discussion is over.
+- **Majority vote:** the decision is formally legitimate, but valuable concerns may go unheard, and the group's full potential isn't used.
 
-* produces the least dissatisfaction in the group ...
-* is most easily accepted by all together ...
-* generates the least conflict potential
-* therefore promises most likely a viable solution of the upcoming task/problem
-* comes closest to the consensus
-* ... and with any number of suggestions
-* ... and any number of participants.
+Systemic Consensing takes a different, creative approach that avoids these drawbacks.
 
-## Further Information
+## In practice
 
-By "Consensing" we mean the creative process of finding the best possible approximation of consensus, that is, the greatest possible agreement among people. "Systemic" we call the process described here, because it systemically leads to a constructive and cooperative behavior of all parties without being dependent on their goodwill or other qualities.
+All participants should be affected by the decision to a similar degree, and have similar information about the problem. You need a flip chart or whiteboard to show the results, and for larger groups a spreadsheet that adds up the scores.
 
-"Systemic Consensing" was first developed and described by Austrians Visotschnig and Schrotta, they published 2005 a book (["Das SK Prinzip - Wie man Konflikte ohne Machtkämpfe löst"](http://www.amazon.de/SK-Prinzip-Konflikte-ohne-Machtk%C3%A4mpfe-l%C3%B6st/dp/3800070960/ref=sr_1_1?s=books&ie=UTF8&qid=1291638226&sr=1-1)) about this way of decision finding.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/systemic-consensing-question.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Question</p>
 
-There is a free ebook in German language ["Einführung in systemisches Konsensieren"](http://www.sk-prinzip.eu/wp-content/uploads/2017/05/Einführung-in-systemisches-Konsensieren.pdf).
+Not yes or no
 
-## Why Do
+</div>
+<div class="practice-stage">
+<img src="/images/systemic-consensing-collect.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Collect</p>
 
-Group decisions are difficult processes that often lead to conflicts. Standard ways of finding a decision in a group may not unveil the full potential or even lead to lose-lose situations. I've seen decision making often as argueing, debating or majority voting. What will you see in practice in general?
+Many proposals
 
-* The group discusses the individual options until individuals give up in frustration and ultimately the solution is decided by the toughest people. For the group, this process is often very frustrating and contributes to a poor image of group decisions. The willingness to engage in discussion in the future is decreasing. This means **Consensus by fatigue and is sort of decision by resignation**.
+</div>
+<div class="practice-stage">
+<img src="/images/systemic-consensing-assess.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Assess</p>
 
-* Someone in the group takes the lead and takes a path - and likes to do it with his fist on the table. While this solution means that ultimately one person dominates the entire group, many may be happy that someone saves them from the endless discussions. You can call this **the boss decides**.
+Rate resistance
 
-* The group decides on formal "majority voting" between the options. At the same time, valuable concerns may not be heard. **Though this method of decision finding is formally legitimated by the group there is the danger that the possible potential is not exhausted.**
+</div>
+<div class="practice-stage">
+<img src="/images/systemic-consensing-sum.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Evaluate</p>
 
-A completely different approach is systemic consensing, hopefully overcoming the drawbacks by a creative process.
+Least resistance
 
-## How To
+</div>
+<div class="practice-stage">
+<img src="/images/systemic-consensing-iterate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Iterate</p>
 
-The approach has a few different phases:
+If needed
 
-<ol>
-<li><strong>Determine the question for the problem that has surfaced.</strong></li>
-</ol>
+</div>
+</div>
 
-   > A group wants to make a decision that is shared by everyone involved. The group develops a question that can not be answered with yes or no. But it may also be that the question is already in the room and only needs to be formulated.
-<ol>
-<li><strong>Creative phase: Collecting solutions</strong> (for example as a brainstorming).</li>
-</ol>
+<div class="practice-steps">
 
-   > In the second phase, proposals for solutions are made, paying attention to creativity and diversity. All ideas and wishes may be brought forward and stand side by side on an equal footing. The proposed solutions are not commented and discussed in this phase. It's common to use an existing proposal and modify it just a bit.
-<ol>
-<li><strong>Assessment phase.</strong> </li>
-</ol>
+1. **Frame the question.** The group formulates a question that can't be answered with yes or no. Sometimes the question is already in the room, and only needs to be put into words.
+2. **Collect proposals.** Brainstorm solutions, with attention to creativity and variety. All ideas and wishes stand side by side as equals, and nobody comments on or discusses them yet. It's fine to take an existing proposal and change it a little. Always include a **default option**, such as "leave everything as it is" or "decide next time".
+3. **Rate the resistance.** Every member rates their resistance to every proposal, from 0 ("no resistance, I can support this") to 10 ("strong resistance, I strongly disagree"). Record the scores in a matrix.
+4. **Add up the scores.** Add the scores for each proposal. The one with the lowest total has the least resistance in the group, and is closest to consensus.
+5. **Iterate if needed.** For complex situations, repeat steps 2 to 4 until a solution has a reasonably low resistance. The facilitator asks the group what it wants to do with the results, and iterates.
 
-   > In the this phase, each solution proposal is assessed by each group member with so-called "resistance points" (R-points). Zero points means "no resistance" or "I can support this solution". The highest score to be awarded is ten and means "strong resistance" or "I strongly disagree with this proposal". The rating is recorded on a matrix.
-<ol>
-<li><strong>Evaluation Phase.</strong> </li>
-</ol>
+</div>
 
-   > Finally, the points awarded by the participants are added together for each proposed solution. The lowest score solution has the least resistance in the group and is therefore closest to consensus.
-<ol>
-<li><strong>Iterations</strong></li>
-</ol>
+<div class="practice-example">
+<img src="/images/systemic-consensing-matrix-photo.webp" alt="Photo of a hand-drawn matrix on paper: five proposals for spending 10 euros given for free, don't take the money, put it in the coffee till, distribute equally, buy an ice cream for everyone, and donate to charity, each scored by five people; the lowest total, 11 for the ice cream, is circled" loading="lazy">
+<div class="practice-example__body">
 
-   > For more complex scenarios, steps 2-4 get repeated until a solution has been found that has a reasonably low resistance score.
-   > The moderator needs to ask on a process level what the group thinks should be done with the results and then iterate.
+### Example: ten euros
 
-### Additional hints
+A training group was given a real 10 euro note, and asked to decide how to spend it. "Don't take the money" was the default option, and drew the most resistance. Buying an ice cream for everyone had the lowest total, and won.
 
-When collecting the options it is mandatory, to add a so called **default option** which is context specific. It is normally phrased as "leave everything as it is", "let's decide next time", ... 
+The surprise of real money helped the group approach the question without bias. It also showed how the method deals with unrealistic power plays, such as "give the money to me".
 
-The zero option can be considered as "limit of reasonability“. No proposal has a chance of being accepted by the group, if the rank of the zero option is lower than all others as it meant a deterioration for the group.
+</div>
+</div>
 
-**High resistance scores** (i.e. values from 8-10 on a 0-10 scale) contain the largest potential to find an optimal solution and thus should be heard. One can ask what the participant needs, so that their resistance is reduced. Often solutions are found here that lower the resistance.
-NB - as Systemic Konsensing is participatory, group members are not obliged to explain their resistance. On the other hand, a high resistance score does not mean a "veto". This assures that the decision finding process could be blocked by people following "tactical" voting strategies.
+### Tips
 
-Even if two solutions have almost equally low results, it's worth taking a closer look. Maybe one of the solutions was pushed from the outside and the other in the group. Then one could reconcile these two solutions again.
+- **The default option is the limit.** If the default option scores better than all the others, no proposal would improve things for the group, and none should be accepted.
+- **Listen to high scores.** Scores of 8 to 10 hold the biggest potential for a better solution. Ask the person what they would need for their resistance to drop; that often leads to a better proposal. People don't have to explain their resistance, though. And a high score is not a veto, so tactical voting can't block the process.
+- **Look closely at near ties.** If two proposals score almost equally low, look again. Perhaps one came from outside the group and the other from within, and the two can be combined.
+- **Prepare a vote.** Where a formal vote is required, prepare it with Systemic Consensing: the proposal you find should win a large majority.
+- **Practise first.** The method only works if everyone understands it. Do a test run with a simple question.
 
-S﻿ystemic Konsensing can also be used in situations where "democratic" voting is needed (i.e. the sum of votes counts): If you prepare the solution with Systemic Konsensing, the solution found should gain a large number of (pro-)votes.
+<div class="practice-example">
+<img src="/images/systemic-consensing-quick-vote.webp" alt="Three drawn cards: on the first, a green one, a person with arms down and no filled squares; on the second, a yellow one, a person with one arm raised and one filled square; on the third, an orange one, a person with both arms raised and two filled squares" loading="lazy">
+<div class="practice-example__body">
 
-You can also use different metrics (e.g. instead of a 0 - 10 scale use a "quick vote" with three options 0 = no resistance, 1 = I have doubts, 2 = I feel resistance, indicated by hand/arm gestures).
+### Quick vote
 
-For the process to work, it is important that the participants understand it well. This can be achieved by a test run with a simple question.
+For a fast decision, use a three-point scale with arm gestures: arms down for 0 (no resistance), one arm up for 1 (I have doubts), both arms up for 2 (I feel resistance). A quick vote takes only a few minutes.
 
-> In practice I gave a group for a training a 10 euro note asking them how to spend that money - and drive their decision with systemic concensing. I think the surprise ( - are you honest? You really give us that money? - ) helped to put the group members in a state where they could discuss the question unbiased. This also showed how unrealistic power options by a specific participant ( - give the money to me - ) are handled. 
+</div>
+</div>
 
-## Prerequisites
+<div class="practice-example">
+<img src="/images/systemic-consensing-session-photo.webp" alt="Photo of a team in a meeting room, seated around a table with laptops, while a facilitator stands by a whiteboard covered in sticky notes and a screen at the front of the room" loading="lazy">
+<div class="practice-example__body">
 
-* All participants should be affected to the more or less the same amount
-* All must have more or less the same information concerning the problem
-* Flipchart or whiteboard or the like for the visualization of the results
-* Spreadsheet for larger groups (automatic calculation)
+### In a team session
 
-## Media
+Systemic Consensing works well in a workshop, once the options are on the wall and everyone is ready to rate them.
 
-![](/images/Systemic%20Consensus%202.webp)
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Systemic Consensing practice with your team, customers or stakeholders.
 
-- [Free PDF by the inventors of this method (German language)](https://www.systemisches-konsensieren-trier.info/uploads/1/0/4/2/104259489/erich_und_volker_visotschnig_-_einf%C3%BChrung_in_systemisches_konsensieren.pdf)
-- [Amazon possibility to buy the book of the inventors of this method (German language)](http://www.amazon.de/SK-Prinzip-Konflikte-ohne-Machtk%C3%A4mpfe-l%C3%B6st/dp/3800070960/ref=sr_1_1?s=books&ie=UTF8&qid=1291638226&sr=1-1)
+- [Einführung in systemisches Konsensieren](https://web.archive.org/web/20250807161710/https://www.systemisches-konsensieren-trier.info/uploads/1/0/4/2/104259489/erich_und_volker_visotschnig_-_einf%C3%BChrung_in_systemisches_konsensieren.pdf), a free introduction by the inventors, in German (PDF, archived copy)
+- [Das SK-Prinzip: wie man Konflikte ohne Machtkämpfe löst](http://www.amazon.de/SK-Prinzip-Konflikte-ohne-Machtk%C3%A4mpfe-l%C3%B6st/dp/3800070960), the book by Visotschnig and Schrotta, in German
+- [SK-Prinzip](https://www.sk-prinzip.eu/), the website about the method, in German
