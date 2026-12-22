@@ -3,7 +3,7 @@ title: Cynefin Framework
 template: practice.html
 lang: en
 date: '2024-10-28T15:32:12.350000+00:00'
-updated: '2026-12-21'
+updated: '2026-12-22'
 extra:
   subtitle: Understand context complexity to make better decisions.
   authors:
@@ -16,13 +16,12 @@ extra:
   - author: jimmysjolund
     date: '2024-10-28'
   - author: milovanderlinden
-    date: '2026-12-21'
+    date: '2026-12-22'
   tags:
   - validate
   mobiusTag: options
-  icon: /images/cynefin-framework-illustration.webp
-  jumbotronAlt: 'Four coloured areas with wavy borders: green with two flasks for Complex, blue with a magnifier and a gear for Complicated, orange with a lightning bolt for Chaotic, and grey-blue with a checklist for Clear, around a white circle with a question mark in the middle'
-  people: 2+
+  icon: /images/cynefin-framework-header.webp
+  jumbotronAlt: 'The official Cynefin framework diagram by The Cynefin Company: Complex, Complicated, Chaotic and Clear around a centre marked A and C, with the cliff curling down between Clear and Chaotic'
   difficulty: moderate
   participants: []
 ---
@@ -34,20 +33,20 @@ The Cynefin Framework is a sense-making model, created by [Dave Snowden](https:/
 It sorts situations into five domains. On the right are the *ordered* domains, where cause and effect are known or can be found out. On the left are the *unordered* domains, where cause and effect are only clear in hindsight, or not at all.
 
 <div class="practice-example practice-example--wide">
-<img src="/images/cynefin-framework-domains.webp" alt="The Cynefin framework: four domains around a centre. Top left, green, Complex, with two flasks. Top right, blue, Complicated, with a magnifier and a gear. Bottom left, orange, Chaotic, with a lightning bolt. Bottom right, grey-blue, Clear, with a checklist. In the centre, a question mark for Confusion. A thick line at the bottom between Clear and Chaotic is the cliff" loading="lazy">
+<img src="/images/cynefin18feb2021.webp" alt="The Cynefin framework diagram of 18 February 2021. Top left, Complex: probe-sense-respond, enabling constraints, exaptive practice. Top right, Complicated: sense-analyse-respond, governing constraints, good practice. Bottom left, Chaotic: act-sense-respond, no effective constraint, novel practice. Bottom right, Clear: sense-categorise-respond, fixed constraints, best practice. In the centre, A and C for aporetic and confused. At the bottom, the line between Clear and Chaotic curls over into a cliff" loading="lazy">
 <div>
 
 #### The five domains
 
-- **Clear** (bottom right, the checklist). Cause and effect are obvious to everyone. Sense, categorise, respond: best practices and standard operating procedures work, within fixed constraints.
-- **Complicated** (top right, the magnifier). Cause and effect can be found through analysis, by experts. Sense, analyse, respond. There may be several right answers; good practice applies, within governing constraints.
-- **Complex** (top left, the flasks). Cause and effect are only clear in hindsight. Probe, sense, respond: you learn by experimenting and adapting, and practice emerges as you go, within enabling constraints.
-- **Chaotic** (bottom left, the lightning bolt). There is no clear cause and effect, and no effective constraints. Act, sense, respond: immediate action is needed to stabilise the situation, and novel practice appears.
-- **Confusion** (the question mark in the centre). It's not clear which domain applies, and more information is needed. Confusion can also be used on purpose, as *aporetic* confusion, to shake up thinking and aid innovation.
+- **Clear** (bottom right). Cause and effect are obvious to everyone. Sense, categorise, respond: best practices and standard operating procedures work, within fixed constraints.
+- **Complicated** (top right). Cause and effect can be found through analysis, by experts. Sense, analyse, respond. There may be several right answers; good practice applies, within governing constraints.
+- **Complex** (top left). Cause and effect are only clear in hindsight. Probe, sense, respond: you learn by experimenting and adapting, and practice emerges as you go, within enabling constraints. The diagram calls this *exaptive* practice: using something that exists for a new purpose.
+- **Chaotic** (bottom left). There is no clear cause and effect, and no effective constraints. Act, sense, respond: immediate action is needed to stabilise the situation, and novel practice appears.
+- **Confusion** (the centre, marked A and C). It's not clear which domain applies, and more information is needed. The C stands for *confused*. The A stands for *aporetic*: confusion used on purpose, to shake up thinking and aid innovation.
 
-The two left domains are *unordered*: cause and effect are only clear in hindsight. The two right ones are *ordered*: cause and effect can be known. The thick line at the bottom, between Clear and Chaotic, is the cliff: complacency in Clear can tip a situation over into Chaotic.
+The two left domains are *unordered*: cause and effect are only clear in hindsight. The two right ones are *ordered*: cause and effect can be known. The line at the bottom between Clear and Chaotic curls over into a cliff: complacency in Clear can tip a situation over into Chaotic.
 
-Diagram based on the Cynefin framework by Dave Snowden, [The Cynefin Company](https://thecynefin.co/).
+Diagram: [Cynefin18FEB2021](https://cynefin.io/wiki/File:Cynefin18FEB2021.png) by [The Cynefin Company](https://thecynefin.co/), from the [Cynefin Wiki](https://cynefin.io/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 </div>
 </div>
@@ -110,23 +109,10 @@ Probe to understand the situation better, then categorise it.
 </div>
 </div>
 
-### Use it with a group
-
-<div class="practice-example practice-example--wide">
-<img src="/images/cynefin-framework-workshop.webp" alt="A whiteboard divided into the four Cynefin domains, with a person on either side. Coloured sticky notes are placed in the domains, and one in the middle" loading="lazy">
-<div>
-
-#### Place the situations on the map
-
-Draw the four domains on a whiteboard. Ask everyone to write the situations, problems or pieces of work the team faces on sticky notes, and to place them where they think they belong. The most valuable part is the conversation about notes people disagree on: one person's *complicated* is another person's *complex*. Notes that nobody can place go in the middle, under Confusion, until the team has learned more. For example: *a new product for a new market* and *team morale* in Complex, *migrating the database* in Complicated, *the server room is on fire* in Chaotic, and *monthly payroll* in Clear.
-
-</div>
-</div>
-
 ### Watch out for
 
 - **Forcing everything into Clear.** Treating a complex situation as if a best practice will solve it is a common mistake.
-- **The cliff.** When success in the Clear domain turns into complacency, a situation can suddenly tip over into Chaotic. That's why the border between the two is drawn as a cliff.
+- **The cliff.** When success in the Clear domain turns into complacency, a situation can suddenly tip over into Chaotic. That's why the border between the two is drawn as a cliff, curling over at the bottom of the diagram.
 - **Analysing for ever.** In the Complex domain, more analysis won't give you the answer. Small experiments will.
 
 ## Media

@@ -1,5 +1,5 @@
 ---
-title: jimmysjolund
+title: Jimmy Sjölund
 template: author.html
 lang: en
 extra:

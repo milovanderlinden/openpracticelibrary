@@ -662,8 +662,7 @@
       "tags": [
         "validate"
       ],
-      "icon": "/images/cynefin-framework-illustration.webp",
-      "people": "2+",
+      "icon": "/images/cynefin-framework-header.webp",
       "difficulty": "moderate"
     },
     {
@@ -821,7 +820,7 @@
         "ideate",
         "insight"
       ],
-      "icon": "/images/potatoes-1585060_1920.webp",
+      "icon": "/images/dissent-cards-illustration.webp",
       "people": "3+",
       "difficulty": "moderate"
     },
@@ -834,7 +833,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/treat-docs-like-code.webp",
+      "icon": "/images/docs-as-code-illustration.webp",
       "people": "1+",
       "difficulty": "easy"
     },
@@ -847,7 +846,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/doc-review-process.webp",
+      "icon": "/images/document-review-process-illustration.webp",
       "people": "3+",
       "time": "2 weeks",
       "difficulty": "moderate"
