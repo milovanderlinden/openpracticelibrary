@@ -2850,8 +2850,12 @@
       "slug": "split-testing-a-b-testing",
       "path": "/practice/split-testing-a-b-testing/",
       "mobiusTag": "options",
-      "tags": [],
-      "icon": "/images/abtestingoriginal.webp",
+      "tags": [
+        "measure",
+        "validate",
+        "options"
+      ],
+      "icon": "/images/split-testing-illustration.webp",
       "people": "2+",
       "time": "Several days",
       "difficulty": "moderate"
