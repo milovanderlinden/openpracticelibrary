@@ -121,32 +121,33 @@ How and when do we talk?
 </div>
 </div>
 
-<div class="practice-example">
-<img src="/images/leadership-launch-lifting-our-eyes.webp" alt="Two stacked bars side by side, each in four colours with icons on the left, a compass, a gear, a wrench and weeds. The left bar, with a green tick above it, is mostly teal and blue. The right bar, with a magnifying glass above it, is mostly yellow and brown" loading="lazy">
-<div>
+<div class="practice-steps">
 
-#### 1. Lifting our eyes (90 minutes, live)
-
-Find the work that distracts leaders from enabling value creation. Discuss how you divide your time between:
-
-- **Setting direction** (the compass).
-- **Building the system** (the gear).
-- **Improving the system** (the wrench).
-- **Stuck in the weeds** (the weeds).
-
-Compare the ideal division (left) with the actual one (right), and agree on actions to close the gap.
-
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 1">
-
+1. **Lifting our eyes (90 minutes, live).** Find the work that distracts leaders from enabling value creation. Discuss how you divide your time between setting direction, building the system, improving the system and being stuck in the weeds. Compare the ideal division with the actual one, and agree on actions to close the gap.
 2. **Decision design (async, then live).** Map decisions to four levels: *executive*, *leader*, *team* and *individual*. Define what supports them, such as frameworks and escalation policies.
 3. **Measures (live).** Agree on metrics for continuous improvement, for customers, the group and the team. Stress-test the metrics, so they can't be misused.
 4. **Collaboration and the SCARF model (live).** Rank the SCARF dimensions (Status, Certainty, Autonomy, Relatedness and Fairness) to understand what motivates each team member.
 5. **Leadership behaviours (live).** Define team norms for *vibe*, *difficulty*, *growth* and *support*.
 6. **Communication channels and scheduling (live).** Agree on tools, response times and emergency procedures. Schedule recurring events, such as strategy reviews, each with a clear owner.
 
+</div>
+
+<div class="practice-example">
+<img src="/images/leadership-launch-lifting-our-eyes.webp" alt="Two stacked bars side by side, each in four colours with icons on the left, a compass, a gear, a wrench and weeds. The left bar, with a green tick above it, is mostly teal and blue. The right bar, with a magnifying glass above it, is mostly yellow and brown" loading="lazy">
+<div>
+
+#### Lifting our eyes
+
+The four ways leaders spend their time:
+
+- **Setting direction** (the compass).
+- **Building the system** (the gear).
+- **Improving the system** (the wrench).
+- **Stuck in the weeds** (the weeds).
+
+The left bar shows the ideal division, the right bar the actual one.
+
+</div>
 </div>
 
 ### After the workshops
