@@ -112,6 +112,8 @@ Thumbs up, sideways or down.
 </div>
 </div>
 
+<div class="practice-steps">
+
 1. **Write.** Ask each person to write the topics they would like to talk about, one per sticky note. Timebox this to a few minutes, ideally 3–5.
 2. **Group.** Lay out the topics, and group duplicates or similar topics.
 3. **Vote.** Use [Dot Voting](/practice/dot-voting/) to prioritise the topics.
@@ -120,6 +122,8 @@ Thumbs up, sideways or down.
    - **Thumbs up:** keep talking about this topic.
    - **Thumbs sideways:** no strong opinion either way.
    - **Thumbs down:** end the discussion and switch to the next topic.
+
+</div>
 
 Keep the board up to date. Continue until you run out of time or topics.
 

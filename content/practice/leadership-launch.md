@@ -67,8 +67,12 @@ The practice combines live workshops with asynchronous activities. Together they
 
 ### Preparation
 
+<div class="practice-steps">
+
 1. **Set up the board (async).** Prepare a digital board (for example in Miro) with sections for activities such as *Lifting our eyes* and *Decision design*. Share the pre-work, such as SCARF assessments and delegation policies, so the live sessions go faster.
 2. **Brief the team.** Explain the goals and the pre-work, for example in a recorded briefing of 15 minutes.
+
+</div>
 
 ### Key activities
 
@@ -135,11 +139,15 @@ Compare the ideal division (left) with the actual one (right), and agree on acti
 </div>
 </div>
 
-2. **Decision design** (async, then confirmed live). Map decisions to four levels: *executive*, *leader*, *team* and *individual*. Define what supports them, such as frameworks and escalation policies.
-3. **Measures** (live). Agree on metrics for continuous improvement, for customers, the group and the team. Stress-test the metrics, so they can't be misused.
-4. **Collaboration and the SCARF model** (live). Rank the SCARF dimensions (Status, Certainty, Autonomy, Relatedness and Fairness) to understand what motivates each team member.
-5. **Leadership behaviours** (live). Define team norms for *vibe*, *difficulty*, *growth* and *support*.
-6. **Communication channels and scheduling** (live). Agree on tools, response times and emergency procedures. Schedule recurring events, such as strategy reviews, each with a clear owner.
+<div class="practice-steps" style="--step-start: 1">
+
+2. **Decision design (async, then live).** Map decisions to four levels: *executive*, *leader*, *team* and *individual*. Define what supports them, such as frameworks and escalation policies.
+3. **Measures (live).** Agree on metrics for continuous improvement, for customers, the group and the team. Stress-test the metrics, so they can't be misused.
+4. **Collaboration and the SCARF model (live).** Rank the SCARF dimensions (Status, Certainty, Autonomy, Relatedness and Fairness) to understand what motivates each team member.
+5. **Leadership behaviours (live).** Define team norms for *vibe*, *difficulty*, *growth* and *support*.
+6. **Communication channels and scheduling (live).** Agree on tools, response times and emergency procedures. Schedule recurring events, such as strategy reviews, each with a clear owner.
+
+</div>
 
 ### After the workshops
 

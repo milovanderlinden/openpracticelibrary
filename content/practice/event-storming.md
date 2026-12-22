@@ -143,10 +143,14 @@ Group what belongs together, and draw the boundaries.
 </div>
 </div>
 
-1. The business team maps out the business process from the user's point of view. Start with the "happy scenario", where the user reaches their goal. For example: a student buys movie tickets online.
-2. The business team also names the data needed for the process to succeed, such as the movie name, the session time and the student discount.
-3. Once the business process is clear, the IT team joins in and adds events, data and user interfaces. This builds a shared understanding of what is needed.
-4. The architect groups objects that belong together, to find the services to build.
+<div class="practice-steps">
+
+1. **Map the business process.** The business team maps out the business process from the user's point of view. Start with the "happy scenario", where the user reaches their goal. For example: a student buys movie tickets online.
+2. **Name the data.** The business team also names the data needed for the process to succeed, such as the movie name, the session time and the student discount.
+3. **Bring in IT.** Once the business process is clear, the IT team joins in and adds events, data and user interfaces. This builds a shared understanding of what is needed.
+4. **Find the services.** The architect groups objects that belong together, to find the services to build.
+
+</div>
 
 <div class="practice-example practice-example--wide">
 <img src="/images/eventstorm.webp" alt="A photo of a long black wall, covered from end to end with hundreds of orange, yellow, blue, pink and white sticky notes in rows, with chalk lines between groups. A man stands at the right end of the wall" loading="lazy">

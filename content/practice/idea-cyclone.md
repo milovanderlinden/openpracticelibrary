@@ -106,21 +106,33 @@ Divide the participants into small teams of 4 to 5 people, and state the problem
 
 ### 1. The initial burst (15 to 20 minutes)
 
+<div class="practice-steps">
+
 1. **Generate out loud (5 to 7 minutes).** In each team, people call out ideas, in no particular order. A scribe, or each person, writes them on sticky notes. Aim for an energetic conversation and about 8 to 10 ideas per person.
-2. **Post the notes** on the team's section of the board.
+2. **Post the notes.** Put them on the team's section of the board.
 3. **Share.** A spokesperson from each team briefly presents the main themes.
+
+</div>
 
 ### 2. The deepening wave (15 to 20 minutes)
 
+<div class="practice-steps">
+
 1. **The new challenge.** The facilitator says: "Now generate a new wave of ideas. They must be completely new, not variations of what is already on the board."
 2. **Generate out loud (5 to 7 minutes).** Aim for 4 to 5 new ideas per person.
-3. **Post and share,** ideally on sticky notes of a different colour.
+3. **Post and share.** Use, ideally, sticky notes of a different colour.
+
+</div>
 
 ### 3. The unexpected twist (15 to 20 minutes)
 
+<div class="practice-steps">
+
 1. **The final challenge.** The facilitator says: "For this last round, let's push the boundaries. Think of ideas that break a rule or assumption of our project. What becomes possible if we remove a key constraint, such as budget, time or a specific technology?"
 2. **Generate out loud (5 minutes).** Aim for 2 to 3 disruptive ideas per person.
-3. **Post and share** the final ideas.
+3. **Post and share.** Put up and share the final ideas.
+
+</div>
 
 ### 4. Converge and prioritise (15 minutes)
 

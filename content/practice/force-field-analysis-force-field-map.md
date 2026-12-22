@@ -108,15 +108,19 @@ Write "forces for change" at the top left and "forces against change" at the top
 
 ### During the meeting
 
-1. Introduce the change, and explain that the goal is to judge how feasible it is.
-2. Give everyone 5 to 10 minutes to write, in silence, what drives the change. One idea per sticky note.
-3. Give everyone another 5 to 10 minutes to write what holds the change back.
-4. Draw a scale from 1 (a weak force) to 5 (a strong force). Ask everyone to score each of their notes, for and against.
-5. Put all the notes for the change on a wall. Together, group the notes that belong together, as in [Affinity Mapping](/practice/affinity-mapping/). For example, "we can't keep producing at this cost", "materials are too expensive" and "we overspend on production" form one group. Keep outliers apart.
-6. Agree on a name for each group, such as "unsustainable costs", and write it in one of the arrows on the main map. Work out the average score of the group and write it next to the name.
-7. Repeat steps 5 and 6 for the notes against the change.
-8. Add up the scores on each side and write the totals at the bottom of each side.
-9. Summarise the findings with the group, including the totals, and discuss what they mean: should the change go ahead, and which forces can you strengthen or weaken?
+<div class="practice-steps">
+
+1. **Introduce the change.** Present it, and explain that the goal is to judge how feasible it is.
+2. **Write the driving forces.** Give everyone 5 to 10 minutes to write, in silence, what drives the change. One idea per sticky note.
+3. **Write the restraining forces.** Give everyone another 5 to 10 minutes to write what holds the change back.
+4. **Score the forces.** Draw a scale from 1 (a weak force) to 5 (a strong force). Ask everyone to score each of their notes, for and against.
+5. **Group the driving forces.** Put all the notes for the change on a wall. Together, group the notes that belong together, as in [Affinity Mapping](/practice/affinity-mapping/). For example, "we can't keep producing at this cost", "materials are too expensive" and "we overspend on production" form one group. Keep outliers apart.
+6. **Name the groups.** Agree on a name for each group, such as "unsustainable costs", and write it in one of the arrows on the main map. Work out the average score of the group and write it next to the name.
+7. **Do the same for the restraining forces.** Repeat steps 5 and 6 for the notes against the change.
+8. **Add up the scores.** Add them up on each side and write the totals at the bottom of each side.
+9. **Discuss the result.** Summarise the findings with the group, including the totals, and discuss what they mean: should the change go ahead, and which forces can you strengthen or weaken?
+
+</div>
 
 <div class="practice-example practice-example--wide">
 <img src="/images/force-field-analysis-force-field-map-example.webp" alt="A finished force field map. In the middle, a hierarchical organisation chart with an arrow down to a network with a hub. Five green arrows on the left and five red arrows on the right, each with a score shown as one to five filled dots. At the bottom, a long green bar and a shorter red bar for the totals" loading="lazy">

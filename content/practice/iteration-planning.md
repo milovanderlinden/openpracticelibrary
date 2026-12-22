@@ -131,11 +131,15 @@ Concerns and risks.
 
 ### Agenda
 
+<div class="practice-steps">
+
 1. **Review.** Everyone reviews the prioritised user stories on their own.
 2. **Ask.** Each person has 5 minutes for last-minute questions.
 3. **Pick.** Each person chooses a story to own, and may work on it with others.
 4. **Share.** Each person has 5 minutes to share the stories they will complete in the next iteration, and how they relate to the priorities.
 5. **Call out gaps.** The group points out gaps and concerns.
+
+</div>
 
 ### Outputs
 

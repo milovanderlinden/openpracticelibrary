@@ -114,25 +114,37 @@ Synthesise and share.
 
 ### Prepare
 
+<div class="practice-steps">
+
 1. **Define the objective.** What are you trying to analyse or solve? Explain this clearly to the team.
-2. **Choose participants** with different perspectives or expertise on the subject.
-3. **Plan the session** at a time that suits everyone, in a room or online space that invites open discussion. Draw the four quadrants on a whiteboard or an online board.
+2. **Choose participants.** Invite people with different perspectives or expertise on the subject.
+3. **Plan the session.** Pick a time that suits everyone, in a room or online space that invites open discussion. Draw the four quadrants on a whiteboard or an online board.
+
+</div>
 
 ### Run the session
 
 Start by explaining the method and why it matters. Set ground rules: be open, respect different opinions, and don't judge.
+
+<div class="practice-steps">
 
 1. **Is.** Ask: *"What is [the subject]?"* Let people describe what they believe it definitely is. Make sure everyone is heard, and record all valid points where everyone can see them.
 2. **Is not.** Ask: *"What is [the subject] not?"* This sets boundaries and clears up misconceptions. Keep the answers about what it explicitly is not, without overlapping with *is*.
 3. **Does.** Ask: *"What does [the subject] do?"* This brings out its functions, actions and roles. Prompt the team until everything it does is covered.
 4. **Does not.** Ask: *"What does [the subject] not do?"* This shows its limitations, and misconceptions about what it can do. Encourage people to be realistic.
 
+</div>
+
 ### After the session
 
-1. **Synthesise** all points into one clear document.
-2. **Review and refine** it with the team.
-3. **Share** the final version with the team and the stakeholders.
-4. **Plan actions,** depending on the purpose of the session.
+<div class="practice-steps">
+
+1. **Synthesise.** Combine all points into one clear document.
+2. **Review and refine.** Go over the document with the team.
+3. **Share.** Send the final version with the team and the stakeholders.
+4. **Plan actions.** Decide the next steps, depending on the purpose of the session.
+
+</div>
 
 ### Facilitation tips
 

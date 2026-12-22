@@ -100,9 +100,13 @@ Each step is a separate release, and you can stop or go back after every step.
 
 ### Changing an API
 
+<div class="practice-steps">
+
 1. **Expand:** add the new endpoint or field, and keep the old one working. Mark the old one as deprecated.
 2. **Migrate:** tell the users of the API, help them move over, and measure who still uses the old version.
 3. **Contract:** when the old version is no longer used, or the agreed date has passed, remove it.
+
+</div>
 
 ### Modernising a system
 

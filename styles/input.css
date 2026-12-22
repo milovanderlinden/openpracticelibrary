@@ -309,27 +309,28 @@
   }
 
   /* Numbered steps with a circle and a connecting line */
-  .prose-opl .practice-steps ol {
+  .prose-opl .practice-steps > ol {
     @apply mb-6 max-w-3xl list-none pl-0;
-    counter-reset: step;
+    counter-reset: step var(--step-start, 0);
   }
 
-  .prose-opl .practice-steps li {
+  .prose-opl .practice-steps > ol > li {
     @apply relative mb-0 pb-5 pl-12;
     counter-increment: step;
   }
 
-  .practice-steps li::before {
+  .practice-steps > ol > li::before {
     @apply absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-primary font-bold text-white;
     content: counter(step);
   }
 
-  .practice-steps li:not(:last-child)::after {
+  .practice-steps > ol > li:not(:last-child)::after {
     @apply absolute bottom-0 left-4 top-8 w-px bg-neutral-200 dark:bg-neutral-700;
     content: "";
   }
 
-  .practice-steps li > strong:first-child {
+  .practice-steps > ol > li > strong:first-child,
+  .practice-steps > ol > li > p:first-child > strong:first-child {
     @apply block text-lg text-primary dark:text-neutral-100;
   }
 

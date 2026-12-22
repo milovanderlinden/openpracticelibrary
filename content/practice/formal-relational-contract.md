@@ -110,6 +110,8 @@ Bring everything together on one canvas, and keep iterating.
 </div>
 </div>
 
+<div class="practice-steps">
+
 1. **Social contract.** Start with a [Social Contract](/practice/social-contract/): a way to enable team autonomy and accountability. It is the foundation for feeling safe.
 2. **A foundation of trust.** Be transparent about aspirations, individual goals and concerns. Build relationships between the parties at several levels.
 3. **A shared vision and goals.** Define a vision for the ecosystem, the outcomes you want, goals, and tactical, measurable objectives. The [Start at the End](/practice/start-at-the-end/) exercise helps here.
@@ -117,6 +119,8 @@ Bring everything together on one canvas, and keep iterating.
 5. **Terms and conditions.** Align the terms and conditions with the principles: responsibilities, pricing and metrics, for example. With the foundation in place, this becomes joint problem solving instead of a negotiation.
 6. **Governance mechanisms.** Set up governance on top of the terms and conditions, for example teams for the relationship, for excellence, for sustainability and for best value. A sustainability team could, for example, handle changes in scope when reality changes.
 7. **Consolidate.** Bring everything you learned together on one canvas, for an overview. Keep iterating on each element: regularly revisit individual goals, concerns and processes, and the shared goals.
+
+</div>
 
 <div class="practice-example practice-example--wide">
 <img src="/images/formal-relational-contract-canvas.webp" alt="A canvas with four coloured party squares at the top left, five coloured bands stacked on top of each other, each with a row of sticky notes under it, and a grey signing area on the right with a contract and a green seal" loading="lazy">

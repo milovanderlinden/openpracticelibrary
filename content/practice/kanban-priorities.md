@@ -84,10 +84,14 @@ Team members take the highest priority first.
 </div>
 </div>
 
+<div class="practice-steps">
+
 1. **Review the board.** In the evening, the Product Owner goes through the Kanban board, and looks at what has happened during the day and what the new priorities are.
 2. **Reorder.** The Product Owner updates the list of open tasks, with the hot topics at the top.
 3. **Stand-up.** In the morning, the team members see the latest priorities, and know the hot topics of the day.
 4. **Pick the work.** Team members choose tasks in order, starting with the highest priority.
+
+</div>
 
 <div class="practice-example">
 <img src="/images/kanban-priorities-colour-code.webp" alt="A legend of four coloured squares, red, orange, green and blue, with four, three, two and one dark bars next to them, and a board with three columns of coloured cards" loading="lazy">

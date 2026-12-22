@@ -135,9 +135,13 @@ Vote on the top three actions, for example with [Dot voting](/practice/dot-votin
 
 ### Follow up
 
-1. **Track the actions** on a visible board, such as a Kanban board, and start with quick wins.
+<div class="practice-steps">
+
+1. **Track the actions.** Put them on a visible board, such as a Kanban board, and start with quick wins.
 2. **Update the knowledge base.** Turn the agreements into onboarding documents or team wiki pages.
 3. **Plan reflections.** Revisit the agreements every quarter, or after major changes in the teams.
+
+</div>
 
 The outcome: teams with clear workflows aligned with customers, and measurably less friction between teams.
 

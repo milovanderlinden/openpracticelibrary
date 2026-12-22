@@ -113,16 +113,24 @@ Pull the top topic into "next".
 
 ### On your own, before the gathering
 
-1. **Pick a column,** and put your name or avatar on top.
+<div class="practice-steps">
+
+1. **Pick a column.** Put your name or avatar on top.
 2. **Share.** In the upper part of your column, add sticky notes for topics you want to share, can teach, or recently learned about and are worth sharing.
 3. **Learn.** In the lower part, add topics you would like to learn more about.
 
+</div>
+
 ### During a team gathering
+
+<div class="practice-steps" style="--step-start: 3">
 
 4. **Match.** Go over the topics that people want to learn. If you can share something about a topic, put your name and avatar on that sticky note.
 5. **Group.** Review the requested topics, and group similar ones together.
 6. **Vote.** Each participant gets four dots to vote for the next topic to share or learn ([Dot Voting](/practice/dot-voting/)). The topic with the most votes goes to the top of the agenda.
 7. **Plan the next session.** Pull the topic into the "next" area at the bottom of the board. Move topics covered in earlier sessions to the "done" area.
+
+</div>
 
 Repeat the process regularly. Move topics that are covered or no longer of interest to the discard area.
 

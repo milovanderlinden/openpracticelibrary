@@ -98,10 +98,14 @@ The fly thanks the group and responds to what they heard.
 </div>
 </div>
 
-1. **The fly outlines the problem**, ideally without the solutions or efforts so far. Those can come up later where relevant. (3 to 5 minutes)
-2. **The team asks questions** about the problem, to check that it understands the problem space.
-3. **The team discusses the problem** in more depth and starts to come up with possible solutions. You can combine this with practices such as [10 for 10](/practice/10-for-10/) and [Silent Brainstorming](/practice/silent-brainstorming-brainwriting/). The fly listens with curiosity and takes notes. (10 to 20 minutes)
-4. **The fly thanks the group and responds** to what they heard. The fly may now have next steps and be ready to move on, may want to dig deeper into some of the ideas, or may add information. For example, if the fly already tried a suggested solution and has details or evidence, that can lead to another round of step 3.
+<div class="practice-steps">
+
+1. **The fly outlines the problem.** Ideally without the solutions or efforts so far. Those can come up later where relevant. (3 to 5 minutes)
+2. **The team asks questions.** It asks about the problem, to check that it understands the problem space.
+3. **The team discusses the problem.** It goes into more depth and starts to come up with possible solutions. You can combine this with practices such as [10 for 10](/practice/10-for-10/) and [Silent Brainstorming](/practice/silent-brainstorming-brainwriting/). The fly listens with curiosity and takes notes. (10 to 20 minutes)
+4. **The fly thanks the group and responds.** The fly reacts to what they heard. The fly may now have next steps and be ready to move on, may want to dig deeper into some of the ideas, or may add information. For example, if the fly already tried a suggested solution and has details or evidence, that can lead to another round of step 3.
+
+</div>
 
 ## Links we love
 

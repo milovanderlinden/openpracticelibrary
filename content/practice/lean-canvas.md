@@ -75,6 +75,8 @@ From left to right: **problem** (warning sign), **solution** (light bulb) and **
 
 Fill in the sections in this order:
 
+<div class="practice-steps">
+
 1. **Problem.** Think of your future customer. *Why* is this a problem for them? List their top three problems, and the existing alternatives they use today.
 2. **Customer segments.** Who are the early adopters of your product? Describe them by demographics, situation and interests.
 3. **Unique value proposition (UVP).** Speak to your customer: what makes your product or service special to them? What is the benefit for them?
@@ -84,6 +86,8 @@ Fill in the sections in this order:
 7. **Cost structure.** What costs will you have? For example the fees for an app store or a payment provider.
 8. **Key metrics.** How do you measure success? For example the number of paid subscribers, or 300 downloads in the first month.
 9. **Unfair advantage.** What makes your product unique: something that cannot easily be copied or bought.
+
+</div>
 
 ### Tips
 

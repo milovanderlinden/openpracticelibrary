@@ -101,6 +101,8 @@ Remove duplicates and group similar ideas.
 
 For each candidate, go through the ten heuristics.
 
+<div class="practice-steps">
+
 1. **Sense check:** could it make any logical sense to offer this thing "as a service"? Is it independent enough? Would consumers understand or value it? Would it simplify execution?
 2. **Brand:** could you imagine this thing branded as a public cloud service (like *AvocadoOnline.com* 🥑)? Would it be a viable business or "micro-business"? Would it be a compelling offering? Could a marketing campaign be convincing?
 3. **Revenue and customers:** could it be managed as a viable cloud service in terms of revenue and customers? Would there be a paid offering, with recurring revenue from subscriptions? Is there a clearly defined customer base or segment?
@@ -111,6 +113,8 @@ For each candidate, go through the ten heuristics.
 8. **Dependencies:** could the team act independently of other teams most of the time? Is it logically independent of other things? Could the team "self-serve" its dependencies from a platform, without being blocked?
 9. **Impact and value:** would the scope give a team an impactful and engaging challenge? Is it big enough to make an impact, and engaging for talented people? Would customers and the organisation clearly recognise its value?
 10. **Product decisions:** could the team "own" its product roadmap and direction? Does it provide distinct value in a well-defined area? Can the team set its own roadmap based on what it learns is best for the product and its users, rather than the requirements and priorities of other teams?
+
+</div>
 
 ### 4. Count the answers
 

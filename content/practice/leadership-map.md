@@ -111,9 +111,13 @@ Use facilitation techniques such as [affinity mapping](/practice/affinity-mappin
 
 ### 3. Launch the improvement system
 
+<div class="practice-steps">
+
 1. **Draft the backlog (async).** Combine the insights into themes, and draft specific actions.
-2. **Prioritise (live),** for example with an [impact and effort matrix](/practice/impact-effort-prioritization-matrix/), and publish the improvement backlog.
-3. **Execute** through cross-functional teams. Capture baseline metrics, and reassess the progress every 3–6 months, so the improvement lasts and is not a one-time conversation.
+2. **Prioritise (live).** Use, for example, an [impact and effort matrix](/practice/impact-effort-prioritization-matrix/), and publish the improvement backlog.
+3. **Execute.** Work through cross-functional teams. Capture baseline metrics, and reassess the progress every 3–6 months, so the improvement lasts and is not a one-time conversation.
+
+</div>
 
 ## Links we love
 

@@ -107,25 +107,41 @@ Test, iterate, launch.
 
 ### 1. Focus on customers and their jobs
 
+<div class="practice-steps">
+
 1. **Identify the target customers.** Define the customer segment or market you want to focus on, for example by demographics, attitudes or industry.
 2. **Define the job.** Identify the jobs these customers are trying to get done: the fundamental task or goal they want to achieve. Describe each job in clear, specific terms.
 
+</div>
+
 ### 2. Discover
+
+<div class="practice-steps" style="--step-start: 2">
 
 3. **Interview customers.** Use interviews or surveys to understand the context of the job. Ask open questions about the challenges, frustrations and desired outcomes. Find out what circumstances make customers "hire" a product or service for the job.
 4. **Map the job steps and outcomes.** Break the job into the steps customers take, and identify the outcomes they want. This shows the customer journey, and where customers run into obstacles or inefficiencies.
 5. **Analyse the data.** Look for patterns, themes and insights: common pain points, unmet needs and opportunities.
 
+</div>
+
 ### 3. Create
 
-6. **Create personas** based on the insights: fictional characters that represent the characteristics, goals and challenges of your target customers. Use them to empathise with customers and guide decisions.
+<div class="practice-steps" style="--step-start: 5">
+
+6. **Create personas.** Base them on the insights: fictional characters that represent the characteristics, goals and challenges of your target customers. Use them to empathise with customers and guide decisions.
 7. **Generate solutions.** Brainstorm solutions or product concepts that address the jobs and needs, with a clear value proposition, and remove the pain points.
+
+</div>
 
 ### 4. Deliver
 
+<div class="practice-steps" style="--step-start: 7">
+
 8. **Prototype and test.** Build prototypes or minimum viable products (MVPs), and test them with real customers to validate your assumptions.
-9. **Iterate and refine,** based on customer feedback and market insights, to improve usability and address new needs.
+9. **Iterate and refine.** Improve the product based on customer feedback and market insights, to improve usability and address new needs.
 10. **Launch and monitor.** Launch the product or service, and track usage, satisfaction and outcomes to find opportunities to improve or expand.
+
+</div>
 
 ## Links we love
 
