@@ -2082,11 +2082,12 @@
       "path": "/practice/news-headlines-aka-cover-story/",
       "mobiusTag": "discovery",
       "tags": [
-        "ideate"
+        "ideate",
+        "discovery"
       ],
-      "icon": "/images/cover-story.webp",
-      "people": "2+",
-      "time": "30-60 min",
+      "icon": "/images/news-headlines-illustration.webp",
+      "people": "4+",
+      "time": "60 to 90 minutes",
       "difficulty": "easy"
     },
     {
