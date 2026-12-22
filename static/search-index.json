@@ -2743,9 +2743,13 @@
       "path": "/practice/service-level-indicators/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "measure"
       ],
-      "icon": "/images/slaslosli_original.webp"
+      "icon": "/images/service-level-indicators-illustration.webp",
+      "people": "3+",
+      "time": "1 to 2 hours for a first session, then 1 to 2 weeks of observing",
+      "difficulty": "moderate"
     },
     {
       "title": "Seven So-Whats",

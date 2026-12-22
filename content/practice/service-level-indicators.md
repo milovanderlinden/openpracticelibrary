@@ -3,90 +3,136 @@ title: Service Level Indicators
 template: practice.html
 lang: en
 date: '2021-04-14T21:07:30.597000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Quantify the quality of your service
   authors:
   - ckavili
+  - milovanderlinden
+  contributors:
+  - author: ckavili
+    date: '2021-04-14'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
+  - measure
   mobiusTag: foundation
-  icon: /images/slaslosli_original.webp
-  participants: []
+  icon: /images/service-level-indicators-illustration.webp
+  jumbotronAlt: A drawn dashboard chart with a green line that stays above a dashed red threshold except for one dip, next to a gauge that is mostly green; below, a person sends a request to a service, measured at a green point close to the user
+  people: 3+
+  time: 1 to 2 hours for a first session, then 1 to 2 weeks of observing
+  difficulty: moderate
+  participants:
+  - Product owner
+  - Business owner
+  - Development or platform team
 ---
 
-## What Is
+## Introduction
 
-Service Level Indicators, or SLIs, is about having meaningful measurements of your service in terms of your user's perspective. They are closely tied to what the users of the service care about, such as availability, latency, or response time.
+Service Level Indicators (SLIs) are meaningful measurements of your service, from your users' point of view. They measure what users care about, such as availability, latency or response time.
 
-## Why Do
+## Why?
 
-In Site Reliability Engineering, there are three important practices: SLIs, SLOs and error budgets. The aim of these three things is to make better, informed decisions and prioritize our work based on the data we have. SLOs (Service Level Objectives) and error budgets give us the objective language and help drive the balance between reliability and the new feature prioritization. And SLIs are the most important part of it. Because to make the right decisions, we need meaningful SLIs.
+- **Better decisions:** Site Reliability Engineering (SRE) uses three related practices: SLIs, service level objectives (SLOs) and error budgets. Together, they help teams make informed decisions and prioritize work based on data. SLOs and error budgets give an objective way to balance reliability against new features.
+- **The foundation:** SLIs are the most important part, because good decisions need meaningful measurements.
+- **Focus:** platforms keep getting more complex, with more components and more data. A few well-chosen SLIs keep everyone focused on what matters to users.
 
-## How To
+## In practice
 
-Since the software platforms are growing complex each day, unique components and data points are increasing as well. Having too many SLIs can be distracting and prevent focusing on what is important. You can run a session with the product owner, business owner, and the team to decide which measurements should be used as SLIs.
+Run a session with the product owner, the business owner and the team to decide which measurements to use as SLIs.
 
-* **Define what good or availability means to your users:** Start with defining critical user journeys by asking questions like “How are your users interacting with the service?” or “What are they hoping to accomplish by using your service?“. This helps to define what good or availability means to the users.
-* **Map system components:** Define the system boundaries within the platform or system-to-system interactions for each user journey. Which parts of your infrastructure do these journeys interact with? This helps to define the components that expose capabilities to the users.
-* **Define SLIs for each component:** Define one or more SLIs for these components. Identify points in your service where you can measure them. These SLIs must reflect the user’s definition of good or availability. Note that it is important to have SLIs as measurements over a period of time, like an hourly window so that you can compare the service performance within a specified timeframe instead of a specific moment. One of the reasons for using SLIs is to enable continuous improvement, so being able to compare past, current and future performance is important. Use SLIs that utilize time metrics, such as "errors per day" or "average latency per hour" to enable comparisons.
-* **Determine data points:** Decide how, where and what telemetry data/metrics to use and create implementation steps. Look for the points closest to the user, so that the data would be representative of their experience.
-* **Create a baseline:** Start measuring to create a baseline. It is important to get baseline data as soon as you can so that you can start making informed decisions and measure progress, even if it might feel better to fix a few things first before enabling the measurements that it would look “better”.
-* **Observe and iterate:** Observe your SLIs over a period of time (for example 1 or 2 weeks), track the correlation with user happiness, and iterate over them to get a better understanding of your service’s performance.
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/service-level-indicators-journey.webp" alt="" loading="lazy">
+<p class="practice-stage__label">User journeys</p>
 
-### Here is an example:
+What does "good" mean to users?
 
-The platform team decided to identify their first SLIs. First, the team lists the important user journeys.
+</div>
+<div class="practice-stage">
+<img src="/images/service-level-indicators-components.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Components</p>
 
-Platform team’s users want to:
+Which parts does each journey use?
 
-* Create sandbox environments on the platform
-* Easily onboard new applications to the platform
-* Know how their applications are doing on the platform
-* Be notified when an issue affects their applications/users
-* Debug live issues in case of a problem
-* Access to logs and metrics in case of a problem
-* Autoscaling the application under load
+</div>
+<div class="practice-stage">
+<img src="/images/service-level-indicators-define.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Define SLIs</p>
 
-The team selects one of the most important user journeys: “Easily onboard new applications to the platform"
+Measured over time.
 
-This journey is mapped for “using the self-service portal”. Users log in to the self-service portal and then complete the necessary information in order to get their application onto the platform.
+</div>
+<div class="practice-stage">
+<img src="/images/service-level-indicators-data.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Data points</p>
 
-User journey for this case:
+As close to the user as possible.
 
-<ol>
-<li>The user logs in to the portal by using their company credentials</li>
-<li>The user goes to the onboarding page</li>
-<li>The user fills the form with application information</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/service-level-indicators-baseline.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Baseline</p>
 
-From a user’s perspective “good” in this journey means:
+Start measuring early.
 
-* Portal is always available
-* Portal authenticates the user when provided the right credentials
-* Portal responds fast enough
+</div>
+<div class="practice-stage">
+<img src="/images/service-level-indicators-iterate.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Observe and iterate</p>
 
-The team maps out the system components for this journey would be:
+Compare with user happiness.
 
-<ol>
-<li>User can view the dashboard from the browser</li>
-<li>The browser displays the portal that running on the platform</li>
-<li>The portal can access to authentication API and validate user’s credentials</li>
-<li>The portal can access platform APIs to trigger onboarding flow</li>
-</ol>
+</div>
+</div>
 
-Then the team defines the SLIs as follow:
+<div class="practice-steps">
 
-* Percentage of successful requests (ie status code is not 5xx)
-* Requests that the portal responds to within 5 seconds.
+1. **Define what "good" means to your users.** Start with the critical user journeys. Ask: "How do users interact with the service?" and "What do they hope to achieve with it?"
+2. **Map the system components.** For each journey, define the system boundaries and the interactions between systems. Which parts of your infrastructure does the journey touch? These are the components that offer capabilities to users.
+3. **Define SLIs for each component.** Choose one or more SLIs per component, and find where you can measure them. They must reflect what users see as "good". Measure over a period, such as an hourly window, rather than at one moment, so you can compare past, current and future performance: for example, "errors per day" or "average latency per hour".
+4. **Choose the data points.** Decide how, where and with which telemetry or metrics you will measure, and plan the implementation. Measure as close to the user as you can, so the data reflects their experience.
+5. **Create a baseline.** Start measuring as soon as possible, even if it's tempting to fix a few things first so the numbers look "better". A baseline lets you make informed decisions and see progress.
+6. **Observe and iterate.** Watch your SLIs for a while, for example one or two weeks. Check how they relate to how happy users are, and refine them.
 
-Next is to decide the best place to collect data for the SLIs. It is important to select the point closest to the user. The team decides where to collect data and creates a dashboard to display that to reflect their service quality.
+</div>
 
-![example dashboard for request rate](/images/sli_exampleboard.webp)
+<div class="practice-example practice-example--wide">
+<img src="/images/service-level-indicators-example.webp" alt="A drawn user journey: a person, then three screens joined by arrows: a login screen with a lock, a page with a form, and a page with a green button; below, two charts: one with a green line above a dashed threshold for successful requests, and one with a blue line below a threshold with one spike, next to a stopwatch, for response time" loading="lazy">
+<div class="practice-example__body">
+
+### An example: a platform team
+
+A platform team chose their first SLIs. They listed the most important things their users want to do:
+
+- create sandbox environments on the platform;
+- easily onboard new applications;
+- know how their applications are doing;
+- be notified when an issue affects their applications or users;
+- debug live issues, and access logs and metrics when there's a problem;
+- scale applications automatically under load.
+
+They picked one journey: **easily onboard new applications**, using the self-service portal. The user logs in with their company account, goes to the onboarding page, and fills in a form with the application details.
+
+For users, "good" in this journey means that the portal is always available, logs them in when they give the right credentials, and responds fast enough. The components involved are the browser that shows the portal, the portal running on the platform, the authentication service that checks the user's credentials, and the platform services that start the onboarding.
+
+The team defined two SLIs:
+
+- the percentage of successful requests (requests that don't return a server error, a 5xx status code);
+- the share of requests that the portal answers within 5 seconds.
+
+They measured as close to the user as possible, and built a dashboard that shows the quality of their service.
+
+</div>
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Service Level Indicators practice with your team, customers or stakeholders.
 
-- [Google SRE Book - Indicators Chapter](https://sre.google/sre-book/service-level-objectives/#indicators-o8seIAcZ)
-- [Best Practices for Modern Complex Systems as example](https://newrelic.com/blog/best-practices/best-practices-for-setting-slos-and-slis-for-modern-complex-systems)
-- [Operate First - Picking Good SLIs](https://github.com/operate-first/sre/blob/main/picking_good_slis.md)
+- [Service Level Objectives](https://sre.google/sre-book/service-level-objectives/), with a section on indicators, in Google's Site Reliability Engineering book
+- [Best practices for setting SLOs and SLIs for modern, complex systems](https://newrelic.com/blog/observability/best-practices-for-setting-slos-and-slis-for-modern-complex-systems) on the New Relic blog
+- [Picking good SLIs](https://github.com/operate-first/sre/blob/main/picking_good_slis.md) by Operate First
+- [Observability](/practice/observability/)
