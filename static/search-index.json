@@ -2667,11 +2667,12 @@
       "mobiusTag": "delivery",
       "tags": [
         "insight",
-        "measure"
+        "measure",
+        "learn"
       ],
-      "icon": "/images/rose-thorn-bud.webp",
-      "people": "2-20",
-      "time": "30-60 min",
+      "icon": "/images/rose-thorn-bud-illustration.webp",
+      "people": "2 to 20",
+      "time": "30 to 60 minutes",
       "difficulty": "easy"
     },
     {
