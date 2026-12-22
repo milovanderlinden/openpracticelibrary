@@ -2278,11 +2278,12 @@
       "path": "/practice/opportunity-solution-tree/",
       "mobiusTag": "discovery",
       "tags": [
-        "ideate"
+        "ideate",
+        "options"
       ],
-      "icon": "/images/opp-solution-tree.webp",
+      "icon": "/images/opportunity-solution-tree-illustration.webp",
       "people": "3+",
-      "time": "30-90 min",
+      "time": "30 to 90 minutes",
       "difficulty": "easy"
     },
     {
