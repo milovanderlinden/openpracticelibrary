@@ -1050,7 +1050,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/everything-as-code.webp"
+      "icon": "/images/everything-as-code-illustration.webp"
     },
     {
       "title": "Example Mapping",
@@ -1059,7 +1059,7 @@
       "path": "/practice/example-mapping/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/example-mapping-2-.webp",
+      "icon": "/images/example-mapping-illustration.webp",
       "people": "2+",
       "time": "up to 30 minutes per story",
       "difficulty": "easy"
