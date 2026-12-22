@@ -3,62 +3,120 @@ title: PESTEL Analysis
 template: practice.html
 lang: en
 date: '2022-08-08T14:00:26.460000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Understand your environment
   authors:
   - mattnapro
+  - milovanderlinden
+  contributors:
+  - author: mattnapro
+    date: '2022-08-08'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - value
+  - discovery
   mobiusTag: discovery
-  icon: /images/pestel.webp
+  icon: /images/pestel-analysis-illustration.webp
+  jumbotronAlt: A drawn office building in the middle, surrounded by six coloured circles with white symbols; a government building, a stack of coins, a group of people, a microchip, a leaf and a pair of scales
+  people: 4+
+  time: 1 to 2 hours
   difficulty: moderate
   participants:
-  - Stakeholders; Architecture; Product Roles; The Team
+  - Sponsor and key stakeholders
+  - Architecture
+  - Product roles
+  - The team
 ---
 
-## What Is
+## Introduction
 
-PESTEL analysis is a framework for scanning the environment for factors that could impact an organization's market, business position, and/or operational strategies.
+A PESTEL analysis scans the environment of an organization for factors that could affect its market, its business position or its strategy. The letters stand for six lenses: **political, economic, social, technological, environmental and legal**.
 
-Context helps to identify and frame *why* an organization should pursue a particular strategy.
+That context helps to explain *why* an organization should pursue a particular strategy.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/pestel-analysis-lenses.webp" alt="A drawn office building in the middle, surrounded by six coloured circles with white symbols; clockwise from the top a government building, a stack of coins, a group of people, a microchip, a leaf and a pair of scales" loading="lazy">
+<div>
 
-PESTEL analysis is particularly useful before embarking on any new strategy (ex. new line of business, new geographic market, business transformation, etc.).  
+#### Six lenses on the environment
 
-It is also useful to periodically perform PESTEL analysis for existing business lines and/or markets.  Changes in the environment may present new opportunities (or threats!) to existing operations.
+Clockwise from the top:
 
-PESTEL analysis naturally feeds into other strategy setting practices like SWOT Analysis, Five Forces Analysis, and/or [Target Outcomes](/practice/target-outcomes/).
+- **Political** (government building): for example tariffs or political stability.
+- **Economic** (coins): growth or contraction, inflation, price sensitivity.
+- **Social** (group): demographic shifts, investors who care about sustainability.
+- **Technological** (microchip): the rise of public cloud, connected devices, new security threats.
+- **Environmental** (leaf): pandemics, drought or flooding.
+- **Legal** (scales): data protection laws, data sovereignty.
 
-Reviewing context from multiple lenses in a single analysis builds a shared understanding that individuals may not understand otherwise.  (Ex. business staff understand technology trends, technical staff understand economic factors, etc.)
+</div>
+</div>
 
-## How To
+## Why?
 
-<ol>
-<li>Identify scope for analysis (business unit, whole company, etc.) with a sponsor and/or key stakeholders</li>
-<li>Pull together a diverse group of experts to obtain broad set of viewpoints (ex. mix of business, marketing, product, operations, and technical staff)</li>
-<li>Participants brainstorm environmental factors, trends, and/or changes from the following six lenses:</li>
-</ol>
+- **Before a new strategy:** it is especially useful before something new, such as a new line of business, a new market or a business transformation.
+- **Regular check-ups:** for existing business lines and markets, a periodic analysis shows changes that bring new opportunities, or threats.
+- **Input for strategy:** it feeds naturally into other practices, such as a [SWOT Analysis](/practice/swot-analysis-strengths-weaknesses-opportunities-threats/), a Five Forces analysis, or [Target Outcomes](/practice/target-outcomes/).
+- **Shared understanding:** looking through several lenses at once helps people understand what they otherwise might not: business people learn about technology trends, technical people about economic factors.
 
-   * **P**olitical and governmental factors (ex. tariffs, political stability, etc.)
-   * **E**conomic and monetary factors (ex. economic growth/contraction, inflation, price sensitivity, etc.)
-   * **S**ocioCultural factors (ex. demographic shifts, , ESG Active investors, etc.)
-   * **T**echnological factors (ex. rise of public cloud, IoT, global connectivity, new security threats, etc.)
-   * **E**nvironmental or ecological factors (ex. COVID-19, drought/flooding, etc.)
-   * **L**egal factors (ex. GDPR, data sovereignty, etc.)
-<ol>
-<li>Aggregate / <a href="/practice/affinity-mapping/">Affinity map</a> similar factors.  Discuss/restate all factors to ensure all participants share understanding.</li>
-<li>Identify the most impactful factors to the organization (ex. using dot voting)</li>
-</ol>
+## In practice
 
-Image designed by Greg Emmerich
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/pestel-analysis-scope.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Scope</p>
 
-## Media
-{{ <youtube id="bYn4CyL3r5w" /> }}
+What to analyse.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pestel-analysis-experts.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Experts</p>
+
+A diverse group.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pestel-analysis-brainstorm.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Brainstorm</p>
+
+Six lenses.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pestel-analysis-group.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Group</p>
+
+And discuss.
+
+</div>
+<div class="practice-stage">
+<img src="/images/pestel-analysis-vote.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Vote</p>
+
+Most impact.
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Set the scope.** With a sponsor or key stakeholders, decide what to analyse: a business unit, the whole company, a new market.
+2. **Bring together a diverse group of experts,** for a broad set of viewpoints, for example business, marketing, product, operations and technical people.
+3. **Brainstorm** factors, trends and changes through each of the six lenses.
+4. **Group and discuss.** Combine similar factors, for example with [Affinity Mapping](/practice/affinity-mapping/). Discuss and restate each factor, so everyone understands it the same way.
+5. **Find the factors with most impact** on the organization, for example with [Dot Voting](/practice/dot-voting/).
+
+</div>
+
+{{ <youtube id="bYn4CyL3r5w" title="PESTEL Analysis EXPLAINED | B2U | Business To You" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the PESTEL Analysis practice with your team, customers or stakeholders.
 
-- [PEST(LE) Analysis [Wikipedia]](https://en.wikipedia.org/wiki/PEST_analysis)
-- [Netflix PESTEL Analysis Example [MBA Skool]](https://www.mbaskool.com/pestle-analysis/companies/18258-netflix.html)
+- [PEST analysis](https://en.wikipedia.org/wiki/PEST_analysis) on Wikipedia
+- [PESTEL analysis of Netflix](https://www.mbaskool.com/pestle-analysis/companies/18258-netflix.html), an example on MBA Skool
+- [SWOT Analysis](/practice/swot-analysis-strengths-weaknesses-opportunities-threats/)

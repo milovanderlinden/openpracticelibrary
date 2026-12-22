@@ -2380,9 +2380,12 @@
       "path": "/practice/pestel-analysis/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "value",
+        "discovery"
       ],
-      "icon": "/images/pestel.webp",
+      "icon": "/images/pestel-analysis-illustration.webp",
+      "people": "4+",
+      "time": "1 to 2 hours",
       "difficulty": "moderate"
     },
     {
