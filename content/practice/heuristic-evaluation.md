@@ -10,10 +10,13 @@ extra:
   - UX designers or team members interested in UX
   authors:
   - rdebeasi
+  - shaheinm
   - milovanderlinden
   contributors:
   - author: rdebeasi
     date: '2018-10-30'
+  - author: shaheinm
+    date: '2026-12-11'
   - author: milovanderlinden
     date: '2026-12-22'
   area: delivery-measure-and-learn

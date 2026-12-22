@@ -26,7 +26,7 @@ extra:
   mobiusTag: discovery
   icon: /images/metrics-based-process-mapping-illustration.webp
   people: 2+
-  difficulty: easy
+  difficulty: moderate
   participants:
   - Facilitator
   - Domain experts, such as business analysts
@@ -210,6 +210,8 @@ The same map on a digital canvas, for a remote session.
 
 {{ <youtube id="D43Ou4sDU5s" title="Metrics-Based Process Mapping Excel Tool Demo" /> }}
 
+{{ <youtube id="cZM4R6Y_zNw" title="Modified MBPM with Lakshmi Balasubramanian and John Kyrus" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Metrics Based Process Mapping (MBPM) practice with your team, customers or stakeholders.
@@ -217,4 +219,4 @@ Check out these great links which can help you dive a little deeper into running
 - [Metrics-Based Process Mapping](https://www.slideshare.net/KarenMartinGroup/metrics-based-process-mapping), slides by Karen Martin
 - [Value Stream Mapping & Process Mapping: when you opt for each](https://www.slideshare.net/KarenMartinGroup/vsmmbpmwhenyouoptforeach), slides by Karen Martin
 - [Metrics-Based Process Mapping](https://tkmg.com/books/metrics-based-process-mapping/), the book by Karen Martin and Mike Osterling
-- [VSM and MBPM](/practice/vsm-and-mbpm/)
+- [Value Stream Mapping](/practice/vsm-and-mbpm/)
