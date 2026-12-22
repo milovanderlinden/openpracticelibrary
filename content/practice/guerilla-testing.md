@@ -3,137 +3,166 @@ title: Guerilla Testing
 template: practice.html
 lang: en
 date: '2021-03-23T16:27:41.082000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Lean, agile and low-cost method of quickly capturing user feedback
   authors:
   - dsunwar
+  - milovanderlinden
+  contributors:
+  - author: dsunwar
+    date: '2021-03-23'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - measure
   mobiusTag: delivery
-  icon: /images/guerrillatestingoriginal.webp
+  icon: /images/guerilla-testing-illustration.webp
+  jumbotronAlt: Two drawn people at a café table with a cup of coffee. One holds a phone and has a thought bubble with a question mark. The other takes notes on a yellow notepad
   people: 3+
-  time: 10- 20 minutes
+  time: 10 to 20 minutes per participant
   difficulty: easy
   participants:
-  - The Team
-  - The Product Owner
-  - BA's
-  - Developer
-  - UX team
+  - The team
+  - Product owner
+  - Business analysts
+  - Developers
+  - UX designers
 ---
 
-## What Is
+## Introduction
 
-> #### *“Have trouble getting actual customers for usability testing because of the company's legacy systems, or vice versa ?”*
->
-> #### *“Don't have the money and time and experts to do usability testing?” or,*
->
-> #### *“The organisation thinks usability testing isn’t necessary.”*
+Do any of these sound familiar?
 
-* Guerrilla testing is a low-cost, lean, and agile method of collecting data for testing and validating a hypothesis in a short session focused on specific tasks.
-* Participants are not recruited in advance instead approached in a number of environments by the team, where similar demographics are targeted. For e.g shoppers in coffee shops, admin in an office environment and more.
+- *"We can't reach real customers for usability testing, because of legacy systems or company rules."*
+- *"We don't have the money, the time or the experts to do usability testing."*
+- *"The organisation thinks usability testing isn't necessary."*
 
-## Why Do
+Guerrilla testing is a low-cost, lean way to get feedback from users anyway. In short sessions focused on a few specific tasks, you collect data to test and validate a hypothesis. You don't recruit participants in advance: the team goes to places where people like your users are, and asks them to help. For example, shoppers in a coffee shop, or administrative staff in an office.
 
-* A simple method for collecting enough data to make well-informed strategic design decisions.
-* Running these tests doesn't necessitate a big budget
-* Assist senior stakeholders and product teams in understanding the importance of usability testing and customer feedback
-* Everyone on the team can facilitate without any research experts
-* Flexible approach that can be implemented at any stage of product development
+## Why?
 
-## How To
+- **Enough data to decide.** A few short sessions tell you enough to make well-informed design decisions.
+- **No big budget.** All you need is a prototype, a few people and perhaps a coffee to say thank you.
+- **Everyone can do it.** Anyone in the team can run a session; you don't need research experts.
+- **It convinces.** Seeing real people struggle with a design shows stakeholders and product teams why usability testing and customer feedback matter.
+- **Any time.** You can do it at any stage of product development, from a paper sketch to a working product.
 
-<ol>
-<li><strong>Preparations:</strong></li>
-</ol>
+## In practice
 
-* Learning outcome: Agree with the team on the list of task you as a team want to learn from the usability testing
-* Prepare scenarios: Make sure the tasks are easy to read, understand and follow with clear instructions. For example:
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/guerilla-testing-prepare.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Prepare</p>
 
-  *Scenario: You are “admin” in xx company, your daily job…...*
+Goals, scenarios and a prototype.
 
-  *Task: Add “xx company details” and submit.*
-* Create a prototype: This can be low-fidelity to interactive
-* Participants: Agree on the total number of users and their demographics required. In addition, 3-5 users should suffice for this type of usability testing, as the emphasis is primarily on qualitative data.
+</div>
+<div class="practice-stage">
+<img src="/images/guerilla-testing-location.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Choose a place</p>
 
-<ol>
-<li><strong>Logistics:</strong></li>
-</ol>
+Where your users are.
 
-* Find a location: It’s best to test in the location that is specific to targeted demographics and environment who use the applications if possible
+</div>
+<div class="practice-stage">
+<img src="/images/guerilla-testing-approach.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Approach people</p>
 
-  *For e.g: If your app is about buying a coffee, you can arrange a testing in a coffee shop*
-* Always get permission: make sure the venue's staff is aware of your plans.
-* Recording equipments: Always take camera or phone to take a video
-* Extra helping hands: Always take someone with you as an observer and notetaker to capture insights.
+Introduce yourself and ask permission.
 
-<ol>
-<li><strong>Introduce and learn about your participants:</strong></li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/guerilla-testing-observe.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Observe</p>
 
-* Approach and introduce yourself, then inquire if they have 10-20 minutes available.
-* Check to see if they meet the particular criteria (demographics) you're looking for.
+Let them think out loud.
 
-  For e.g: What is their level of technological knowledge? What devices do they use on a daily basis? How often do they use it?
+</div>
+<div class="practice-stage">
+<img src="/images/guerilla-testing-capture.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Capture</p>
 
-<ol>
-<li><strong>Explain the intent of your usability testing:</strong></li>
-</ol>
+Score each task and share.
 
-    Give specifics on the testing's purpose and how the results will be helpful in the future.
+</div>
+<div class="practice-stage">
+<img src="/images/guerilla-testing-thank.webp" alt="" loading="lazy">
+<p class="practice-stage__label">6. Thank</p>
 
-   *“We are not testing you. We are just testing the flow of the application. Your feedback will help us to improve our product.”*
-<ol>
-<li><strong>Ask Permission:</strong></li>
-</ol>
+And offer a small reward.
 
- Inquire if the participant is okay with you filming and photographing them for observation purposes.
+</div>
+</div>
 
- *“Are you ok for us to take your picture and video while conducting a usability testing? If yes, Are you also OK if we use the assets for internal/ External use?”*
+### 1. Prepare
 
-<ol>
-<li><strong>Always apply “Think out loud” practice:</strong></li>
-</ol>
+- **Agree on what you want to learn.** As a team, list the tasks you want to test.
+- **Write scenarios.** Make the tasks easy to read, understand and follow. For example: *Scenario: you are an administrator at a company and your daily job is… Task: add the company's details and submit them.*
+- **Create a prototype.** It can be anything from low fidelity to interactive.
+- **Decide who to test with.** Agree on the number of participants and their profile. Three to five people are usually enough, because you are looking for qualitative findings.
 
-  Understanding the process that goes on behind the user's eyes is a good idea.
+### 2. Choose a place and organise
 
- *“I will also ask you to think out loud practice, meaning just say what you are thinking, trying to accomplish and expect to happen throughout”*
+- **Find a location** where people like your users are, ideally in the setting where they would use the product. If your app is for buying coffee, test in a coffee shop.
+- **Get permission** from the venue, and make sure the staff know what you are doing.
+- **Bring something to record with,** such as a camera or a phone.
+- **Work in pairs.** Bring someone to observe and take notes, while you run the session.
 
-<ol>
-<li><strong>Observe their interaction, also ASK questions but don't lead</strong></li>
-</ol>
+### 3. Approach people and explain
 
-  Observe their actions and responses, and if they seem stuck, inquire as to why they are stuck and what they expect to happen next. Don't give them the answer or tell them what you expect to happen. Instead, inquire of them.
+Introduce yourself and ask whether they have 10 to 20 minutes. Check that they fit the profile you are looking for, for example: how comfortable are they with technology? Which devices do they use every day, and how often?
 
- *“What happened, can you tell us what you are thinking?”*
+Explain the purpose of the test and how the results will help. Make sure they know they are not being tested: *"We are not testing you. We are testing the flow of the application. Your feedback will help us improve our product."*
 
- *“In your opinion, What do you think should happen next?”*
+Ask permission before you film or photograph them, and ask how you may use the recordings: *"Is it OK if we take pictures and video during the test? May we use them internally, or also externally?"*
 
-<ol>
-<li><strong>Capture insights and share:</strong></li>
-</ol>
+### 4. Observe while they think out loud
 
- There are various ways of capturing findings and share with the wider team including the stakeholders. You can either make a note or rate in the following order along with your notes:
+<div class="practice-example">
+<img src="/images/guerilla-testing-think-aloud.webp" alt="A participant holding a phone, with a thought bubble showing a light bulb and a question mark. Next to them, an observer with a yellow notepad and a pen, and a camera" loading="lazy">
+<div>
 
- 1 - Completed without any problem
+#### Think out loud
 
- 2 - some problems
+Ask the participant to say what they are thinking, what they are trying to do and what they expect to happen: *"Just say whatever goes through your mind."* This shows you the reasoning behind their actions.
 
- 3 - Not completed, some problem
+Watch what they do and how they respond. If they get stuck, don't give the answer or tell them what should happen. Ask instead:
 
-![Guerrilla Testing, Usability Testing](/images/screenshot-2021-03-23-at-15.44.58.webp)
+- *"What happened? Can you tell us what you are thinking?"*
+- *"What do you think should happen next?"*
 
-**9. Thank and incentivize participants:**
+</div>
+</div>
 
-Finally, thank the participants for their time and, if necessary, provide incentives.
+### 5. Capture and share the insights
 
-## Media
-{{ <youtube id="0YL0xoSmyZI" /> }}
+<div class="practice-example">
+<img src="/images/guerilla-testing-results.webp" alt="A grid with three columns, one per task. Each column has five rows with a green tick, a yellow exclamation mark or a red cross, and lines of notes" loading="lazy">
+<div>
+
+#### Score each task
+
+For each participant and each task, write down what you saw and give a score:
+
+1. completed without problems (green);
+2. completed with some problems (yellow);
+3. not completed (red).
+
+The grid shows at a glance which tasks need work. Share it, with your notes, with the team and the stakeholders. An [Empathy Map](/practice/empathy-mapping/) helps to capture what participants said, did, thought and felt.
+
+</div>
+</div>
+
+### 6. Thank the participants
+
+Thank people for their time and, if it fits, give them a small reward, such as a coffee.
+
+{{ <youtube id="0YL0xoSmyZI" title="Guerilla Testing with Usability Cafe" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Guerilla Testing practice with your team, customers or stakeholders.
 
-- [What is guerrilla testing and how do you use it?](https://www.userzoom.com/ux-library/what-is-guerrilla-testing-and-how-do-you-use-it/)
+- [What is guerrilla testing and how do you use it?](https://web.archive.org/web/20220518100844/https://www.userzoom.com/ux-library/what-is-guerrilla-testing-and-how-do-you-use-it/) by UserZoom (archived)
 - [Guerrilla Usability Testing: How To Introduce It In Your Next UX Project](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)
-  {{ <youtube id="0YL0xoSmyZI" title="Guerilla Testing with Usability Cafe" /> }}
