@@ -861,7 +861,7 @@
         "validate",
         "ideate"
       ],
-      "icon": "/images/domain-storytelling.webp",
+      "icon": "/images/domain-storytelling-illustration.webp",
       "people": "2-20",
       "time": "10-30 min per Domain Story",
       "difficulty": "moderate"
@@ -873,7 +873,7 @@
       "path": "/practice/dominating-forces/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/dominatingforces.webp",
+      "icon": "/images/dominating-forces-illustration.webp",
       "people": "3+",
       "time": "2 hrs",
       "difficulty": "hard"
@@ -885,7 +885,7 @@
       "path": "/practice/dot-voting/",
       "mobiusTag": "options",
       "tags": [],
-      "icon": "/images/11678089443_16a61b0fec_c.webp",
+      "icon": "/images/dot-voting-illustration.webp",
       "people": "3+"
     },
     {
@@ -897,7 +897,7 @@
       "tags": [
         "methods"
       ],
-      "icon": "/images/pasted-image-0.webp"
+      "icon": "/images/double-diamond-illustration.webp"
     },
     {
       "title": "Dual Track Delivery",
@@ -909,7 +909,7 @@
         "culture",
         "methods"
       ],
-      "icon": "/images/img_1863.webp",
+      "icon": "/images/dual-track-delivery-illustration.webp",
       "difficulty": "hard"
     },
     {
