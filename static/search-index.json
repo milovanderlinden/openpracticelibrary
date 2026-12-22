@@ -2924,8 +2924,13 @@
       "slug": "stakeholder-raci-map",
       "path": "/practice/stakeholder-raci-map/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/logo-raci.webp",
+      "tags": [
+        "foundation",
+        "culture"
+      ],
+      "icon": "/images/stakeholder-raci-map-illustration.webp",
+      "people": "3+",
+      "time": "60 to 90 minutes",
       "difficulty": "easy"
     },
     {

@@ -3,82 +3,144 @@ title: Stakeholder RACI Map
 template: practice.html
 lang: en
 date: '2025-03-24T20:46:47.254000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Clearly define the roles and responsibilities of stakeholders in a project or initiative, ensuring alignment, transparency, and efficiency in decision-making.
   authors:
   - debimoura
   - andrecataldo
+  - milovanderlinden
+  contributors:
+  - author: debimoura
+    date: '2025-03-24'
+  - author: andrecataldo
+    date: '2025-03-24'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - foundation
+  - culture
   mobiusTag: discovery
-  icon: /images/logo-raci.webp
+  icon: /images/stakeholder-raci-map-illustration.webp
+  jumbotronAlt: Four drawn people side by side, each with a round badge, a green one with a gear, a red one with a flag, a blue one with a speech bubble and a yellow one with a bell
+  people: 3+
+  time: 60 to 90 minutes
   difficulty: easy
-  participants: []
+  participants:
+  - Facilitator
+  - Project team
+  - Key stakeholders
 ---
 
-## What Is
+## Introduction
 
-A Stakeholder RACI Map is a diagram that helps to show the roles and responsibilities of the people involved with a project or initiative. The word "RACI" is an acronym for four types of stakeholder involvement:
+A Stakeholder RACI Map shows the roles and responsibilities of the people involved in a project or initiative. RACI stands for four ways a stakeholder can be involved in an activity:
 
-* R (Responsible) – Responsible for performing the activity for their execution. (Core Team)
-* A (Accountable) – The person with the final say and the decision maker. 
-* C (Consulted) – A stakeholder who needs to be consulted prior to decisions or actions. (Support Team)
-* I (Informed) – People who need to be informed of progress and results.
+- **Responsible:** the people who do the work. Usually the core team.
+- **Accountable:** the one person with the final say, who makes the decision and answers for the result.
+- **Consulted:** the people whose input is needed before a decision or action, such as experts or a support team.
+- **Informed:** the people who need to be kept up to date on progress and results.
 
-This mapping also makes it obvious who is doing what. It prevents confusion and enhances collaboration in the project.
+The map makes it obvious who does what, which prevents confusion and helps people work together.
 
-## Why Do
+## Why?
 
-Making a Stakeholder RACI Map is important to keep the project on track and running smoothly. Its main advantages are:
+- **No ambiguity:** it shows clearly who is accountable for what.
+- **Better communication:** everyone knows how involved they are, and who to talk to.
+- **Efficiency:** well-defined roles mean fewer conflicts and less duplicated work.
+- **Governance:** decisions get made, because authority is clearly assigned.
+- **Involvement:** people take part effectively, because they know their role.
 
-* Removing ambiguity – It clearly shows who is accountable for doing what.
-* Better communication – Enables people to communicate, so everyone knows how involved they are.
-* Enhancing efficiency – Minimizes conflicts and redundancies by establishing well-defined roles.
-* Enabling governance – Facilitates decision-making through effective dispensation of authority.
-* Facilitating involvement – Involves people in a clear plan, making them take part effectively.
+## In practice
 
-## How To
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/stakeholder-raci-map-responsible.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Responsible</p>
 
-To create a Stakeholder RACI Map, follow these steps:
+Does the work
 
-### Facilitation Materials Needed
+</div>
+<div class="practice-stage">
+<img src="/images/stakeholder-raci-map-accountable.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Accountable</p>
 
-Before starting, gather facilitation material as needed:
+Has the final say
 
-* Templates can be paper-based, whiteboard, or computer-based software like Miro, MURAL, Trello, and Excel.
-* Stakeholders and project activities list.
-* Markers or sticky notes to mark RACI categories.
-* Video conferencing software, if working remotely (Zoom, MS Teams, Google Meet, etc.).
+</div>
+<div class="practice-stage">
+<img src="/images/stakeholder-raci-map-consulted.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Consulted</p>
 
-### Preparation
+Gives input
 
-* Identify key people – List all the groups connected with the project.
-* Define key activities – Describe the most important tasks and decisions that must be defined.
-* Choose a documentation tool – It may be a spreadsheet, an online board, or even hard copy.
-* Invite stakeholders – Ensure all interested individuals are aware of the process and its importance.
+</div>
+<div class="practice-stage">
+<img src="/images/stakeholder-raci-map-informed.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Informed</p>
 
-### Execution
+Kept up to date
 
-* Construct the Matrix – Create a table with stakeholders as the title and activities as column one.
-* Assign roles – For each activity, identify who will be Responsible, Accountable, Consulted, and Informed.
-* Review with the team – Review the map with key individuals to make sure duties are understood.
-* Adjust and refine – As required, amend overlaps or gaps.
+</div>
+</div>
 
-### Tips for Remote Working
+You need a list of stakeholders and of the project's activities, a template on paper, a whiteboard or a digital board or spreadsheet, and sticky notes or markers in four colours, one for each role.
 
-If the facilitation is done online, keep the following in mind:
+### Prepare
 
-* Use collaborative tools – Tools like Miro and MURAL allow for concurrent visualization and editing.
-* Break facilitation into steps – Split the workshop into smaller sections to keep everybody engaged.
-* Establish interaction rules – Teach the participants how to communicate and give feedback in the session.
+<div class="practice-steps">
 
-Document decisions or record the meeting – Helps in having a clear record of tasks and justifications. The Stakeholder RACI Map assists in making us better at managing people on a project. It ensures everyone is aware of what they need to do on the project. Utilizing this structured approach, implementing this map can significantly increase team efficiency and success!
+1. **Identify the people.** List the people and groups involved in the project.
+2. **Define the activities.** Describe the most important tasks and decisions.
+3. **Choose a format.** A spreadsheet, an online board or paper all work.
+4. **Invite the stakeholders.** Make sure everyone involved knows about the session, and why it matters.
 
-## Media
+</div>
 
-![](/images/28591ee2-6bd4-41b1-acc3-596638f5f50f.webp)
+### Run the session
+
+<div class="practice-steps" style="--step-start: 4">
+
+5. **Build the matrix.** Make a table with the activities in the first column and the stakeholders across the top.
+6. **Assign the roles.** For each activity, decide who is Responsible, Accountable, Consulted and Informed. Give each activity exactly one Accountable person.
+7. **Review it together.** Go through the map with the key people, to make sure everyone understands their role.
+8. **Adjust and refine.** Fix overlaps and gaps, such as an activity with nobody responsible, or a person consulted on everything.
+
+</div>
+
+<div class="practice-example">
+<img src="/images/stakeholder-raci-map-matrix.webp" alt="A drawn RACI matrix: four people across the top, five activities down the side, and in each cell a coloured badge, green with a gear, red with a flag, blue with a speech bubble or yellow with a bell; each row has exactly one red flag" loading="lazy">
+<div class="practice-example__body">
+
+### The matrix
+
+Each row is an activity, each column a stakeholder. Every activity has exactly one Accountable person, at least one Responsible person, and as few Consulted and Informed people as needed.
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/stakeholder-raci-map-circles.webp" alt="A drawn set of four concentric circles: green in the centre with a gear and two green people, then red with one red person, blue with two blue people and yellow on the outside with three yellow people" loading="lazy">
+<div class="practice-example__body">
+
+### The circle map
+
+You can also show the roles as concentric circles: the Responsible people in the centre, then Accountable, Consulted and, on the outside, Informed. This makes it easy to see at a glance who is close to the work, and who only needs updates.
+
+</div>
+</div>
+
+### Remote sessions
+
+- **Use a collaborative board** so everyone can see and edit the map at the same time.
+- **Work in small steps,** splitting the workshop into shorter parts to keep everyone engaged.
+- **Agree on how to interact,** for example how to ask questions and give feedback.
+- **Record the decisions,** so there is a clear record of who does what, and why.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Stakeholder RACI Map practice with your team, customers or stakeholders.
 
-- [RACI Stakeholder Map Template](https://venngage.com/templates/diagrams/raci-stakeholder-whiteboard-map-28591ee2-6bd4-41b1-acc3-596638f5f50f)
-- [RACI Stakeholder Map Miro Template](https://miro.com/miroverse/stakeholder-raci-map/)
+- [RACI stakeholder map template](https://venngage.com/templates/diagrams/raci-stakeholder-whiteboard-map-28591ee2-6bd4-41b1-acc3-596638f5f50f) on Venngage
+- [Stakeholder RACI map template](https://miro.com/miroverse/stakeholder-raci-map/) on Miroverse
+- [Stakeholder Mapping](/practice/stakeholder-mapping/)
