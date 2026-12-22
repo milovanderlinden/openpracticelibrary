@@ -3,97 +3,154 @@ title: Visualisation of Work
 template: practice.html
 lang: en
 date: '2018-04-08T20:41:51+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Visually represent all aspects of your team's work
+  subtitle: Make every aspect of your team's work visible.
   authors:
   - tdbeattie
   - mtakane
   - ilaria66
+  - milovanderlinden
+  contributors:
+  - author: tdbeattie
+    date: '2018-04-08'
+  - author: mtakane
+    date: '2018-04-08'
+  - author: ilaria66
+    date: '2018-04-08'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - foundation
+  - delivery
   mobiusTag: foundation
-  icon: /images/visualizationofwork_original.webp
-  jumbotron: /images/visualisation-of-work.webp
+  icon: /images/visualisation-of-work-illustration.webp
+  jumbotronAlt: A drawn team wall with a board of sticky notes in three columns, a monitor with a grid of green squares and one red square, a burndown chart and a row of sticky notes, with two people in front of it
   area: foundation-culture-and-collaboration
+  people: 3+
+  time: 5 to 10 minutes per information radiator, then ongoing updates
+  difficulty: easy
+  participants:
+  - Facilitator, such as a Scrum Master
+  - The team
+  - Stakeholders
 ---
 
-## What Is
+## Introduction
 
-This practice involves radiating and visually representing all aspects of work. Information that is useful to team members, stakeholders and users is physically presented on walls, windows, doors and other flat surfaces and positioned in the line of sight of those people who will get value from consuming the information.
+Visualisation of work means making all aspects of your work visible. Information that is useful to team members, stakeholders and users goes on walls, windows, doors and other flat surfaces, in the line of sight of the people who get value from it.
 
-The "Information Radiator" is an artifact that is used to physically provide information to one or more people.
+Each of these artefacts is an information radiator: it gives information to anyone who passes by, without them having to ask for it.
 
-The activity of "Walking the Walls" is where someone interested in the work can walk around the physical space the associated team(s) are working from and get all the information they need from inspecting artefacts on the wall and from the resulting conversations.
+"Walking the walls" is when someone interested in the work walks around the space where the team works, and gets the information they need from the artefacts on the walls and the conversations they start.
 
-## Why Do
+## Why?
 
-Visualising work helps facilitate a transparent and open way of working. It helps avoid hiding information about status, progress, direction, challenges and opportunities related to a product. Traditionally such information is held in files on shared drives (for example, spreadsheets of project plans, powerpoint slides, word documents, etc.) which has the challenge of not being accessible or known about and, if found, not being up-to-date.
+Visualising work supports a transparent and open way of working. Information about status, progress, direction, challenges and opportunities is no longer hidden.
 
-Where important information is constantly accessible and visible to people, both speed and accuracy of their work can improve with reduced wastage from having to search for information. It is also more likely that the information is accurate because people are continuously being reminded of it.
+Traditionally, that information is kept in files on shared drives, such as project plan spreadsheets, slide decks and documents. People often don't know these files exist, can't get to them, or find them out of date.
 
-![Visualisation of Work](/images/visualisation-of-work2.webp)
+When important information is always visible, people work faster and more accurately, because they waste less time searching. The information is also more likely to be accurate, because people are reminded of it all the time.
 
-## How To
+## In practice
 
-## Who do you need?
-- A facilitator (such as a Scrum Master) to drive transparent ways of working.
-- The full team who are responsible for delivering the work visualised.
-- Interested stakeholders to consume information and feed back on it.
+<div class="practice-example">
+<img src="/images/visualisation-of-work-team-space-photo.webp" alt="A photo of a team space with a large screen showing a grid of build results, black boards and walls covered in coloured sticky notes, and bunting hanging from the ceiling" loading="lazy">
+<div class="practice-example__body">
 
-## Suggested Time
-- 5-10 minutes to produce each information radiator and start it radiating.
-- Ad hoc updates performed on an ongoing basis with the facilitator driving the continuous consumption of and feedback from the information being presented.
+### A team space
 
-## Difficulty
-- Facilitator - Medium
-- Participants - Easy
+The team space in this photo shows a build monitor on a large screen, walls of sticky notes for the backlog and the work in progress, and whiteboards for other artefacts.
 
-## How does it fit?
-- Tyipcally done in the Culture and Collaboration are of the Foundation of the Open Practice Library
+You need:
 
-## Facilitation Materials Needed
-- Flip chart paper
-- Magic Whiteboard charts
-- Writable walls
-- Flip chart and white board pens
-- Stickie notes (all shapes, sizes and colors)
-- Sharpie pens
-- Large monitor / TV screens
-- Small computers to radiate dashboards (e.g. CI/CD monitors)
+- a facilitator, such as a Scrum Master, to drive transparent ways of working
+- the whole team that delivers the work being visualised
+- interested stakeholders who use the information and give feedback on it
 
-## How To
-- Consider the positioning of all information radiators and who will have line of sight
-- Consider use of color coding across different information radiators (for example, same color stickies to represent features)
-- Allow sufficient time to produce high quality information radiators that will inspire and drive interest
-- Introduce the information radiator to all those who will use it (either in contributing to it and/or consuming information from it)
-- Encourage continuous inspection and update to the information presented
+</div>
+</div>
 
-Practices we use that result in information radiators which we use to visualise work include:
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/visualisation-of-work-line-of-sight.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Line of sight</p>
+
+Put it where the right people see it
+
+</div>
+<div class="practice-stage">
+<img src="/images/visualisation-of-work-colour-code.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Colour code</p>
+
+Use the same colours across radiators
+
+</div>
+<div class="practice-stage">
+<img src="/images/visualisation-of-work-introduce.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Introduce it</p>
+
+Show people how to use and update it
+
+</div>
+<div class="practice-stage">
+<img src="/images/visualisation-of-work-keep-current.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Keep it current</p>
+
+Inspect and update it all the time
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Choose the position.** Think about where each information radiator goes, and who will have it in their line of sight.
+2. **Agree on colours.** Use colour coding consistently across radiators, for example the same colour sticky notes for features.
+3. **Make it good.** Take enough time to make radiators of high quality that inspire people and draw their interest. Producing one usually takes 5 to 10 minutes.
+4. **Introduce it.** Show each radiator to everyone who will add to it or use it.
+5. **Keep it current.** Encourage people to inspect and update the information all the time. The facilitator keeps people using it and giving feedback.
+
+</div>
+
+<div class="practice-example">
+<img src="/images/visualisation-of-work-walking-the-walls.webp" alt="A drawn team wall with a board of sticky notes, a monitor with a grid of green squares and one red square, a burndown chart and a row of sticky notes, with two people in front of it and a speech bubble between them" loading="lazy">
+<div class="practice-example__body">
+
+### Walking the walls
+
+Invite stakeholders to walk the walls with you instead of sending them a status report. Every artefact on the wall is a reason to start a conversation, and the questions people ask show you what is missing or unclear.
+
+For a remote team, use a shared online whiteboard or large shared screens for the same purpose.
+
+</div>
+</div>
+
+### Materials
+
+- flip chart paper and static whiteboard sheets
+- walls you can write on
+- flip chart and whiteboard markers
+- sticky notes in all shapes, sizes and colours
+- large monitors or TV screens
+- small computers to show dashboards, such as CI/CD monitors
+
+### Practices that create information radiators
+
 - [Impact Mapping](/practice/impact-mapping/)
 - [Event Storming](/practice/event-storming/)
-- [Value Stream Mapping and Metric Based Process Mapping](/practice/vsm-and-mbpm/)
-- Target Outcomes
-- [Social Contact](/practice/social-contract/)
-- [User Story Mapping](/practice/user-story-mapping/)
-- Product Backlogs
-- Sprint Boards
-- [Burndown](/practice/burndown/) and Burnup Charts
-- Build Monitors
-- CI/CD monitors
-- Retrospectives
-- [Realtime Retrospective](/practice/realtime-retrospective/)
+- [Value Stream Mapping](/practice/vsm-and-mbpm/)
+- [Target Outcomes](/practice/target-outcomes/)
+- [Social Contract](/practice/social-contract/)
+- [User Story Mapping & Value Slicing](/practice/user-story-mapping/)
+- product backlogs and sprint boards
+- [Burndown](/practice/burndown/) and [Burnup Chart](/practice/burnup-chart/)
+- build and CI/CD monitors
+- [Retrospectives](/practice/retrospectives/) and the [Realtime Retrospective](/practice/realtime-retrospective/)
 - [Team Sentiment](/practice/team-sentiment/)
-
-## Media
-
-![](/images/visualisation-of-work.webp)
-
-![](/images/visualisation-of-work2.webp)
 
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the Visualisation of Work practice with your team, customers or stakeholders.
-
-- [Book - Making Work Visible by Dominica DeGrandis](https://makingworkvisible.com/book/)
-- [98 Visualisation Examples by Jimmy Janlén](https://www.amazon.co.uk/gp/product/9188063011/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
-- [Information Radiators](https://agilealliance.org/glossary/information-radiators/)
+- [Making Work Visible](https://makingworkvisible.com/book/), book by Dominica DeGrandis
+- 98 Visualization Examples, book by Jimmy Janlén
+- [Information Radiators](https://agilealliance.org/glossary/information-radiators/) in the Agile Alliance glossary

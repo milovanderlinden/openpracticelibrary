@@ -3596,14 +3596,19 @@
     },
     {
       "title": "Visualisation of Work",
-      "subtitle": "Visually represent all aspects of your team's work",
+      "subtitle": "Make every aspect of your team's work visible.",
       "slug": "visualisation-of-work",
       "path": "/practice/visualisation-of-work/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "foundation",
+        "delivery"
       ],
-      "icon": "/images/visualizationofwork_original.webp"
+      "icon": "/images/visualisation-of-work-illustration.webp",
+      "people": "3+",
+      "time": "5 to 10 minutes per information radiator, then ongoing updates",
+      "difficulty": "easy"
     },
     {
       "title": "Value Stream Mapping",
