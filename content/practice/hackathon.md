@@ -3,100 +3,112 @@ title: Hackathon
 template: practice.html
 lang: en
 date: '2022-04-05T12:20:35.361000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: A collaborative event; encouraging teams to come together and build solutions
+  subtitle: A collaborative event that encourages teams to come together and build solutions
   authors:
   - nick-woods
   - marthachittendenmilton
+  - milovanderlinden
+  contributors:
+  - author: nick-woods
+    date: '2022-04-05'
+  - author: marthachittendenmilton
+    date: '2022-04-05'
+  - author: milovanderlinden
+    date: '2026-12-22'
   mobiusTag: discovery
-  icon: /images/problem-3303396_1920.webp
-  people: '8+ '
+  icon: /images/hackathon-illustration.webp
+  jumbotronAlt: Four drawn map pins on a dashed red path, light blue, green, yellow and red. Above them a question mark, a cluster of gears, a light bulb and an exclamation mark
+  people: '8+'
   time: At least one day
   difficulty: easy
-  participants: []
+  participants:
+  - Facilitator
+  - Members of one or more teams
 ---
 
-## What Is
+## Introduction
 
-A hackathon is an event where teams get together for a short period of time to collaborate on a chosen topic. This event gives participants an opportunity away to be creative in an open collaborative environment, working rapidly with others towards a shared common goal. 
+A hackathon is an event where teams come together for a short time to work on a chosen topic. Participants get the chance to be creative in an open, collaborative setting, and to work quickly with others towards a shared goal.
 
-Hackathons give participants the opportunity to explore, discover and tackle problems that perhaps usually the team would not have the time or resources to look into. This event can be thought of as the start of a journey in tackling those problems, supporting honest and open conversations. 
+A hackathon gives people the chance to explore, discover and tackle problems that the team usually has no time or resources for. Think of it as the start of a journey: from a question, through lots of work, to an idea and an answer. It also invites honest and open conversations.
 
-“Hackathon is a word creation of the words hack(-ing) and marathon. In this context, hacking stands for the development of software- or hardware-solution and the marathon describes the format, which is a 1–3 days lasting event.” (Schälchli)
+> "Hackathon is a word creation of the words hack(-ing) and marathon. In this context, hacking stands for the development of software- or hardware-solution and the marathon describes the format, which is a 1–3 days lasting event." (Schälchli)
 
-## Why Do
+## Why?
 
-* Harnesses creative problem solving 
-* Unmatched knowledge gain over a short period of time
-* Gives the foundations to creating an open working environment 
-* Provides a space for participants to explore interests 
-* Creates an environment for exploration and discovery
-* An engaging way of working
-* Can involve a wide audience 
+- **Creative problem solving.** People with different skills tackle a problem together, fast.
+- **Learning.** Participants learn an unusual amount in a short time.
+- **Openness.** It lays the foundations for an open working environment.
+- **Room to explore.** Participants can follow their own interests and discover new things.
+- **Engaging.** It is a fun and energising way of working, and it can involve a wide audience.
 
-If your team enjoys collaborative working sessions, mobbing on challenges; hackathons could be a great approach of working together and unlocking synergy across teams.
+If your team enjoys working sessions together and mobbing on challenges, a hackathon is a great way to work together and to unlock synergy across teams.
 
-## How To
+<div class="practice-example">
+<img src="/images/hackathon-lifecycle.webp" alt="Seven diamond-shaped tiles in a zigzag, from dark blue to light blue: a light bulb, two people, a drawing tablet, a cube, a tick, a gear and a speech bubble" loading="lazy">
+<div>
 
-Below, a suggested Miro template can be found which utilises various other practices that can be found in the Open Practice Library. 
+#### The life cycle of a hackathon
 
-## Suggested Agenda
+In a short time, teams go through a whole life cycle:
 
- Below you can find a suggested agenda for a one day hackathon.
+1. ideate (the light bulb);
+2. collaborate (two people);
+3. design (the drawing tablet);
+4. build a rapid prototype (the cube);
+5. test (the tick);
+6. iterate (the gear);
+7. pitch the result (the speech bubble).
 
-**Previous Day:**  
+</div>
+</div>
 
-<ol>
-<li>Team Building Social - quiz or similar activity</li>
-</ol>
+## In practice
 
-**Hack Day:**
+### What you need
 
-<ol>
-<li>Energiser </li>
-<li>Brief</li>
-<li>Lean Coffee</li>
-<li>Pairing & Mobbing Setup</li>
-<li>LUNCH BREAK</li>
-<li>Working Session One</li>
-<li>BREAK</li>
-<li>Working Session Two</li>
-<li>Presentations</li>
-<li>What's Next</li>
-</ol>
+- a facilitator;
+- participants;
+- for a remote event: an online whiteboard such as Miro;
+- for an event in person: markers for everyone (easier to read from a distance), medium-sized sticky notes, a timer, and a wall or table to work on.
 
-## Suggested Practices
+### A suggested agenda
 
-Below you can find the suggested practices and tools to take advantage of during a Hackathon.
+<div class="practice-example">
+<img src="/images/hackathon-agenda.webp" alt="A day as a row of coloured blocks under the arc of the sun: a lightning bolt, a document, a cup, two people, a plate, a laptop, a short break, a laptop, a presentation and a flag" loading="lazy">
+<div>
 
-* [Agile Agenda ](/practice/agile-agenda/)
-* [Car Park](/practice/parking-lot-car-park/)
-* [Mood Marbles ](/practice/mood-marbles/)
-* [Real Time Retrospective ](/practice/realtime-retrospective/)
-* Back / On Break
-* Energisers
-* [Check-ins](/practice/check-ins/) 
-* [Lean Coffee ](/practice/lean-coffee/)
+#### A one-day hackathon
 
-## What do I need?
+On the day before, hold a team building social, such as a quiz. On the day itself:
 
-* A Facilitator
-* Participants 
-* Miro (or similar) for virtual environments 
-* In person environment:
+1. an energiser (the lightning bolt);
+2. the brief (the document);
+3. [Lean Coffee](/practice/lean-coffee/) (the cup);
+4. set up pairs and mobs (two people);
+5. lunch (the plate);
+6. working session one (the laptop);
+7. a break;
+8. working session two;
+9. presentations;
+10. what's next (the flag).
 
-  * Writing utensils for all participants (markers are easier to read from a distance)
-  * Sticky notes (any medium size)
-  * Time keeping device
-  * Wall surface or table
+</div>
+</div>
 
-## How to use it?
+Lean Coffee is the heart of the event. Participants propose, choose and prepare the topics together, in the open. During the Lean Coffee they also agree how they will work, and form pairs or mobs ([Pair Programming](/practice/pair-programming/), [Mob Programming](/practice/mob-programming/)) around a shared goal.
 
-One of the key suggested elements to a hackathon event is the Lean Coffee. This practice enables participants create, plan, and prepare the topics in an open environment. Additionally, within the Lean Coffee, ways of working is highlighted and results in participants grouped together in pairs or mobs working towards a shared common goal.
+### Practices that help
 
-The other practices that have been included in the suggested agenda work as great complimentary pieces to the overall search for team discovery. The Miro template demonstrates how each practice works together to build an engaging team event.
+The other practices on the agenda support the event and help the team discover how it works best together:
 
-## Media
-{{ <youtube id="LlqqM1a1GQI" /> }}
+- [Agile Agenda](/practice/agile-agenda/) to show the plan for the day;
+- [Check-ins](/practice/check-ins/) and energisers to start;
+- [Parking Lot (Car Park)](/practice/parking-lot-car-park/) for topics that come up but don't fit now;
+- [Mood Marbles](/practice/mood-marbles/) to see how people feel;
+- [Realtime Retrospective](/practice/realtime-retrospective/) to collect feedback during the day;
+- a "back / on break" board, so people can show when they are away in a remote event.
 
-![](/images/3ca7cd5c60f428d2993940cf9506748d.webp)
+{{ <youtube id="LlqqM1a1GQI" title="What is a Hackathon?" /> }}

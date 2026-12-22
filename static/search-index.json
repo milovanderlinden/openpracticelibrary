@@ -1301,13 +1301,13 @@
     },
     {
       "title": "Hackathon",
-      "subtitle": "A collaborative event; encouraging teams to come together and build solutions",
+      "subtitle": "A collaborative event that encourages teams to come together and build solutions",
       "slug": "hackathon",
       "path": "/practice/hackathon/",
       "mobiusTag": "discovery",
       "tags": [],
-      "icon": "/images/problem-3303396_1920.webp",
-      "people": "8+ ",
+      "icon": "/images/hackathon-illustration.webp",
+      "people": "8+",
       "time": "At least one day",
       "difficulty": "easy"
     },
