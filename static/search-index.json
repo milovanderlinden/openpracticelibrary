@@ -3424,9 +3424,13 @@
       "path": "/practice/threat-modeling/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "value",
+        "discovery",
+        "validate"
       ],
-      "icon": "/images/data-flow-diagram-elements.webp",
+      "icon": "/images/threat-modeling-illustration.webp",
+      "people": "3+",
+      "time": "1 to 3 hours per feature or component",
       "difficulty": "moderate"
     },
     {
