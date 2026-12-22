@@ -2199,16 +2199,17 @@
     },
     {
       "title": "One-Pager",
-      "subtitle": "Communicate objectives clearly, establish shared understanding and create enthusiasm for an initiative ",
+      "subtitle": "Communicate objectives clearly, establish shared understanding and create enthusiasm for an initiative",
       "slug": "one-pager",
       "path": "/practice/one-pager/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "value",
+        "discovery"
       ],
-      "icon": "/images/onepager.webp",
-      "people": "The Team needed to deliver the initiative/project/product or at least representatives of all capabilities required",
-      "time": "Creating a one-pager typically takes 1-2 hours, depending on complexity. Should be continuously updated as long as the initiative is ongoing.",
+      "icon": "/images/one-pager-illustration.webp",
+      "people": "2+",
+      "time": "1 to 2 hours to create, then kept up to date while the initiative runs",
       "difficulty": "moderate"
     },
     {
