@@ -1940,14 +1940,15 @@
     },
     {
       "title": "Mood Board",
-      "subtitle": "Find and share inspiration for solutions, features, and/or design elements",
+      "subtitle": "Find and share inspiration for solutions, features and design elements.",
       "slug": "mood-board",
       "path": "/practice/mood-board/",
       "mobiusTag": "options",
       "tags": [
-        "ideate"
+        "ideate",
+        "discovery"
       ],
-      "icon": "/images/mood-board.webp",
+      "icon": "/images/mood-board-illustration.webp",
       "people": "1-10",
       "time": "1 hour",
       "difficulty": "easy"
