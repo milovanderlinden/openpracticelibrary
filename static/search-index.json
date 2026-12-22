@@ -3476,11 +3476,13 @@
       "path": "/practice/usability-testing/",
       "mobiusTag": "delivery",
       "tags": [
-        "validate"
+        "validate",
+        "delivery",
+        "insight"
       ],
-      "icon": "/images/usabilitytestingoriginal-honourilaria.webp",
+      "icon": "/images/usability-testing-illustration.webp",
       "people": "2+",
-      "time": "30 minutes",
+      "time": "30 minutes per session",
       "difficulty": "moderate"
     },
     {
