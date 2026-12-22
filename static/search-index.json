@@ -3403,15 +3403,18 @@
     },
     {
       "title": "The Theory of Constraints",
-      "subtitle": "\u201cAny improvements made anywhere besides the bottleneck are an illusion.\u201d ",
+      "subtitle": "\"Any improvements made anywhere besides the bottleneck are an illusion.\"",
       "slug": "the-theory-of-constraints",
       "path": "/practice/the-theory-of-constraints/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "foundation",
+        "measure"
       ],
-      "icon": "/images/three-contract-management-bottlenecks-eliminated-by-automation.webp",
+      "icon": "/images/the-theory-of-constraints-illustration.webp",
       "people": "1+",
+      "time": "Ongoing",
       "difficulty": "moderate"
     },
     {
