@@ -76,29 +76,33 @@ In a short time, teams go through a whole life cycle:
 
 ### A suggested agenda
 
+On the day before, hold a team building social, such as a quiz. On the day itself:
+
+<div class="practice-steps">
+
+1. **Energiser.** Start the day with an energiser.
+2. **The brief.** Explain the goal of the hackathon.
+3. **Lean Coffee.** This is the heart of the event. Participants propose, choose and prepare the topics together, in the open, with [Lean Coffee](/practice/lean-coffee/). They also agree how they will work.
+4. **Pairs and mobs.** Form pairs or mobs ([Pair Programming](/practice/pair-programming/), [Mob Programming](/practice/mob-programming/)) around a shared goal.
+5. **Lunch.**
+6. **Working session one.**
+7. **A break.**
+8. **Working session two.**
+9. **Presentations.** Show what you made.
+10. **What's next.** Agree on what happens after the hackathon.
+
+</div>
+
 <div class="practice-example">
 <img src="/images/hackathon-agenda.webp" alt="A day as a row of coloured blocks under the arc of the sun: a lightning bolt, a document, a cup, two people, a plate, a laptop, a short break, a laptop, a presentation and a flag" loading="lazy">
 <div>
 
 #### A one-day hackathon
 
-On the day before, hold a team building social, such as a quiz. On the day itself:
-
-1. an energiser (the lightning bolt);
-2. the brief (the document);
-3. [Lean Coffee](/practice/lean-coffee/) (the cup);
-4. set up pairs and mobs (two people);
-5. lunch (the plate);
-6. working session one (the laptop);
-7. a break;
-8. working session two;
-9. presentations;
-10. what's next (the flag).
+The day under the arc of the sun, from left to right: the energiser (the lightning bolt), the brief (the document), Lean Coffee (the cup), pairs and mobs (two people), lunch (the plate), two working sessions (the laptops) with a short break between them, the presentations and what's next (the flag).
 
 </div>
 </div>
-
-Lean Coffee is the heart of the event. Participants propose, choose and prepare the topics together, in the open. During the Lean Coffee they also agree how they will work, and form pairs or mobs ([Pair Programming](/practice/pair-programming/), [Mob Programming](/practice/mob-programming/)) around a shared goal.
 
 ### Practices that help
 
