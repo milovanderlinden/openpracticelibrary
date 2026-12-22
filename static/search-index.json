@@ -2561,11 +2561,12 @@
       "path": "/practice/relative-estimation/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "delivery"
       ],
-      "icon": "/images/relativesizing_original.webp",
+      "icon": "/images/relative-sizing-illustration.webp",
       "people": "2+",
-      "time": "Varies",
+      "time": "A few minutes per item; a first session takes about an hour",
       "difficulty": "moderate"
     },
     {
