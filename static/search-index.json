@@ -3355,9 +3355,14 @@
       "slug": "the-flow-engineering-game",
       "path": "/practice/the-flow-engineering-game/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/opl-flow-eng-game2.webp",
-      "time": "30 mins",
+      "tags": [
+        "discovery",
+        "measure",
+        "learn"
+      ],
+      "icon": "/images/the-flow-engineering-game-illustration.webp",
+      "people": "3+",
+      "time": "30 minutes",
       "difficulty": "easy"
     },
     {

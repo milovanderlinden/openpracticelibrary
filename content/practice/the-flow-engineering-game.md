@@ -3,85 +3,189 @@ title: The Flow Engineering Game
 template: practice.html
 lang: en
 date: '2026-04-15T13:00:00+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Introduce a group to rapid Value Stream Mapping in 30 mins or less.
   authors:
   - stevepereira
+  - milovanderlinden
+  contributors:
+  - author: stevepereira
+    date: '2026-04-15'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - discovery
+  - measure
+  - learn
   mobiusTag: discovery
-  icon: /images/opl-flow-eng-game2.webp
-  time: 30 mins
+  icon: /images/the-flow-engineering-game-illustration.webp
+  jumbotronAlt: Two dice and a group of people above a row of five blue stages, with grey wait bars below them and one tall pink wait bar marked by a flame
+  people: 3+
+  time: 30 minutes
   difficulty: easy
-  participants: []
+  participants:
+  - Team
+  - Facilitator
 ---
 
-## What Is
+## Introduction
 
-Flow Engineering can be introduced as a game by using a prototypical or fictional example stream and randomly generated data.
+Flow Engineering can be introduced as a game, using a typical or made-up example stream and randomly generated data. The game is a fun, quick and effective introduction to value stream mapping and flow improvement.
 
-The game serves as a fun, quick, and effective introduction to value stream mapping and flow improvement. Since the stream doesn’t directly reflect an actual stream, it can be used to not only introduce concepts but simply and clearly show how to map and analyze in a positive context before we get into the higher stakes and more detail of real life. It gives participants a chance to practice something closer to a consultant or facilitator view of a value stream without the emotional or logical connection to a real stream. The gamified workshop serves as a warm-up for real mapping, so participants can learn the basics before applying the technique to their own context. This also works to demonstrate mapping to participants from varied contexts, where they don’t share a common stream. There are two key aspects to the game that differentiate it from a typical mapping workshop:
+Because the stream is not a real one, participants can learn the concepts, and practise mapping and analysing, in a positive setting, before facing the higher stakes and detail of their own work. They take the view of a consultant or facilitator, without an emotional or logical attachment to the stream. The game is a warm-up for real mapping. It also works for groups from different contexts, who do not share a common stream.
 
-* **Predefined Stream:** Lay out a proto-typical example stream as a starting point for mapping. Add stages as needed, but the starting scaffold can help participants understand the scope and zoom-level you’re targeting
-* **Random Timing:** Use dice or a [random number generator](https://www.google.com/search?q=random+number+generator) to assign measurement for stages and wait time. Pick a unit of measurement for each as desired (hours, days, weeks, months)
+Two things make the game different from a typical mapping workshop:
 
-  * This works to demonstrate how perfect detail is less important than generating dialogue. 
-  * The base unit can fit the current flow of the organization in question. We could use mostly months and weeks to illustrate a case in medical technology, or weeks and days to illustrate a fully digital product release
-  * Vary from the base unit to see what appears when you have multiple stages following the base scale (e.g. days) but a few that dramatically vary (e.g. months or hours)
+- **A predefined stream.** Lay out a typical example stream as a starting point. Participants can add stages, but the scaffold shows the scope and level of detail you are aiming for.
+- **Random timing.** Use dice or a random number generator to assign the activity time and wait time of each stage. Pick a unit for each, such as hours, days, weeks or months.
 
-As a result, in as little as 30 minutes, you can introduce the concepts of value stream flow, visualization, measurements, constraints, and improvements. It’s also a fun way to collaboratively learn lean skills by doing, engage a new or existing team, and start a larger conversation about flow.
+Random timing shows that perfect detail matters less than the conversation it starts. Choose a base unit that fits the organisation: months and weeks for a medical technology product, or weeks and days for a fully digital product. Then vary it: when most stages are measured in days but a few in months or hours, interesting patterns appear.
 
-## Why Do
+In as little as 30 minutes, you introduce value stream flow, visualisation, measurement, constraints and improvement. It is also a fun way to learn lean skills by doing, to engage a new or existing team, and to start a larger conversation about flow.
 
-The game is a **quick, effective introduction** to rapid Value Stream Mapping. By using a fictional stream, it removes the emotional or logical baggage of real work, allowing participants to practice analysis in a **low-stakes, positive context** before diving into a real Flow Engineering program.
+## Why?
 
-#### **We Aim for 3 Key Takeaways**
+The game is a quick, effective introduction to rapid value stream mapping. A fictional stream takes away the baggage of real work, so participants practise in a low-stakes, positive setting before they start a real Flow Engineering program.
 
-<ol>
-<li>Create end-to-end visibility of the flow of work</li>
-<li>Measure performance</li>
-<li>Find & address issue hotspots</li>
-</ol>
+The game aims for three key takeaways:
 
-#### **Skills You’ll Learn**
+- create end-to-end visibility of the flow of work
+- measure performance
+- find and address hotspots
 
-✔️  How to simply & quickly visualize a value stream
+Participants learn how to:
 
-✔️  How to calculate key flow metrics
+- visualise a value stream simply and quickly
+- compile and organise the stages of a value stream
+- roughly measure activity and wait times
+- calculate key flow metrics
+- identify hotspots quickly
+- plan next steps to improve flow
 
-✔️  How to compile & organize stages of a value stream
+## In practice
 
-✔️  Rapidly identify hotspots
+<div class="practice-example">
+<img src="/images/the-flow-engineering-game-example-stream.webp" alt="An example stream of five blue stages, plan, design, build, test and deploy, with the days each stage takes above them, the wait times between them below, and a pink hotspot marker under the longest wait of 22 days" loading="lazy">
+<div class="practice-example__body">
 
-✔️  How to roughly measure activity & wait times
+### An example stream
 
-✔️  Plan next steps to boost flow
+A simple scaffold of five stages is enough to start: plan, design, build, test and deploy. Each stage gets an activity time, and each gap between stages a wait time. In this example, the 22-day wait between plan and design is the hotspot.
 
-## How To
+</div>
+</div>
 
-#### **Flow of the Game**
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/the-flow-engineering-game-stream.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Lay out</p>
 
-* **Step 1:**  Lay out an example stream as a starting point for mapping. Add stages as needed, but a simple scaffold like this is a great starting point.
-* **Step 2:** Use your AI of choice to [generate random measurement data](https://www.google.com/search?q=random+number+generator) for stages and wait time. Pick a unit of measurement that fits your context (hours, days, weeks, months). Add up the total step and wait time to get lead time, and % of time waiting.
-* **Step 3:** Review the data, and identify a hotspot to focus your improvement efforts. When it comes to hotspots, wait time is a primary focus, but any outlier may be a candidate.
-* **Step 4:** Identify 3 potential causes of the hotspot you revealed, considering both upstream (activities earlier) or external (other groups) influences
-* **Step 5:** Identify 3-5 action items to address the causal factors and place them next to or overlapping each other.
-* **Step 6:** Forecast the improvement to the total lead time and reflect on the improvement with your team. Do all your improvements require major engineering changes, or are they mostly process?
+An example stream
 
-#### **Beyond the Basics**
+</div>
+<div class="practice-stage">
+<img src="/images/the-flow-engineering-game-dice.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Roll</p>
 
-<ol>
-<li>Use your map and hotspot to identify AI enhancements that improve throughput</li>
-<li>Shift focus to quality or clarity, by adding quality data like error rate or rework</li>
-<li>Map customer onboarding, sales process, incident response, marketing, or any other flow</li>
-<li>Dig deeper into your hotspot with a 5 Why analysis</li>
-<li>Redesign the value stream as a future state flow. What if you run some activities in parallel?</li>
-</ol>
+Random times
 
-## Media
+</div>
+<div class="practice-stage">
+<img src="/images/the-flow-engineering-game-measure.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Measure</p>
 
-![](/images/OPL-flow-eng-game4.webp)
+Lead time and waiting
 
-![](/images/OPL-flow-eng-game3.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/the-flow-engineering-game-hotspot.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Hotspot</p>
 
-![](/images/OPL-flow-eng-game5.webp)
+Pick a focus
 
-![](/images/OPL-flow-eng-game1.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/the-flow-engineering-game-causes.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Causes</p>
+
+Three possible causes
+
+</div>
+<div class="practice-stage">
+<img src="/images/the-flow-engineering-game-actions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Act</p>
+
+Forecast the gain
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Lay out the stream.** Put an example stream on the table or the board as a starting point, and add stages where needed.
+2. **Generate the times.** Roll dice, or use a random number generator or an AI assistant, to create activity and wait times for each stage, in a unit that fits your context. Add up the activity and wait times to get the lead time, and calculate the percentage of time spent waiting.
+3. **Find the hotspot.** Review the data and pick one hotspot to focus on. Wait time is the main focus, but any outlier can be a candidate.
+4. **Find the causes.** Identify three possible causes of the hotspot. Consider influences upstream, from earlier activities, and from outside, from other groups.
+5. **Plan actions.** Identify three to five actions that address these causes, and place them next to, or overlapping, each other.
+6. **Forecast and reflect.** Forecast how much the actions would improve the total lead time, and reflect on it together. Do the improvements need big engineering changes, or are they mostly about the process?
+
+</div>
+
+<div class="practice-example">
+<img src="/images/the-flow-engineering-game-board-template.webp" alt="A digital board for the game, with instructions at the top, a row of blue stages from plan to rollout with times above and wait times below, pink sticky notes with possible causes, green sticky notes with actions and outcomes, and blue tiles for the hotspot percentage, wait time and lead time" loading="lazy">
+<div class="practice-example__body">
+
+### A digital board
+
+The game works just as well online. This board has room for the stream, the causes of the hotspot, the actions, and the resulting hotspot percentage, wait time and lead time.
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/the-flow-engineering-game-circles-photo.webp" alt="A table with a row of large orange paper circles for the stages, each with a smaller yellow circle below it holding a handwritten number, and markers lying around" loading="lazy">
+<div class="practice-example__body">
+
+### On the table
+
+Paper circles work well for a group around a table: a large one for each stage, and a smaller one below it for the time. The group can easily move them around, and write the numbers by hand.
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/the-flow-engineering-game-session-photo.webp" alt="A group around a table, pointing at a row of paper circles for the stages, with handwritten names and numbers, and coffee cups and laptops around them" loading="lazy">
+<div class="practice-example__body">
+
+### A session in progress
+
+The real value is in the conversation. Participants point, question and move stages around while they look for the hotspot.
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/the-flow-engineering-game-table-photo.webp" alt="A large sheet of paper on a table with a row of orange sticky notes for the stages, work times written above and wait times below, a few blue and orange notes for causes and actions, and a hand pointing at one of them" loading="lazy">
+<div class="practice-example__body">
+
+### On paper
+
+A large sheet of paper and some sticky notes are enough: work times above the stream, wait times below it, and notes for the causes and actions.
+
+</div>
+</div>
+
+### Beyond the basics
+
+- Use the map and the hotspot to find where AI could improve throughput.
+- Focus on quality or clarity, by adding data such as the error rate or rework.
+- Map another flow, such as customer onboarding, sales, incident response or marketing.
+- Dig deeper into the hotspot with a [Five Whys](/practice/five-whys-5-whys/) analysis.
+- Redesign the value stream as a future state. What if some activities ran in parallel?
+
+## Links we love
+
+- [Rapid Value Stream Mapping](/practice/rapid-value-stream-mapping/)
+- [Metrics Based Process Mapping (MBPM)](/practice/metrics-based-process-mapping/)
+- [Five Whys (5 Whys)](/practice/five-whys-5-whys/)
