@@ -2112,11 +2112,12 @@
       "path": "/practice/non-functional-requirements-map/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "discovery"
       ],
-      "icon": "/images/nonfunctionalreqs_original.webp",
+      "icon": "/images/non-functional-requirements-map-illustration.webp",
       "people": "2+",
-      "time": "30 mins - 2 hours depending on the complexity of the system under consideration",
+      "time": "30 minutes to 2 hours, depending on how complex the system is",
       "difficulty": "moderate"
     },
     {
