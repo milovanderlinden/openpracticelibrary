@@ -1259,7 +1259,7 @@
     },
     {
       "title": "Group Planning",
-      "subtitle": "Adapt to change through continuous, short-cycle planning.  ",
+      "subtitle": "Adapt to change through continuous, short-cycle planning.",
       "slug": "group-planning",
       "path": "/practice/group-planning/",
       "mobiusTag": "foundation",
@@ -1267,7 +1267,9 @@
         "methods",
         "measure"
       ],
-      "icon": "/images/geojango-maps-z8ugb80_46w-unsplash.webp"
+      "icon": "/images/group-planning-illustration.webp",
+      "people": "5+",
+      "difficulty": "moderate"
     },
     {
       "title": "GROW Model for 1-2-1 Coaching",
