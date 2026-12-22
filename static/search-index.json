@@ -1955,14 +1955,15 @@
     },
     {
       "title": "Mood Marbles",
-      "subtitle": "A mechanism for gauging team sentiment",
+      "subtitle": "A mechanism for gauging team sentiment.",
       "slug": "mood-marbles",
       "path": "/practice/mood-marbles/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "insight"
       ],
-      "icon": "/images/mood-marbles.webp",
+      "icon": "/images/mood-marbles-illustration.webp",
       "people": "2-100+",
       "time": "Ongoing",
       "difficulty": "easy"
