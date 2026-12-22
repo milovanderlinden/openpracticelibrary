@@ -2127,9 +2127,13 @@
       "path": "/practice/north-star-framework/",
       "mobiusTag": "discovery",
       "tags": [
-        "validate"
+        "validate",
+        "measure",
+        "value"
       ],
-      "icon": "/images/northstar-dcp8.2.webp",
+      "icon": "/images/north-star-framework-illustration.webp",
+      "people": "5+",
+      "time": "2 hours, or several workshops",
       "difficulty": "hard"
     },
     {

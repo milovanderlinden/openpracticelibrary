@@ -3,116 +3,150 @@ title: North Star Framework
 template: practice.html
 lang: en
 date: '2022-12-31T13:51:19.781000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Helps achieve alignment on the 'why' and overall purpose.
   authors:
   - tdbeattie
   - valyonchev
+  - milovanderlinden
+  contributors:
+  - author: tdbeattie
+    date: '2022-12-31'
+  - author: valyonchev
+    date: '2022-12-31'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - validate
+  - measure
+  - value
   mobiusTag: discovery
-  icon: /images/northstar-dcp8.2.webp
-  time: ''
+  icon: /images/north-star-framework-illustration.webp
+  jumbotronAlt: On the left, drawn people each walking in a different direction; an arrow leads to a group on the right walking together along a dashed line towards a big yellow star
+  people: 5+
+  time: 2 hours, or several workshops
   difficulty: hard
   participants:
-  - Chief of Product
-  - Product Manager
-  - The product team
-  - Product marketing
+  - Chief or head of product
+  - Product managers
+  - The product teams
   - Head of sales
+  - Product marketing
+  - Customer success
+  - Support
 ---
 
-## What Is
+## Introduction
 
-Creating a shared purpose for a product can be achieved by setting a North Star. The North Star Framework is a model for managing products by identifying a single, crucial metric known as the North Star Metric. According to Sean Ellis, who coined this term, this is the single metric that best captures the core value that your product delivers to customers. 
+The North Star Framework gives a product a shared purpose. The team picks a single, crucial metric, the **North Star Metric**: the one number that best captures the core value the product delivers to its customers. Sean Ellis coined the term.
 
-The framework is equally useful for decisions related to the product as well as to operational aspects of the organization aligned to the product, e.g. Support, Customer Success, Product Marketing. The alternatives for a decision are evaluated against the potential impact on the metric.
+Around that metric, the team identifies a handful of **inputs**: factors it can influence that, in turn, drive the North Star. Product teams work on the inputs. Every decision, about the product or about the parts of the organization around it such as support, customer success and marketing, is judged by its likely effect on the metric.
 
-## Why Do
+## Why?
 
-T﻿he North Star Framework is the perfect tool for translating strategy into concrete product and organizational decisions with clear and measurable way to evaluate their effectiveness towards achieving the strategy. 
+- **From strategy to decisions:** the framework turns strategy into concrete product and organizational decisions, with a clear, measurable way to see whether they work.
+- **Alignment:** early in discovery, it sets teams off in the right direction, and aligns the team with its stakeholders.
+- **Course correction:** a team that has been working without a North Star can use it to realign.
+- **Focus:** with the North Star visible on the wall, for the team and its stakeholders, it is easier to keep steering towards it.
 
-Using the North Star practice during a discovery loop can help set teams off in the right direction and achieve alignment between all its members and its stakeholders. It can also help teams achieve course correction or re-alignment if they've been running without a North Star. Having a North Star's information radiated on the wall and clearly in view of team members and interested stakeholders can help maintain focus on it and steer the team toward it.
+### A good North Star Metric
 
-[Amplitude](https://amplitude.com/north-star) is a digital analytics company that has freely released an excellent playbook regarding the North Star Framework – what it is, why you might use it, and how to use it.  (check the links we love below)
+The North Star playbook by Amplitude, an analytics company, lists seven things a North Star Metric should be:
 
-It lists the following seven checklist points about what a North Star Metric is:
+1. **It expresses value.** You can see in it why the product matters to customers.
+2. **It represents vision and strategy.** The product and business strategy are reflected in it.
+3. **It's a leading indicator of success.** It predicts future results, rather than reporting past ones.
+4. **It's actionable.** The team can take action to influence it.
+5. **It's understandable.** It's framed in plain language that non-technical partners understand.
+6. **It's measurable.** You can instrument the product to track it.
+7. **It's not a vanity metric.** When it changes, you can be confident the change is meaningful. A vanity metric makes the team feel good without predicting long-term success.
 
-<ol>
-<li>It expresses value. We can see why it matters to customers reflected in it</li>
-<li>It represents vision and strategy. Our company's product and business strategy are</li>
-<li>It's a leading indicator of success. It predicts future results, rather than reflecting past results.</li>
-<li>It's actionable. We can take action to influence it.</li>
-<li>It's understandable. It's framed in plain language that non-technical partners can understand.</li>
-<li>It's measurable. We can instrument our products to track it.</li>
-<li>It's not a vanity metric. When it changes, we can be confident that the change is meaningful and valuable, rather than being something that doesn't actually predict long-term success, even if it makes the team feel good about itself.</li>
-</ol>
+If your metric doesn't meet all seven, you risk spending time, effort and money on work with little impact.
 
-## How To
+## In practice
 
-A team using the North Star Framework identifies a single, meaningful metric and a handful of contributing inputs. Product teams work to influence those inputs, which, in turn, drive the metric. The North Star is a leading indicator of sustainable growth and acts as connective tissue between the product and the broader business.
+<div class="practice-example practice-example--wide">
+<img src="/images/north-star-framework-canvas.webp" alt="A drawn canvas read from left to right: a bracket of sticky notes for the work, a column of four small bar charts for the inputs, a big yellow star for the North Star Metric, and a card with a rising line and a heart for business results and customer value. Along the bottom, an arrow runs from green to blue" loading="lazy">
+<div>
 
-To help find a North Star, we make use of a simple canvas, such as the one provided in Amplitude's playbook:
+#### The canvas
 
-![Canvas used to help find a north star metric](/images/north-star-canvas.webp)
+Read it from left to right:
 
-Y﻿ou may want to consider several different topics in teams/organizations not experienced with the North Star Framework as a journey to get to a working framework:
+- **The work** (the sticky notes): the initiatives and features the teams work on.
+- **Inputs** (the bar charts): the few factors the work influences, and that drive the North Star.
+- **The North Star Metric** (the star).
+- **Business results and customer value** (the rising line and the heart): what the North Star leads to in the mid to long term.
 
-* Understand strategy and key metrics of success
-* U﻿nderstand the customer journey and key moments and events of value creation and value realization
-* A﻿nalyze metrics, incl. metrics of conversation to identify the leading indicators for the key events and moments, i.e. identify your North Star metric
-* B﻿uild the North Star Framework by evaluating and linking the metric to all initiatives, major product features in the backlog, OKRs, etc.
+The arrow at the bottom runs from **leading** to **lagging** indicators: the further right, the later you see the effect.
 
-I﻿f the chosen North Star metric doesn't check all of the boxes in the list mentioned earlier, you face a serious risk of wasting precious time, efforts and materials with limited impact on your business. A continuous evaluation of the whole sociotechnical system is essential for good results. 
+</div>
+</div>
 
-### Who do you need
+For teams new to the framework, finding a North Star is often a journey through four topics:
 
-T﻿here isn't a predefined list of people, yet do consider that this practice aligns the whole organization to the strategy. As such you need multiple different perspectives to be represented, which we attempt to achieve by the following minimum roles listed:
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/north-star-framework-strategy.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Strategy</p>
 
-* C﻿hief/Head of product
-* P﻿roduct manager/s
-* T﻿he product team/s
-* H﻿ead of sales
-* P﻿roduct marketing
-* C﻿ustomer success
-* S﻿upport
+And key success metrics.
 
-### Suggested Time
+</div>
+<div class="practice-stage">
+<img src="/images/north-star-framework-journey.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Customer journey</p>
 
-As long as it takes, but time-boxed (60-120 minutes)
+Moments of value.
 
-W﻿ith experienced teams and facilitators, it can be all done in 120 minutes. Others may need a few workshops to gain alignment on key topics before completing the framework
+</div>
+<div class="practice-stage">
+<img src="/images/north-star-framework-metrics.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Metrics</p>
 
-### Facilitation Materials Needed
+Find the leading one.
 
-A whiteboard and plenty of post-it notes.
+</div>
+<div class="practice-stage">
+<img src="/images/north-star-framework-link.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Link</p>
 
-D﻿ata, data, data - all of it in context of the user journey.
+Work to the North Star.
 
-### Tips for remote sessions
+</div>
+</div>
 
-U﻿se a virtual whiteboard. More sophisticated virtual whiteboards work better. We love Miro.com
+<div class="practice-steps">
 
-### Related Practices
+1. **Understand the strategy.** Agree on the strategy and the key metrics of success.
+2. **Understand the customer journey.** Find the key moments where value is created for the customer, and where the customer realizes it.
+3. **Analyse the metrics.** Look at the data, including conversion metrics, to find the leading indicators for those key moments. One of them becomes your North Star Metric; others become inputs.
+4. **Build the framework.** Link the metric and its inputs to all initiatives, major features in the backlog, [OKRs](/practice/objectives-key-results-okrs/), and so on.
+5. **Keep evaluating.** Check regularly whether the North Star still meets the seven points. Keep looking at the whole sociotechnical system, not only at the number.
 
-T﻿he North Star framework integrates really well with many practices in the Discovery part of the loop:
+</div>
 
-* Impact mapping
-* Service blueprint
-* Journey maps
-* O﻿KRs
+### Who you need
 
-A﻿s key way to evaluate decisions, the North Star can be a great tool for integrating with practices in the Options pivot:
+The framework aligns the whole organization to the strategy, so you need many perspectives in the room. At a minimum: the chief or head of product, product managers, the product teams, the head of sales, product marketing, customer success and support.
 
-* D﻿esign Sprint
-* P﻿rioritization matrices 
-* V﻿alue Slicing
-* B﻿acklog Refinement
+### Time and materials
+
+- **Time:** time-box it. Experienced teams and facilitators can do it in about two hours. Others may need a few workshops to agree on key topics first.
+- **Materials:** a whiteboard and plenty of sticky notes, or a digital whiteboard for remote teams.
+- **Data:** lots of it, in the context of the customer journey.
+
+### Related practices
+
+The North Star works well with other discovery practices, such as [Impact Mapping](/practice/impact-mapping/), [Service Blueprint](/practice/service-blueprint/), [Emotional Journey](/practice/emotional-journey/) and [OKRs](/practice/objectives-key-results-okrs/).
+
+As a way to judge decisions, it also helps when choosing options, for example in a [Design Sprint](/practice/design-sprint/), with an [Impact and Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/), or in [Backlog Refinement](/practice/backlog-refinement/).
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the North Star Framework practice with your team, customers or stakeholders.
 
-- [Amplitude playbook](https://amplitude.com/northstar)
-- [ProductFolio.com articles](https://productfolio.com/northstar-framework/)
-- [Amplitude North Star Template Library](https://miro.com/app/board/uXjVPf0HwEA=/)
+- [The North Star Playbook](https://amplitude.com/books/north-star) by Amplitude, with the original canvas
+- [Amplitude's North Star templates](https://miro.com/app/board/uXjVPf0HwEA=/) on a public Miro board
+- [North Star Framework articles](https://productfolio.com/northstar-framework/) on ProductFolio
