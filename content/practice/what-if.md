@@ -3,69 +3,134 @@ title: What If...
 template: practice.html
 lang: en
 date: '2021-03-29T13:58:19.547000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: Lightly challenge rules and norms to spur innovation
+  subtitle: Lightly challenge rules and norms to spark innovation.
   authors:
   - heyjerrybecker
+  - milovanderlinden
+  contributors:
+  - author: heyjerrybecker
+    date: '2021-03-29'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - ideate
+  - options
   mobiusTag: options
-  icon: /images/what-if-template.webp
-  people: 1-20
-  time: 15-60 min
+  icon: /images/what-if-illustration.webp
+  jumbotronAlt: A drawn board with three columns - yellow sticky notes under a symbol of lines, a large pink note moved into the middle column under a question mark, and green, blue and orange notes under a yellow circle
+  people: 1 to 20
+  time: 15 to 60 minutes
   difficulty: easy
   participants:
-  - Product Team
-  - '"Naive Expert" (someone not familiar with the space)'
+  - Product team
+  - A "naive expert", someone not familiar with the field
 ---
 
-## What Is
+## Introduction
 
-The "What If..." practice is a team activity that seeks to identify the current "rules" or "norms" surrounding a particular challenge, then eliminate one of those rules or norms to broaden the spectrum of innovative ideas. This practice was created by former Head of Innovation and Creativity at Disney, [Duncan Wardle](https://twitter.com/DuncanJWardle).
+"What If..." is a team activity in which you list the current rules or norms around a challenge, then remove one of them to open up a wider range of innovative ideas.
 
-## Why Do
+[Duncan Wardle](https://duncanwardle.com/), former Head of Innovation and Creativity at Disney, created the practice.
 
-This practice is a proven activity for lightly challenging peoples' mental barriers surrounding a particular business challenge. These mental barriers, or "river of thinking," form over time as we work in a particular industry. Through our experiences, we subconciously begin to form patterns in what we think something should look like, and these patterns begin to form boundaries for creativity. The "What If..." practice seeks to identify those boundaries and experiment with removing one of them so we can find even more creative and innovative ideas to problem solving.
+## Why?
 
-## How To
+Over time, as we work in a particular industry, we build up mental barriers around its challenges. Wardle calls this the "river of thinking". From our experience, we start to form patterns of what something should look like, without noticing, and those patterns become boundaries for our creativity.
 
-**Step 1: List the rules**
+"What If..." is a proven way to lightly challenge those barriers. You make the boundaries visible and try removing one of them, to find more creative and innovative ways to solve the problem.
 
-* Choose a challenge topic to focus on for the session (a problem statement, customer journey, industry you're operating in, etc)
-* Using wall space, a whiteboard, or your favorite digital whiteboarding tool, draw lines to form 3 columns and label them "Rules," "What If...," and "Imagine If..." (from left to right)
-* Give everyone on the team a pad of stickies and a sharpie (if running this in person)
-* Set a timer for 5 minutes and have participants list out all the rules, norms, and barriers related to that particular challenge (1 idea per stickie). Place ideas in the "Rules" column
-* After the timer goes off, read through all the ideas, then give everyone 3 dots for voting
+## In practice
 
-**Step 2: Pick a Rule to Break**
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/what-if-rules.webp" alt="" loading="lazy">
+<p class="practice-stage__label">List the rules</p>
 
-* Set timer for 2 minutes and have everyone vote on the rule(s) they think that, if eliminated, would most broaden the spectrum of ideation. Take the top-voted stickie and move it to the "What If..." column
-* Ask the team to think to themselves "What if this rule didn't apply?" On a separate stickie, reword the rule to create a provocative "What if" statement
+The norms and barriers around the challenge
 
-**Step 3: Imagine If...**
+</div>
+<div class="practice-stage">
+<img src="/images/what-if-break.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Break one</p>
 
-* Set a timer for 10 minutes and have everyone write down ideas for what a future solution might look like if the selected rule didn't apply. Place ideas in the "Imagine If.." column
-* (Optional Step) If you have a large group or LOTS of ideas created and are running short on time, set a 3 minute timer and have participants select the top 2-3 ideas they generated that they feel are the most ambitious
-* Have participants present their ideas to the group
-* Conduct another round of dot-voting (again with 3 dots for each participant) to have the team vote on what idea(s) they want to experiment with
+Pick the rule that limits you most
 
-**Step 4: Create Next-steps**
+</div>
+<div class="practice-stage">
+<img src="/images/what-if-imagine.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Imagine if</p>
 
-* Take the top-voted idea and list out action items/next steps to create and run an experiment with this idea. Assign ownership to someone (ideally the person whose idea it was)
-* Have the team run with the next steps and follow up at a later date (1-2 weeks) to check in on progress
+Ideas for a world without that rule
 
-## Media
+</div>
+<div class="practice-stage">
+<img src="/images/what-if-next-steps.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Next steps</p>
+
+Turn the best idea into an experiment
+
+</div>
+</div>
+
+<div class="practice-example">
+<img src="/images/what-if-board.webp" alt="A drawn board with three columns: yellow sticky notes in the first column, two of them with red voting dots; a large pink note moved into the middle column under a question mark; and green, blue and orange notes in the third column under a yellow circle" loading="lazy">
+<div class="practice-example__body">
+
+### The board
+
+Choose a challenge to focus on, such as a problem statement, a customer journey or the industry you work in.
+
+On a wall, a whiteboard or an online whiteboard, draw three columns and label them, from left to right, "Rules", "What if..." and "Imagine if...". If you meet in person, give everyone a pad of sticky notes and a marker.
+
+</div>
+</div>
+
+### List the rules
+
+<div class="practice-steps">
+
+1. **List the rules (5 minutes).** Set a timer and ask everyone to write down all the rules, norms and barriers around the challenge, one per sticky note. Put them in the "Rules" column.
+2. **Read them out.** When the time is up, read all the notes together.
+
+</div>
+
+### Pick a rule to break
+
+<div class="practice-steps">
+
+1. **Vote (2 minutes).** Give everyone three dots. Ask them to vote for the rules that would most widen the range of ideas if they were removed. Move the note with the most votes to the "What if..." column.
+2. **Rephrase it.** Ask everyone to think: "What if this rule didn't apply?" On a separate sticky note, reword the rule as a provocative "What if..." statement.
+
+</div>
+
+### Imagine if...
+
+<div class="practice-steps">
+
+1. **Generate ideas (10 minutes).** Ask everyone to write down ideas for what a future solution could look like if the rule didn't apply. Put them in the "Imagine if..." column.
+2. **Select (3 minutes, optional).** With a large group, many ideas or little time, ask everyone to pick their two or three most ambitious ideas.
+3. **Present.** Ask everyone to present their ideas to the group.
+4. **Vote.** Hold another round of dot voting, with three dots each, to choose the ideas the team wants to experiment with.
+
+</div>
+
+### Create next steps
+
+<div class="practice-steps">
+
+1. **Plan the experiment.** For the idea with the most votes, list the actions needed to create and run an experiment. Give ownership to someone, ideally the person who had the idea.
+2. **Follow up.** Let the team carry out the next steps, and check on progress after one or two weeks.
+
+</div>
+
 {{ <youtube id="1EL1bove_bs" /> }}
-
-![](/images/What%20if%20template.webp)
-
-![](/images/What%20if%20example.webp)
 
 {{ <youtube id="_8MwiGYzlyg" /> }}
 
+Related practices are [Dot voting](/practice/dot-voting/), [Silent Brainstorming / Brainwriting](/practice/silent-brainstorming-brainwriting/) and [Crazy 8s](/practice/crazy-8s/).
+
 ## Links we love
 
-Check out these great links which can help you dive a little deeper into running the What If... practice with your team, customers or stakeholders.
-
-- [Breaking the Rules, an Innovation Tool, by creator of the "What If" practice Duncan Wardle](https://duncanwardle.com/breaking-the-rules-how-you-can-be-more-innovative/)
-- [“What If?” The Secret Tool That Created Disneyland, Netflix and Uber, by Duncan Wardle](https://magazine.thestriveproject.com/issue/jul-sept-2019/what-if-the-secret-tool-that-created-disneyland-netflix-and-uber/)
+- [Breaking the rules: how you can be more innovative](https://web.archive.org/web/20210127130517/https://duncanwardle.com/breaking-the-rules-how-you-can-be-more-innovative/) by Duncan Wardle (archived copy)
+- [What if? The secret tool that created Disneyland, Netflix and Uber](https://web.archive.org/web/20250520022052/https://magazine.thestriveproject.com/issue/jul-sept-2019/what-if-the-secret-tool-that-created-disneyland-netflix-and-uber/) by Duncan Wardle (archived copy)
