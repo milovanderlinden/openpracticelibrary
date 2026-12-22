@@ -1877,12 +1877,19 @@
     },
     {
       "title": "Minimum Viable Product (MVP)",
-      "subtitle": "MVP/ETP - Develop, Get feedback, Repeat",
+      "subtitle": "MVP/ETP - Develop, get feedback, repeat.",
       "slug": "minimum-viable-product-mvp",
       "path": "/practice/minimum-viable-product-mvp/",
       "mobiusTag": "options",
-      "tags": [],
-      "icon": "/images/mvp.webp"
+      "tags": [
+        "options",
+        "value",
+        "validate"
+      ],
+      "icon": "/images/minimum-viable-product-illustration.webp",
+      "people": "3+",
+      "time": "Ongoing, one iteration at a time",
+      "difficulty": "moderate"
     },
     {
       "title": "Mission Statements",

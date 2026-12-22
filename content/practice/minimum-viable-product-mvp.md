@@ -3,69 +3,131 @@ title: Minimum Viable Product (MVP)
 template: practice.html
 lang: en
 date: '2019-09-04T10:22:28.956000+00:00'
+updated: '2026-12-22'
 extra:
-  subtitle: MVP/ETP - Develop, Get feedback, Repeat
+  subtitle: MVP/ETP - Develop, get feedback, repeat.
   authors:
   - dappleyard93
-  tags: []
+  - milovanderlinden
+  contributors:
+  - author: dappleyard93
+    date: '2019-09-04'
+  - author: milovanderlinden
+    date: '2026-12-22'
+  tags:
+  - options
+  - value
+  - validate
   mobiusTag: options
-  icon: /images/mvp.webp
-  participants: []
+  icon: /images/minimum-viable-product-illustration.webp
+  jumbotronAlt: A drawn skateboard, scooter, bicycle and car in a row, each with a smiling face above it and arrows leading from one to the next
+  people: 3+
+  time: Ongoing, one iteration at a time
+  difficulty: moderate
+  participants:
+  - Product Owner
+  - Delivery team
+  - Stakeholders
+  - Users
   area: options
-  perspectives: []
 ---
 
-## What Is
+## Introduction
 
-Minimal Viable Product (MVP) refers the the minimum amount that can be produced and still obtain value. 
+A Minimum Viable Product (MVP) is the smallest thing you can produce that still delivers value.
 
-This value does NOT have to come in the form of something released to the public. This can come in closed user testing, in which the value we gain is the feedback we receive. To that end many in the Agile community advocate for the term Earliest Testable Product (ETP), rather than MVP.
+That value doesn't have to come from a public release. It can come from closed user testing, where the value is the feedback you receive. That is why many in the agile community prefer the term Earliest Testable Product (ETP) to MVP.
 
-## Why Do
+<div class="practice-example">
+<img src="/images/minimum-viable-product-illustration.webp" alt="A drawn skateboard, scooter, bicycle and car in a row, each with a smiling face above it and arrows leading from one to the next" loading="lazy">
+<div>
 
-Simple answer - **It unlocks value earlier**
+#### Usable at every step
 
-Building a product takes time, and using traditional method means the customer won't get any value until the end of the big bang release. Using MVP means the customer starts seeing the value from the product far faster
+Each version solves the user's problem, getting around, a little better than the one before. The user can use and give feedback on each version, instead of waiting for the finished car.
 
+</div>
+</div>
 
-In addition as we gain feedback throughout this helps us insure that what we're building is also the right thing. Perhaps based on that feedback we may find that actually we only need a simple solution making it both cheaper and taking less time? Or perhaps we find that we can build something that the customer never imagined they needed but could help them immensely?
+## Why?
 
-## How To
+**It unlocks value earlier.** Building a product takes time. With a traditional approach the customer gets no value until the big-bang release at the end. With an MVP the customer sees value from the product much sooner.
 
-#### Make sure your planned MVP aligns with your business objectives.
+The feedback you gain along the way also helps make sure you are building the right thing. Perhaps it shows that a simple solution is enough, which is cheaper and quicker. Or perhaps you find you can build something the customer never imagined they needed, but that could help them immensely.
 
-The first step in developing your MVP, before weighing which features to build, is to make sure the product will align with your team’s or your company’s strategic goals.
+<div class="practice-example">
+<img src="/images/minimum-viable-product-overlap.webp" alt="Two overlapping circles. The red circle on the left holds a dashed, unfinished box with a red cross; the green circle on the right holds a grid of nine green squares; the yellow overlap in the middle holds one simple box with a green tick" loading="lazy">
+<div>
 
-*What are those goals? Are you working toward a revenue number in the coming six months? Do you have limited resources?* These questions might affect whether now is even the time to start developing a new MVP.
-Also, ask what purpose this minimum viable product will serve. Will it attract new users in a market adjacent to the market for your existing products? If that is one of your current business objectives, then this MVP plan might be strategically viable.
-But if your company’s current priority is to continue focusing on your core markets, then you might need to shelve this idea and focus instead, perhaps, on an MVP designed to offer new functionality for your existing customers.
+#### Minimum and viable
 
-#### Start identifying specific problems you want to solve, or improvements you want to enable, for your user persona.
+- **Minimum only** (red): a raw product that customers don't need.
+- **Viable only** (green): the most complete product you think should be built, with every feature.
+- **The MVP** (yellow): good enough to solve the customer's core problem, with only the features needed to do so.
 
-Now that you’ve determined your MVP plans align with your business objectives, you can start thinking through the specific solutions you want your product to offer users. These solutions, which you might write up in the form of user stories, epics, or features, do not represent the product’s overall vision—only subsets of that vision. Remember, you can develop only a small amount of functionality for your MVP.
+</div>
+</div>
 
-**You will need to be strategic in deciding which limited functionality to include in your MVP.** You can base these decisions on a number of factors, including:
+## In practice
 
-* User research
-* Competitive analysis
-* How quickly you’ll be able to iterate on certain types of functionality when you receive user feedback
-* The relative costs to implement the various user stories or epics
-* Translate your MVP functionality into a plan of development action.
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/minimum-viable-product-objectives.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Objectives</p>
 
-Now that you’ve weighed the strategic elements above and settled on the limited functionality you want for your MVP, it’s time to translate this into an action plan for development.
+Align with strategy.
 
-**Note:** *It’s important to keep in mind the V in MVP—the product must be viable. That means it must allow your customers to complete an entire task or project, and it must provide a high-quality user experience. An MVP cannot be a user interface with many half-built tools and features. It must be a working product that your company should be able to sell.*
+</div>
+<div class="practice-stage">
+<img src="/images/minimum-viable-product-problems.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Problems</p>
 
-## Media
+For your user persona.
 
-![](/images/MVP2.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/minimum-viable-product-choose.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Choose</p>
 
-![](/images/mvp.webp)
+Only a little functionality.
+
+</div>
+<div class="practice-stage">
+<img src="/images/minimum-viable-product-plan.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Plan</p>
+
+Turn it into work.
+
+</div>
+<div class="practice-stage">
+<img src="/images/minimum-viable-product-feedback.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Feedback</p>
+
+Learn and repeat.
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Align with your business objectives.** Before you weigh which features to build, make sure the product fits your team's or company's strategic goals. What are those goals? Are you working towards a revenue target in the next six months? Are your resources limited? The answers may decide whether now is the time for a new MVP at all. Also ask what the MVP is for: will it attract new users in a market next to your current one? If your priority is your core market, you may shelve the idea and build an MVP with new functionality for existing customers instead.
+2. **Identify the problems to solve.** Think through the specific problems you want to solve, or improvements you want to enable, for your user persona. You might write them as user stories, epics or features. They are not the whole product vision, only parts of it: an MVP holds only a small amount of functionality.
+3. **Choose the functionality strategically.** Decide which limited functionality goes into the MVP, based on for example:
+   - user research;
+   - competitive analysis;
+   - how quickly you can iterate on a type of functionality once user feedback comes in;
+   - the relative cost of the user stories or epics.
+4. **Plan the development.** Translate the chosen functionality into an action plan for development, for example with [User Story Mapping](/practice/user-story-mapping/).
+5. **Get feedback and repeat.** Put the MVP in front of users, for example through [usability testing](/practice/usability-testing/), learn from their feedback, and decide what to build next.
+
+</div>
+
+**Keep the V in MVP in mind: the product must be viable.** It must let customers complete an entire task, with a high-quality user experience. An MVP is not a user interface full of half-built tools and features. It is a working product that your organization could sell.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Minimum Viable Product (MVP) practice with your team, customers or stakeholders.
 
-- [Henriks Article on MVP](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp)
-- [ProductPlan: What is a Minimum Viable Product](https://www.productplan.com/glossary/minimum-viable-product/)
-- [Top 10 Interactive Product Roadmap Tools In 2021](https://theproductmanager.com/tools/product-roadmap-tools/)
+- [Making sense of MVP](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp) by Henrik Kniberg
+- [What is a minimum viable product?](https://www.productplan.com/glossary/minimum-viable-product/) on ProductPlan
+- [User Story Mapping](/practice/user-story-mapping/) and [Impact Mapping](/practice/impact-mapping/)
