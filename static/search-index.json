@@ -1664,15 +1664,16 @@
     },
     {
       "title": "Lean Coffee",
-      "subtitle": "Democratically generated agendas for more valuable conversations",
+      "subtitle": "An agenda that the participants make together, for more valuable conversations.",
       "slug": "lean-coffee",
       "path": "/practice/lean-coffee/",
       "mobiusTag": "foundation",
       "tags": [
         "culture"
       ],
-      "icon": "/images/lean-coffee-2.webp",
-      "time": "30+ min",
+      "icon": "/images/lean-coffee-illustration.webp",
+      "people": "3+",
+      "time": "30 minutes or more",
       "difficulty": "easy"
     },
     {
