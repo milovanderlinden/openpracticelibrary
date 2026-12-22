@@ -2017,12 +2017,18 @@
     },
     {
       "title": "MSPOTs (Mission, Strategy, Plays, Omissions & Targets)",
-      "subtitle": "Set product goals when you need to unite your team around a strategic vision. ",
+      "subtitle": "Set product goals when you need to unite your team around a strategic vision.",
       "slug": "mspots-mission-strategy-plays-omissions-targets",
       "path": "/practice/mspots-mission-strategy-plays-omissions-targets/",
       "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/ricardo-arce-cy_tckr5bek-unsplash.webp"
+      "tags": [
+        "value",
+        "measure"
+      ],
+      "icon": "/images/mspots-illustration.webp",
+      "people": "2+",
+      "time": "Several sessions, then an annual cycle",
+      "difficulty": "moderate"
     },
     {
       "title": "Mutation Testing",
