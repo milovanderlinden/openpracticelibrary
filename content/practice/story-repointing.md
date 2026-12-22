@@ -3,104 +3,158 @@ title: Story RePointing
 template: practice.html
 lang: en
 date: '2019-03-27T01:35:22.644000+00:00'
+updated: '2026-12-22'
 extra:
   participants:
-  - The Team
+  - The team
+  - Facilitator
   subtitle: Improve Story Pointing over time
   authors:
   - awlewis1253
+  - milovanderlinden
+  contributors:
+  - author: awlewis1253
+    date: '2019-03-27'
+  - author: milovanderlinden
+    date: '2026-12-22'
   area: delivery-measure-and-learn
-  tags: []
+  tags:
+  - measure
+  - learn
+  - delivery
   perspectives: []
-  icon: /images/sizing_cards.webp
-  jumbotronAlt: Image of a Story RePointing Grid
+  icon: /images/story-repointing-illustration.webp
+  jumbotronAlt: A drawn screen showing a story card, with its original estimate hidden under a yellow sticky note, above four people who each hold up a card with dots on it
   people: 3+
-  time: 1-3 min per Story
+  time: 1 to 3 minutes per story
   difficulty: easy
   mobiusTag: delivery
 ---
 
-## What Is
+## Introduction
 
-Story RePointing is used to reconcile the size of a story completed by your team after the sprint is over. Teams will make new story point estimates based on the actual work done to complete a story, then compare that to the original estimation and calculate an Accuracy Differential for each completed story. Individuals can talk about why they thought a story was larger/smaller than originally estimated.
+Story RePointing is a way to check your team's estimates after a sprint. For each completed story, the team estimates it again, now that they know how much work it really took. Then they compare the new estimate with the original one, and work out the difference: the *accuracy differential*.
 
-## Why Do
+People then talk about why they now think a story was bigger or smaller than first estimated.
 
-Story RePointing helps to keep teams conscious about their pointing decisions, and may help the team to improve their accuracy over time.
+## Why?
 
-## How To
+- **Conscious estimating:** the team stays aware of how it makes estimating decisions.
+- **Better accuracy:** comparing estimates with reality, sprint after sprint, helps the team estimate more accurately over time.
+- **Shared learning:** hearing why a story turned out bigger or smaller teaches everyone something about the work.
 
-## Materials:
+## In practice
 
-*Whiteboard
+You need a whiteboard and markers, sticky notes, estimation cards for everyone, and a TV or laptops so everyone can read the stories.
 
-* TV or laptops for all team members
+<div class="practice-example">
+<img src="/images/story-repointing-grid-photo.webp" alt="Photo of a whiteboard grid titled Sprint 17 RePointing, with columns for story, reviewed value, original value and accuracy; each row shows the team's size votes, their average, the original estimate, and either a tick or the difference" loading="lazy">
+<div class="practice-example__body">
 
-*Post Its
+### The grid
 
-* Value Cards
+Draw a grid with a column for each of these: the story, the new (reviewed) estimate, the original estimate, and the differential. In this example, the team voted with sizes (S, M, L) and converted them to points before averaging. Ticks mark the stories where the new and original estimates match.
 
-* Dry Erase Markers
+</div>
+</div>
 
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/story-repointing-hide.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Hide</p>
 
-## Instructions:
+The original estimates
 
-<ol>
-<li>Draw a grid similar to the image above</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/story-repointing-read.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Read</p>
 
-> *Include Story Identifiers, Reviewed Value, Original Value, Differential*
+Each story
 
-<ol>
-<li>Distribute Value Cards</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/story-repointing-vote.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Vote</p>
 
-<ol>
-<li>Conceal the Original Values from the team under a Post-It, or marker the values in</li>
-</ol>
+All at once
 
-<ol>
-<li>Share screens with your team via individual laptops, or a TV – ensure all team members are able to view and read all details of each Story, but cannot see any pointing details</li>
-</ol>
+</div>
+</div>
 
-<ol>
-<li>Begin at the top of the story list, giving the team ~1 minute to read over the story and details, when everyone is ready, ask them at a prompt to hold up their chosen Value Card</li>
-</ol>
+<div class="practice-steps">
 
-<ol>
-<li>Average the Value Cards and record it</li>
-</ol>
+1. **Prepare the grid.** Draw the grid and list the stories completed in the sprint.
+2. **Hand out the cards.** Give everyone a set of estimation cards.
+3. **Hide the original estimates.** Cover them with sticky notes, or fill them in later.
+4. **Share the stories.** Show them on a TV or on everyone's laptop. Make sure everyone can read all the details of each story, but not its estimate.
+5. **Vote.** Start at the top of the list. Give the team about a minute to read the story. When everyone is ready, ask them to hold up their cards at the same time.
 
-<ol>
-<li>Display/write the Original Value and calculate the Differential and record it</li>
-</ol>
+</div>
 
-<ol>
-<li>Ask the individual(s) who was/were assigned or completed the story to explain why they chose the value they did if it differed from the original estimation.</li>
-</ol>
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/story-repointing-compare.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Compare</p>
 
-<ol>
-<li>Ask others whose chosen values differed from the original value why they felt it was a larger/smaller story than originally selected</li>
-</ol>
+New versus original
 
-<ol>
-<li>Continue until all stories have been RePointed</li>
-</ol>
+</div>
+<div class="practice-stage">
+<img src="/images/story-repointing-discuss.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Discuss</p>
 
-<ol>
-<li>Record in Excel and use it to track accuracy over time as below</li>
-</ol>
+Why the difference?
 
-![Excel Estimation Tracker Example](/images/estmation-tracker.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/story-repointing-track.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Track</p>
 
-## Thoughts:
+Accuracy over time
 
-*Use Value Cards of varying sizes from the smallest story to the largest i.e. \\[Use Point Cards (1, 2, 3, 5 etc.) or Sizing Cards (S, M, L, XL, etc.)]*
+</div>
+</div>
 
-*Using Sizing Cards may spark additional discussion by compelling teammates to ask one another what the equivalent point values are to the sizes, and also stimulate thought via mental translation from size to point value.*
+<div class="practice-steps" style="--step-start: 5">
 
-*You will get a feel for when everyone is has made a valuation of the story being RePointed quickly - body language usually is enough, but confirming with a "Ready?" ensures everyone has had time to read through the story and its details and make a valuation*
+6. **Average and compare.** Average the cards and write down the result. Reveal the original estimate, then work out and record the differential.
+7. **Discuss.** If the estimates differ, ask the people who worked on the story why they voted as they did. Then ask the others whose votes differed from the original why they think the story was bigger or smaller.
+8. **Repeat.** Continue until every story has been repointed.
+9. **Track it.** Record the results in a spreadsheet, so you can follow your accuracy from sprint to sprint.
 
-## Media
+</div>
 
-![](/images/story_repointing1.webp)
+<div class="practice-example">
+<img src="/images/story-repointing-tracker.webp" alt="Screenshot of a spreadsheet titled Sprint Estimation Accuracy Tracker, with tables for sprints 16, 17 and 18; each lists story numbers with the reviewed estimate, original estimate and accuracy differential, and a total row" loading="lazy">
+<div class="practice-example__body">
+
+### Tracking accuracy
+
+Keep a table per sprint, with the reviewed estimate, the original estimate and the differential for each story, and a total. Over the sprints, you can see whether the team's estimates are getting closer to reality.
+
+</div>
+</div>
+
+### Tips
+
+<div class="practice-example">
+<img src="/images/story-repointing-sizing-cards-photo.webp" alt="Photo of five yellow sticky notes on a grey table, marked XS, S, M, L and XL" loading="lazy">
+<div class="practice-example__body">
+
+### Points or sizes
+
+Use cards that range from your smallest to your largest story: point cards (1, 2, 3, 5 and so on) or size cards (XS, S, M, L, XL). Size cards can spark extra discussion, as teammates ask each other what each size means in points.
+
+</div>
+</div>
+
+- **Read the room.** You'll soon sense when everyone has made up their mind; body language usually tells you. Still, ask "Ready?" to make sure everyone has had time to read the story.
+- **Learn, don't blame.** The point is to get better at estimating together, not to judge who estimated wrong.
+
+## Links we love
+
+Check out these great links which can help you dive a little deeper into running the Story RePointing practice with your team, customers or stakeholders.
+
+- [Relative Sizing](/practice/relative-estimation/)
+- [Retrospectives](/practice/retrospectives/)

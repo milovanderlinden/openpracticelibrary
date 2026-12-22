@@ -3015,10 +3015,14 @@
       "slug": "story-repointing",
       "path": "/practice/story-repointing/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/sizing_cards.webp",
+      "tags": [
+        "measure",
+        "learn",
+        "delivery"
+      ],
+      "icon": "/images/story-repointing-illustration.webp",
       "people": "3+",
-      "time": "1-3 min per Story",
+      "time": "1 to 3 minutes per story",
       "difficulty": "easy"
     },
     {
