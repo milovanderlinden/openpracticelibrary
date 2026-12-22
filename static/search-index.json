@@ -1909,14 +1909,16 @@
     },
     {
       "title": "Mob Programming",
-      "subtitle": "Like pair programming but with the whole team",
+      "subtitle": "Like pair programming, but with the whole team.",
       "slug": "mob-programming",
       "path": "/practice/mob-programming/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "delivery",
+        "learn"
       ],
-      "icon": "/images/mobprogramming_original.webp",
+      "icon": "/images/mob-programming-illustration.webp",
       "people": "3+",
       "time": "Varies",
       "difficulty": "easy"
