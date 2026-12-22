@@ -3787,16 +3787,17 @@
     },
     {
       "title": "Yes! And...",
-      "subtitle": "Improvise to create more good ideas, and build strong team work skills.",
+      "subtitle": "Improvise to create more good ideas and build strong teamwork skills.",
       "slug": "yes-and",
       "path": "/practice/yes-and/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "ideate"
       ],
-      "icon": "/images/yes-and.webp",
+      "icon": "/images/yes-and-illustration.webp",
       "people": "4+",
-      "time": "1-2 hours",
+      "time": "1 to 2 hours",
       "difficulty": "easy"
     }
   ]
