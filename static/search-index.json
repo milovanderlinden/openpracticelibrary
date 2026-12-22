@@ -2546,11 +2546,12 @@
       "path": "/practice/realtime-retrospective/",
       "mobiusTag": "foundation",
       "tags": [
-        "culture"
+        "culture",
+        "learn"
       ],
-      "icon": "/images/realtimeretro_original.webp",
+      "icon": "/images/realtime-retrospective-illustration.webp",
       "people": "2+",
-      "time": "one week",
+      "time": "About 10 minutes to set up and clear away; the wall stays up for 1 to 5 days",
       "difficulty": "easy"
     },
     {

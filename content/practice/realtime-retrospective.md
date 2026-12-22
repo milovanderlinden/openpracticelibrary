@@ -3,116 +3,144 @@ title: Realtime Retrospective
 template: practice.html
 lang: en
 date: '2017-10-26T05:00:00+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Getting feedback faster and improving the overall experience of your event.
   authors:
   - mtakane
   - zenigata
+  - milovanderlinden
+  contributors:
+  - author: mtakane
+    date: '2017-10-26'
+  - author: zenigata
+    date: '2017-10-26'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - culture
+  - learn
   mobiusTag: foundation
-  icon: /images/realtimeretro_original.webp
+  icon: /images/realtime-retrospective-illustration.webp
   participants:
-  - The Team
+  - Everyone at the event
   - Facilitator
-  jumbotron: /images/example-realtime-retro.webp
   area: foundation-culture-and-collaboration
   people: 2+
-  time: one week
+  time: About 10 minutes to set up and clear away; the wall stays up for 1 to 5 days
   difficulty: easy
-  jumbotronAlt: Get Realtime feedback over the course of your event!
+  jumbotronAlt: A drawn wall with a pink arrow running from left to right as a timeline; a happy face marks the row above it, a surprised face the line itself, and a sad face the row below; green, yellow and pink sticky notes fill the first part of the timeline, and the rest is still empty
 ---
 
-## What Is
+## Introduction
 
-The Realtime Retrospective technique was created by Emily Webber. This is a great way to capture feedback from a large number of participants in realtime over an extended period of time. By the middle of your event you should already have:
+A Realtime Retrospective collects feedback from many people while an event is still going on, instead of afterwards. Emily Webber created the technique. A long timeline on a wall runs from the start of the event to its end. Anyone can add a sticky note at any time: above the line for something positive, below it for something negative, and on the line for something surprising.
 
-* some feedback in a timeline-like fashion that includes both positive and negative things
+By the middle of your event, you will already have:
 
-* a capture of the mood and reaction of people over the course of time in a realtime manner
+- feedback in timeline order, both positive and negative
+- a picture of how people's mood and reactions changed over time
+- lots of sticky notes on a wall
 
-* lots of sticky notes on a wall
+## Why?
 
-## How does it fit?
+- **No surveys:** let's face it, nobody *likes* filling in surveys, especially ones longer than three questions. Here, people write quick, honest feedback the moment they think of it.
+- **Easy and optional:** anyone can join in, voluntarily and anonymously.
+- **Mood in real time:** over long days or weeks with many sessions, you can see how people feel, and how well they follow, as it happens.
+- **Improve on the fly:** when you run similar sessions in quick succession, you can adjust straight away instead of after the event.
 
-* Typically done in the Culture and Collaboration area of the Foundation of the Open Practice Library.
+## In practice
 
-## Why Do
+<div class="practice-stages">
+<div class="practice-stage">
+<img src="/images/realtime-retrospective-setup.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Set up</p>
 
-* Let's face it, nobody _likes_ filling out surveys, especially if it's more than three questions. Why not have the participants write unfiltered, uncensored, and quick feedback at the time they think of it? Realtime Retrospectives provide a low bar of entry and is voluntary and easy to participate anonymously.
+A timeline and three faces.
 
-* For long running days or weeks with multiple sessions or activities, you can visibly see people's moods or grasp of the information in realtime.
+</div>
+<div class="practice-stage">
+<img src="/images/realtime-retrospective-explain.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Explain</p>
 
-* When running similar sessions in quick succession, you may need to improve quickly and sometimes adjust on the fly.
+How and where to add feedback.
 
-## How To
+</div>
+<div class="practice-stage">
+<img src="/images/realtime-retrospective-add.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Add feedback</p>
 
-## Who do you need?
-* A _Facilitator_ (person to setup/cleanup).
-* Participants (anybody that was there during the timeframe).
+Any time, one note per point.
 
-## Suggested Time
-* ~10 minutes setting up and cleaning up.
-* Wall is kept up over the course of 1-5 days for active participation.
+</div>
+<div class="practice-stage">
+<img src="/images/realtime-retrospective-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Review and improve</p>
 
-## Difficulty
-* Facilitator: Easy
-* Participants: Easy
+Check often and act on it.
 
-## Recipe
+</div>
+</div>
 
-## Facilitation Materials Needed
-* Drawing paper roll. Sticky notes tend to fall off walls otherwise.
+### What you need
 
-* 8×6 sticky notes.
+- A roll of drawing paper for the wall; sticky notes tend to fall off bare walls.
+- Large sticky notes (about 8 × 6 inches) for the faces, and small square ones (about 3 × 3 inches) in at least three colours for the feedback.
+- Several markers.
+- Some painter's tape.
 
-* At least 3 different colors of small 3×3 square sticky notes.
+### Prepare the wall
 
-* Several markers.
+<div class="practice-steps">
 
-* Some painter's tape.
+1. **Find a long wall** that can hold all the feedback you expect.
+2. **Draw a long line** across it to stand for time, from the start of the event to the end.
+3. **Draw three faces:** a happy face above the line for positive feedback, a sad face below it for negative feedback, and a surprised face on the line for surprises.
 
-#### Preparations
+</div>
 
-* Find a wall or surface that is long enough to handle the amount of feedback you are expecting.
+<div class="practice-example">
+<img src="/images/realtime-retrospective-setup-photo.webp" alt="Photo of a whiteboard prepared for a Realtime Retrospective: a pink arrow runs from left to right, with a happy face drawn above it, a surprised face at its start and a sad face below it; stacks of sticky notes wait at the bottom" loading="lazy">
+<div class="practice-example__body">
 
-* Make a long line to represent time.
+### A prepared whiteboard
 
-* Draw a Happy Face above the line, a Sad Face below the line, and a Surprised Face along the line (this represents the type of feedback that you wish to receive – Positive, Negative, Surprised).
+The timeline and the three faces, ready for the first feedback.
 
-![Realtime Retrospective Setup](/images/realtime-retro-prep.webp)
+</div>
+</div>
 
-#### Step 1
+<div class="practice-steps" style="--step-start: 3">
 
-Explain to your participants your goal of using this practice and how to use your prepped area. Key things to share:
+4. **Explain it to everyone** at the start. Show where to find the materials, how the timeline runs from left to right until the end of the event, and that all feedback is welcome, one sticky note per point.
+5. **Let people add feedback** whenever they want, during the whole event.
+6. **Review often.** Come back to the wall regularly, and make improvements based on what you read.
+7. **Clear away** at the end, and keep a photo of the wall for the event's own retrospective.
 
-* Where to find materials for them to contribute.
+</div>
 
-* How the timelapse begins at the left and continues until the timeframe you designate as the end.
+<div class="practice-example">
+<img src="/images/realtime-retrospective-wall-photo.webp" alt="Photo of a Realtime Retrospective during an event: a yellow tape line runs along a wall, with a pink note with a smiling face above it and a yellow note with a sad face below; many colourful sticky notes are spread above and below the line" loading="lazy">
+<div class="practice-example__body">
 
-* Any and all feedback is welcome, 1 post-it per feedback item.
+### Halfway through an event
 
-#### Step 2
+The wall fills up over time. The colours and the positions above or below the line show at a glance how the event is going.
 
-Cycle back constantly to review your feedback and make appropriate improvements based on them.
+</div>
+</div>
 
-## Related Practices
+### Related ideas
 
-* Timeline Retrospectives by Patrick Kua uses a similar approach to gathering feedback in a sequential order
-
-* Linda Rising has a concept of the Continuous Retrospective that uses the timeline aspect of the Timeline Retrospective and to reflect on it everyday as a team.
-
-## Media
-
-![](/images/realtime-retro-prep.webp)
+- **Timeline retrospectives,** by Patrick Kua, gather feedback in order of time in a similar way, but after the fact.
+- **Continuous retrospectives,** by Linda Rising, use a timeline that the team reflects on every day.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Realtime Retrospective practice with your team, customers or stakeholders.
 
-- [Realtime Retrospectives](http://emilywebber.co.uk/the-realtime-retrospective/)
-- [Retrospectives Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/Retrospectives-w-Mary-Provinciatto-eh6acr)
-- [8x6 Sticky Notes on Amazon](https://www.amazon.com/Post-Sticky-Janeiro-Collection-6845-SSP/dp/B000CD0MHQ/)
-- [3x3 Sticky Notes on Amazon](https://www.amazon.com/dp/B01N1UE0JY?psc=1)
-- [Continuous Retrospective](https://www.infoq.com/articles/rising-continuous-retrospective/)
-- [the Double Diamond design model](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812)
+- [The Realtime Retrospective](http://web.archive.org/web/20240520003158/https://emilywebber.co.uk/the-realtime-retrospective/) by Emily Webber (archived copy)
+- [Continuous Retrospective](https://www.infoq.com/articles/rising-continuous-retrospective/) on InfoQ
+- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef), an Open Practice Library podcast episode
+- [How to apply a design thinking, HCD, UX or any creative process from scratch](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812) on Medium, about the Double Diamond design model
+- [Retrospectives](/practice/retrospectives/)
