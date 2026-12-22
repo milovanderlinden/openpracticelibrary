@@ -1,5 +1,5 @@
 ---
-title: johan-ekite
+title: Johan Dufour
 template: author.html
 lang: en
 extra:
