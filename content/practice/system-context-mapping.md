@@ -3,81 +3,145 @@ title: System Context Mapping
 template: practice.html
 lang: en
 date: '2025-10-02T12:40:38.318000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Understand and model the scope and environment a solution will operate in, i.e. systems and actors the solution will be interfacing with.
   authors:
   - wrichter
+  - milovanderlinden
+  contributors:
+  - author: wrichter
+    date: '2025-10-02'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
-  - value
+  - discovery
+  - insight
   mobiusTag: discovery
-  icon: /images/screenshot-2025-10-02-at-14.43.59.webp
-  participants: []
+  icon: /images/system-context-mapping-illustration.webp
+  jumbotronAlt: A drawn dark blue circle in the middle, linked by lines to two people and five system boxes around it; small yellow dots on some lines mark data flows
+  people: 1+
+  time: 30 to 60 minutes
+  difficulty: easy
+  participants:
+  - Architects and developers
+  - Product owner
+  - Stakeholders
 ---
 
-## What Is
+## Introduction
 
-System Context is a way to capture, describe and communicate our understanding of a systems boundary and environment it is operating in. It consists of a simple to understand diagram and optionally a table with additional information.
+System Context Mapping is a way to capture, describe and share your understanding of a system's boundary, and of the environment it works in. The result is a simple diagram, optionally with a table of extra information.
 
-## Tools to use:
+The system under consideration sits in the middle. Around it are the external systems it connects to, and the people (roles) who use it. Lines show the connections between them.
 
-* Pen & Paper (large) or 
-* digital drawing & sharing tools
+## Why?
 
-## Diagramming:
+- **Clear boundaries:** you see what is in scope and what is out of scope.
+- **Interfaces:** you can reason about the interfaces to surrounding systems, and about the people who use the system.
+- **Data flows:** you can reason about which data goes in and out, and in which direction.
+- **A shared picture:** most of the value comes from using the diagram to align your understanding with others.
+- **A foundation:** the system context informs, and should stay in sync with, many other diagrams about how the system deals with the outside world, such as use case diagrams, component models and operational models.
 
-* The system under consideration is depicted as a {square|circle|square with rounded corners} in the middle of the drawing area. 
-* External systems and human actors (roles) are placed around the system under consideration. They may be given a unique ID to correlate them to information in the database (see below)
-* Connectors (lines) are drawn between the system under consideration the the external systems/actors.
-* Additional information, such as data flows (data items + direction) may be attached to the connectors
+## In practice
 
-## Table / Database:
+Work alone or as a team, on a large sheet of paper or with a digital drawing tool. Revisit the diagram throughout the project as you learn more.
 
-Depending on the projects complexity, you might want to capture additional details about actors and external systems in a table, such as:
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/system-context-mapping-system.webp" alt="" loading="lazy">
+<p class="practice-stage__label">System</p>
 
-* Unique ID (to be able to uniquely identify a system across different diagrams)
-* Description of the System or Actor Role
-* Systems: 
-* * System Owner Contact Information
-  * Link to interface / API description
-  * Link to CMDB record
-  * Lifecycle information (is the system to be decommissioned within the project’s lifecycle?)
-* Actors: 
-* * LDAP query to identify in corporate directory
+In the middle
 
-## Hints & Caveats:
+</div>
+<div class="practice-stage">
+<img src="/images/system-context-mapping-surroundings.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Surroundings</p>
 
-* In this diagram, the system under consideration is treated as a black box. The focus is reasoning about the system’s context. Other diagram types are used to depicts the system’s inner workings. Avoid adding details about the system’s internals to the diagram.
-* Do not try to depict end-to-end process flows or connections between external systems. This would clutter the diagram and lessen your ability to reason about the system under consideration.
-* System Context Mapping should not be confused with the “System Diagram” (a.k.a. Architectural Overview) practice that depicts a high level understanding of a system’s inner workings.
+People and systems
 
-## Why Do
+</div>
+<div class="practice-stage">
+<img src="/images/system-context-mapping-connect.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Connect</p>
 
-Modeling the system context helps to understand a system's boundaries, i.e. what is in scope and what is out of scope of the system. It allows you to reason about interfaces to surrounding systems and actors using the system, to reason about data flows and to compile a database of related information.
+Draw the lines
 
-The system context informs and should be in sync with many other diagrams that depict interactions with the world outside of it, such as use case diagrams, component models, operational models, etc.
+</div>
+</div>
 
-## How To
+<div class="practice-steps">
 
-System context modeling can be executed alone or in teams. A majority of its value comes from using the generated artifacts to communicate and align your understanding with others. 
+1. **Draw the system.** Put the system under consideration in the middle, as a square, a circle or a rounded rectangle.
+2. **Add the surroundings.** Place the external systems and the human actors (roles) around it. Give each a unique ID if you want to link it to more details in a table.
+3. **Connect them.** Draw a line between the system and each external system or actor.
 
-You can and should revisit and adjust your system context model throughout the project as you learn more about the system under consideration.
+</div>
 
-There is (to our knowledge) not a single best approach on how to create a system context diagram / facilitate a system context modelling session. 
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/system-context-mapping-flows.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Flows</p>
 
-As an exercise to get familiar with the technology, the following has worked for us:
+What goes where
 
-* After listening to/participating in a discovery conversation with project stakeholders, the participants visualize their understanding of the system context in the form of a diagram. 
-* Once completed, participants exchange their drawings with other participants to discuss commonalities and differences in understanding.
-* Once the diagram stabilizes and a common understanding is achieved, additional information can be captured e.g. in terms of information flows or in tabular fashion.
+</div>
+<div class="practice-stage">
+<img src="/images/system-context-mapping-compare.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Compare</p>
 
-## Media
+Swap drawings
 
-![](/images/opl-sysconmap.webp)
+</div>
+<div class="practice-stage">
+<img src="/images/system-context-mapping-table.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Table</p>
+
+Capture details
+
+</div>
+</div>
+
+<div class="practice-steps" style="--step-start: 3">
+
+4. **Add data flows.** Optionally, label the lines with the data that flows along them, and its direction.
+5. **Compare understanding.** In a team, let everyone draw their own diagram after a discovery conversation with stakeholders. Then swap drawings, and discuss what is the same and what differs.
+6. **Capture details.** Once the diagram is stable and the team agrees on it, record more information, for example about information flows, or in a table.
+
+</div>
+
+<div class="practice-example">
+<img src="/images/system-context-mapping-online-bank-sketch.webp" alt="A hand-drawn system context diagram: a circle labelled Online Bank in the middle, linked to two people, Customer and Call Center Staff, and to five services: Authentication Service, Account List Service, Statement Archive, Fraud Analysis Service and Promotion/Offer Service" loading="lazy">
+<div class="practice-example__body">
+
+### Example: an online bank
+
+The online bank sits in the middle. The customer and the call centre staff use it. It connects to services for authentication, account lists, statements, fraud analysis and promotions. What happens *inside* the bank isn't shown.
+
+</div>
+</div>
+
+### The table
+
+For a complex project, capture more about each actor and external system in a table:
+
+- a unique ID, to identify the system across different diagrams;
+- a description of the system or the actor's role;
+- for systems: the owner's contact details, a link to the interface or API description, a link to the configuration management record, and lifecycle information, such as whether the system will be retired during the project;
+- for actors: how to find them in the corporate directory, for example an LDAP query.
+
+### Tips
+
+- **Treat the system as a black box.** The diagram is about the system's context. Use other diagrams for its inner workings, and leave internal details out.
+- **No end-to-end flows.** Don't draw process flows or connections between the external systems. They clutter the diagram, and make it harder to reason about the system itself.
+- **Not a system diagram.** Don't confuse System Context Mapping with a [System Diagram](/practice/system-diagram/), which shows a high-level view of a system's inner workings.
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the System Context Mapping practice with your team, customers or stakeholders.
 
-- [Wikipedia article on System Context Diagrams](https://en.wikipedia.org/wiki/System_context_diagram)
-- [C4 Model Dscription of the System Context](https://c4model.com/diagrams/system-context)
-- [Arc42 section on capturing the system context](https://docs.arc42.org/section-3/)
+- [System context diagram](https://en.wikipedia.org/wiki/System_context_diagram) on Wikipedia
+- [System context diagram](https://c4model.com/diagrams/system-context) in the C4 model
+- [Context and scope](https://docs.arc42.org/section-3/), section 3 of arc42
+- [C4 Architecture](/practice/c4-architecture/)

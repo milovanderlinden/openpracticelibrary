@@ -3093,9 +3093,13 @@
       "path": "/practice/system-context-mapping/",
       "mobiusTag": "discovery",
       "tags": [
-        "value"
+        "discovery",
+        "insight"
       ],
-      "icon": "/images/screenshot-2025-10-02-at-14.43.59.webp"
+      "icon": "/images/system-context-mapping-illustration.webp",
+      "people": "1+",
+      "time": "30 to 60 minutes",
+      "difficulty": "easy"
     },
     {
       "title": "System Diagram",
