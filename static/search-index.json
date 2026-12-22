@@ -1017,17 +1017,6 @@
       "difficulty": "easy"
     },
     {
-      "title": "Tormenta de eventos",
-      "subtitle": "Un m\u00e9todo r\u00e1pido e interactivo de descubrir los procesos de negocio.",
-      "slug": "event-storming-tormenta-de-eventos",
-      "path": "/practice/event-storming-tormenta-de-eventos/",
-      "mobiusTag": "discovery",
-      "tags": [],
-      "icon": "/images/final_event-storming.webp",
-      "time": "4+ hours",
-      "difficulty": "hard"
-    },
-    {
       "title": "Event Storming",
       "subtitle": "A rapid, interactive approach to business process discovery and design that yields high quality models",
       "slug": "event-storming",
