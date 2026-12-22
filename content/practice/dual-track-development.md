@@ -76,7 +76,7 @@ In each sprint of, for example, two weeks, the discovery track explores the next
 </div>
 </div>
 
-<div class="practice-stages">
+<div class="practice-stages practice-stages--three">
 <div class="practice-stage">
 <img src="/images/dual-track-delivery-one-team.webp" alt="" loading="lazy">
 <p class="practice-stage__label">One team</p>
@@ -127,14 +127,20 @@ Pick one and begin.
 
 #### One team, one backlog
 
-- **Combine the design and development teams into one team.** Sit together, and set up spaces for collaboration, ideally with wall space and whiteboards.
-- **Merge the design tasks into the same product backlog** as the delivery tasks.
-- **Enable DesignOps.** DesignOps sets standards and refines the processes for design: design tools and systems, communication, and recruiting and scheduling participants for testing.
-- **Bake in collaborative [story mapping](/practice/user-story-mapping/).**
-- **Share time.** Delivery team members spend 10% of their time each sprint collaborating with the designers on the stories in the design Kanban.
-- **Or just pick one of the above** and get started!
+Designers and developers work as one team, from one shared board. Design tasks (pink) and delivery tasks (yellow) sit side by side in the same columns.
 
 </div>
+</div>
+
+<div class="practice-steps">
+
+1. **Form one team.** Combine the design and development teams. Sit together, and set up spaces for collaboration, ideally with wall space and whiteboards.
+2. **Use one backlog.** Merge the design tasks into the same product backlog as the delivery tasks.
+3. **Enable DesignOps.** DesignOps sets standards and refines the processes for design: design tools and systems, communication, and recruiting and scheduling participants for testing.
+4. **Map the stories together.** Bake in collaborative [story mapping](/practice/user-story-mapping/).
+5. **Share time.** Delivery team members spend 10% of their time each sprint collaborating with the designers on the stories in the design Kanban.
+6. **Just start.** Or pick one of the steps above, and get started!
+
 </div>
 
 <p class="practice-credit">The timeline drawing is redrawn from a diagram signed @kristysachse.</p>
