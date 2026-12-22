@@ -3,6 +3,7 @@ title: Iteration (Sprint) Planning
 template: practice.html
 lang: en
 date: '2018-08-29T19:32:32.594000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: A collaborative meeting, where the Product Owner together with the team define the work and effort required to meet the Iteration (Sprint) goal.
   authors:
@@ -12,83 +13,150 @@ extra:
   - ilaria66
   - noelo
   - mvmaestri
+  - milovanderlinden
+  contributors:
+  - author: sandraarps
+    date: '2018-08-29'
+  - author: tdbeattie
+    date: '2018-08-29'
+  - author: jonathanjohnston
+    date: '2018-08-29'
+  - author: ilaria66
+    date: '2018-08-29'
+  - author: noelo
+    date: '2018-08-29'
+  - author: mvmaestri
+    date: '2018-08-29'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags: []
   mobiusTag: delivery
-  icon: /images/sprintplanningoriginal.webp
+  icon: /images/iteration-planning-illustration.webp
+  jumbotronAlt: A drawn planning board. A light green column with a flag for the goal, and four rows with a dark blue story card and coloured task notes next to it
   participants:
   - Scrum Master
   - Development Team
   - Product Owner
   area: delivery-deliver
   people: 3+
-  time: 1-2 hours
+  time: 1 to 2 hours
   perspectives:
   - product-ownership
   - facilitation-tips-for-remote-sessions
   difficulty: moderate
 ---
 
-## What Is
+## Introduction
 
-* An event where a development team collaborates with the Product Owner to align on the goal and outcome the team are going to focus on for their next iteration of development.
-* Team members use this opportunity to further their shared understanding of the Product Owner's (and stakeholders they represent) acceptance criteria (or conditions of satisfaction) for features they are going to accept into the iteration.
-* Team members decompose features into low level tasks with full breadth to deliver the features to a level whereby all of the Product Owner's conditions of satisfaction are met and the Definition of Done is satisfied.
+Iteration Planning, called Sprint Planning in Scrum, is a meeting at the start of each iteration. The development team and the product owner agree on the goal and the outcome the team will focus on in the next iteration.
 
-## Why Do
+- The team builds a shared understanding of the product owner's acceptance criteria (or conditions of satisfaction) for the features it will take on. The product owner represents the stakeholders here.
+- The team breaks the features down into tasks, covering everything needed to meet the product owner's conditions and the team's Definition of Done.
 
-* Sets up the entire team for success throughout the iteration. Teams tend to focus on goals and activities more, when an end-date (deadline) has been set, by which the work needs to be completed. Keeping the overall iteration goal in mind, it keeps the team focused and ensures progress throughout the project.
-* Provides aligned and shared understanding of features to be worked on.
-* Provides a focus session of collaboration between all team members to determine all work tasks required to deliver the features into the next increment on the product.
-* A short burst of intense focus to build confidence across the team in their ability to achieve the next outcome and provide a space to collaborate to achieve this.
+<div class="practice-example">
+<img src="/images/iteration-planning-flow.webp" alt="A stack of coloured backlog items, an orange arrow to a card with a flag and three stories, each followed by grey tasks. Another arrow leads to a green loop around a calendar, and then to a dark blue package. Below the card, four people" loading="lazy">
+<div>
 
-## How To
+#### From backlog to increment
 
-* A typical iteration ranges between 1 and 4 weeks. At the beginning of an iteration, the team will hold a planning meeting to discuss and to break down features into tasks.
-* On average an iteration meeting will take around 1 hr for an iteration of 1 week. Subsequently, an iteration meeting would take on average 2 hours for an iteration of 2 weeks.
-* Coming into the meeting, the product owner will have a prioritised product backlog. Each feature will be discussed with the DevOps team, and the group collectively estimates the effort involved. The team will then make an iteration forecast, outlining how much work the team can complete from the product backlog. The features of work then become the iteration backlog.
+The team takes the top items from the prioritised product backlog (the stack), sets a goal (the flag) and breaks each story into tasks. This is the iteration backlog. During the iteration (the loop), the team delivers a new increment of the product (the package).
 
-#### INPUTS:
-* Identified set of prioritised and defined User Stories from the Product Owner to the team
-* Capacity – Who is available, Are there any holiday, big meetings, etc during this period
-* Velocity – How much has the team been able to produce recently
-* Feedback ,Retro Actions and training – What else could provide value?
-#### AGENDA:
-* Independently review the Prioritised User Stories
-* Each person will have 5 minutes to ask last minute questions
-* Each person choose an story they will own (can work with other team members)
-* Each person will have 5 minutes to share the stories they will complete in the next sprint and how they relate to the priorities.
-* The group should call out gaps/concerns
-#### OUTPUTS:
-* Closed out previous Sprint. Load what seems to be an appropriate and agreed upon amount of stories for the next Sprint.
-### Tips for remote working
-* Works quite well remotely but preparation is key.
-* Ensure backlog refinement has taken place and backlog is in good order, that mean cards are compliant to the definition of ready and in a prioritised order.
-* Prepare virtual tool in advance. Have as much information and working spaces created and displayed as possible e.g.
+</div>
+</div>
 
-    * Sprint goal space
+## Why?
 
-    * Team calendar space
+- **Set up for success.** A clear goal and an end date help the team focus throughout the iteration, and keep making progress.
+- **Shared understanding.** Everyone understands the features the team will work on.
+- **Collaboration.** All team members work together to find every task needed to deliver the features in the next increment.
+- **Confidence.** A short burst of focus builds the team's confidence that it can reach the next outcome.
 
-    * Team velocity displayed
+## In practice
 
-    * Parking lot space etc.
+An iteration usually lasts 1 to 4 weeks. At the start of each iteration, the team holds a planning meeting to discuss the features and break them down into tasks. As a rule of thumb, plan about 1 hour for a 1-week iteration and about 2 hours for a 2-week iteration.
 
-* Use a virtual timer to timebox discussions.
-* Utilize online tools for estimation and sizing.
-* Discussion can be a little harder so the facilitator is key to keep discussion on track and to make sure everyone gets involved and contributes.
-* One person can be the facilitator and everyone's should co-edit. Make this clear at the beginning of the meeting.
-* Record the output of the session as  summary of agreed goals and commitments, the stories and their breakdown and make it available to everyone.
-* Cameras on.
-* Take regular breaks.
+The product owner comes to the meeting with a prioritised product backlog. The team discusses each feature with the product owner and estimates the effort together. Then the team forecasts how much of the product backlog it can complete. Those items become the iteration backlog.
 
-## Media
-{{ <youtube id="6fnuuGQItCU" /> }}
+<div class="practice-example">
+<img src="/images/iteration-planning-inputs.webp" alt="Four cards: a stack of coloured backlog items, a calendar with some days marked red, a green bar chart, and a speech bubble with a green circular arrow" loading="lazy">
+<div>
 
-![](/images/Sprint-Backlog-01.webp)
+#### Inputs
+
+- **Prioritised, well-defined user stories** from the product owner (the stack).
+- **Capacity** (the calendar): who is available? Are there holidays or big meetings in this period?
+- **Velocity** (the bar chart): how much has the team delivered recently?
+- **Feedback, retrospective actions and training** (the speech bubble): what else could add value?
+
+</div>
+</div>
+
+<div class="practice-stages practice-stages--five">
+<div class="practice-stage">
+<img src="/images/iteration-planning-review.webp" alt="" loading="lazy">
+<p class="practice-stage__label">1. Review</p>
+
+Read the stories.
+
+</div>
+<div class="practice-stage">
+<img src="/images/iteration-planning-questions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">2. Ask</p>
+
+5 minutes each.
+
+</div>
+<div class="practice-stage">
+<img src="/images/iteration-planning-pick.webp" alt="" loading="lazy">
+<p class="practice-stage__label">3. Pick</p>
+
+Choose a story to own.
+
+</div>
+<div class="practice-stage">
+<img src="/images/iteration-planning-share.webp" alt="" loading="lazy">
+<p class="practice-stage__label">4. Share</p>
+
+5 minutes each.
+
+</div>
+<div class="practice-stage">
+<img src="/images/iteration-planning-gaps.webp" alt="" loading="lazy">
+<p class="practice-stage__label">5. Call out gaps</p>
+
+Concerns and risks.
+
+</div>
+</div>
+
+### Agenda
+
+1. **Review.** Everyone reviews the prioritised user stories on their own.
+2. **Ask.** Each person has 5 minutes for last-minute questions.
+3. **Pick.** Each person chooses a story to own, and may work on it with others.
+4. **Share.** Each person has 5 minutes to share the stories they will complete in the next iteration, and how they relate to the priorities.
+5. **Call out gaps.** The group points out gaps and concerns.
+
+### Outputs
+
+The previous iteration is closed. The team has taken on an agreed, realistic amount of stories for the next iteration.
+
+### Tips for remote sessions
+
+Iteration Planning works well remotely, but preparation is key.
+
+- Make sure backlog refinement has happened, and the backlog is in good order: the items meet the Definition of Ready and are prioritised.
+- Prepare the online board in advance, with spaces for the iteration goal, the team calendar, the team's velocity and a [Parking Lot (Car Park)](/practice/parking-lot-car-park/).
+- Use a timer to timebox discussions, and online tools for estimation and sizing.
+- Discussion is harder online, so the facilitator plays a key role in keeping it on track and making sure everyone contributes. Agree at the start who facilitates and that everyone edits the board together.
+- Record the outcome: a summary of the agreed goals and commitments, and the stories with their breakdown. Make it available to everyone.
+- Keep cameras on, and take regular breaks.
+
+{{ <youtube id="6fnuuGQItCU" title="Agile Backlog and Sprint Planning" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Iteration (Sprint) Planning practice with your team, customers or stakeholders.
 
-- [Scrum Guide to Sprint Planning](https://www.scrumguides.org/scrum-guide.html#events-planning)
-- [Remote Facilitation Tips](/blog/facilitation-tips-for-remote-sessions/)
+- [Sprint Planning in the Scrum Guide](https://www.scrumguides.org/scrum-guide.html#events-planning)
+- [Facilitation Tips for Remote Sessions](/blog/facilitation-tips-for-remote-sessions/)
