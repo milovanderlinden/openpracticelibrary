@@ -3294,10 +3294,13 @@
       "path": "/practice/test-automation/",
       "mobiusTag": "foundation",
       "tags": [
-        "methods"
+        "methods",
+        "foundation",
+        "delivery"
       ],
-      "icon": "/images/testautomation_original.webp",
+      "icon": "/images/test-automation-illustration.webp",
       "people": "1+",
+      "time": "Ongoing",
       "difficulty": "moderate"
     },
     {

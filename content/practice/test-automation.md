@@ -3,6 +3,7 @@ title: Test Automation
 template: practice.html
 lang: en
 date: '2021-04-13T00:30:23.187000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Shortening the feedback loop and increasing the quality of code.
   authors:
@@ -10,65 +11,140 @@ extra:
   - zenigata
   - itblaked
   - rmarting
+  - milovanderlinden
+  contributors:
+  - author: syvanen
+    date: '2021-04-13'
+  - author: zenigata
+    date: '2021-04-13'
+  - author: itblaked
+    date: '2021-04-13'
+  - author: rmarting
+    date: '2021-04-13'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
+  - foundation
+  - delivery
   mobiusTag: foundation
-  icon: /images/testautomation_original.webp
+  icon: /images/test-automation-illustration.webp
+  jumbotronAlt: A screen with a code symbol, connected to three circles, a gear, a cloud and an eye, each with a green tick, that lead to a rocket, with a person below the screen
   people: 1+
+  time: Ongoing
   difficulty: moderate
   participants:
-  - Team members
+  - Team
   area: foundation-technical
 ---
 
-## What Is
+## Introduction
 
-Test Automation allows teams to remove the slow and manual testing cycles related to software development. Test Automation can include such things as:
+Test automation lets teams replace slow, manual test cycles in software development with tests that run automatically, every time the code changes. It can include:
 
-* Static code analysis
-* Linting
-* Unit tests
-* End-to-end tests
-* Configurations and policy checks
-* Security tests (dependencies, vulnerabilities, and pen tests)
+- static code analysis
+- linting
+- unit tests
+- end-to-end tests
+- configuration and policy checks
+- security tests, such as dependency and vulnerability scans and penetration tests
 
-## Why Do
+## Why?
 
-* ﻿Improved quality: Applying patterns like Test-Driven Development or Behavior-Driven Development drives up shared understanding Increase code quality.
-* Deliver reliably at speed: As features are produced, you can confidently release without a large manual registration each time.﻿ 
-* Fewer bottlenecks: Without automated tests, queues form in front of testers.
-* Faster feedback: Identifying earlier any potential failure before promote changes into production environments.
-* Standardise approach to testing: Defining a way of working where testing is another goal and benefit for the product team.
+- **Better quality.** Practices such as [Test Driven Development](/practice/test-driven-development/) and [Behavior-Driven Development](/practice/behavior-driven-development/) build a shared understanding of what the code should do, and improve its quality.
+- **Reliable delivery at speed.** As features are built, you can release them with confidence, without a big manual regression test each time.
+- **Fewer bottlenecks.** Without automated tests, work queues up in front of the testers.
+- **Faster feedback.** Problems are found early, before changes reach production.
+- **A standard approach to testing.** Testing becomes part of how the whole team works, not a separate phase.
 
-## How To
+## In practice
 
-T﻿hese tests are steps of the Continuous Integration (CI) and Continuous Delivery pipeline, such other main steps of the software delivery life cycle.
+<div class="practice-example">
+<img src="/images/test-automation-pyramid.webp" alt="A test pyramid with three layers: an eye at the narrow top, a cloud in the middle and a gear at the wide base. On the left, a two-headed arrow runs from connected nodes at the top to separate boxes at the bottom; on the right, from a timer at the top to a lightning bolt at the bottom" loading="lazy">
+<div class="practice-example__body">
 
-Easy and quick tests can be executed right after building (compiling) an application or when code is pushed or merged in source control. End-to-End and Security tests usually are executed one the software is deployed in some non-production environment.
+### The test pyramid
 
-Many of these tests can be run in parallel, decreasing the overall time taken to run a collection of tests.
+Write many small, fast unit tests at the base, fewer service tests in the middle, and only a few user interface tests at the top. Tests higher in the pyramid cover more integration, but are slower and more fragile. Tests lower in the pyramid are isolated and fast. The higher you go, the more you may still test by hand; the lower you go, the more you automate.
 
-Tools such as [Tekton](https://tekton.dev/), [Jenkins](https://jenkins.io/) or [TravisCI](https://www.travis-ci.com/) could be used to execute these tests.
+</div>
+</div>
 
-P﻿ublishing and visualizing the execution reports of the test is another key aspect of the Test Automation, as these reports provide a rapid visualization about the status of the quality, and results of all these steps along the life cycle of the software.
+<div class="practice-example">
+<img src="/images/test-automation-value.webp" alt="A balance scale: on one side a pile of many small grey balls, on the other side three large gold stars, which weigh more" loading="lazy">
+<div class="practice-example__body">
 
-T﻿ools such as [SonarQube](https://www.sonarsource.com/products/sonarqube/), [OWASP ZAP](https://www.zaproxy.org/) provide test reporting dashboards.
+### Value over numbers
 
-## Media
+The number of tests says little. Ten tests that check a really important piece of functionality are worth more than a thousand tests that check very little. Measure what your tests protect, not how many there are.
 
-![](/images/test%20automation.webp)
+</div>
+</div>
 
-![](/images/testing-pyramid.webp)
+### What to automate
 
-![](/images/measuring-test.webp)
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/test-automation-static.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Static analysis</p>
+
+Find problems in the code
+
+</div>
+<div class="practice-stage">
+<img src="/images/test-automation-lint.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Linting</p>
+
+Consistent style
+
+</div>
+<div class="practice-stage">
+<img src="/images/test-automation-unit.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Unit tests</p>
+
+Small and fast
+
+</div>
+<div class="practice-stage">
+<img src="/images/test-automation-e2e.webp" alt="" loading="lazy">
+<p class="practice-stage__label">End-to-end</p>
+
+The whole flow
+
+</div>
+<div class="practice-stage">
+<img src="/images/test-automation-policy.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Policy checks</p>
+
+Configuration rules
+
+</div>
+<div class="practice-stage">
+<img src="/images/test-automation-security.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Security</p>
+
+Dependencies and vulnerabilities
+
+</div>
+</div>
+
+<div class="practice-steps">
+
+1. **Add the tests to the pipeline.** Automated tests are steps in the [continuous integration](/practice/continuous-integration/) and [continuous delivery](/practice/continuous-delivery/) pipeline, like the other main steps of the software delivery life cycle.
+2. **Run fast tests first.** Run quick tests right after the application is built, or when code is pushed or merged in source control. End-to-end and security tests usually run once the software is deployed to a non-production environment.
+3. **Run tests in parallel.** Many tests can run at the same time, which shortens the total time a test run takes.
+4. **Publish the results.** Publish and visualise the test reports, so everyone can quickly see the state of quality and the results of every step in the life cycle. Code quality and security scanning tools often provide dashboards for this.
+
+</div>
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Test Automation practice with your team, customers or stakeholders.
 
-- [Test-Driven Development](/practice/test-driven-development/)
+- [Test Driven Development](/practice/test-driven-development/)
 - [Behavior-Driven Development](/practice/behavior-driven-development/)
-- [Wikipedia Article - Test automation](https://en.wikipedia.org/wiki/Test_automation)
-- [Tekton - Cloud Native CI/CD](https://tekton.dev/)
-- [Jenkins](https://jenkins.io/)
-- [TravisCI](https://www.travis-ci.com/)
+- [Continuous Integration](/practice/continuous-integration/)
+- [Test automation](https://en.wikipedia.org/wiki/Test_automation) on Wikipedia
+- [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) by Ham Vocke
+- Pipeline tools to run the tests: [Tekton](https://tekton.dev/), [Jenkins](https://jenkins.io/) and [Travis CI](https://www.travis-ci.com/)
+- Tools with test reporting dashboards: [SonarQube](https://www.sonarsource.com/products/sonarqube/) and [ZAP](https://www.zaproxy.org/)
