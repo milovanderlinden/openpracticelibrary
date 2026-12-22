@@ -3253,6 +3253,20 @@
       "difficulty": "easy"
     },
     {
+      "title": "Team Skill Growth Matrix",
+      "subtitle": "Visualise and track how a team learns new skills during a technical transformation.",
+      "slug": "team-skill-growth-matrix",
+      "path": "/practice/team-skill-growth-matrix/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/team-skill-growth-matrix-illustration.webp",
+      "people": "3+",
+      "time": "30\u201345 minutes to start, then 15\u201320 minutes per check-in",
+      "difficulty": "easy"
+    },
+    {
       "title": "Team Workspaces",
       "subtitle": "How to create the right workspace(s) for high-performing teams",
       "slug": "team-spaces",
@@ -3408,6 +3422,20 @@
       "people": "1+",
       "time": "30 minutes",
       "difficulty": "moderate"
+    },
+    {
+      "title": "The Queue Between Teams",
+      "subtitle": "Find the wait between a handoff and the moment the next team can actually start.",
+      "slug": "the-queue-between-teams",
+      "path": "/practice/the-queue-between-teams/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/the-queue-between-teams-illustration.webp",
+      "people": "3\u20136",
+      "time": "30 minutes",
+      "difficulty": "easy"
     },
     {
       "title": "The RICE Scoring Model",
