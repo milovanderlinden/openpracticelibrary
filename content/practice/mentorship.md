@@ -3,174 +3,180 @@ title: Mentorship
 template: practice.html
 lang: en
 date: '2022-09-20T01:17:03.717000+00:00'
+updated: '2026-12-22'
 extra:
   subtitle: Resource mentors and mentees with structured mentoring.
   authors:
   - john-remoteaf
+  - milovanderlinden
+  contributors:
+  - author: john-remoteaf
+    date: '2022-09-20'
+  - author: milovanderlinden
+    date: '2026-12-22'
   tags:
   - methods
   - culture
+  - learn
   mobiusTag: foundation
-  icon: /images/mentorship-kick-off-open-pattern-mentorship-agreement.webp
-  people: 2+
+  icon: /images/mentorship-illustration.webp
+  jumbotronAlt: A drawn mentor in purple stands next to a board of coloured sticky notes, and a mentee in green stands on top of three rising steps with a green arrow pointing up
+  people: '2'
+  time: 10 minutes to get to know each other, 30 minutes for the agreement, then regular sessions
   difficulty: easy
-  participants: []
+  participants:
+  - Mentor
+  - Mentee
 ---
 
-## What Is
+## Introduction
 
-Mentorship as a general practice is one of the oldest forms of spreading knowledge between people. In this version of the practice we leverage the use of visual boards to provide clarity and alignment to the mentor and the mentee. This practice is intended to be leveraged on an as needed basis, it’s expected that for each mentorship there may be elements of the practice that are less relevant. It is worth noting that mentorships may be completely informal, this practice is designed to support mentorships that would benefit from lightweight structure.
+Mentorship is one of the oldest ways of spreading knowledge between people. This version of the practice uses visual boards to give the mentor and the mentee clarity and alignment.
 
-This framing of Mentorship has been developed based of research and co-designed by the remote:af community. A video of the event has been provided below.
+Use it as needed: in each mentorship some parts of the practice will matter less than others. Mentorships can also be completely informal. This practice is for mentorships that benefit from a lightweight structure.
 
-E﻿xample images of the Mentorship pattern in use have been provided in the share link with the templates.
+<div class="practice-example">
+<img src="/images/mentorship-illustration.webp" alt="A drawn mentor in purple stands next to a board of coloured sticky notes, and a mentee in green stands on top of three rising steps with a green arrow pointing up" loading="lazy">
+<div>
 
-## Why Do
+#### Co-designed by a community
 
-Mentorship can provide organisations with reinforced channels of information outside of hierarchy and providing ongoing learning and development between people. As a learning and development practice, mentorships are effective in providing nuanced career growth for the mentor and the mentee.
+This framing of mentorship is based on research and was co-designed by the remote:af community. The video below is a recording of that event. The [templates](https://drive.google.com/drive/folders/1MGXwkyElS23u0DHqKiSGHNmPuyynlg34?usp=sharing) include example images of the practice in use.
 
-## How To
+</div>
+</div>
 
-Mentorships can often be non-linear, over the course of a given mentorship you may find the roles between mentor and mentee shift and change. To support a wider range of contexts the practice has been segmented into three domains;
+## Why?
 
-* Alignment – between the Mentor and Mentee
-* Sessions – that facilitate growth and learning
-* Reflection – on the mentorship and how it’s evolved
+- **Channels outside the hierarchy.** Mentorship gives an organization strong channels of information that don't follow the hierarchy.
+- **Ongoing learning.** It provides continuous learning and development between people.
+- **Growth for both.** As a learning and development practice, mentorship is effective for nuanced career growth, for the mentor as well as the mentee.
 
-Examples of each section completed is provided in the images section.
+## In practice
 
-## A﻿lignment
+Mentorships are often not linear. Over the course of a mentorship, the roles of mentor and mentee may shift. To support many contexts, the practice has three domains:
 
-### S﻿tory.Me Cards
+<div class="practice-stages practice-stages--three">
+<div class="practice-stage">
+<img src="/images/mentorship-alignment.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Alignment</p>
 
-Rapport is the cornerstone of relationships between people. The Story.Me Cards are a light exercise that encourages self-disclosures within boundaries to help people get to know each other better. This practice focuses specifically on the mentorship itself, if you don’t use Story.Me Cards as a rapport building exercise then it’s highly recommended to allow space for the mentor and mentee get to know each other. A link to the Story.Me Cards available on the Miroverse is listed below the practice.
+Between mentor and mentee.
 
-Recommend in section timebox: 10 minutes
+</div>
+<div class="practice-stage">
+<img src="/images/mentorship-sessions.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Sessions</p>
 
+For growth and learning.
 
+</div>
+<div class="practice-stage">
+<img src="/images/mentorship-reflection.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Reflection</p>
 
-### Mentor/ Mentee Context
+On how the mentorship evolved.
 
-The first activity in this practice is allowing space for the Mentor and the Mentee to explore what they hope to achieve from the mentorship. This activity combined with the Story.Me Cards can useful preparation work for the first mentoring session
+</div>
+</div>
 
+### Alignment
 
+<div class="practice-steps">
 
-#### M﻿otivations
+1. **Get to know each other (10 minutes).** Rapport is the cornerstone of relationships. The [Story.Me cards](https://miro.com/templates/connection-in-remote-working/) are a light exercise that encourages people to share about themselves, within boundaries, to get to know each other better. If you don't use them, still make room for the mentor and mentee to get to know each other.
+2. **Explore your own context.** The mentor and the mentee each fill in a context card about what they hope to achieve from the mentorship, see the panel below. Together with the Story.Me cards, this is good preparation for the first session.
+3. **Agree on the mentorship (30 minutes).** Bring the two contexts together and agree on the rules of engagement, goals and rhythm of the mentorship. Start with the mentor and mentee presenting their contexts to each other. The agreement has four parts, see the canvas further down.
 
-The six questions in this section are posed to encourage reflection for the Mentor/Mentee. 
+</div>
 
-<ol>
-<li>What about your history is important to you?</li>
-<li>What is the most rewarding work you’ve done?</li>
-<li>What have you found exciting in the past year?</li>
-<li>What do you hope to focus on in the future?</li>
-<li>What will you find rewarding about your focus?</li>
-<li>What about your focus is going to be exciting?</li>
-</ol>
+<div class="practice-example">
+<img src="/images/mentorship-context.webp" alt="Two cards, one purple for the mentor and one green for the mentee, each with six answers, three sticky notes and a red dashed border around two grey notes. Arrows from both cards point to a yellow agreement canvas in the middle" loading="lazy">
+<div>
 
-Capture at least one answer to each question in the spaces provided on the card.
+#### The context card
 
-#### P﻿otential Goals
+- **Motivations.** Six questions to encourage reflection. Capture at least one answer to each:
+  1. What about your history is important to you?
+  2. What is the most rewarding work you've done?
+  3. What have you found exciting in the past year?
+  4. What do you hope to focus on in the future?
+  5. What will you find rewarding about your focus?
+  6. What about your focus is going to be exciting?
+- **Potential goals.** Look for themes in your motivations and brainstorm goals you'd like to achieve through this mentorship. Be ambitious: you will agree on the goals together later.
+- **Boundaries.** An effective mentorship needs boundaries to keep its focus, and to bring out conflicting expectations early. Capture topics or concerns, including confidentiality, limits on personal questions, and how to share feedback.
 
-Reflect on your motivations and brainstorm some potential goals you’d like to achieve through this mentorship. Look for themes in your answers from the motivations section to get inspiration. It’s helpful to be ambitious here, since the Mentor/Mentee will agree on goals in the Mentorship Agreement.
+</div>
+</div>
 
-#### B﻿oundaries
+<div class="practice-example">
+<img src="/images/mentorship-kick-off-open-pattern-mentorship-agreement.webp" alt="The mentorship agreement canvas by the Remote Agility Framework, with four numbered sections: our boundaries, outcomes, cadence, and agreed behaviours, each filled in with example sticky notes" loading="lazy">
+<div>
 
-An effective mentorship needs boundaries to maintain focus. This will also help the mentor and the mentee explore any conflicts in expectations at the start of the mentorship. Capture in the boundaries section any topics or concerns you have with the mentorship. It’s important to include considerations about confidentiality, limitations on personal inquiry and methods for sharing feedback.
+#### The mentorship agreement
 
+1. **Our boundaries.** Agree on the boundaries that matter to both of you, and on which topics are out of scope. Resolve conflicts between your boundaries through compromise. If a conflict can't be reconciled, discuss openly whether the mentorship should continue.
+2. **Outcomes.** Agree on the goals of the mentorship. Ideally you share a single goal, which you can update later. If you write more goals, make sure each relates to the potential goals or motivations of both of you.
+3. **Cadence.** When will the mentorship end? How often will we meet? What tools will we use to stay in touch? Add details where needed to avoid confusion.
+4. **Agreed behaviours.** Both of you are equally accountable for these. How will we communicate when things get difficult? What can we count on each other for? What do we need to keep confidential?
 
+Canvas by the Remote Agility Framework, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-### M﻿entorship Agreement
-
-In this space we bring the contexts of the Mentor and Mentee together to agree on the rules of engagement, goals and rhythm of the mentorship. It is useful for the mentor and mentee to present their respective contexts to introduce this activity.
-
-
-Recommend in session timebox: 30 minutes 
-
-
-
-#### Our Boundaries
-
-Discuss and agree on the boundaries important to both the mentor and the mentee. Create a shared view of what topics are out scope for the mentorship. Mitigate and conflicts between the boundaries of the mentor and mentee through compromise. If any conflicts aren’t reconcilable, shift to an open discussion around if this mentorship should continue.
-
-Note: there is a section regarding confidentiality in ‘agreed behaviours’
-
-
-
-#### Outcomes
-
-Generate and agree on the goals of this mentorship. Ideally the mentor and mentee will share a single goal to provide focus, which can be updated later if needed. When writing multiple goals, ensure they relate to either the potential goals or motivations of both the mentor and the mentee.
-
-
-
-#### Cadence
-
-Capture relevant in response to the questions. Consider adding additional details as needed to avoid confusion.
-
-* When will the mentorship end? 
-* How often will we meet? 
-* What tools will we use to stay in touch?
-
-
-
-#### Agreed behaviours
-
-Capture the behaviours expected to be demonstrated in the mentorship. Typically both the mentor and the mentee should be equally accountable for maintaining the agreed behaviours.
-
-* How will we communicate when things get difficult? (to help navigate conflict)
-* What can we count on each other for? (expectations for standard behaviour)
-* What doe we need to keep confidential? (specificity regarding confidentiality)
-
-
+</div>
+</div>
 
 ### Sessions
 
-#### Mentorship Timeline
+<div class="practice-steps" style="--step-start: 3">
 
-The timeline exists to provide a shared space of your time together to support reflection and continuous learning. There are three sections; appreciations, learnings and resources. Both the mentee and the mentor should aim to contribute to the timeline.
+4. **Keep a shared timeline.** The timeline is a shared space for your time together, to support reflection and continuous learning. Both the mentor and the mentee add to it, see the panel below.
+5. **Use a session card for each session.** Copy the card for every session. Use its workspace as a visual aid for the conversation, and its actions space for the commitments you make.
 
-Appreciations is to capture the moments where the mentor or mentee genuinely appreciates something that occurred due to the mentorship. 
+</div>
 
-Learnings is to capture what has been learned as a result of the mentorship.
+<div class="practice-example">
+<img src="/images/mentorship-timeline.webp" alt="A timeline with three grey lanes of sticky notes: pink notes next to a heart, yellow notes next to a light bulb and blue notes next to an open book, above a line from a green start flag to a red finish flag" loading="lazy">
+<div>
 
-Resources is to capture books, websites and other suggested material discussed during the course of the mentorship. A ‘Start’ and ‘Finish’ has been provided to help the mentor and mentee correlate their growth the mentorships duration.
+#### The mentorship timeline
 
+- **Appreciations** (heart): moments where the mentor or mentee genuinely appreciated something that happened because of the mentorship.
+- **Learnings** (light bulb): what was learned through the mentorship.
+- **Resources** (book): books, websites and other material discussed during the mentorship.
 
+The start and finish flags help the mentor and mentee relate their growth to how long the mentorship has run.
 
-A ‘Start’ and ‘Finish’ has been provided to help the mentor and mentee correlate their growth the mentorships duration.
+</div>
+</div>
 
+<div class="practice-example">
+<img src="/images/mentorship-session.webp" alt="A session card with a large grey workspace on the left, holding a sketch and sticky notes, and a list of four action checkboxes on the right, two of them ticked" loading="lazy">
+<div>
 
+#### The session card
 
-#### Mentoring Session Card
+The card is simple on purpose. The **workspace** on the left supports the conversation; the **actions** on the right hold the commitments made during the session.
 
-The session card is intended to be duplicated as needed and is relatively simple. There are two sections, the workspace and actions. The workspace can be used as a visual aide to assist in conversations during the mentorship and the actions space is reserved for the commitments made during a session.
-
-
+</div>
+</div>
 
 ### Reflection
 
-#### Mentorship Reflection
+The reflection supports the closing of a mentorship. It is simple, but it may take some time, depending on how long the mentorship lasted and the relationship that has grown.
 
-The mentorship reflection is designed to support the closing of a mentorship. While simple, this session may take some time depending on the length of the mentorship and the relationship that has developed between the mentor and mentee.
+<div class="practice-steps" style="--step-start: 5">
 
-#### Outcomes
+6. **Reflect on the outcomes.** Look back at the timeline and the outcomes in the mentorship agreement. Celebrate, and reflect on the lessons learned.
+7. **Share your network.** Discuss connections that could support the mentor or mentee further. Who could amplify the learning or progress made?
+8. **Agree on next steps.** Capture what the mentor and the mentee each intend to do next, as a result of the mentorship.
 
-Reflect on the Mentorship Timeline and the Outcomes captured in the mentorship agreement. This is a space for celebration and reflection on lessons learned.
+</div>
 
-#### Network
-
-Discuss any network connections that could provide further support to the mentor or mentee. Consider who could amplify the learning or progress made.
-
-#### Next Steps
-
-Capture the mentor’s and mentee’s intentions for what they will do next as a consequence of the mentorship.
-
-## Media
-{{ <youtube id="2OPpJcbUAmw" /> }}
+{{ <youtube id="2OPpJcbUAmw" title="remoteaf livestream john tooth" /> }}
 
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Mentorship practice with your team, customers or stakeholders.
 
-- [Story.Me Cards](https://miro.com/miroverse/connection-in-remote-working/)
-- [Mentorship Templates](https://drive.google.com/drive/folders/1MGXwkyElS23u0DHqKiSGHNmPuyynlg34?usp=sharing)
+- [Story.Me cards: connection in remote working](https://miro.com/templates/connection-in-remote-working/) on Miroverse
+- [Mentorship templates](https://drive.google.com/drive/folders/1MGXwkyElS23u0DHqKiSGHNmPuyynlg34?usp=sharing) on Google Drive
