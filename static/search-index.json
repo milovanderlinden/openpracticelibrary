@@ -3459,10 +3459,14 @@
       "slug": "ui-design-workshop",
       "path": "/practice/ui-design-workshop/",
       "mobiusTag": "delivery",
-      "tags": [],
-      "icon": "/images/ui-donal.webp",
+      "tags": [
+        "delivery",
+        "ideate",
+        "options"
+      ],
+      "icon": "/images/ui-design-workshop-illustration.webp",
       "people": "2+",
-      "time": "30 min - 1 hour",
+      "time": "30 minutes to 1 hour",
       "difficulty": "moderate"
     },
     {
