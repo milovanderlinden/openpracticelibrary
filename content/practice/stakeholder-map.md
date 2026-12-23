@@ -3,7 +3,7 @@ title: Stakeholder Map
 template: practice.html
 lang: en
 date: '2020-04-22T08:46:30.778000+00:00'
-updated: '2026-12-22'
+updated: '2026-12-23'
 extra:
   subtitle: Map your stakeholders to build a communication plan.
   authors:
@@ -36,6 +36,8 @@ extra:
 ## Introduction
 
 A stakeholder map helps you understand more about your customer. You map the stakeholders and agree how to communicate with each team or person. The outcome is a stakeholder map and a communication plan.
+
+This is a different practice from [Stakeholder Mapping (Mobius Outcome Delivery)](/practice/stakeholder-mapping/), which looks at who is affected by your product and how they interact with each other, to choose what to design for.
 
 ## Why?
 

@@ -3,7 +3,7 @@ title: Stakeholder Mapping (Mobius Outcome Delivery)
 template: practice.html
 lang: en
 date: '2023-09-12T04:57:25.849000+00:00'
-updated: '2026-12-22'
+updated: '2026-12-23'
 extra:
   subtitle: Who is impacted and has a stake in the game?
   authors:
@@ -35,6 +35,8 @@ extra:
 Stakeholder Mapping is a practice from [Mobius Outcome Delivery](https://mobiusloop.com/kit/) to find out who is affected by your product or business, and who has a stake in it.
 
 You draw three concentric circles. The most important stakeholder goes in the middle. Around them are the secondary stakeholders they deal with directly, and on the outer ring are the other stakeholders behind them. Lines between them show who interacts with whom, so you can choose which interactions to design for.
+
+This is a different practice from the [Stakeholder Map](/practice/stakeholder-map/). Stakeholder Mapping looks at who is affected by your product and how they interact, to choose what to design for. A Stakeholder Map sorts stakeholders by their power and interest, to plan how to communicate with each of them.
 
 ## Why?
 
