@@ -3,7 +3,7 @@ title: Motivation Mapping
 template: practice.html
 lang: en
 date: '2021-08-11T06:54:19.420000+00:00'
-updated: '2026-12-22'
+updated: '2026-12-23'
 extra:
   subtitle: Understand the motivations behind the outcomes, for yourself or your customer.
   authors:
@@ -37,14 +37,14 @@ Motivation Mapping is an exercise to understand the motivation of your own organ
 
 <div class="practice-example">
 <img src="/images/motivation-mapping-canvas.webp" alt="An empty drawn canvas: two sections on top with a person and a globe, and three sections below with a heart, a target and a wall" loading="lazy">
-<div>
+<div class="practice-example__body">
 
 #### The canvas
 
 - **Persona** (person, top left): who is the map for? Your own organization, a specific target customer, or a corporate client.
 - **Context** (globe, top right): what is the environment around the persona? What platform do they work on, and what affects their environment?
-- **Motivations** (heart, bottom left): why did they set these outcomes? Why are they pursuing these goals?
 - **Outcomes** (target, bottom middle): what goals does the persona have? What state would tell them they have reached them?
+- **Motivations** (heart, bottom left): why did they set these outcomes? Why are they pursuing these goals?
 - **Obstacles** (wall, bottom right): what stops them from making progress? What are the impediments?
 
 </div>
@@ -110,12 +110,12 @@ What is in the way.
 </div>
 
 <div class="practice-example">
-<img src="/images/motivationmapexample.webp" alt="A photo of a filled-in Motivation Map for a pet insurance provider, with sticky notes in each section and lines linking motivations to outcomes and outcomes to barriers" loading="lazy">
-<div>
+<img src="/images/motivationmapexample.webp" alt="A photo of a filled-in Motivation Map for a pet insurance provider, with sticky notes in each section and lines linking the outcomes to their motivations and to their obstacles, a section labelled Barriers in this photo" loading="lazy">
+<div class="practice-example__body">
 
 #### An example: a pet insurance provider
 
-The persona is a new pet insurance provider. Each motivation on the left is linked by a line to an outcome in the middle, and the outcomes link to the barriers on the right.
+The persona is a new pet insurance provider. Each outcome in the middle is linked by a line to the motivations behind it on the left, and to the obstacles on the right. In this photo the obstacles section is labelled "Barriers".
 
 </div>
 </div>
