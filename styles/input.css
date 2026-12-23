@@ -401,11 +401,17 @@
   }
 
   .practice-stage {
-    @apply flex flex-col rounded-[10px] border border-neutral-200 bg-white p-4 dark:border-neutral-700 dark:bg-neutral-900;
+    @apply flex flex-col overflow-hidden rounded-[10px] border border-neutral-200 bg-white pb-4 dark:border-neutral-700 dark:bg-neutral-900;
   }
 
+  /* The drawing fills the top of the card, edge to edge, on the same neutral gradient as the
+     drawings' own background, so the top stays neutral in both themes and for other image sizes. */
   .prose-opl .practice-stage img {
-    @apply mx-auto mb-3 mt-0 h-32 w-full rounded-none object-contain shadow-none;
+    @apply m-0 mb-3 block aspect-[400/260] h-auto w-full rounded-none bg-[linear-gradient(135deg,#dfe8f1,#f5f7f9)] object-contain shadow-none;
+  }
+
+  .prose-opl .practice-stage > :not(img) {
+    @apply px-4;
   }
 
   .prose-opl .practice-stage .practice-stage__label {
