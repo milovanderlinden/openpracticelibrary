@@ -21,8 +21,8 @@ generate_feeds = false
 theme = "material-theme-ocean"
 
 [extra]
-# The house style is light only; true brings back the dark theme and its switch
-dark_mode = false
+# true shows the light/dark theme switch in the header; false keeps the site light only
+dark_mode = true
 default_og_image = "/images/opl-logo.webp"
 mobius_tags = ["all", "foundation", "discovery", "options", "delivery"]
 # Each language by its own name, for the language switch on a translated practice
