@@ -42,6 +42,7 @@ YOUTUBE_COMPONENT = re.compile(
     r"\{\{\s*<youtube\s+id=\"([^\"]+)\"(?:\s+title=\"([^\"]*)\")?\s*/>\s*\}\}",
     re.IGNORECASE,
 )
+PODCAST_COMPONENT = re.compile(r"\{\{\s*<podcast\s+([^}]*?)\s*/>\s*\}\}")
 VIMEO_COMPONENT = re.compile(
     r"\{\{\s*<vimeo\s+id=\"([^\"]+)\"(?:\s+title=\"([^\"]*)\")?\s*/>\s*\}\}",
     re.IGNORECASE,
@@ -322,6 +323,17 @@ class BookExporter:
         title = html.unescape(match.group(2) or "")
         return f"{title or 'Watch video'}{self.registry.ref_mark(ref_id)}"
 
+    def _transform_podcast(self, match: re.Match[str]) -> str:
+        args = self._parse_component_args(match.group(1))
+        url = args.get("url", "")
+        if not url:
+            return ""
+        ref_id = self.registry.register(url)
+        label = args.get("title") or "Listen to the episode"
+        if args.get("show"):
+            label = f"{label} ({args['show']})"
+        return f"{label}{self.registry.ref_mark(ref_id)}"
+
     def _parse_component_args(self, raw: str) -> dict[str, str]:
         return {k: html.unescape(v) for k, v in re.findall(r'(\w+)="([^"]*)"', raw)}
 
@@ -470,6 +482,7 @@ class BookExporter:
     def _transform_prose(self, text: str) -> str:
         text = YOUTUBE_COMPONENT.sub(self._transform_youtube, text)
         text = VIMEO_COMPONENT.sub(self._transform_vimeo, text)
+        text = PODCAST_COMPONENT.sub(self._transform_podcast, text)
         text = CIRCLE_GRID.sub("", text)
         text = CONTENT_CIRCLE.sub(self._transform_content_circle, text)
         text = MARKDOWN_IMAGE.sub(self._transform_image, text)
