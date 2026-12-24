@@ -1,6 +1,18 @@
 {
   "practices": [
     {
+      "title": "Backlog Refinement",
+      "subtitle": "Begrijp, prioriteer en verduidelijk de items in de backlog, zodat ze klaar zijn om aan te werken.",
+      "slug": "backlog-refinement",
+      "path": "/nl/practice/backlog-refinement/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/backlog-refinement-illustration.webp",
+      "people": "2+",
+      "time": "30 minuten",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Minimum Viable Product (MVP)",
       "subtitle": "MVP/ETP - Ontwikkel, haal feedback op, herhaal.",
       "slug": "minimum-viable-product-mvp",
@@ -15,6 +27,53 @@
       "people": "3+",
       "time": "Doorlopend, één iteratie tegelijk",
       "difficulty": "moderate"
+    },
+    {
+      "title": "UI Design Workshop",
+      "subtitle": "Schets snel ruwe ideeën voor de gebruikersinterface.",
+      "slug": "ui-design-workshop",
+      "path": "/nl/practice/ui-design-workshop/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "delivery",
+        "ideate",
+        "options"
+      ],
+      "icon": "/images/ui-design-workshop-illustration.webp",
+      "people": "2+",
+      "time": "30 minuten tot 1 uur",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Usability Testing",
+      "subtitle": "Kijk naar echte gebruikers en leer van ze",
+      "slug": "usability-testing",
+      "path": "/nl/practice/usability-testing/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "validate",
+        "delivery",
+        "insight"
+      ],
+      "icon": "/images/usability-testing-illustration.webp",
+      "people": "2+",
+      "time": "30 minuten per sessie",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "User Story Mapping & Value Slicing",
+      "subtitle": "Maak lichte releaseplannen door waarde uit een verzameling features te snijden",
+      "slug": "user-story-mapping",
+      "path": "/nl/practice/user-story-mapping/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight",
+        "options"
+      ],
+      "icon": "/images/user-story-mapping-illustration.webp",
+      "people": "4+",
+      "time": "Ongeveer 4 uur, in sessies van ongeveer 90 minuten",
+      "difficulty": "easy"
     }
   ]
 }

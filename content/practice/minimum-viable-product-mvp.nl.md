@@ -88,16 +88,16 @@ Leer en herhaal.
    - een analyse van concurrenten;
    - hoe snel je een soort functionaliteit kunt verbeteren als de feedback van gebruikers binnenkomt;
    - de relatieve kosten van de user stories of epics.
-4. **Plan de ontwikkeling.** Vertaal de gekozen functionaliteit naar een plan van aanpak voor de ontwikkeling, bijvoorbeeld met [User Story Mapping](/practice/user-story-mapping/) (Engels).
-5. **Haal feedback op en herhaal.** Leg de MVP voor aan gebruikers, bijvoorbeeld met [usability testing](/practice/usability-testing/) (Engels), leer van hun feedback en beslis wat je daarna bouwt.
+4. **Plan de ontwikkeling.** Vertaal de gekozen functionaliteit naar een plan van aanpak voor de ontwikkeling, bijvoorbeeld met [User Story Mapping](/nl/practice/user-story-mapping/).
+5. **Haal feedback op en herhaal.** Leg de MVP voor aan gebruikers, bijvoorbeeld met [usability testing](/nl/practice/usability-testing/), leer van hun feedback en beslis wat je daarna bouwt.
 {% </steps> %}
 
 **Vergeet de V van MVP niet: het product moet levensvatbaar zijn.** Klanten moeten er een hele taak mee kunnen afronden, met een gebruikerservaring van hoge kwaliteit. Een MVP is geen gebruikersinterface vol half gebouwde hulpmiddelen en functies. Het is een werkend product dat je organisatie zou kunnen verkopen.
 
 ## Links die we aanraden
 
-Met deze links duik je dieper in het toepassen van de Minimum Viable Product (MVP) met je team, klanten of belanghebbenden. Ze zijn in het Engels.
+Met deze links duik je dieper in het toepassen van de Minimum Viable Product (MVP) met je team, klanten of belanghebbenden. De eerste twee zijn in het Engels.
 
 - [Making sense of MVP](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp) van Henrik Kniberg
 - [What is a minimum viable product?](https://www.productplan.com/glossary/minimum-viable-product/) op ProductPlan
-- [User Story Mapping](/practice/user-story-mapping/) en [Impact Mapping](/practice/impact-mapping/) in de Open Practice Library
+- [User Story Mapping](/nl/practice/user-story-mapping/) en [Impact Mapping](/practice/impact-mapping/) (Engels) in de Open Practice Library
