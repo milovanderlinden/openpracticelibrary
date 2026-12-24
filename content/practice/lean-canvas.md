@@ -62,23 +62,29 @@ The canvas helps you structure your idea:
 
 ## In practice
 
-The canvas has nine boxes. The numbers show the order in which you fill them in.
+<div class="practice-example practice-example--wide">
+<img src="/images/lean-canvas.webp" alt="The Lean Canvas, with coloured boxes on a dark background. Top row, from left to right: Problem, with existing alternatives; Solution above Key metrics; Unique value proposition, with high-level concept; Unfair advantage above Channels; and Customer segments, with early adopters. Bottom row: Cost structure and Revenue streams. Each box has an icon, its name and a short prompt" loading="lazy">
+<div>
 
-<!-- lean-canvas:start -->
-<div class="lean-canvas" role="list" aria-label="The Lean Canvas, in the order you fill it in">
-<div class="lean-canvas__box lean-canvas__box--problem" role="listitem" style="--lc:#8e44ad"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 16 L86 78 H14Z" fill="none" stroke="#8e44ad" stroke-width="7" stroke-linejoin="round"/><path d="M50 40 V58" fill="none" stroke="#8e44ad" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="68" r="4" fill="#8e44ad"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">1</span> Problem</p><p class="lean-canvas__prompt">Top three problems, and the existing alternatives</p></div>
-<div class="lean-canvas__box lean-canvas__box--customers" role="listitem" style="--lc:#1fa2b8"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="34" r="14" fill="#1fa2b8"/><path d="M26 76 Q26 52 50 52 Q74 52 74 76Z" fill="#1fa2b8"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">2</span> Customer segments</p><p class="lean-canvas__prompt">Target customers and early adopters</p></div>
-<div class="lean-canvas__box lean-canvas__box--uvp" role="listitem" style="--lc:#27ae60"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="40" width="60" height="40" fill="none" stroke="#27ae60" stroke-width="6"/><rect x="14" y="26" width="72" height="14" fill="#27ae60"/><path d="M50 26 V80" fill="none" stroke="#27ae60" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 26 q-22 -20 -24 0 M50 26 q22 -20 24 0" fill="none" stroke="#27ae60" stroke-width="5"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">3</span> Unique value proposition</p><p class="lean-canvas__prompt">Why it is different and worth buying</p></div>
-<div class="lean-canvas__box lean-canvas__box--solution" role="listitem" style="--lc:#f39c12"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="42" r="24" fill="none" stroke="#f39c12" stroke-width="7"/><path d="M40 74 H60 M42 84 H58" fill="none" stroke="#f39c12" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">4</span> Solution</p><p class="lean-canvas__prompt">Key features, one for each problem</p></div>
-<div class="lean-canvas__box lean-canvas__box--channels" role="listitem" style="--lc:#16a085"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M20 38 L74 16 V84 L20 62Z" fill="#16a085"/><rect x="8" y="38" width="14" height="24" fill="#16a085"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">5</span> Channels</p><p class="lean-canvas__prompt">The path to your customers</p></div>
-<div class="lean-canvas__box lean-canvas__box--revenue" role="listitem" style="--lc:#2a7fb8"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="36" cy="70" rx="22" ry="8" fill="#2a7fb8" stroke="#2a7fb8"/><ellipse cx="36" cy="58" rx="22" ry="8" fill="#2a7fb8" stroke="#2a7fb8"/><ellipse cx="36" cy="46" rx="22" ry="8" fill="#2a7fb8" stroke="#2a7fb8"/><path d="M76 74 V30" fill="none" stroke="#2a7fb8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 32 L76 20 L88 32" fill="none" stroke="#2a7fb8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">6</span> Revenue streams</p><p class="lean-canvas__prompt">How you make money</p></div>
-<div class="lean-canvas__box lean-canvas__box--cost" role="listitem" style="--lc:#2c5fd1"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="36" cy="70" rx="22" ry="8" fill="#2c5fd1" stroke="#2c5fd1"/><ellipse cx="36" cy="58" rx="22" ry="8" fill="#2c5fd1" stroke="#2c5fd1"/><ellipse cx="36" cy="46" rx="22" ry="8" fill="#2c5fd1" stroke="#2c5fd1"/><path d="M76 30 V74" fill="none" stroke="#2c5fd1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M64 72 L76 84 L88 72" fill="none" stroke="#2c5fd1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">7</span> Cost structure</p><p class="lean-canvas__prompt">What it costs to build and run</p></div>
-<div class="lean-canvas__box lean-canvas__box--metrics" role="listitem" style="--lc:#e67e22"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><rect x="20" y="50" width="14" height="20" fill="#e67e22"/><rect x="42" y="36" width="14" height="34" fill="#e67e22"/><rect x="64" y="22" width="14" height="48" fill="#e67e22"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">8</span> Key metrics</p><p class="lean-canvas__prompt">What you measure to see success</p></div>
-<div class="lean-canvas__box lean-canvas__box--advantage" role="listitem" style="--lc:#8bc34a"><svg class="lean-canvas__icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 16 L80 28 V52 Q80 78 50 88 Q20 78 20 52 V28Z" fill="#8bc34a"/></svg><p class="lean-canvas__name"><span class="lean-canvas__step">9</span> Unfair advantage</p><p class="lean-canvas__prompt">What cannot easily be copied or bought</p></div>
+#### The Lean Canvas
+
+From left to right: **problem**, **solution** and **key metrics**, **unique value proposition**, **unfair advantage** and **channels**, and **customer segments**. Along the bottom: **cost structure** and **revenue streams**.
+
 </div>
-<!-- lean-canvas:end -->
+</div>
 
-What goes in each box:
+<div class="practice-example practice-example--wide">
+<img src="/images/lean-canvas-slide.webp" alt="A slide titled Lean Canvas, with the Red Hat Open Innovation Labs logo: a white table on a blue background with numbered boxes. 1 Problem: top 3 problems. 4 Solution: top 3 features. 8 Key metrics: key activities you measure. 3 Unique value proposition: single, clear, compelling message that states why you are different and worth buying. 9 Unfair advantage: can't be easily copied or bought. 5 Channels: path to customer. 2 Target customer: target customers. 7 Cost structure: customer acquisition costs, distribution costs, hosting, people. 6 Revenue streams: revenue model, lifetime value, revenue, gross margin" loading="lazy">
+<div>
+
+#### In fill order
+
+The same canvas as a slide, with each box numbered in the order you fill it in.
+
+</div>
+</div>
+
+Fill in the sections in this order:
 
 <div class="practice-steps">
 
