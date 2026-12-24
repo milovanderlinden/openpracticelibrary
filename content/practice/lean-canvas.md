@@ -26,7 +26,7 @@ extra:
   tags:
   - value
   icon: /images/lean-canvas-illustration.webp
-  jumbotronAlt: A drawn Lean Canvas on a white sheet, with nine coloured boxes, each with a white icon, a warning sign, a light bulb, a bar chart, a gift, a shield, a megaphone, a person, and two stacks of coins with arrows down and up
+  jumbotronAlt: A drawn Lean Canvas on a white sheet, with nine coloured boxes, each with a white icon, a lock, a key, a bar chart, a gift, a magic wand, four arrows, a person, a price tag and a dollar sign
   area: discovery-loop-why
   time: 1 hour or more
   people: 1+
@@ -41,7 +41,7 @@ extra:
 A Lean Canvas is a one-page document that captures the key information about a future product. Entrepreneurs and lean startups use it a lot. Ash Maurya created it, based on the [Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) by Alexander Osterwalder. It aims to shorten the product development lifecycle, and to find out quickly whether a product idea is viable.
 
 <div class="practice-example">
-<img src="/images/lean-canvas-illustration.webp" alt="A drawn Lean Canvas on a white sheet, with nine coloured boxes, each with a white icon, a warning sign, a light bulb, a bar chart, a gift, a shield, a megaphone, a person, and two stacks of coins with arrows down and up" loading="lazy">
+<img src="/images/lean-canvas-illustration.webp" alt="A drawn Lean Canvas on a white sheet, with nine coloured boxes, each with a white icon, a lock, a key, a bar chart, a gift, a magic wand, four arrows, a person, a price tag and a dollar sign" loading="lazy">
 <div>
 
 #### One page
@@ -83,6 +83,8 @@ The same canvas as a slide, with each box numbered in the order you fill it in.
 
 </div>
 </div>
+
+<p><a class="practice-download" href="/downloads/lean-canvas.pdf" download>Download the canvas for printing <span>PDF · black and white · A4, also fits A3</span></a></p>
 
 Fill in the sections in this order:
 
