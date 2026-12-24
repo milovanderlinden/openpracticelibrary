@@ -107,6 +107,9 @@ search_people = "personas"
 blog_published = "Publicado el"
 blog_latest_post = "Última entrada"
 blog_more_posts = "Más entradas"
+# on a blog card; {minutes} is the reading time
+blog_reading_time = "{minutes} min de lectura"
+blog_read_post = "Leer la entrada"
 
 video_watch_youtube = "Ver en YouTube"
 video_watch_vimeo = "Ver en Vimeo"

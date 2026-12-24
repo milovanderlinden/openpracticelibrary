@@ -107,6 +107,9 @@ search_people = "mensen"
 blog_published = "Gepubliceerd op"
 blog_latest_post = "Nieuwste bericht"
 blog_more_posts = "Meer berichten"
+# on a blog card; {minutes} is the reading time
+blog_reading_time = "{minutes} min. lezen"
+blog_read_post = "Lees het bericht"
 
 video_watch_youtube = "Bekijk op YouTube"
 video_watch_vimeo = "Bekijk op Vimeo"

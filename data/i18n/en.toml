@@ -107,6 +107,9 @@ search_people = "people"
 blog_published = "Published"
 blog_latest_post = "Latest post"
 blog_more_posts = "More posts"
+# on a blog card; {minutes} is the reading time
+blog_reading_time = "{minutes} min read"
+blog_read_post = "Read the post"
 
 video_watch_youtube = "Watch on YouTube"
 video_watch_vimeo = "Watch on Vimeo"

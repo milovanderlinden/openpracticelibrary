@@ -14,9 +14,9 @@
       <p class="blog-card__meta">
         {% if post.date %}<time datetime="{{ post.date | date(format='%Y-%m-%d') }}">{{ <date_text date={post.date} lang={current_lang} /> }}</time>{% endif %}
         {% if post.date and post.reading_time %}<span aria-hidden="true"> · </span>{% endif %}
-        {% if post.reading_time %}<span>{{ post.reading_time }} min read</span>{% endif %}
+        {% if post.reading_time %}<span>{{ i18n.blog_reading_time | replace(from="{minutes}", to=post.reading_time ~ "") }}</span>{% endif %}
       </p>
-      {% if featured %}<span class="blog-card__more">Read the post <span aria-hidden="true">→</span></span>{% endif %}
+      {% if featured %}<span class="blog-card__more">{{ i18n.blog_read_post }} <span aria-hidden="true">→</span></span>{% endif %}
     </div>
   </a>
 </article>
