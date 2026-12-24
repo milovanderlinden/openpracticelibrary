@@ -485,6 +485,41 @@
     @apply my-0;
   }
 
+  /* Lean Canvas in HTML: icon, step number and name together in each box.
+     Boxes are in fill order; from md up, the grid puts them in the canvas layout. */
+  .lean-canvas {
+    @apply my-6 grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-10 md:grid-rows-[auto_auto_auto];
+  }
+  .lean-canvas__box {
+    @apply flex flex-col items-start gap-1 rounded-[10px] border border-neutral-200 border-t-[6px] bg-white p-3 dark:border-neutral-700 dark:bg-neutral-900;
+  }
+  .lean-canvas__box,
+  .dark .lean-canvas__box {
+    border-top-color: var(--lc);
+  }
+  .lean-canvas__icon {
+    @apply h-12 w-12 shrink-0;
+  }
+  .prose-opl .lean-canvas__name {
+    @apply m-0 font-semibold leading-snug text-neutral-900 dark:text-neutral-100;
+  }
+  .lean-canvas__step {
+    @apply mr-1 inline-flex h-6 w-6 items-center justify-center rounded-full border-[3px] text-sm font-bold text-neutral-900 dark:text-neutral-100;
+    border-color: var(--lc);
+  }
+  .prose-opl .lean-canvas__prompt {
+    @apply m-0 text-sm leading-snug text-neutral-600 dark:text-neutral-400;
+  }
+  .lean-canvas__box--problem { @apply md:col-[1/3] md:row-[1/3]; }
+  .lean-canvas__box--solution { @apply md:col-[3/5] md:row-[1/2]; }
+  .lean-canvas__box--metrics { @apply md:col-[3/5] md:row-[2/3]; }
+  .lean-canvas__box--uvp { @apply md:col-[5/7] md:row-[1/3]; }
+  .lean-canvas__box--advantage { @apply md:col-[7/9] md:row-[1/2]; }
+  .lean-canvas__box--channels { @apply md:col-[7/9] md:row-[2/3]; }
+  .lean-canvas__box--customers { @apply md:col-[9/11] md:row-[1/3]; }
+  .lean-canvas__box--cost { @apply md:col-[1/6] md:row-[3/4]; }
+  .lean-canvas__box--revenue { @apply md:col-[6/11] md:row-[3/4]; }
+
   .prose-opl .practice-example h4 {
     @apply mt-0;
   }
