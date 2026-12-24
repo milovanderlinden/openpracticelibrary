@@ -66,7 +66,7 @@ Puedes preguntar "¿por qué?" cinco veces, o más, hasta encontrar la razón re
 {% <example img="/images/five-whys-5-whys-process.webp" alt="Dos tarjetas. A la izquierda, una persona tachada con una línea roja. A la derecha, un engranaje dentro de un círculo verde discontinuo, con una lupa naranja"> %}
 #### Mira el proceso, no a las personas
 
-Los cinco porqués sirven para encontrar un proceso que no funciona bien, o que ni siquiera existe. A veces se dice que el problema es la falta de tiempo, dinero o recursos. A menudo no puedes controlar eso, así que pregunta mejor por qué falló el proceso. Y no te detengas en "alguien cometió un error": pregunta por qué el proceso permitió ese error. Consulta también [Blameless Postmortem](/practice/blameless-postmortem/) {{ <en /> }}.
+Los cinco porqués sirven para encontrar un proceso que no funciona bien, o que ni siquiera existe. A veces se dice que el problema es la falta de tiempo, dinero o recursos. A menudo no puedes controlar eso, así que pregunta mejor por qué falló el proceso. Y no te detengas en "alguien cometió un error": pregunta por qué el proceso permitió ese error. Consulta también [Blameless Postmortem](/es/practice/blameless-postmortem/).
 {% </example> %}
 
 ## En la práctica
@@ -97,5 +97,5 @@ Estos enlaces te ayudan a profundizar en la práctica de los Cinco porqués con 
 
 - [Wikipedia: Five whys](https://en.wikipedia.org/wiki/Five_whys) {{ <en /> }}
 - [KatteKrab: Why go to a hardware store? The Five Whys](https://www.kattekrab.net/five-whys) {{ <en /> }}
-- [Blameless Postmortem](/practice/blameless-postmortem/) {{ <en /> }}
-- [Abstraction Ladder](/practice/abstraction-ladder/) {{ <en /> }}
+- [Blameless Postmortem](/es/practice/blameless-postmortem/)
+- [Abstraction Ladder](/es/practice/abstraction-ladder/)

@@ -66,7 +66,7 @@ Je kunt vijf keer "waarom?" vragen, of vaker, tot je de echte reden vindt. Gok n
 {% <example img="/images/five-whys-5-whys-process.webp" alt="Twee kaarten. Links een persoon die met een rode lijn is doorgestreept. Rechts een tandwiel in een groene gestippelde cirkel, met een oranje vergrootglas"> %}
 #### Kijk naar het proces, niet naar mensen
 
-Bij de Five Whys gaat het erom een proces te vinden dat niet goed werkt, of dat helemaal niet bestaat. Soms zeggen mensen dat het probleem een gebrek aan tijd, geld of middelen is. Daar heb je vaak geen invloed op, dus vraag liever waarom het proces faalde. En stop niet bij "iemand heeft een fout gemaakt": vraag waarom het proces die fout toeliet. Zie ook [Blameless Postmortem](/practice/blameless-postmortem/) {{ <en /> }}.
+Bij de Five Whys gaat het erom een proces te vinden dat niet goed werkt, of dat helemaal niet bestaat. Soms zeggen mensen dat het probleem een gebrek aan tijd, geld of middelen is. Daar heb je vaak geen invloed op, dus vraag liever waarom het proces faalde. En stop niet bij "iemand heeft een fout gemaakt": vraag waarom het proces die fout toeliet. Zie ook [Blameless Postmortem](/nl/practice/blameless-postmortem/).
 {% </example> %}
 
 ## In de praktijk
@@ -97,5 +97,5 @@ Met deze links duik je dieper in het toepassen van Five Whys (5 Whys) met je tea
 
 - [Wikipedia: Five whys](https://en.wikipedia.org/wiki/Five_whys) {{ <en /> }}
 - [KatteKrab: Why go to a hardware store? The Five Whys](https://www.kattekrab.net/five-whys) {{ <en /> }}
-- [Blameless Postmortem](/practice/blameless-postmortem/) {{ <en /> }}
-- [Abstraction Ladder](/practice/abstraction-ladder/) {{ <en /> }}
+- [Blameless Postmortem](/nl/practice/blameless-postmortem/)
+- [Abstraction Ladder](/nl/practice/abstraction-ladder/)

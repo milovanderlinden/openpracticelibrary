@@ -110,4 +110,4 @@ Met deze links duik je dieper in het toepassen van de Showcase met je team, klan
 - [Sprint Review](https://www.mountaingoatsoftware.com/agile/scrum/meetings/sprint-review) {{ <en /> }} van Mountain Goat Software
 - [System Demo](https://framework.scaledagile.com/system-demo/) {{ <en /> }} in het Scaled Agile Framework
 - [Tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for-remote-sessions/)
-- [Scrum](/practice/scrum/) {{ <en /> }}
+- [Scrum](/nl/practice/scrum/)

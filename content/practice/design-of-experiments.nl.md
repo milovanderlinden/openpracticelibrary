@@ -42,7 +42,7 @@ Design of Experiments kiest een andere route. Het zet ideeën, hypotheses en aan
 {% <example img="/images/design-of-experiments-loop.webp" alt="Een lus van drie cirkels rond een gele gloeilamp, het idee: een blauw tandwiel voor bouwen, een oranje stijgende lijn voor meten, en een groene ronde pijl voor leren, met pijlen van bouwen naar meten naar leren en terug naar bouwen" wide={true}> %}
 #### Bouwen, meten, leren
 
-Met Design of Experiments doorloopt een team de Build-Measure-Learn-lus uit [Lean Startup](https://en.wikipedia.org/wiki/Lean_startup) {{ <en /> }}. Elke ronde van de lus beantwoordt één vraag. Sommige experimenten blijven open tot het team bewijs uit de echte wereld heeft, bijvoorbeeld uit een [split test](/practice/split-testing-a-b-testing/) {{ <en /> }}.
+Met Design of Experiments doorloopt een team de Build-Measure-Learn-lus uit [Lean Startup](https://en.wikipedia.org/wiki/Lean_startup) {{ <en /> }}. Elke ronde van de lus beantwoordt één vraag. Sommige experimenten blijven open tot het team bewijs uit de echte wereld heeft, bijvoorbeeld uit een [split test](/nl/practice/split-testing-a-b-testing/).
 {% </example> %}
 
 ## Waarom?
@@ -74,7 +74,7 @@ Een experiment verandert meestal maar een klein deel van het product of de diens
 {% <example img="/images/design-of-experiments-card.webp" alt="Een experimentkaart met zeven rijen, elk met een eigen kleur en pictogram: een gloeilamp voor de hypothese, een klok voor de huidige toestand, een roos voor de doeltoestand, een waarschuwingsbord voor de obstakels, een groen vinkje voor geslaagd, een stijgende lijn voor de metingen, en een ronde pijl voor wat je leert" wide={true}> %}
 #### Ontwerp het experiment
 
-De vorm maakt niet veel uit; er zijn veel canvassen, zoals het [Experiment Canvas](/practice/experiment-canvas/) {{ <en /> }}. Waar het om gaat, is de inhoud. Een goed experiment heeft minstens:
+De vorm maakt niet veel uit; er zijn veel canvassen, zoals het [Experiment Canvas](/nl/practice/experiment-canvas/). Waar het om gaat, is de inhoud. Een goed experiment heeft minstens:
 
 - **Hypothese:** één zin, vaak met een aanname.
 - **Huidige toestand:** de situatie nu, zo meetbaar mogelijk.
@@ -88,8 +88,8 @@ Een voorbeeld voor een webwinkel: *we geloven dat het tonen van de leverdatum op
 {% </example> %}
 
 {% <steps> %}
-1. **Verzamel de ideeën, hypotheses en aannames** die het meest tellen, bijvoorbeeld uit [Event Storming](/nl/practice/event-storming/), [empathy maps](/practice/empathy-mapping/) {{ <en /> }} of gebruikersonderzoek, geformuleerd als [How Might We](/nl/practice/hmw/)-vragen.
-2. **Prioriteer** ze, bijvoorbeeld met een [Impact-Effort](/practice/impact-effort-prioritization-matrix/) {{ <en /> }}- of [How-Now-Wow](/nl/practice/how-now-wow-prioritization-matrix/)-matrix. Je kunt maar zoveel experimenten doen in de tijd die je hebt.
+1. **Verzamel de ideeën, hypotheses en aannames** die het meest tellen, bijvoorbeeld uit [Event Storming](/nl/practice/event-storming/), [empathy maps](/nl/practice/empathy-mapping/) of gebruikersonderzoek, geformuleerd als [How Might We](/nl/practice/hmw/)-vragen.
+2. **Prioriteer** ze, bijvoorbeeld met een [Impact-Effort](/nl/practice/impact-effort-prioritization-matrix/)- of [How-Now-Wow](/nl/practice/how-now-wow-prioritization-matrix/)-matrix. Je kunt maar zoveel experimenten doen in de tijd die je hebt.
 3. **Ontwerp een experiment** voor elk ervan, met de details hierboven. Bepaal vooraf hoe je de uitkomst meet en de gegevens verzamelt: de kwaliteit van de conclusies hangt ervan af.
 4. **Voer het uit.** Bouw de verandering, volg haar en meet haar.
 5. **Analyseer de resultaten.** Soms is er een duidelijk geslaagd of mislukt; vaker heb je statistiek nodig om te zien of de verandering een [significant](https://en.wikipedia.org/wiki/Statistical_significance) {{ <en /> }} verschil in de uitkomst veroorzaakte.
@@ -110,7 +110,7 @@ Design of Experiments is niets zonder uitvoering, dus het werkt het best samen m
 #### Van idee naar productie
 
 - **Eerst een prototype.** Experimenten worden vaak eerst als prototype uitgevoerd en met gebruikers getest via [usability testing](/nl/practice/usability-testing/). Zo leer je voordat er één regel code is geschreven.
-- **Dan testen in productie.** Experimenten in productie zijn de ultieme toets, omdat ze rusten op echte gegevens en echte handelingen van klanten. [A/B testing](/practice/split-testing-a-b-testing/) {{ <en /> }} en [multivariate testing](/practice/split-testing-multivari-testing/) {{ <en /> }} zijn goede partners.
+- **Dan testen in productie.** Experimenten in productie zijn de ultieme toets, omdat ze rusten op echte gegevens en echte handelingen van klanten. [A/B testing](/nl/practice/split-testing-a-b-testing/) en [multivariate testing](/nl/practice/split-testing-multivari-testing/) zijn goede partners.
 - **Trechter ze.** Vaak gaat een reeks experimenten eerst door prototypen en gebruikersonderzoek, en gaan alleen de geslaagde door naar productie voor split testing.
 {% </example> %}
 
@@ -118,10 +118,10 @@ Design of Experiments is niets zonder uitvoering, dus het werkt het best samen m
 
 Met deze links duik je dieper in het toepassen van Design of Experiments met je team, klanten of belanghebbenden.
 
-- [Experiment Canvas](/practice/experiment-canvas/) {{ <en /> }} en het [Miro-template voor het Experiment Canvas](https://miro.com/miroverse/the-experiment-canvas/) {{ <en /> }}
+- [Experiment Canvas](/nl/practice/experiment-canvas/) en het [Miro-template voor het Experiment Canvas](https://miro.com/miroverse/the-experiment-canvas/) {{ <en /> }}
 - [Experiment tracker](https://leanchange.org/wp-content/uploads/2015/09/Lean-Change-Management-Experiment-Tracker-1.0.pdf) {{ <en /> }} van Lean Change Management (pdf)
-- [Split Testing: A/B Testing](/practice/split-testing-a-b-testing/) {{ <en /> }}
-- [Split Testing: Multivariate Testing](/practice/split-testing-multivari-testing/) {{ <en /> }}
+- [Split Testing: A/B Testing](/nl/practice/split-testing-a-b-testing/)
+- [Split Testing: Multivariate Testing](/nl/practice/split-testing-multivari-testing/)
 - [Design of Experiments from a Lean Six Sigma perspective](https://www.moresteam.com/toolbox/design-of-experiments.cfm) {{ <en /> }}
 - [Design of experiments op Wikipedia](https://en.wikipedia.org/wiki/Design_of_experiments) {{ <en /> }}
 - [How to Measure Anything: Finding the Value of "Intangibles" in Business](https://www.howtomeasureanything.com/) {{ <en /> }}, van Douglas Hubbard

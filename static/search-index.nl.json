@@ -1,6 +1,20 @@
 {
   "practices": [
     {
+      "title": "1-2-4-All",
+      "subtitle": "Maak gebruik van de wijsheid van de groep",
+      "slug": "1-2-4-all",
+      "path": "/nl/practice/1-2-4-all/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/1-2-4-all.webp",
+      "people": "8+",
+      "time": "15 - 30 minuten",
+      "difficulty": "easy"
+    },
+    {
       "title": "$100 Prioritisation",
       "subtitle": "Om groepen te helpen wat dan ook te prioriteren",
       "slug": "100-prioritisation",
@@ -14,6 +28,34 @@
       "people": "4+",
       "time": "30-60",
       "difficulty": "easy"
+    },
+    {
+      "title": "Abstraction Laddering",
+      "subtitle": "Bekijk een probleemstelling opnieuw door de focus breder of smaller te maken",
+      "slug": "abstraction-ladder",
+      "path": "/nl/practice/abstraction-ladder/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/abstraction-ladder-illustration.webp",
+      "people": "1-6",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Affinity Mapping",
+      "subtitle": "Vind inzichten, patronen en trends in onderzoek en ideeën",
+      "slug": "affinity-mapping",
+      "path": "/nl/practice/affinity-mapping/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/affinity-mapping-illustration.webp",
+      "people": "3+",
+      "time": "5-90 min",
+      "difficulty": "moderate"
     },
     {
       "title": "Backcasting / Pre-mortem (Premortem)",
@@ -52,6 +94,17 @@
       ],
       "icon": "/images/behavior-driven-development-illustration.webp",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Blameless Postmortem",
+      "subtitle": "Maak van een incident een investering in toekomstige betrouwbaarheid",
+      "slug": "blameless-postmortem",
+      "path": "/nl/practice/blameless-postmortem/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/blameless-postmortem-illustration.webp"
     },
     {
       "title": "Confidence Voting",
@@ -136,6 +189,20 @@
       "difficulty": "hard"
     },
     {
+      "title": "Design The Box",
+      "subtitle": "Van ideeën naar essentiële functies en uitkomsten",
+      "slug": "design-the-box",
+      "path": "/nl/practice/design-the-box/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/design-the-box-illustration.webp",
+      "people": "2+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
       "title": "Domain Storytelling",
       "subtitle": "Leer de taal van het domein. Praat over eisen. Vertel domeinverhalen.",
       "slug": "domain-storytelling",
@@ -159,6 +226,20 @@
       "tags": [],
       "icon": "/images/dot-voting-illustration.webp",
       "people": "3+"
+    },
+    {
+      "title": "Empathy Mapping",
+      "subtitle": "Een gezamenlijk hulpmiddel om inzicht te krijgen in mensen (klanten, gebruikers, belanghebbenden, enzovoort).",
+      "slug": "empathy-mapping",
+      "path": "/nl/practice/empathy-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "insights"
+      ],
+      "icon": "/images/empathy-mapping-illustration.webp",
+      "people": "2+",
+      "time": "30 minuten",
+      "difficulty": "easy"
     },
     {
       "title": "Event Modeling",
@@ -201,6 +282,22 @@
       "difficulty": "easy"
     },
     {
+      "title": "Experiment Canvas",
+      "subtitle": "Wees specifiek met je experimenten met ideeën, voor betere afbakening, samenwerking en afstemming",
+      "slug": "experiment-canvas",
+      "path": "/nl/practice/experiment-canvas/",
+      "mobiusTag": "options",
+      "tags": [
+        "validate",
+        "measure",
+        "learn"
+      ],
+      "icon": "/images/experiment-canvas-illustration.webp",
+      "people": "1-25",
+      "time": "1 uur",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Five Whys (5 Whys)",
       "subtitle": "Kom voorbij de symptomen van een probleem bij de grondoorzaak",
       "slug": "five-whys-5-whys",
@@ -240,6 +337,18 @@
       "difficulty": "easy"
     },
     {
+      "title": "Impact & Effort Prioritization (Matrix)",
+      "subtitle": "Experimenten prioriteren",
+      "slug": "impact-effort-prioritization-matrix",
+      "path": "/nl/practice/impact-effort-prioritization-matrix/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/impact-effort-prioritization-matrix-illustration.webp",
+      "people": "2+",
+      "time": "30 tot 60 minuten",
+      "difficulty": "easy"
+    },
+    {
       "title": "Impact Mapping",
       "subtitle": "Een boeiende, grafische techniek voor strategische planning",
       "slug": "impact-mapping",
@@ -251,6 +360,22 @@
       "icon": "/images/impact-mapping-illustration.webp",
       "people": "2+",
       "time": "Ongeveer 4 uur, in sessies van 60 tot 90 minuten, plus voorbereiding",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Psychologische veiligheid meten",
+      "subtitle": "Hoe je de psychologische veiligheid in teams en organisaties meet.",
+      "slug": "measuring-psychological-safety",
+      "path": "/nl/practice/measuring-psychological-safety/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "measure",
+        "insight"
+      ],
+      "icon": "/images/measuring-psychological-safety-illustration.webp",
+      "people": "1+",
+      "time": "15 minuten voor de vragenlijst, elke 1-2 weken voor nieuwe teams en elke 2-3 maanden voor volwassen teams",
       "difficulty": "moderate"
     },
     {
@@ -270,6 +395,22 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Mob Programming",
+      "subtitle": "Zoals pair programming, maar met het hele team.",
+      "slug": "mob-programming",
+      "path": "/nl/practice/mob-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "delivery",
+        "learn"
+      ],
+      "icon": "/images/mob-programming-illustration.webp",
+      "people": "3+",
+      "time": "Wisselend",
+      "difficulty": "easy"
+    },
+    {
       "title": "Mood Marbles",
       "subtitle": "Een manier om de stemming in een team te peilen.",
       "slug": "mood-marbles",
@@ -285,6 +426,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "News Headlines aka Cover Story",
+      "subtitle": "Van idee naar essentiële productfuncties en uitkomsten",
+      "slug": "news-headlines-aka-cover-story",
+      "path": "/nl/practice/news-headlines-aka-cover-story/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate",
+        "discovery"
+      ],
+      "icon": "/images/news-headlines-illustration.webp",
+      "people": "4+",
+      "time": "60 tot 90 minuten",
+      "difficulty": "easy"
+    },
+    {
       "title": "Niko Niko Calendar",
       "subtitle": "Volg dag voor dag hoe het team zich voelt.",
       "slug": "niko-niko-board",
@@ -297,6 +453,53 @@
       "icon": "/images/niko-niko-calendar-illustration.webp",
       "people": "3+",
       "time": "1 minuut per persoon per dag, plus een regelmatige terugblik",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Open Decision Framework",
+      "subtitle": "Hoe je transparante, inclusieve en klantgerichte besluiten neemt",
+      "slug": "open-decision-framework",
+      "path": "/nl/practice/open-decision-framework/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "options"
+      ],
+      "icon": "/images/open-decision-framework-illustration.webp",
+      "people": "2+",
+      "time": "Weken, afhankelijk van de omvang van het besluit",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Outcome Mapping",
+      "subtitle": "Creëer snel afstemming, focus en duidelijkheid in een groep",
+      "slug": "outcome-mapping",
+      "path": "/nl/practice/outcome-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/outcome-mapping-illustration.webp",
+      "people": "2+",
+      "time": "2 uur om te beginnen; latere iteraties 30 tot 90 minuten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Pair Programming",
+      "subtitle": "Meer kennis delen en betere communicatie tussen teamleden",
+      "slug": "pair-programming",
+      "path": "/nl/practice/pair-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture",
+        "delivery"
+      ],
+      "icon": "/images/pair-programming-illustration.webp",
+      "people": "2",
+      "time": "Van een uur tot een hele dag, met pauzes",
       "difficulty": "easy"
     },
     {
@@ -346,6 +549,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "Scrum",
+      "subtitle": "Een delivery-framework om vroeg en vaak waarde te leveren",
+      "slug": "scrum",
+      "path": "/nl/practice/scrum/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "delivery",
+        "methods"
+      ],
+      "icon": "/images/scrum-illustration.webp",
+      "people": "3 tot 10 per team",
+      "time": "Doorlopend, in sprints van één tot vier weken",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Showcase",
       "subtitle": "Een bijeenkomst om de resultaten en uitkomsten van het werk van een team over de afgelopen periode te laten zien",
       "slug": "showcase",
@@ -362,6 +580,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "SMART-doelen",
+      "subtitle": "Met SMART-doelen voldoen je doelen aan 5 belangrijke criteria, zodat je vooruitgang boekt.",
+      "slug": "smart-goals",
+      "path": "/nl/practice/smart-goals/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure"
+      ],
+      "icon": "/images/smart-goals-illustration.webp",
+      "people": "1+",
+      "time": "15 tot 30 minuten per doel",
+      "difficulty": "easy"
+    },
+    {
       "title": "Social Contract",
       "subtitle": "Bouw een constructieve, leuke teamcultuur",
       "slug": "social-contract",
@@ -375,6 +608,37 @@
       "people": "3+",
       "time": "30 tot 60 minuten",
       "difficulty": "easy"
+    },
+    {
+      "title": "Split Testing - A/B-testen",
+      "subtitle": "Kwantitatief testen van twee alternatieve ontwerpen om te leren welke beter tot een specifiek doel leidt",
+      "slug": "split-testing-a-b-testing",
+      "path": "/nl/practice/split-testing-a-b-testing/",
+      "mobiusTag": "options",
+      "tags": [
+        "measure",
+        "validate",
+        "options"
+      ],
+      "icon": "/images/split-testing-illustration.webp",
+      "people": "2+",
+      "time": "Een aantal dagen",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Split Testing - Multivariate Testing",
+      "subtitle": "Test kwantitatief hoe meerdere factoren het succes van een ontwerp beïnvloeden",
+      "slug": "split-testing-multivari-testing",
+      "path": "/nl/practice/split-testing-multivari-testing/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "validate",
+        "measure"
+      ],
+      "icon": "/images/multivariate-testing-illustration.webp",
+      "people": "2+",
+      "time": "2 tot 12 weken",
+      "difficulty": "hard"
     },
     {
       "title": "Start At The End",
@@ -407,6 +671,21 @@
       "people": "2+",
       "time": "30 minuten",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Teamidentiteit",
+      "subtitle": "Van een groep individuen een goed presterend team maken",
+      "slug": "team-identity",
+      "path": "/nl/practice/team-identity/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/team-identity-illustration.webp",
+      "people": "3+",
+      "time": "Doorlopend",
+      "difficulty": "easy"
     },
     {
       "title": "Team Sentiment",
@@ -484,6 +763,22 @@
       "icon": "/images/user-story-mapping-illustration.webp",
       "people": "4+",
       "time": "Ongeveer 4 uur, in sessies van ongeveer 90 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Whole Product Plotting",
+      "subtitle": "Een visuele manier om de belangrijkste functies van een product of dienst af te bakenen.",
+      "slug": "whole-product-plotting",
+      "path": "/nl/practice/whole-product-plotting/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate",
+        "options",
+        "value"
+      ],
+      "icon": "/images/whole-product-plotting-illustration.webp",
+      "people": "2+",
+      "time": "60 minuten",
       "difficulty": "easy"
     }
   ]

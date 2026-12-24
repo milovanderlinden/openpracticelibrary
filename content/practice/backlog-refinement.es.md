@@ -77,7 +77,7 @@ Esa comprensión compartida abarca tres cosas:
 
 Una buena sesión empieza antes de que nadie se una. El Product Owner, o quien mejor conozca los elementos, elige los que se van a comentar y reúne los detalles y la investigación necesarios para responder preguntas sobre ellos. Mantén la selección pequeña. Los elementos de arriba del backlog merecen más atención, porque serán los primeros en trabajarse.
 
-Ten también a mano tu [Definition of Ready](/practice/definition-of-ready/) {{ <en /> }} y tu [Definition of Done](/practice/definition-of-done/) {{ <en /> }}, y mantenlas a la vista durante la conversación. Ayudan al equipo a juzgar si un elemento se ha comentado lo suficiente.
+Ten también a mano tu [Definition of Ready](/es/practice/definition-of-ready/) y tu [Definition of Done](/es/practice/definition-of-done/), y mantenlas a la vista durante la conversación. Ayudan al equipo a juzgar si un elemento se ha comentado lo suficiente.
 
 ### La sesión
 

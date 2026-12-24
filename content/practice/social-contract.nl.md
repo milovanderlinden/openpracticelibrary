@@ -97,7 +97,7 @@ Vaak
 2. **Groepeer en bespreek.** Plak de briefjes op de wand, groepeer vergelijkbare, en praat ze door tot het team het eens is.
 3. **Onderteken het.** Zodra het team het eens is, ondertekent iedereen het contract.
 4. **Hang het op.** Hang het contract waar iedereen het kan zien, ook mensen van buiten het team.
-5. **Geef het team een naam.** Veel teams kiezen op dit moment ook een teamnaam. Dingen een naam geven is moeilijk; zie [Team Identity](/practice/team-identity/) {{ <en /> }}.
+5. **Geef het team een naam.** Veel teams kiezen op dit moment ook een teamnaam. Dingen een naam geven is moeilijk; zie [Team Identity](/nl/practice/team-identity/).
 6. **Herzie het.** Kom vaak terug op het contract, bijvoorbeeld in een [retrospective](/nl/practice/retrospectives/). Als het verandert, zet iedereen een paraaf bij de wijziging om te laten zien dat die akkoord is.
 {% </steps> %}
 
@@ -114,7 +114,7 @@ Leid het team naar een contract van positiviteit, autonomie en respect. Zorg dat
 - **Cultuur:** wat voor teamcultuur willen jullie? Open, positief, zonder schuld geven, naar elkaar luisteren, leuk?
 - **Gedeeld begrip:** hoe voorkom je "magie" die maar één persoon begrijpt? Hoe vier je succes?
 - **Tijden:** op welke kerntijden moet iedereen bereikbaar zijn, bijvoorbeeld van 10:00 tot 15:00? Het gaat er niet om in en uit te klokken, maar om mensen hun eigen tijden te laten kiezen terwijl het team nog steeds bij elkaar kan komen.
-- **Samenwerken:** wat vinden jullie van [pair](/practice/pair-programming/) {{ <en /> }}- of [mob programming](/practice/mob-programming/) {{ <en /> }}? Mobben om te leren, pairen om te bouwen?
+- **Samenwerken:** wat vinden jullie van [pair](/nl/practice/pair-programming/)- of [mob programming](/nl/practice/mob-programming/)? Mobben om te leren, pairen om te bouwen?
 - **Overleggen:** laptops dicht en telefoons weg? Even naar buiten als je aan iets anders moet werken?
 - **Werk bijhouden:** hoe houden jullie taken bij, zodat niets wordt gemist of dubbel gedaan?
 
@@ -150,4 +150,4 @@ Met deze links duik je dieper in het toepassen van het Social Contract met je te
 - [Social Contract](https://theagileexecutive.com/tag/social-contract/) {{ <en /> }} op The Agile Executive
 - [Facilitate powerful working agreements](https://resources.scrumalliance.org/Article/facilitate-powerful-working-agreements) {{ <en /> }} op Scrum Alliance
 - [Dynamic Reteaming](https://www.oreilly.com/library/view/dynamic-reteaming-2nd/9781492061281/) {{ <en /> }}, een boek van Heidi Helfand
-- [Measuring Psychological Safety](/practice/measuring-psychological-safety/) {{ <en /> }}
+- [Measuring Psychological Safety](/nl/practice/measuring-psychological-safety/)

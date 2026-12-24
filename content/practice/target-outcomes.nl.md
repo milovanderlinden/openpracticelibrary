@@ -78,9 +78,9 @@ Houd ze zichtbaar
 {% <steps> %}
 1. **Bereid voor.** Zet vooraf een template klaar, op een wand of een digitaal whiteboard, met een titel en de stappen. Wees glashelder over wat je verwacht, en geef voorbeelden. Gebruik een timer die iedereen kan zien.
 2. **Begin bij het eind.** Doe [Start At The End](/nl/practice/start-at-the-end/) om je voor te stellen hoe succes eruitziet.
-3. **Groepeer de thema's.** Gebruik [Affinity Mapping](/practice/affinity-mapping/) {{ <en /> }} om de onderwerpen die naar boven komen te groeperen.
+3. **Groepeer de thema's.** Gebruik [Affinity Mapping](/nl/practice/affinity-mapping/) om de onderwerpen die naar boven komen te groeperen.
 4. **Stel de uitkomsten op.** Maak van elke groep een korte uitspraak over een uitkomst, voor klanten, de organisatie of de vaardigheden van het team.
-5. **Maak ze meetbaar.** Bekijk de uitkomsten, en schrijf elk op als [SMART-doel](/practice/smart-goals/) {{ <en /> }}. Die kunnen het vertrekpunt worden voor een [impact map](/nl/practice/impact-mapping/) of een [Open Decision Framework](/practice/open-decision-framework/) {{ <en /> }}.
+5. **Maak ze meetbaar.** Bekijk de uitkomsten, en schrijf elk op als [SMART-doel](/nl/practice/smart-goals/). Die kunnen het vertrekpunt worden voor een [impact map](/nl/practice/impact-mapping/) of een [Open Decision Framework](/nl/practice/open-decision-framework/).
 6. **Hang ze op.** Hang de uitkomsten waar het team en de belanghebbenden ze elke dag zien, en gebruik ze om werk te prioriteren.
 {% </steps> %}
 
@@ -112,4 +112,4 @@ Met deze links duik je dieper in het toepassen van Target Outcomes met je team, 
 - [Outcomes over output](https://web.archive.org/web/20240510113215/https://www.senseandrespondpress.com/managing-outcomes) {{ <en /> }} van Joshua Seiden (gearchiveerde kopie)
 - [Outcome metrics: measure what matters](http://www.evolvebeyond.com/outcome-metrics/measure-what-matters/) {{ <en /> }} van Gabrielle Benefield
 - [Tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for-remote-sessions/)
-- [Outcome Mapping](/practice/outcome-mapping/) {{ <en /> }}
+- [Outcome Mapping](/nl/practice/outcome-mapping/)

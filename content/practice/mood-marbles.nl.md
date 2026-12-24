@@ -49,7 +49,7 @@ De knikkers zijn anoniem, en samen laten ze zien hoe het team er nu voor staat.
 
 ## Waarom?
 
-- **Peil psychologische veiligheid.** Een anonieme manier voor teamleden om te zeggen hoe ze zich voelen, is een prima manier om [psychologische veiligheid](/practice/measuring-psychological-safety/) {{ <en /> }} te peilen.
+- **Peil psychologische veiligheid.** Een anonieme manier voor teamleden om te zeggen hoe ze zich voelen, is een prima manier om [psychologische veiligheid](/nl/practice/measuring-psychological-safety/) te peilen.
 - **Zie waarschuwingssignalen vroeg.** Hoe eenvoudig ook, Mood Marbles laat waarschuwingssignalen in de cultuur zien zodra ze opkomen terwijl het team samenwerkt.
 - **Weet wanneer je moet praten.** Een facilitator kan de pot in de gaten houden om te zien of het team zich veilig en op zijn gemak voelt bij het samenwerken, of dat er een gesprek of retrospective nodig is om uit te zoeken wat een probleem veroorzaakt.
 
@@ -99,4 +99,4 @@ Met deze links duik je dieper in het toepassen van Mood Marbles met je team, kla
 - [Salient agile practices for accelerated business outcomes, part 2](https://web.archive.org/web/20240223135327/https://leanicontechnology.com/salient-agile-practices-for-accelerated-business-outcomes-part-2) {{ <en /> }} op Leanicon (gearchiveerd), met een beschrijving van Mood Marbles
 - [How to get value out of your team happiness measurement, and why it matters](https://www.linkedin.com/pulse/how-get-value-out-your-team-happiness-measurement-why-krivosudska/) {{ <en /> }} op LinkedIn
 - [Team Mood](https://www.teammood.com/en/) {{ <en /> }}, een online tool voor de stemming in teams
-- [Team Sentiment](/nl/practice/team-sentiment/) en [Measuring Psychological Safety](/practice/measuring-psychological-safety/) {{ <en /> }}
+- [Team Sentiment](/nl/practice/team-sentiment/) en [Measuring Psychological Safety](/nl/practice/measuring-psychological-safety/)

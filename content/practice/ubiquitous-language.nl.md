@@ -79,7 +79,7 @@ Houd het levend
 {% </stages> %}
 
 {% <steps> %}
-1. **Verzamel concepten uit het domein.** Haal ze uit andere praktijken. [Event Storming](/nl/practice/event-storming/) is de perfecte plek om te beginnen: luister naar concepten die belangrijk zijn voor het domein, maar die niet alle deelnemers op dezelfde manier begrijpen. Andere praktijken voor ontdekking, zoals [Impact Mapping](/nl/practice/impact-mapping/) en [Empathy Mapping](/practice/empathy-mapping/) {{ <en /> }}, werken ook goed.
+1. **Verzamel concepten uit het domein.** Haal ze uit andere praktijken. [Event Storming](/nl/practice/event-storming/) is de perfecte plek om te beginnen: luister naar concepten die belangrijk zijn voor het domein, maar die niet alle deelnemers op dezelfde manier begrijpen. Andere praktijken voor ontdekking, zoals [Impact Mapping](/nl/practice/impact-mapping/) en [Empathy Mapping](/nl/practice/empathy-mapping/), werken ook goed.
 2. **Definieer ze.** Schrijf een definitie voor elk concept, of teken het.
 3. **Toets ze.** Controleer de definities bij het ontwikkelteam, de gebruikers, de Product Owner en anderen, en vraag om feedback.
 4. **Itereer.** Blijf de woordenlijst verfijnen, en gebruik dezelfde woorden in gesprekken, in de backlog en in de code.

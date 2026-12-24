@@ -1,6 +1,20 @@
 {
   "practices": [
     {
+      "title": "Escalera de abstracción",
+      "subtitle": "Replantear un problema ampliando o estrechando su enfoque",
+      "slug": "abstraction-ladder",
+      "path": "/es/practice/abstraction-ladder/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/abstraction-ladder-illustration.webp",
+      "people": "1-6",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
       "title": "Refinamiento del backlog",
       "subtitle": "Entender, priorizar y aclarar los elementos del backlog para asegurar que estén listos para trabajar en ellos.",
       "slug": "backlog-refinement",
@@ -11,6 +25,45 @@
       "people": "2+",
       "time": "30 minutos",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Postmortem sin culpables",
+      "subtitle": "Convierte un incidente en una inversión en fiabilidad futura",
+      "slug": "blameless-postmortem",
+      "path": "/es/practice/blameless-postmortem/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/blameless-postmortem-illustration.webp"
+    },
+    {
+      "title": "Definición de Terminado (Definition of Done)",
+      "subtitle": "Un conocimiento y una comprensión compartidos de lo que significa que el equipo haya terminado un elemento de trabajo",
+      "slug": "definition-of-done",
+      "path": "/es/practice/definition-of-done/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/definition-of-done-illustration.webp",
+      "people": "2+",
+      "time": "15 minutos",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Definición de Listo (Definition of Ready)",
+      "subtitle": "Un conocimiento compartido de lo que significa que un elemento de trabajo esté listo para empezar a trabajar en él",
+      "slug": "definition-of-ready",
+      "path": "/es/practice/definition-of-ready/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/definition-of-ready-illustration.webp",
+      "people": "2+",
+      "time": "15 minutos",
+      "difficulty": "easy"
     },
     {
       "title": "Tormenta de eventos",
@@ -97,6 +150,21 @@
       "icon": "/images/retrospectives-illustration.webp",
       "people": "2+",
       "time": "30 a 60 minutos para un sprint de una semana",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Sentimiento del equipo",
+      "subtitle": "Sigue el estado de ánimo de un equipo con feedback visible",
+      "slug": "team-sentiment",
+      "path": "/es/practice/team-sentiment/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/team-sentiment-illustration.webp",
+      "people": "3+",
+      "time": "De 5 a 10 minutos para empezar, después de forma continua",
       "difficulty": "easy"
     }
   ]

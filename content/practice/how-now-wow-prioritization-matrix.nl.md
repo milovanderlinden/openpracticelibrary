@@ -97,4 +97,4 @@ Een snelle schets op een whiteboard is alles wat je nodig hebt.
 Met deze links duik je dieper in het toepassen van How-Now-Wow Prioritization (Matrix) met je team, klanten of belanghebbenden.
 
 - [How-Now-Wow Matrix](https://gamestorming.com/how-now-wow-matrix/) {{ <en /> }} op Gamestorming
-- [Impact & Effort Prioritization (Matrix)](/practice/impact-effort-prioritization-matrix/) {{ <en /> }}
+- [Impact & Effort Prioritization (Matrix)](/nl/practice/impact-effort-prioritization-matrix/)

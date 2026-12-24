@@ -94,6 +94,6 @@ De biljetten die je uitdeelt, bepalen mee hoe mensen uitgeven. Met twee biljette
 {% <option> %}
 #### Deel de $100
 
-In plaats van iedereen eigen geld te geven, kun je tweetallen, kleine groepen of de hele groep vragen samen af te spreken hoe ze één keer $100 uitgeven. Dat maakt tellen makkelijker in grote groepen en leidt tot heel goede gesprekken. De praktijk [1-2-4-All](/practice/1-2-4-all/) {{ <en /> }} is een goede manier om dit te structureren. Net als bij planning poker is het gesprek even waardevol als de getallen, omdat het voor afstemming zorgt.
+In plaats van iedereen eigen geld te geven, kun je tweetallen, kleine groepen of de hele groep vragen samen af te spreken hoe ze één keer $100 uitgeven. Dat maakt tellen makkelijker in grote groepen en leidt tot heel goede gesprekken. De praktijk [1-2-4-All](/nl/practice/1-2-4-all/) is een goede manier om dit te structureren. Net als bij planning poker is het gesprek even waardevol als de getallen, omdat het voor afstemming zorgt.
 {% </option> %}
 {% </options> %}

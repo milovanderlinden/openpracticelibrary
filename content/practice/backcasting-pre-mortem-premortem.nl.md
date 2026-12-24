@@ -41,7 +41,7 @@ Een premortem is een gedachte-experiment voor precies dat moment, gehouden voord
 
 De methode komt van Gary Klein, die haar beschreef in de [Harvard Business Review](https://hbr.org/2007/09/performing-a-project-premortem) {{ <en /> }}. Nobelprijswinnaar Daniel Kahneman maakte haar populair in zijn boek *Thinking, Fast and Slow*.
 
-Het lijkt op de zwarte hoed in de brainstormaanpak Six Thinking Hats. [News Headlines](/practice/news-headlines-aka-cover-story/) {{ <en /> }} is eigenlijk een variant van de premortem, met visueel faciliteren.
+Het lijkt op de zwarte hoed in de brainstormaanpak Six Thinking Hats. [News Headlines](/nl/practice/news-headlines-aka-cover-story/) is eigenlijk een variant van de premortem, met visueel faciliteren.
 
 ## Waarom?
 
@@ -72,7 +72,7 @@ Een eenvoudig template: schrijf links de oorspronkelijke doelen en het oorspronk
 
 ### Verwante praktijken
 
-Een premortem vult [Start at the End](/nl/practice/start-at-the-end/), [Whole Product Plotting](/practice/whole-product-plotting/) {{ <en /> }}, [Design the Box](/practice/design-the-box/) {{ <en /> }}, [News Headlines](/practice/news-headlines-aka-cover-story/) {{ <en /> }} en elke andere praktijk voor productontwerp aan. Het werkt ook goed in [retrospectives](/nl/practice/retrospectives/).
+Een premortem vult [Start at the End](/nl/practice/start-at-the-end/), [Whole Product Plotting](/nl/practice/whole-product-plotting/), [Design the Box](/nl/practice/design-the-box/), [News Headlines](/nl/practice/news-headlines-aka-cover-story/) en elke andere praktijk voor productontwerp aan. Het werkt ook goed in [retrospectives](/nl/practice/retrospectives/).
 
 ## Media
 
@@ -85,8 +85,8 @@ Met deze links duik je dieper in het toepassen van Backcasting / Pre-mortem (Pre
 - [Gary Klein HBR, Performing a project premortem](https://hbr.org/2007/09/performing-a-project-premortem) {{ <en /> }}
 - [Premortem op Gamestorming.com](https://gamestorming.com/pre-mortem/) {{ <en /> }}
 - [Thinking Fast And Slow, Daniel Kahneman](https://www.amazon.com/Thinking-Fast-Daniel-Kahneman-2011-10-25/dp/B01FIYNOKU/) {{ <en /> }}
-- [News Headlines Aka Cover Story](/practice/news-headlines-aka-cover-story/) {{ <en /> }}
+- [News Headlines Aka Cover Story](/nl/practice/news-headlines-aka-cover-story/)
 - [Start At The End](/nl/practice/start-at-the-end/)
-- [Whole Product Plotting](/practice/whole-product-plotting/) {{ <en /> }}
-- [Design The Box](/practice/design-the-box/) {{ <en /> }}
+- [Whole Product Plotting](/nl/practice/whole-product-plotting/)
+- [Design The Box](/nl/practice/design-the-box/)
 - [Retrospectives](/nl/practice/retrospectives/)
