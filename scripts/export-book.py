@@ -757,26 +757,29 @@ class BookExporter:
             "06-blog",
         ]
         mobius_labels = book_meta.get("mobius_labels", {})
-        # The PDF header names the section of each page: a part of the loop, or one of these.
-        section_names = {"05-editorial": "Contributing", "06-blog": "Blog"}
-
-        def section_marker(name: str) -> str:
-            return f'```{{=typst}}\n#pagebreak(weak: true)\n#metadata("{name}") <section>\n```\n'
+        # Every section starts with a title page (book/templates/book.typ shows a heading with a
+        # "section-" label as one): the four parts of the loop, and these.
+        section_names = {"00-front-matter": "Introduction", "05-editorial": "Contributing", "06-blog": "Blog"}
+        # In the PDF, the page after a section's title page lists its chapters.
+        section_contents = "```{=typst}\n#section-contents()\n```\n"
 
         for dir_name in ordered_dirs:
             section_path = MANUSCRIPT / dir_name
             if not section_path.exists():
                 continue
 
-            if dir_name.startswith("0") and dir_name not in ("00-front-matter", "05-editorial", "06-blog"):
+            if dir_name in section_names:
+                name = section_names[dir_name]
+                book_parts.append(f"\n# {name} {{#section-{dir_name.split('-', 1)[1]}}}\n")
+            else:
                 mobius_key = dir_name.split("-", 1)[1]
                 label = mobius_labels.get(mobius_key, mobius_key.title())
-                book_parts.append(f"\n# Part: {label}\n")
-            elif dir_name in section_names:
-                book_parts.append(section_marker(section_names[dir_name]))
+                book_parts.append(f"\n# Part: {label} {{#section-{mobius_key}}}\n")
 
             files = sorted(section_path.glob("*.md"), key=lambda p: (p.name != "_intro.md", p.name))
-            for md_file in files:
+            for i, md_file in enumerate(files):
+                if i == 0 and md_file.name != "_intro.md" or i == 1 and files[0].name == "_intro.md":
+                    book_parts.append(section_contents)
                 text = md_file.read_text(encoding="utf-8")
                 # Drop YAML front matter from concatenated output
                 text = FRONTMATTER.sub("", text, count=1).strip()
@@ -786,7 +789,8 @@ class BookExporter:
         appendix = MANUSCRIPT / "appendix-url-index.md"
         if appendix.exists():
             text = FRONTMATTER.sub("", appendix.read_text(encoding="utf-8"), count=1).strip()
-            book_parts.append(section_marker("References"))
+            # One chapter only, so no contents page of its own.
+            book_parts.append("\n# References {#section-references}\n")
             book_parts.append(text)
 
         book_body = "\n\n".join(book_parts).strip() + "\n"

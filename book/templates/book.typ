@@ -45,22 +45,63 @@ $endif$
 )
 #let part-number = counter("part")
 #let is-part(h) = { let s = content-to-string(h.body); s != none and s.starts-with("Part: ") }
+// A section of the book starts with a level 1 heading labelled "section-…" (scripts/export-book.py):
+// a part of the loop ("Part: Foundation"), the introduction, contributing, the blog or the references.
+#let is-section(h) = h.has("label") and str(h.label).starts-with("section-")
+#let section-name(h) = content-to-string(h.body).replace(regex("^Part: "), "")
+#let section-fill(h) = part-colors.at(section-name(h), default: house-blue)
 
-// The section a page belongs to: the last part of the loop ("Part: Foundation") or other section
-// (#metadata("Blog") <section>, written by scripts/export-book.py) that starts on or before it.
+// The section a page belongs to: the last section that starts on or before it.
 #let section-at(page-here) = {
-  let found = (name: "Open Practice Library", fill: house-blue)
-  let parts = query(heading.where(level: 1)).filter(is-part).map(h => {
-    let name = content-to-string(h.body).slice(6)
-    (h.location(), (name: name, fill: part-colors.at(name, default: house-blue)))
-  })
-  let others = query(<section>).map(m => (m.location(), (name: m.value, fill: house-blue)))
-  let marks = parts + others
-  let before = marks.filter(((loc, s)) => loc.page() <= page-here)
+  let before = query(heading.where(level: 1)).filter(h => is-section(h) and h.location().page() <= page-here)
   if before.len() > 0 {
-    found = before.sorted(key: ((loc, s)) => (loc.page(), loc.position().y.pt())).last().at(1)
+    (name: section-name(before.last()), fill: section-fill(before.last()))
+  } else {
+    (name: "Open Practice Library", fill: house-blue)
   }
-  found
+}
+#let starts-section(page-here) = query(heading.where(level: 1)).any(h => is-section(h) and h.location().page() == page-here)
+
+// A line of a contents page: the title, dots, and the page number, all a link to the chapter.
+#let contents-entry(h, title: none, size: 10pt, fill: black, weight: "regular", above: 0.55em) = {
+  let loc = h.location()
+  block(above: above, below: 0pt, link(loc, text(size: size, fill: fill, weight: weight, grid(
+    columns: (auto, 1fr, auto), column-gutter: 6pt, align: (left, bottom, right + bottom),
+    if title == none { h.body } else { title },
+    box(width: 1fr, repeat(gap: 3pt)[.]),
+    str(counter(page).at(loc).first()),
+  ))))
+}
+#let contents-title(label, name) = {
+  text(fill: link-blue, size: 9pt, weight: "bold", tracking: 0.15em, upper(label))
+  v(0.05in, weak: true)
+  block(below: 1.4em, text(fill: house-blue, size: 20pt, weight: "bold", name))
+}
+
+// The contents at the front of the book: the sections only.
+#let book-contents() = context {
+  pagebreak(weak: true)
+  contents-title("Open Practice Library", "Contents")
+  let parts = 0
+  for h in query(heading.where(level: 1)).filter(is-section) {
+    let title = if is-part(h) {
+      parts += 1
+      [Part #parts · #section-name(h)]
+    } else { section-name(h) }
+    contents-entry(h, title: title, size: 12pt, fill: section-fill(h), weight: "bold", above: 1.1em)
+  }
+}
+
+// The contents of one section, on the page after its title page: its chapters, up to the next section.
+#let section-contents() = context {
+  pagebreak(weak: true)
+  let here-loc = here()
+  let own = query(heading.where(level: 1).before(here-loc)).filter(is-section).last()
+  contents-title(section-name(own), "Contents")
+  for h in query(heading.where(level: 1).after(here-loc)) {
+    if is-section(h) { break }
+    contents-entry(h)
+  }
 }
 #let header-band = 0.6in
 
@@ -140,22 +181,22 @@ $endif$
     header-ascent: margin.y - header-band + 0.22in,
     header: context {
       let page-here = here().page()
+      if starts-section(page-here) { return }
       let chapters = query(heading.where(level: 1))
-      if chapters.any(h => h.location().page() == page-here and is-part(h)) { return }
       let section = section-at(page-here)
       let starts-here = chapters.any(h => h.location().page() == page-here)
       let before = chapters.filter(h => h.location().page() < page-here)
       set text(size: 0.8em, fill: white)
       grid(columns: (auto, 1fr), column-gutter: 2em,
         align(left, strong(section.name)),
-        align(right, if not starts-here and before.len() > 0 {
-          content-to-string(before.last().body).replace(regex("^Part: "), "")
+        align(right, if not starts-here and before.len() > 0 and not is-section(before.last()) {
+          content-to-string(before.last().body)
         }),
       )
     },
     background: context {
       let page-here = here().page()
-      if query(heading.where(level: 1)).any(h => h.location().page() == page-here and is-part(h)) { return }
+      if starts-section(page-here) { return }
       place(top + left, rect(width: 100%, height: header-band, fill: section-at(page-here).fill))
     },
   )
@@ -185,31 +226,18 @@ $endif$
   // with its number and name, and its introduction below.
   show heading.where(level: 1): it => {
     pagebreak(weak: true)
-    let name = content-to-string(it.body)
-    if name != none and name.starts-with("Part: ") {
-      let area = name.slice(6)
-      part-number.step()
+    if is-section(it) {
+      if is-part(it) { part-number.step() }
       place(top + left, dx: -margin.x, dy: -margin.y,
-        block(width: 100% + 2 * margin.x, height: 5.2in, fill: part-colors.at(area, default: house-blue),
+        block(width: 100% + 2 * margin.x, height: 5.2in, fill: section-fill(it),
           inset: (x: margin.x, top: margin.y))[
           #align(top + left)[
-            #text(fill: white, size: 12pt, weight: "bold", tracking: 0.15em)[PART #context part-number.display()]
+            #text(fill: white, size: 12pt, weight: "bold", tracking: 0.15em)[#if is-part(it) [PART #context part-number.display()] else [SECTION]]
             #v(0.1in)
-            #text(fill: white, size: 46pt, weight: "bold")[#area]
+            #text(fill: white, size: 46pt, weight: "bold")[#section-name(it)]
           ]
         ])
       v(5.2in - margin.y + 0.4in)
-    } else {
-      it
-    }
-  }
-
-  // The parts stand out in the contents.
-  show outline.entry: it => {
-    let name = content-to-string(it.element.body)
-    if name != none and name.starts-with("Part: ") {
-      v(0.6em)
-      strong(text(fill: house-blue, it))
     } else {
       it
     }
@@ -329,10 +357,7 @@ $include-before$
 $endfor$
 
 $if(toc)$
-#outline(
-  title: auto,
-  depth: $toc-depth$
-);
+#book-contents()
 $endif$
 
 $body$
