@@ -108,7 +108,7 @@ Domain Storytelling is veelzijdig. Pas het faciliteren aan op wat je wilt leren:
 
 ## Media
 
-{{ <youtube id="63ck9AjH9O8" title="Domain Storytelling Overview with Red Hat Open Innovation Labs" /> }}
+{{ <youtube id="63ck9AjH9O8" title="Domain Storytelling Overview with Red Hat Open Innovation Labs" lang="nl" /> }}
 
 <p class="practice-credit">Het bioscoopvoorbeeld is opnieuw getekend naar het voorbeeld op domainstorytelling.org van Stefan Hofer en Henning Schwentner.</p>
 

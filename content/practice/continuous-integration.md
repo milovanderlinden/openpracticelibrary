@@ -99,11 +99,14 @@ The tests and build steps typically run on an automation server such as [Jenkins
 7. **Fix a broken build at once.** A red main branch is the team's first priority, because nobody can integrate safely until it is green again.
 {% </steps> %}
 
+## Media
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/episodes/CICD-w-Tyler-Auerbeck-ejr13l" title="CI/CD with Tyler Auerbeck" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Continuous Integration practice with your team, customers or stakeholders.
 
-- [CI/CD Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/CICD-w-Tyler-Auerbeck-ejr13l)
 - [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html), by Martin Fowler
 - [Trunk Based Development](https://trunkbaseddevelopment.com/)
 - [Jenkins](https://www.jenkins.io/)

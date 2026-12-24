@@ -119,7 +119,7 @@ Comparte el backlog en una herramienta en línea, para que todos miren los mismo
 ¿Quieres practicar primero? [Weekend Escape](https://www.tastycupcakes.org/2015/05/weekend-escape/) {{ <en /> }} es un juego que te ayuda a ti y a tu equipo a mejorar en el refinamiento de un backlog en remoto.
 
 ## Medios
-{{ <youtube id="WuTF6Rng8Vk" /> }}
+{{ <youtube id="WuTF6Rng8Vk" lang="es" /> }}
 
 ## Enlaces que nos encantan
 

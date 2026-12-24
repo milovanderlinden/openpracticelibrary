@@ -148,7 +148,7 @@ De oranje staven zijn de stellingen met de laagste gemiddelden. Een lange lijn t
 
    We brengen allemaal onze unieke ervaring, vaardigheden en kennis mee naar de teams waarin we zitten, maar voelen ons niet altijd veilig om die te delen. Psychologisch veilige teams zorgen ervoor dat leden gewaardeerd worden om wie ze echt zijn, en bieden daarmee ruimte aan iedereen om het eigen potentieel te bereiken en de eigen unieke vaardigheden en talenten te delen. Als we niet alle talenten van de mensen in onze teams benutten, missen we waardevolle kansen voor levering en vernieuwing.
 
-{{ <youtube id="U_35pAviSnI" title="HOW DO YOU CREATE PSYCHOLOGICAL SAFETY AT WORK? Interview with Amy Edmondson" /> }}
+{{ <youtube id="U_35pAviSnI" title="HOW DO YOU CREATE PSYCHOLOGICAL SAFETY AT WORK? Interview with Amy Edmondson" lang="nl" /> }}
 
 ## Links die we aanraden
 

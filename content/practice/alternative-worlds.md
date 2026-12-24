@@ -76,9 +76,12 @@ The best inspiration is one that everyone in the group knows well. Your grandmot
 
 Imagine your team is asked to reinvent a public library. *How would a coffee chain do it?* Perhaps with comfortable seats, longer opening hours, and a librarian who knows the regulars by name. *How would a streaming service do it?* Perhaps with personal recommendations, and books delivered to your door. Not every idea will be usable, but each one shows the problem from a new angle.
 
+## Media
+
+{{ <podcast url="https://podcasters.spotify.com/pod/show/openpracticelibrary/episodes/Alternative-Worlds-w-Ben-Tinker---and-what-the-heck-is-a-Graphic-Facilitator-e17o2bf" title="Alternative Worlds with Ben Tinker" show="Open Practice Podcast · Jerry Becker and Matt Takane" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Alternative Worlds practice with your team, customers or stakeholders.
 
-- [Alternative Worlds interview with Ben Tinker. Hosted by Jerry Becker and Matt Takane.](https://podcasters.spotify.com/pod/show/openpracticelibrary/episodes/Alternative-Worlds-w-Ben-Tinker---and-what-the-heck-is-a-Graphic-Facilitator-e17o2bf)
 - [Alternative Worlds - Luma Institute](https://www.luma-institute.com/alternative-worlds/)

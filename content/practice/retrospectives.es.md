@@ -124,7 +124,11 @@ Las retrospectivas también funcionan bien en remoto.
 - Haz seguimiento de las acciones de mejora y revísalas en la siguiente retrospectiva.
 - Añade algo social, como traer cada uno su bebida o comida, o un juego para celebrar el trabajo del equipo. Podéis turnaros para organizarlo.
 
-{{ <youtube id="DOByIy9I8rc" title="How to Run a Retrospective for a Design Team" /> }}
+{{ <youtube id="DOByIy9I8rc" title="How to Run a Retrospective for a Design Team" lang="es" /> }}
+
+## Medios
+
+{{ <podcast url="https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef" title="Retrospectives with Mary Provinciatto" show="Open Practice Podcast" lang="es" /> }}
 
 ## Enlaces que nos encantan
 
@@ -134,7 +138,6 @@ Estos enlaces te ayudan a profundizar en la práctica de las Retrospectivas con 
 - [Fun Retrospectives](https://www.funretrospectives.com/) {{ <en /> }}, ideas y actividades
 - [Retromat](https://retromat.org/en/?id=122-64-55-48-71) {{ <en /> }}, un generador de planes de retrospectiva
 - [Retrospective Coaching Cards](https://www.amazon.co.uk/dp/0957587473) {{ <en /> }}, de Geoff Watts
-- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef) {{ <en /> }}, un episodio del podcast de la Open Practice Library
 - [Journey retro template](https://app.mural.co/template/d246d203-18d4-46c5-ab80-0a92f528c1b0/1c7943fa-954c-46b1-a8c2-dc92983dfb76) {{ <en /> }} en Mural
 - [Facilitation tips for remote sessions](/es/blog/facilitation-tips-for-remote-sessions/)
 - [Realtime Retrospective](/es/practice/realtime-retrospective/)

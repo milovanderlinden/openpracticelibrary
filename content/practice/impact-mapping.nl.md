@@ -140,9 +140,9 @@ Zie ook [Tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for-re
 
 [Start At The End](/nl/practice/start-at-the-end/) leidt tot vergelijkbare resultaten. Vergeleken met Start At The End geeft Impact Mapping een dieper begrip van het domein, maar het is lastiger te faciliteren. In het algemeen past Impact Mapping beter als je producten of diensten bouwt, en past Start At The End beter bij organisatieverandering of andere vage inspanningen. Gebruik [How Might We](/nl/practice/hmw/)-vragen om deliverables te zoeken.
 
-{{ <youtube id="pmSS69Dh71Q" title="Impact Mapping for Graphical Strategic Mapping" /> }}
+{{ <youtube id="pmSS69Dh71Q" title="Impact Mapping for Graphical Strategic Mapping" lang="nl" /> }}
 
-{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" /> }}
+{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" lang="nl" /> }}
 
 ## Links die we aanraden
 

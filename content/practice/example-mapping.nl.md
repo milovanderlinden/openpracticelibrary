@@ -99,7 +99,7 @@ Als er genoeg voorbeelden zijn en iedereen zich zeker voelt over wat de story vr
 
 ## Media
 
-{{ <youtube id="VwvrGfWmG_U" title="Introducing Example Mapping" /> }}
+{{ <youtube id="VwvrGfWmG_U" title="Introducing Example Mapping" lang="nl" /> }}
 
 ## Links die we aanraden
 

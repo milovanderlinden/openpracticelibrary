@@ -136,11 +136,14 @@ zarf package deploy oci://registry.example.com/team/my-app:1.4.2 --key cosign.pu
 - **Release with care.** [Blue Green Deployments](/practice/blue-green-deployments/) and [Canary Releases](/practice/canary-release/) make releasing safer.
 - **Everything in version control.** Keep the pipeline, the infrastructure and the configuration in version control too, as described in [Everything as Code](/practice/everything-as-code/).
 
+## Media
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/episodes/CICD-w-Tyler-Auerbeck-ejr13l" title="CI/CD with Tyler Auerbeck" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Continuous Delivery practice with your team, customers or stakeholders.
 
-- [CI/CD Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/CICD-w-Tyler-Auerbeck-ejr13l)
 - [Jenkins](https://jenkins.io/)
 - [Tekton](https://tekton.dev/)
 - [Continuous Deployment](/practice/continuous-deployment/)

@@ -105,12 +105,15 @@ The wall fills up over time. The colours and the positions above or below the li
 - **Timeline retrospectives,** by Patrick Kua, gather feedback in order of time in a similar way, but after the fact.
 - **Continuous retrospectives,** by Linda Rising, use a timeline that the team reflects on every day.
 
+## Media
+
+{{ <podcast url="https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef" title="Retrospectives with Mary Provinciatto" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Realtime Retrospective practice with your team, customers or stakeholders.
 
 - [The Realtime Retrospective](http://web.archive.org/web/20240520003158/https://emilywebber.co.uk/the-realtime-retrospective/) by Emily Webber (archived copy)
 - [Continuous Retrospective](https://www.infoq.com/articles/rising-continuous-retrospective/) on InfoQ
-- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef), an Open Practice Library podcast episode
 - [How to apply a design thinking, HCD, UX or any creative process from scratch](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812) on Medium, about the Double Diamond design model
 - [Retrospectives](/practice/retrospectives/)

@@ -160,13 +160,13 @@ Want to run it remotely? Here is a [Mural template](https://app.mural.co/templat
 
 ## Media
 
-Listen to the [Open Practice Podcast episode on Event Storming with Patrick Carney](https://open.spotify.com/episode/4inkxmYnAYMOmzt0Vs9ydn).
-
 {{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" /> }}
 
 {{ <youtube id="m6h_ppEDPrU" title="Accelerate application development with Event Storming and Open Innovation Labs" /> }}
 
 {{ <youtube id="1i6QYvYhlYQ" title="Alberto Brandolini - 50,000 Orange Stickies Later" /> }}
+
+{{ <podcast url="https://open.spotify.com/episode/4inkxmYnAYMOmzt0Vs9ydn" title="Event Storming with Patrick Carney" show="Open Practice Podcast" /> }}
 
 ## Links we love
 
@@ -176,7 +176,6 @@ Check out these great links which can help you dive a little deeper into running
 - [EventStorming.com: training and deeper knowledge](https://www.eventstorming.com/)
 - [Martin Fowler: DDD Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html)
 - [Vaughn Vernon: Domain-Driven Design Distilled (chapter 7)](https://www.amazon.com/Domain-Driven-Design-Distilled-Vaughn-Vernon/dp/0134434420)
-- [Open Practice Podcast: Event Storming with Patrick Carney](https://open.spotify.com/episode/4inkxmYnAYMOmzt0Vs9ydn)
 - [Sandra Arps: Using the Event Storming practice at Heritage Bank](https://www.linkedin.com/pulse/using-event-storming-practice-heritage-bank-sandra-arps/)
 - [A Facilitator's Recipe for Event Storming](https://medium.com/@springdo/a-facilitators-recipe-for-event-storming-941dcb38db0d)
 - [Design Kit: Journey Map](https://www.designkit.org/methods/journey-map.html)

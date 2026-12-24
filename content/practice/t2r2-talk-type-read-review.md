@@ -74,10 +74,13 @@ Pose a question, or start a new topic or agenda item. Then take the group throug
 Give each step a timebox, and make sure everyone knows how much time they have. Check in to see whether people need more. How long depends on the topic and the purpose, but 2 to 10 minutes per step works well for most things.
 {% </example> %}
 
+## Media
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/episodes/T2R2-w-Donna-Benjamin-eg6ah7" title="T2R2 with Donna Benjamin" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the T2R2 - Talk, type, read, review! practice with your team, customers or stakeholders.
 
-- [T2R2 with Donna Benjamin](https://anchor.fm/openpracticelibrary/episodes/T2R2-w-Donna-Benjamin-eg6ah7), an episode of the Open Practice Podcast
 - [Zing Technologies](https://en.wikipedia.org/wiki/Zing_Technologies) on Wikipedia
 - [Silent Brainstorming / Brainwriting](/practice/silent-brainstorming-brainwriting/)

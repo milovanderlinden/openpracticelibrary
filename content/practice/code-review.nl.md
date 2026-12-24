@@ -139,7 +139,7 @@ Van de technieken waarbij code wordt gereviewd nadat ze is geschreven, zijn pull
 
 ## Media
 
-{{ <youtube id="1Ge__2Yx_XQ" /> }}
+{{ <youtube id="1Ge__2Yx_XQ" lang="nl" /> }}
 
 ## Links die we aanraden
 

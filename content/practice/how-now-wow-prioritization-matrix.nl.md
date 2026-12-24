@@ -90,7 +90,7 @@ Bekijk tot slot samen de matrix en kies wat je hierna doet. Begin met de ideeën
 Een snelle schets op een whiteboard is alles wat je nodig hebt.
 {% </example> %}
 
-{{ <youtube id="Wwz1ucHafqA" title="Creative Thinking - How Now Wow Framework" /> }}
+{{ <youtube id="Wwz1ucHafqA" title="Creative Thinking - How Now Wow Framework" lang="nl" /> }}
 
 ## Links die we aanraden
 

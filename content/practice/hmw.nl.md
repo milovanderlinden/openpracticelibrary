@@ -109,7 +109,7 @@ Kies vragen en bedenk ideeën.
 - Tijdens [Event Storming](/nl/practice/event-storming/) ziet het team vaak verbeteringen, nieuwe manieren om het proces aan te pakken of experimenten om te doen. Een plakbriefje met een eerste HMW-vraag is een mooie brug naar een oefening met HMW en [Design of Experiments](/nl/practice/design-of-experiments/).
 - [Start At The End](/nl/practice/start-at-the-end/) levert een lijst met kernvragen op. HMW is een prima manier om aannames die tot mislukking kunnen leiden om te zetten in kernvragen.
 
-{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" /> }}
+{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" lang="nl" /> }}
 
 ## Links die we aanraden
 

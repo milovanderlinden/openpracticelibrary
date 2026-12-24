@@ -99,7 +99,7 @@ Een [Dark Launch](/practice/dark-launches/) {{ <en /> }} laat ook een deel van d
 
 ## Media
 
-{{ <youtube id="FT2O-qLj9Hc" /> }}
+{{ <youtube id="FT2O-qLj9Hc" lang="nl" /> }}
 
 ## Links die we aanraden
 

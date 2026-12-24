@@ -118,6 +118,7 @@ blog_read_post = "Leer la entrada"
 video_watch_youtube = "Ver en YouTube"
 video_watch_vimeo = "Ver en Vimeo"
 video_unavailable = "Este vídeo ya no está disponible en YouTube."
+podcast_listen = "Escucha el episodio"
 
 learn_hero_title = "Deja atrás las palabras de moda y entrega valor real de negocio, rápido."
 learn_hero_text = "La Open Practice Library es una biblioteca de código abierto, impulsada por la comunidad, con buenas prácticas y herramientas."

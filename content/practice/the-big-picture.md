@@ -98,11 +98,12 @@ Tell the story
 
 {{ <youtube id="qXb1naW0zdY" /> }}
 
+{{ <podcast url="https://anchor.fm/openpracticelibrary/episodes/The-Big-Picture-w-Haitham-Shahin-ehg7d6" title="The Big Picture with Haitham Shahin" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Big Picture practice with your team, customers or stakeholders.
 
-- [The Big Picture with Haitham Shahin](https://anchor.fm/openpracticelibrary/episodes/The-Big-Picture-w-Haitham-Shahin-ehg7d6), an Open Practice Library podcast episode
 - [Cloud Native Interactive Landscape](https://landscape.cncf.io/) by the CNCF, for an overview of tools
 - [Continuous Delivery](/practice/continuous-delivery/)
 - [Continuous Integration](/practice/continuous-integration/)

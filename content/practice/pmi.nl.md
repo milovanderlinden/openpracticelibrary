@@ -81,6 +81,6 @@ Met deze links duik je dieper in het toepassen van de Plus, Minus, Interesting (
 - [How to use the PMI technique to think better](http://web.archive.org/web/20261020210834/https://sourcesofinsight.com/avoid-the-intelligence-trap/) {{ <en /> }} op Sources of Insight (gearchiveerde kopie)
 - [PMI Peace Retro template](https://miro.com/templates/pmi-peace-retro-template/) {{ <en /> }} op Miroverse
 
-{{ <youtube id="M8eg2JTDjCM" title="Creativity Technique: Plus, Minus, Interesting" /> }}
+{{ <youtube id="M8eg2JTDjCM" title="Creativity Technique: Plus, Minus, Interesting" lang="nl" /> }}
 
-{{ <youtube id="D4YUk2io5-4" title="Plus ..Minus ..Interesting" /> }}
+{{ <youtube id="D4YUk2io5-4" title="Plus ..Minus ..Interesting" lang="nl" /> }}

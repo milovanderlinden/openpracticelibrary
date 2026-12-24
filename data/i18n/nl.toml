@@ -118,6 +118,7 @@ blog_read_post = "Lees het artikel"
 video_watch_youtube = "Bekijk op YouTube"
 video_watch_vimeo = "Bekijk op Vimeo"
 video_unavailable = "Deze video is niet meer beschikbaar op YouTube."
+podcast_listen = "Luister naar de aflevering"
 
 learn_hero_title = "Voorbij de modewoorden: lever snel echte waarde voor de organisatie."
 learn_hero_text = "De Open Practice Library is een open source bibliotheek van beproefde praktijken en hulpmiddelen, gemaakt door de community."

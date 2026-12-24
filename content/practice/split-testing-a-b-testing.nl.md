@@ -99,7 +99,7 @@ Twee versies van een pagina zijn in alles gelijk op één ding na, hier de knop.
 
 Om versies aan sommige gebruikers wel en aan andere niet uit te brengen, kun je dezelfde technieken gebruiken als voor [Canary Releases](/nl/practice/canary-release/) en [Blue/Green Deployments](/nl/practice/blue-green-deployments/).
 
-{{ <youtube id="zFMgpxG-chM" title="What is A/B Testing? | Data Science in Minutes" /> }}
+{{ <youtube id="zFMgpxG-chM" title="What is A/B Testing? | Data Science in Minutes" lang="nl" /> }}
 
 ## Links die we aanraden
 

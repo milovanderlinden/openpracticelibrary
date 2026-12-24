@@ -81,7 +81,7 @@ En este rotafolio, el problema del centro es "Fresh blood vs core customer": atr
 {% </example> %}
 
 ## Medios
-{{ <youtube id="1gOt5ggmQVQ" /> }}
+{{ <youtube id="1gOt5ggmQVQ" lang="es" /> }}
 
 ## Enlaces que nos encantan
 

@@ -99,7 +99,7 @@ In plaats van de ontwerpen samen te voegen in de stappen 6 tot en met 8, kun je 
 
 ## Media
 
-{{ <youtube id="54Ce8j-SXyg" title="UX/UI Workshop: Visualizing Ideas with Wireframing" /> }}
+{{ <youtube id="54Ce8j-SXyg" title="UX/UI Workshop: Visualizing Ideas with Wireframing" lang="nl" /> }}
 
 ## Links die we aanraden
 

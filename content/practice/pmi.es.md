@@ -81,6 +81,6 @@ Estos enlaces te ayudan a profundizar en la práctica de la Retro Plus, Minus, I
 - [How to use the PMI technique to think better](http://web.archive.org/web/20261020210834/https://sourcesofinsight.com/avoid-the-intelligence-trap/) {{ <en /> }} en Sources of Insight (copia archivada)
 - [PMI Peace Retro template](https://miro.com/templates/pmi-peace-retro-template/) {{ <en /> }} en Miroverse
 
-{{ <youtube id="M8eg2JTDjCM" title="Creativity Technique: Plus, Minus, Interesting" /> }}
+{{ <youtube id="M8eg2JTDjCM" title="Creativity Technique: Plus, Minus, Interesting" lang="es" /> }}
 
-{{ <youtube id="D4YUk2io5-4" title="Plus ..Minus ..Interesting" /> }}
+{{ <youtube id="D4YUk2io5-4" title="Plus ..Minus ..Interesting" lang="es" /> }}

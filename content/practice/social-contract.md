@@ -139,11 +139,14 @@ A remote contract might include: one conversation at a time; assume positive int
 
 {{ <youtube id="o1le81ZgVLk" title="Strengthening your teams through a Social Contract" /> }}
 
+## Media
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/embed/episodes/Social-Contracts-w-Omar-McNeil-ecf9e1" title="Social Contracts with Omar McNeil" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Social Contract practice with your team, customers or stakeholders.
 
-- [Social Contracts with Omar McNeil](https://anchor.fm/openpracticelibrary/embed/episodes/Social-Contracts-w-Omar-McNeil-ecf9e1), an episode of the Open Practice Podcast
 - [Social Contracts: the best thing your teams aren't doing](https://medium.com/@springdo/social-contracts-6c62c4588b6e) by Donal Spring
 - [Social Contract](https://theagileexecutive.com/tag/social-contract/) on The Agile Executive
 - [Facilitate powerful working agreements](https://resources.scrumalliance.org/Article/facilitate-powerful-working-agreements) on Scrum Alliance

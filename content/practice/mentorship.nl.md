@@ -131,7 +131,7 @@ De reflectie ondersteunt het afsluiten van een mentorschap. Ze is eenvoudig, maa
 8. **Spreek de volgende stappen af.** Leg vast wat de mentor en de mentee elk van plan zijn hierna te doen, als gevolg van het mentorschap.
 {% </steps> %}
 
-{{ <youtube id="2OPpJcbUAmw" title="remoteaf livestream john tooth" /> }}
+{{ <youtube id="2OPpJcbUAmw" title="remoteaf livestream john tooth" lang="nl" /> }}
 
 ## Links die we aanraden
 

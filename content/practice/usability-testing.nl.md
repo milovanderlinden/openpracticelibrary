@@ -86,7 +86,7 @@ Vind de patronen
 
 ## Media
 
-{{ <youtube id="MPKLHDKzHQM" title="Usability Testing 101" /> }}
+{{ <youtube id="MPKLHDKzHQM" title="Usability Testing 101" lang="nl" /> }}
 
 ## Links die we aanraden
 

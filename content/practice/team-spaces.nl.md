@@ -139,9 +139,9 @@ Koffie en comfort
 
 ## Media
 
-{{ <youtube id="VcPjOjPGa_g" /> }}
+{{ <youtube id="VcPjOjPGa_g" lang="nl" /> }}
 
-{{ <youtube id="j_Y2Gwaj7Gs" /> }}
+{{ <youtube id="j_Y2Gwaj7Gs" lang="nl" /> }}
 
 ## Links die we aanraden
 

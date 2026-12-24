@@ -90,7 +90,7 @@ Hablad de ello.
 Las instrucciones de arriba explican los colores, y que el tarro se vacía cada semana. A la izquierda hay una etiqueta con la semana, y la pila de notas adhesivas de la derecha está lista para usarse.
 {% </example> %}
 
-{{ <youtube id="dtcKaVoKj2A" title="Agile Weekly Series: Mood Marbles" /> }}
+{{ <youtube id="dtcKaVoKj2A" title="Agile Weekly Series: Mood Marbles" lang="es" /> }}
 
 ## Enlaces que nos encantan
 

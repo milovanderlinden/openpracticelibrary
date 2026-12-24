@@ -124,7 +124,7 @@ Het doel van de kaart is het *belangrijkste* knelpunt te vinden. Door je erop te
 
 Om te handelen naar wat je vindt, ga je dieper in op de oorzaken van de beperking met Dependency Mapping, ontwerp je de stroom opnieuw met Future State Value Stream Mapping, of ga je direct naar een Flow Roadmap. Dat zijn andere maps van Flow Engineering.
 
-{{ <youtube id="j6BszAWckFw" title="How to do Value Stream Mapping - Steve Pereira" /> }}
+{{ <youtube id="j6BszAWckFw" title="How to do Value Stream Mapping - Steve Pereira" lang="nl" /> }}
 
 ## Links die we aanraden
 

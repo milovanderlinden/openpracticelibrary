@@ -124,6 +124,10 @@ Retrospectives work well remotely too.
 
 {{ <youtube id="DOByIy9I8rc" title="How to Run a Retrospective for a Design Team" /> }}
 
+## Media
+
+{{ <podcast url="https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef" title="Retrospectives with Mary Provinciatto" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Retrospectives practice with your team, customers or stakeholders.
@@ -132,7 +136,6 @@ Check out these great links which can help you dive a little deeper into running
 - [Fun Retrospectives](https://www.funretrospectives.com/), ideas and activities
 - [Retromat](https://retromat.org/en/?id=122-64-55-48-71), a generator of retrospective plans
 - [Retrospective Coaching Cards](https://www.amazon.co.uk/dp/0957587473), by Geoff Watts
-- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef), an Open Practice Library podcast episode
 - [Journey retro template](https://app.mural.co/template/d246d203-18d4-46c5-ab80-0a92f528c1b0/1c7943fa-954c-46b1-a8c2-dc92983dfb76) on Mural
 - [Facilitation tips for remote sessions](/blog/facilitation-tips-for-remote-sessions/)
 - [Realtime Retrospective](/practice/realtime-retrospective/)

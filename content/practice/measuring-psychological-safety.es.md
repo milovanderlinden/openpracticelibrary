@@ -148,7 +148,7 @@ Las barras naranjas son las afirmaciones con las medias más bajas. Una línea l
 
    Todos aportamos nuestras experiencias, habilidades y conocimientos únicos a los equipos en los que estamos, pero no siempre nos sentimos seguros para compartirlos. Los equipos psicológicamente seguros se aseguran de que sus miembros sean valorados por ser quienes son de verdad, y así dan espacio a cada persona para alcanzar su potencial y compartir sus habilidades y talentos únicos. Si no aprovechamos todos los talentos de las personas de nuestros equipos, perdemos valiosas oportunidades de entrega e innovación.
 
-{{ <youtube id="U_35pAviSnI" title="HOW DO YOU CREATE PSYCHOLOGICAL SAFETY AT WORK? Interview with Amy Edmondson" /> }}
+{{ <youtube id="U_35pAviSnI" title="HOW DO YOU CREATE PSYCHOLOGICAL SAFETY AT WORK? Interview with Amy Edmondson" lang="es" /> }}
 
 ## Enlaces que nos encantan
 

@@ -95,6 +95,10 @@ Thumbs up, sideways or down.
 
 Keep the board up to date. Continue until you run out of time or topics.
 
+## Media
+
+{{ <podcast url="https://open.spotify.com/episode/3oIVSVADJotXf2JJRf8Pd5" title="Lean Coffee with Prakriti Koller" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Lean Coffee practice with your team, customers or stakeholders.
@@ -102,5 +106,4 @@ Check out these great links which can help you dive a little deeper into running
 - [Lean Coffee](http://leancoffee.org/), the original site
 - [Lean Coffee as a retrospective](https://www.retrium.com/retrospective-techniques/lean-coffee) by Retrium
 - [Lean Coffee facilitator's guide](https://medium.com/agile-outside-the-box/lean-coffee-facilitator-s-guide-d79d9f13d0a9) on Medium
-- [Lean Coffee with Prakriti Koller](https://open.spotify.com/episode/3oIVSVADJotXf2JJRf8Pd5), an episode of the Open Practice Podcast
 - [Knowledge Sharing](/practice/knowledge-sharing/)

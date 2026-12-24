@@ -124,7 +124,11 @@ Retrospectives werken ook goed op afstand.
 - Houd de verbeteracties bij, en bekijk ze in de volgende retrospective.
 - Voeg iets sociaals toe, zoals een eigen drankje of hapje meenemen, of een spel om het werk van het team te vieren. Jullie kunnen om de beurt de organisatie op je nemen.
 
-{{ <youtube id="DOByIy9I8rc" title="How to Run a Retrospective for a Design Team" /> }}
+{{ <youtube id="DOByIy9I8rc" title="How to Run a Retrospective for a Design Team" lang="nl" /> }}
+
+## Media
+
+{{ <podcast url="https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef" title="Retrospectives with Mary Provinciatto" show="Open Practice Podcast" lang="nl" /> }}
 
 ## Links die we aanraden
 
@@ -134,7 +138,6 @@ Met deze links duik je dieper in het toepassen van Retrospectives met je team, k
 - [Fun Retrospectives](https://www.funretrospectives.com/) {{ <en /> }}, ideeën en activiteiten
 - [Retromat](https://retromat.org/en/?id=122-64-55-48-71) {{ <en /> }}, een generator van plannen voor retrospectives
 - [Retrospective Coaching Cards](https://www.amazon.co.uk/dp/0957587473) {{ <en /> }}, van Geoff Watts
-- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef) {{ <en /> }}, een aflevering van de podcast van de Open Practice Library
 - [Journey retro template](https://app.mural.co/template/d246d203-18d4-46c5-ab80-0a92f528c1b0/1c7943fa-954c-46b1-a8c2-dc92983dfb76) {{ <en /> }} op Mural
 - [Tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for-remote-sessions/)
 - [Realtime Retrospective](/nl/practice/realtime-retrospective/)

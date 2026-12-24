@@ -87,7 +87,7 @@ Houd het levend
 
 ## Media
 
-{{ <youtube id="pMuiVlnGqjk" title="What is DDD - Eric Evans - DDD Europe 2019" /> }}
+{{ <youtube id="pMuiVlnGqjk" title="What is DDD - Eric Evans - DDD Europe 2019" lang="nl" /> }}
 
 ## Links die we aanraden
 

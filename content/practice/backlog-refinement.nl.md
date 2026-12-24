@@ -119,7 +119,7 @@ Deel de backlog in een online hulpmiddel, zodat iedereen naar dezelfde items kij
 Wil je eerst oefenen? [Weekend Escape](https://www.tastycupcakes.org/2015/05/weekend-escape/) {{ <en /> }} is een spel waarmee jij en je team beter worden in het op afstand verfijnen van een backlog.
 
 ## Media
-{{ <youtube id="WuTF6Rng8Vk" /> }}
+{{ <youtube id="WuTF6Rng8Vk" lang="nl" /> }}
 
 ## Links die we aanraden
 

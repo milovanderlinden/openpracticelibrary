@@ -85,11 +85,14 @@ Continuous Deployment needs good monitoring of the application. Make the monitor
 In the drawing, the blue dashed line marks a deployment. Response times (top) and errors (bottom) go up right after it, an alert fires, and the orange dashed line marks the automatic rollback to the previous version.
 {% </example> %}
 
+## Media
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/episodes/CICD-w-Tyler-Auerbeck-ejr13l" title="CI/CD with Tyler Auerbeck" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Continuous Deployment practice with your team, customers or stakeholders.
 
-- [CI/CD Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/CICD-w-Tyler-Auerbeck-ejr13l)
 - [Continuous Integration](/practice/continuous-integration/)
 - [Continuous Delivery](/practice/continuous-delivery/)
 - [Feature Toggles](https://martinfowler.com/articles/feature-toggles.html), by Pete Hodgson on martinfowler.com

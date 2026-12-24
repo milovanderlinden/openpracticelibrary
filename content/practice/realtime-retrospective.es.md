@@ -107,12 +107,15 @@ La pared se va llenando con el tiempo. Los colores y las posiciones por encima o
 - **Las retrospectivas de línea de tiempo,** de Patrick Kua, recogen los comentarios en orden temporal de forma parecida, pero a posteriori.
 - **Las retrospectivas continuas,** de Linda Rising, usan una línea de tiempo sobre la que el equipo reflexiona cada día.
 
+## Medios
+
+{{ <podcast url="https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef" title="Retrospectives with Mary Provinciatto" show="Open Practice Podcast" lang="es" /> }}
+
 ## Enlaces que nos encantan
 
 Estos enlaces te ayudan a profundizar en la práctica de la Retrospectiva en tiempo real con tu equipo, clientes o partes interesadas.
 
 - [The Realtime Retrospective](http://web.archive.org/web/20240520003158/https://emilywebber.co.uk/the-realtime-retrospective/) {{ <en /> }} de Emily Webber (copia archivada)
 - [Continuous Retrospective](https://www.infoq.com/articles/rising-continuous-retrospective/) {{ <en /> }} en InfoQ
-- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef) {{ <en /> }}, un episodio del podcast de la Open Practice Library
 - [How to apply a design thinking, HCD, UX or any creative process from scratch](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812) {{ <en /> }} en Medium, sobre el modelo de diseño Double Diamond
 - [Retrospectives](/es/practice/retrospectives/)

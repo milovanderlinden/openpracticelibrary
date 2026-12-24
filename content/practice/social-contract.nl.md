@@ -139,13 +139,16 @@ Een Social Contract mag nooit schuld geven of command and control aanmoedigen. D
 
 Een contract op afstand kan bijvoorbeeld bevatten: één gesprek tegelijk; ga uit van goede bedoelingen; verwijder of verplaats geen bijdragen van anderen; blijf gericht op ons doel en werk iteratief; respecteer pauzes; vermijd afleiding zoals e-mail en chat; en werk het contract bij als dat nodig is.
 
-{{ <youtube id="o1le81ZgVLk" title="Strengthening your teams through a Social Contract" /> }}
+{{ <youtube id="o1le81ZgVLk" title="Strengthening your teams through a Social Contract" lang="nl" /> }}
+
+## Media
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/embed/episodes/Social-Contracts-w-Omar-McNeil-ecf9e1" title="Social Contracts with Omar McNeil" show="Open Practice Podcast" lang="nl" /> }}
 
 ## Links die we aanraden
 
 Met deze links duik je dieper in het toepassen van het Social Contract met je team, klanten of belanghebbenden.
 
-- [Social Contracts with Omar McNeil](https://anchor.fm/openpracticelibrary/embed/episodes/Social-Contracts-w-Omar-McNeil-ecf9e1) {{ <en /> }}, een aflevering van de Open Practice Podcast
 - [Social Contracts: the best thing your teams aren't doing](https://medium.com/@springdo/social-contracts-6c62c4588b6e) {{ <en /> }} van Donal Spring
 - [Social Contract](https://theagileexecutive.com/tag/social-contract/) {{ <en /> }} op The Agile Executive
 - [Facilitate powerful working agreements](https://resources.scrumalliance.org/Article/facilitate-powerful-working-agreements) {{ <en /> }} op Scrum Alliance

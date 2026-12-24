@@ -86,7 +86,7 @@ Begin met een ruw doel, en toets het een voor een aan elk van de vijf criteria, 
 Elk criterium voegt iets aan het doel toe, totdat een vage wens een duidelijk doel is geworden waar iemand eigenaar van is, dat je kunt meten, en dat een deadline heeft.
 {% </example> %}
 
-{{ <youtube id="1-SvuFIQjK8" title="SMART Goals - Quick Overview" /> }}
+{{ <youtube id="1-SvuFIQjK8" title="SMART Goals - Quick Overview" lang="nl" /> }}
 
 ## Links die we aanraden
 

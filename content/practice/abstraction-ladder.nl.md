@@ -81,7 +81,7 @@ Op deze flip-over is het probleem in het midden "Fresh blood vs core customer": 
 {% </example> %}
 
 ## Media
-{{ <youtube id="1gOt5ggmQVQ" /> }}
+{{ <youtube id="1gOt5ggmQVQ" lang="nl" /> }}
 
 ## Links die we aanraden
 

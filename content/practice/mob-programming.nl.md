@@ -114,9 +114,9 @@ Pairen en mobben werken ook voor documenten, niet alleen voor code.
 - **Iedereen typt.** In een documentatiemob kan iedereen tegelijk in het document typen, anders dan bij een programmeermob met één persoon achter het toetsenbord.
 - **Houd bij wie wat doet.** Noteer bij het verdelen van het werk wie verantwoordelijk is voor elk deel. Zo is de status ook makkelijker te volgen.
 
-{{ <youtube id="jhImlR4_Vto" title="Taming the Mob: An Intro to Mob Programming" /> }}
+{{ <youtube id="jhImlR4_Vto" title="Taming the Mob: An Intro to Mob Programming" lang="nl" /> }}
 
-{{ <youtube id="SHOVVnRB4h0" title="Mob Programming: A Whole Team Approach • Woody Zuill • GOTO 2017" /> }}
+{{ <youtube id="SHOVVnRB4h0" title="Mob Programming: A Whole Team Approach • Woody Zuill • GOTO 2017" lang="nl" /> }}
 
 ## Links die we aanraden
 

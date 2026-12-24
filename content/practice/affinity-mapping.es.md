@@ -109,9 +109,9 @@ El mapa de afinidad funciona bien en l√≠nea, y a menudo se combina con otras pr√
 
 ## Medios
 
-{{ <youtube id="iFXBI5NguYk" /> }}
+{{ <youtube id="iFXBI5NguYk" lang="es" /> }}
 
-{{ <youtube id="UynxDyr0lAo" /> }}
+{{ <youtube id="UynxDyr0lAo" lang="es" /> }}
 
 ## Enlaces que nos encantan
 

@@ -93,7 +93,7 @@ Een groot vel in vier delen werkt goed: een tekening en de naam van de persona, 
 De proto-persona van een team, met de hand getekend. De plakbriefjes rond Sarah bevatten haar doelen, en een vraag over de andere persona's die het team vond, zoals operators en klantenservice.
 {% </example> %}
 
-{{ <youtube id="rG-_N38Ho2Y" title="UX Personas vs Proto-Personas?" /> }}
+{{ <youtube id="rG-_N38Ho2Y" title="UX Personas vs Proto-Personas?" lang="nl" /> }}
 
 ## Links die we aanraden
 

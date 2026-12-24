@@ -107,12 +107,15 @@ De wand loopt in de loop van de tijd vol. De kleuren en de plekken boven of onde
 - **Timeline retrospectives,** van Patrick Kua, verzamelen op een vergelijkbare manier feedback in de volgorde van de tijd, maar achteraf.
 - **Continuous retrospectives,** van Linda Rising, gebruiken een tijdlijn waar het team elke dag op terugkijkt.
 
+## Media
+
+{{ <podcast url="https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef" title="Retrospectives with Mary Provinciatto" show="Open Practice Podcast" lang="nl" /> }}
+
 ## Links die we aanraden
 
 Met deze links duik je dieper in het toepassen van de Realtime Retrospective met je team, klanten of belanghebbenden.
 
 - [The Realtime Retrospective](http://web.archive.org/web/20240520003158/https://emilywebber.co.uk/the-realtime-retrospective/) {{ <en /> }} van Emily Webber (gearchiveerde kopie)
 - [Continuous Retrospective](https://www.infoq.com/articles/rising-continuous-retrospective/) {{ <en /> }} op InfoQ
-- [Retrospectives with Mary Provinciatto](https://open.spotify.com/episode/6mRARWtUF796yW8teGtqef) {{ <en /> }}, een aflevering van de podcast van de Open Practice Library
 - [How to apply a design thinking, HCD, UX or any creative process from scratch](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812) {{ <en /> }} op Medium, over het Double Diamond-ontwerpmodel
 - [Retrospectives](/nl/practice/retrospectives/)

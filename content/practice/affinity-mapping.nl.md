@@ -109,9 +109,9 @@ Affinity Mapping werkt goed online, en wordt vaak gecombineerd met andere prakti
 
 ## Media
 
-{{ <youtube id="iFXBI5NguYk" /> }}
+{{ <youtube id="iFXBI5NguYk" lang="nl" /> }}
 
-{{ <youtube id="UynxDyr0lAo" /> }}
+{{ <youtube id="UynxDyr0lAo" lang="nl" /> }}
 
 ## Links die we aanraden
 

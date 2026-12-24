@@ -80,6 +80,10 @@ As you change.
 5. **Keep it up to date** as you learn more about yourself, or as things change.
 {% </steps> %}
 
+## Media
+
+{{ <podcast url="https://open.spotify.com/episode/0f9Ae3BKdKajJqqe6FdYXX" title="Personal User Manuals" show="Brainstorm Squared" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Personal User Manuals practice with your team, customers or stakeholders.
@@ -87,5 +91,4 @@ Check out these great links which can help you dive a little deeper into running
 - [Aidan's Personal User Manual](https://docs.google.com/presentation/d/1RRctI9_DOcTVHkY2zOnlu44KZTy3sJNNae5bZJydUk0/edit?usp=sharing), an example by the author of this page
 - [My User Manual](https://www.atlassian.com/team-playbook/plays/my-user-manual), Atlassian's explainer and slide template; also as a [PowerPoint download](https://www.atlassian.com/dam/jcr:8c0889f8-3ec6-4975-969b-45a72e924d8a/MyUserManual-Atlassian-Template.pptx) and in [Google Slides](https://docs.google.com/presentation/d/1VA2lzi6XxY4DyEMkfLrndQNXdtmb2LD0rfGTvHQlXw8/edit?usp=sharing)
 - [Personal user manual](https://www.thezag.com/personal-user-manual/) on The Zag, the inspiration for writing in the third person
-- [Personal User Manuals](https://open.spotify.com/episode/0f9Ae3BKdKajJqqe6FdYXX), an episode of the Brainstorm Squared podcast
 - [GitLab CEO handbook](https://handbook.gitlab.com/handbook/ceo/), an example of a public user manual

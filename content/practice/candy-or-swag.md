@@ -119,11 +119,14 @@ Reflect on how the combination of collaboration and transparency achieved better
 
 Finally, give swag to everyone who hasn't received it yet.
 
+## Media
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/episodes/Retrospectives-w-Mary-Provinciatto-eh6acr" title="Retrospectives with Mary Provinciatto" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Candy or Swag practice with your team, customers or stakeholders.
 
-- [Retrospectives Open Practice Podcast Episode](https://anchor.fm/openpracticelibrary/episodes/Retrospectives-w-Mary-Provinciatto-eh6acr)
 - [Open organization values like collaboration and transparency](https://opensource.com/open-organization/resources/open-org-definition)
 - [Candy or Swag Game opensource.com blog post](https://opensource.com/education/16/6/candy-or-swag-game-teaching-open-source-kids)
 - ["Teaching the Prisoner's Dilemma More Effectively"](https://itservices.cas.unt.edu/~mcpherson/papers/mcpherson_nieswiadomy_jee.pdf)

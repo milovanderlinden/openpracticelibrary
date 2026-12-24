@@ -110,13 +110,13 @@ Dezelfde drie vragen.
 - Zouden je collega's en medewerkers haar op een T-shirt dragen?
 {% </example> %}
 
-{{ <youtube id="zoFKzLf6qSU" title="Example mission statements" /> }}
+{{ <youtube id="zoFKzLf6qSU" title="Example mission statements" lang="nl" /> }}
 
 ## Links die we aanraden
 
 Met deze links duik je dieper in het opstellen van een missie met je team, klanten of belanghebbenden.
 
-{{ <youtube id="LJhG3HZ7b4o" title="How to Write a Mission Statement That Doesn't Suck" /> }}
+{{ <youtube id="LJhG3HZ7b4o" title="How to Write a Mission Statement That Doesn't Suck" lang="nl" /> }}
 
 - [Means to End](/practice/means-to-end/) {{ <en /> }}, dat begint bij de visie en missie
 - [Start with Why](/practice/start-with-why/) {{ <en /> }}

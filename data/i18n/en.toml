@@ -118,6 +118,7 @@ blog_read_post = "Read the post"
 video_watch_youtube = "Watch on YouTube"
 video_watch_vimeo = "Watch on Vimeo"
 video_unavailable = "This video is no longer available on YouTube."
+podcast_listen = "Listen to the episode"
 
 learn_hero_title = "Move past the buzzwords to deliver real business value, quickly."
 learn_hero_text = "The Open Practice Library is an open source, community-driven library of best practices and tools."

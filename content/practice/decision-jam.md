@@ -82,12 +82,15 @@ AJ&Smart's video walks through facilitating the whole workshop, step by step.
 
 {{ <youtube id="w9MvYDaA1Bk" title="1 Hour Innovation Workshop - Lightning Decision Jam (LDJ)" /> }}
 
+## Media
+
+{{ <podcast url="https://open.spotify.com/episode/50f3DzBkfNtdIP8qlLEGFV" title="Lightning Decision Jam with Jonathan Courtney" show="Open Practice Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Lightning Decision Jam practice with your team, customers or stakeholders.
 
 - [Lightning Decision Jam: a workshop to solve any problem](https://uxplanet.org/lightning-decision-jam-a-workshop-to-solve-any-problem-65bb42af41dc), the step-by-step blog post by AJ&Smart
-- [Lightning Decision Jam with Jonathan Courtney](https://open.spotify.com/episode/50f3DzBkfNtdIP8qlLEGFV), an episode of the Open Practice Podcast
 - [What is Design Thinking?](https://ixdf.org/literature/article/what-is-design-thinking-and-why-is-it-so-popular) by the Interaction Design Foundation
 - [Design Sprint](/practice/design-sprint/)
 - [Dot Voting](/practice/dot-voting/)

@@ -72,7 +72,7 @@ De [GV Design Sprint](https://www.gv.com/sprint/) {{ <en /> }} heeft vijf fasen:
 
 Wil je weten of je waardepropositie overeind blijft, overweeg dan ook een [Research Sprint](https://web.archive.org/web/20181229195953/https://library.gv.com/the-gv-research-sprint-a-4-day-process-for-answering-important-startup-questions-97279b532b25) {{ <en /> }}.
 
-{{ <youtube id="K2vSQPh6MCE" title="GV's Sprint Process in 90 Seconds" /> }}
+{{ <youtube id="K2vSQPh6MCE" title="GV's Sprint Process in 90 Seconds" lang="nl" /> }}
 
 ## In de praktijk
 

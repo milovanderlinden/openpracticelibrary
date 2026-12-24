@@ -109,7 +109,7 @@ Elige preguntas y genera ideas.
 - Durante una [Tormenta de eventos](/es/practice/event-storming/), el equipo detecta a menudo mejoras, nuevas formas de llevar el proceso o experimentos que hacer. Una nota adhesiva con un borrador de pregunta HMW es un buen puente hacia un ejercicio de HMW y [Design of Experiments](/practice/design-of-experiments/) {{ <en /> }}.
 - [Start At The End](/practice/start-at-the-end/) {{ <en /> }} produce una lista de preguntas clave. HMW es una gran forma de convertir en preguntas clave las suposiciones que podrían llevar al fracaso.
 
-{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" /> }}
+{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" lang="es" /> }}
 
 ## Enlaces que nos encantan
 

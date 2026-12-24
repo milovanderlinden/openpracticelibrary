@@ -76,7 +76,7 @@ Een premortem vult [Start at the End](/nl/practice/start-at-the-end/), [Whole Pr
 
 ## Media
 
-{{ <youtube id="MzTNMalfyhM" title="Daniel Kahneman explaining Premortem in a 3 min video" /> }}
+{{ <youtube id="MzTNMalfyhM" title="Daniel Kahneman explaining Premortem in a 3 min video" lang="nl" /> }}
 
 ## Links die we aanraden
 

@@ -90,7 +90,7 @@ Praat erover.
 De instructies bovenaan leggen de kleuren uit, en dat de pot elke week wordt geleegd. Links staat een label met de week, en de stapel plakbriefjes rechts ligt klaar voor gebruik.
 {% </example> %}
 
-{{ <youtube id="dtcKaVoKj2A" title="Agile Weekly Series: Mood Marbles" /> }}
+{{ <youtube id="dtcKaVoKj2A" title="Agile Weekly Series: Mood Marbles" lang="nl" /> }}
 
 ## Links die we aanraden
 

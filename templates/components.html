@@ -124,6 +124,17 @@
 </div></div>
 {%- endcomponent vimeo %}
 
+{#- A card for a podcast episode, in the same style as the youtube component, with a podcast symbol.
+    {{ <podcast url="https://open.spotify.com/episode/..." title="Episode title" show="Open Practice Podcast" /> }}
+    In a translation, pass the page language: lang="nl". -#}
+{% component podcast(url, title="", show="", lang="en") -%}
+{%- set strings = load_data(path="i18n/" ~ lang ~ ".toml") -%}
+<div class="video-card"><svg class="video-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.1 17.6a8 8 0 1 1 9.8 0"/><path d="M9 14.1a4 4 0 1 1 6 0"/><circle cx="12" cy="11" r="1.4"/><path d="M12 15.2v6"/></svg><div class="video-card__body"><span class="video-card__title">{{ title | default(value="Podcast") }}</span>
+{%- if show -%}<span class="video-card__meta">{{ show }}</span>{%- endif -%}
+<a href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ strings.podcast_listen }}</a>
+</div></div>
+{%- endcomponent podcast %}
+
 {% component content_circle(img="", title="", stat="", label="", text="") %}
 <div class="content-circle">
 {%- if img -%}

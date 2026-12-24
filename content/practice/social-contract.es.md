@@ -139,13 +139,16 @@ Un contrato social nunca debería fomentar la culpa ni el ordeno y mando. Estos 
 
 Un contrato en remoto podría incluir: una conversación a la vez; suponer buena intención; no borrar ni mover las aportaciones de otras personas; mantener el foco en nuestro objetivo y trabajar de forma iterativa; respetar los descansos; evitar distracciones como el correo y el chat; y actualizar el contrato cuando haga falta.
 
-{{ <youtube id="o1le81ZgVLk" title="Strengthening your teams through a Social Contract" /> }}
+{{ <youtube id="o1le81ZgVLk" title="Strengthening your teams through a Social Contract" lang="es" /> }}
+
+## Medios
+
+{{ <podcast url="https://anchor.fm/openpracticelibrary/embed/episodes/Social-Contracts-w-Omar-McNeil-ecf9e1" title="Social Contracts with Omar McNeil" show="Open Practice Podcast" lang="es" /> }}
 
 ## Enlaces que nos encantan
 
 Estos enlaces te ayudan a profundizar en la práctica del Contrato social con tu equipo, clientes o partes interesadas.
 
-- [Social Contracts with Omar McNeil](https://anchor.fm/openpracticelibrary/embed/episodes/Social-Contracts-w-Omar-McNeil-ecf9e1) {{ <en /> }}, un episodio del Open Practice Podcast
 - [Social Contracts: the best thing your teams aren't doing](https://medium.com/@springdo/social-contracts-6c62c4588b6e) {{ <en /> }} de Donal Spring
 - [Social Contract](https://theagileexecutive.com/tag/social-contract/) {{ <en /> }} en The Agile Executive
 - [Facilitate powerful working agreements](https://resources.scrumalliance.org/Article/facilitate-powerful-working-agreements) {{ <en /> }} en Scrum Alliance

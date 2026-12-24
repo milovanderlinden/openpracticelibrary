@@ -59,7 +59,7 @@ Voor digitale producten en software helpt AEIOU om te ordenen en te duiden wat j
 
 The Design Exchange legt het framework in minder dan een minuut uit:
 
-{{ <youtube id="Uvvd6pcNX84" /> }}
+{{ <youtube id="Uvvd6pcNX84" lang="nl" /> }}
 
 ## Waarom?
 

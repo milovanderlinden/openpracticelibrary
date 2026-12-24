@@ -162,13 +162,13 @@ Wil je het op afstand doen? Hier is een [Mural-template](https://app.mural.co/te
 
 ## Media
 
-Luister naar de [aflevering van de Open Practice Podcast over Event Storming met Patrick Carney](https://open.spotify.com/episode/4inkxmYnAYMOmzt0Vs9ydn) {{ <en /> }}.
+{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" lang="nl" /> }}
 
-{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams" /> }}
+{{ <youtube id="m6h_ppEDPrU" title="Accelerate application development with Event Storming and Open Innovation Labs" lang="nl" /> }}
 
-{{ <youtube id="m6h_ppEDPrU" title="Accelerate application development with Event Storming and Open Innovation Labs" /> }}
+{{ <youtube id="1i6QYvYhlYQ" title="Alberto Brandolini - 50,000 Orange Stickies Later" lang="nl" /> }}
 
-{{ <youtube id="1i6QYvYhlYQ" title="Alberto Brandolini - 50,000 Orange Stickies Later" /> }}
+{{ <podcast url="https://open.spotify.com/episode/4inkxmYnAYMOmzt0Vs9ydn" title="Event Storming with Patrick Carney" show="Open Practice Podcast" lang="nl" /> }}
 
 ## Links die we aanraden
 
@@ -178,7 +178,6 @@ Met deze links duik je dieper in het toepassen van Event Storming met je team, k
 - [EventStorming.com: training en diepere kennis](https://www.eventstorming.com/) {{ <en /> }}
 - [Martin Fowler: DDD Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) {{ <en /> }}
 - [Vaughn Vernon: Domain-Driven Design Distilled (hoofdstuk 7)](https://www.amazon.com/Domain-Driven-Design-Distilled-Vaughn-Vernon/dp/0134434420) {{ <en /> }}
-- [Open Practice Podcast: Event Storming with Patrick Carney](https://open.spotify.com/episode/4inkxmYnAYMOmzt0Vs9ydn) {{ <en /> }}
 - [Sandra Arps: Using the Event Storming practice at Heritage Bank](https://www.linkedin.com/pulse/using-event-storming-practice-heritage-bank-sandra-arps/) {{ <en /> }}
 - [A Facilitator's Recipe for Event Storming](https://medium.com/@springdo/a-facilitators-recipe-for-event-storming-941dcb38db0d) {{ <en /> }}
 - [Design Kit: Journey Map](https://www.designkit.org/methods/journey-map.html) {{ <en /> }}

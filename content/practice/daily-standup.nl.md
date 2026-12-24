@@ -120,9 +120,9 @@ Zie ook de [tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for
 
 ## Media
 
-{{ <youtube id="JSFfyse_EXM" title="How to Hold a Daily Stand-up Meeting, by Mike Clayton (Online PM Courses)" /> }}
+{{ <youtube id="JSFfyse_EXM" title="How to Hold a Daily Stand-up Meeting, by Mike Clayton (Online PM Courses)" lang="nl" /> }}
 
-{{ <youtube id="TOIccUxlqF0" title="Walk The Board for an Effective Daily Stand-up, by Agile State of Mind" /> }}
+{{ <youtube id="TOIccUxlqF0" title="Walk The Board for an Effective Daily Stand-up, by Agile State of Mind" lang="nl" /> }}
 
 ## Links die we aanraden
 

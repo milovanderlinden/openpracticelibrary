@@ -131,7 +131,7 @@ Als je mensen observeert tijdens hun werk, gebruik dan deze empathy map uit het 
 
 ## Media
 
-{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams | Red Hat" /> }}
+{{ <youtube id="N8fxzeZh4Kc" title="Product development with enterprise DevOps teams | Red Hat" lang="nl" /> }}
 
 ## Links die we aanraden
 

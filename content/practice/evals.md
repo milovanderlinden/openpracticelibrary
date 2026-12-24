@@ -146,6 +146,10 @@ Use both explicit and implicit feedback as a source of new eval cases. Explicit 
 - **Expecting 100% accuracy:** evals are not tests. No combination of evals will say the system is perfect. Leaders who expect pass or fail certainty either over-trust high scores or dismiss evals when they can't give guarantees. Set expectations early: evals measure confidence, and confidence is what you decide with.
 - **Skipping the feedback loop:** if user feedback and production failures don't become new eval cases, your evals slowly lose their relevance.
 
+## Media
+
+{{ <podcast url="https://www.dwarkesh.com/p/andrej-karpathy" title="Andrej Karpathy: the march of nines" show="Dwarkesh Podcast" /> }}
+
 ## Links we love
 
 Check out these great links which can help you dive a little deeper into running the Evals practice with your team, customers or stakeholders.
@@ -153,6 +157,5 @@ Check out these great links which can help you dive a little deeper into running
 - [Hamel Husain: Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)
 - [NIST AI RMF Playbook: the MEASURE function covers AI system evaluation](https://airc.nist.gov/airmf-resources/playbook/measure/)
 - [Anthropic: Evaluating AI Systems](https://www.anthropic.com/research/evaluating-ai-systems)
-- [Andrej Karpathy on the Dwarkesh Podcast: "the march of nines"](https://www.dwarkesh.com/p/andrej-karpathy)
 - [CIO: AI Agent Evaluations: The Hidden Cost of Deployment](https://www.cio.com/article/4123029/ai-agent-evaluations-the-hidden-cost-of-deployment.html)
 - [Martin Fowler: Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html)

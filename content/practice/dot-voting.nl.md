@@ -96,7 +96,7 @@ Dot Voting is veelzijdig en inclusief. Het moedigt iedereen aan om mee te doen, 
 
 ## Media
 
-{{ <youtube id="Ss29XbfkKSE" title="Dot Voting: How Many Dots? - NNgroup" /> }}
+{{ <youtube id="Ss29XbfkKSE" title="Dot Voting: How Many Dots? - NNgroup" lang="nl" /> }}
 
 <p class="practice-credit">De tekeningen op deze pagina zijn nieuw. De pagina gebruikte een foto, <a href="https://www.flickr.com/photos/jason_diceman/11678089443/">Dot Voting Example</a> van Jason Diceman (CC BY-NC-SA 2.0).</p>
 

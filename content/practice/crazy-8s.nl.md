@@ -101,7 +101,7 @@ Als iedereen heeft gepresenteerd, doe je een [Dot Voting](/nl/practice/dot-votin
 
 ## Media
 
-{{ <youtube id="yz4g87XapQ0" title="Design Sprint Crazy 8s: generate design ideas fast, by AJ&Smart" /> }}
+{{ <youtube id="yz4g87XapQ0" title="Design Sprint Crazy 8s: generate design ideas fast, by AJ&Smart" lang="nl" /> }}
 
 ## Links die we aanraden
 

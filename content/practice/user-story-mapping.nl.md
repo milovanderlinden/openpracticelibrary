@@ -94,7 +94,7 @@ Reken op ongeveer 4 uur, pauzes niet meegerekend. Verdeel het over sessies van o
 
 ## Media
 
-{{ <youtube id="So_nQ7zdyQs" title="Why user story mapping?" /> }}
+{{ <youtube id="So_nQ7zdyQs" title="Why user story mapping?" lang="nl" /> }}
 
 ## Links die we aanraden
 

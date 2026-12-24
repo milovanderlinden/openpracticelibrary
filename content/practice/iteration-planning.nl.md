@@ -126,7 +126,7 @@ Iteration Planning werkt goed op afstand, maar voorbereiding is essentieel.
 - Leg de uitkomst vast: een samenvatting van de afgesproken doelen en toezeggingen, en de stories met hun opdeling. Maak die voor iedereen beschikbaar.
 - Houd camera's aan, en neem regelmatig pauze.
 
-{{ <youtube id="6fnuuGQItCU" title="Agile Backlog and Sprint Planning" /> }}
+{{ <youtube id="6fnuuGQItCU" title="Agile Backlog and Sprint Planning" lang="nl" /> }}
 
 ## Links die we aanraden
 
