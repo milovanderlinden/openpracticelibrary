@@ -47,56 +47,33 @@ This is the opposite of development where code can be added without proof that i
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/test-driven-development-cycle.webp" alt="A cycle of three arrows around a screen with a code symbol: from a red circle with a cross, to a green circle with a tick, to a blue circle with a wrench, and back to red" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/test-driven-development-cycle.webp" alt="A cycle of three arrows around a screen with a code symbol: from a red circle with a cross, to a green circle with a tick, to a blue circle with a wrench, and back to red"> %}
 ### Red, green, refactor
 
 TDD follows a cycle of three steps, which each take only minutes. Red: a new test fails. Green: the simplest code makes it pass. Refactor: you clean up the code, while all tests stay green. Then you start again with the next small piece of behaviour.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/test-driven-development-red.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Red</p>
-
+{% <stages> %}
+{% <stage img="/images/test-driven-development-red.webp" label="Red"> %}
 Write a failing test
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-driven-development-green.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Green</p>
-
+{% </stage> %}
+{% <stage img="/images/test-driven-development-green.webp" label="Green"> %}
 Make it pass
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-driven-development-refactor.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Refactor</p>
-
+{% </stage> %}
+{% <stage img="/images/test-driven-development-refactor.webp" label="Refactor"> %}
 Clean up the code
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-driven-development-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/test-driven-development-repeat.webp" label="Repeat"> %}
 Next small step
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Write a test.** Pick the next small piece of behaviour, and write a test for it. Run it, and check that it fails for the right reason.
 2. **Make it pass.** Write the simplest code that makes the test pass. Do not add more than the test asks for.
 3. **Refactor.** Improve the code and the tests, remove duplication and clarify names. Run all tests after each change, and keep them green.
 4. **Repeat.** Continue with the next test, in small steps, until the feature is done.
-
-</div>
+{% </steps> %}
 
 TDD works well together with [Pair Programming](/practice/pair-programming/), and the tests become part of the [Test Automation](/practice/test-automation/) in your pipeline.
 

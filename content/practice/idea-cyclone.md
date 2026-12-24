@@ -33,10 +33,7 @@ Idea Cyclone is a high-energy brainstorming method, led by a facilitator. Partic
 
 Unlike traditional brainstorming, small teams generate ideas quickly, out loud and together: every idea is shared straight away to inspire the others. This creates a "cyclone" of creativity that starts broad and gradually uncovers more unusual and disruptive solutions.
 
-<div class="practice-example">
-<img src="/images/idea-cyclone-rounds.webp" alt="Three cards. The first holds twelve yellow sticky notes, the second six pink ones, and the third three green ones and a lightning bolt. Below each card, three dots show the round: one, two or three filled in" loading="lazy">
-<div>
-
+{% <example img="/images/idea-cyclone-rounds.webp" alt="Three cards. The first holds twelve yellow sticky notes, the second six pink ones, and the third three green ones and a lightning bolt. Below each card, three dots show the round: one, two or three filled in"> %}
 #### Three rounds
 
 1. **The initial burst** (yellow): as many ideas as possible.
@@ -44,9 +41,7 @@ Unlike traditional brainstorming, small teams generate ideas quickly, out loud a
 3. **The unexpected twist** (green, the lightning bolt): ideas that break a rule or remove a constraint.
 
 Each round produces fewer, but more original, ideas.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -57,43 +52,23 @@ Each round produces fewer, but more original, ideas.
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/idea-cyclone-setup.webp" alt="" loading="lazy">
-<p class="practice-stage__label">0. Set up</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/idea-cyclone-setup.webp" label="0. Set up"> %}
 5 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/idea-cyclone-burst.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Initial burst</p>
-
+{% </stage> %}
+{% <stage img="/images/idea-cyclone-burst.webp" label="1. Initial burst"> %}
 15 to 20 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/idea-cyclone-deepen.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Deepening wave</p>
-
+{% </stage> %}
+{% <stage img="/images/idea-cyclone-deepen.webp" label="2. Deepening wave"> %}
 15 to 20 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/idea-cyclone-twist.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Unexpected twist</p>
-
+{% </stage> %}
+{% <stage img="/images/idea-cyclone-twist.webp" label="3. Unexpected twist"> %}
 15 to 20 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/idea-cyclone-converge-stage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Converge</p>
-
+{% </stage> %}
+{% <stage img="/images/idea-cyclone-converge-stage.webp" label="4. Converge"> %}
 15 minutes.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### 0. Set up and agree the ground rules (5 minutes)
 
@@ -106,48 +81,37 @@ Divide the participants into small teams of 4 to 5 people, and state the problem
 
 ### 1. The initial burst (15 to 20 minutes)
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Generate out loud (5 to 7 minutes).** In each team, people call out ideas, in no particular order. A scribe, or each person, writes them on sticky notes. Aim for an energetic conversation and about 8 to 10 ideas per person.
 2. **Post the notes.** Put them on the team's section of the board.
 3. **Share.** A spokesperson from each team briefly presents the main themes.
-
-</div>
+{% </steps> %}
 
 ### 2. The deepening wave (15 to 20 minutes)
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **The new challenge.** The facilitator says: "Now generate a new wave of ideas. They must be completely new, not variations of what is already on the board."
 2. **Generate out loud (5 to 7 minutes).** Aim for 4 to 5 new ideas per person.
 3. **Post and share.** Use, ideally, sticky notes of a different colour.
-
-</div>
+{% </steps> %}
 
 ### 3. The unexpected twist (15 to 20 minutes)
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **The final challenge.** The facilitator says: "For this last round, let's push the boundaries. Think of ideas that break a rule or assumption of our project. What becomes possible if we remove a key constraint, such as budget, time or a specific technology?"
 2. **Generate out loud (5 minutes).** Aim for 2 to 3 disruptive ideas per person.
 3. **Post and share.** Put up and share the final ideas.
-
-</div>
+{% </steps> %}
 
 ### 4. Converge and prioritise (15 minutes)
 
-<div class="practice-example">
-<img src="/images/idea-cyclone-converge.webp" alt="Five dashed circles, each around a cluster of yellow, pink and green sticky notes. Some notes have red dots. The note with the most dots has a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/idea-cyclone-converge.webp" alt="Five dashed circles, each around a cluster of yellow, pink and green sticky notes. Some notes have red dots. The note with the most dots has a green tick"> %}
 #### Group and vote
 
 1. **Group by theme.** The facilitator and the teams group similar ideas from all rounds into clusters.
 2. **Dot vote.** Each participant gets 3 to 5 dots, and puts them on the ideas with the most potential.
 3. **Find the winners.** The ideas with the most dots are the winning ideas. The rest of the clusters form a backlog for later.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

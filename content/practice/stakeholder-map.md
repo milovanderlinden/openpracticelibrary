@@ -49,36 +49,20 @@ When you start an engagement, think about why you are being asked to build somet
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/stakeholder-map-list.webp" alt="" loading="lazy">
-<p class="practice-stage__label">List</p>
-
+{% <stages> %}
+{% <stage img="/images/stakeholder-map-list.webp" label="List"> %}
 Everyone lists stakeholders on their own
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholder-map-merge.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Merge</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholder-map-merge.webp" label="Merge"> %}
 Combine the lists and remove duplicates
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholder-map-grid.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Map</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholder-map-grid.webp" label="Map"> %}
 Place them by power and interest
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholder-map-plan.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plan</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholder-map-plan.webp" label="Plan"> %}
 Agree how and when to engage each group
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
@@ -86,36 +70,24 @@ Work with the people responsible for the customer engagement, and pick the peopl
 
 Prepare a whiteboard, sticky notes and pens, or an online whiteboard. Draw an empty map with its axes, as in the examples below.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **List the stakeholders.** Everyone makes their own list of stakeholder groups or people, one per sticky note. Think of people or groups who are affected, who can support you, who can cause delays if involved too late, who make decisions, who will run the new process or tool, and who were involved in a similar project before. The list may include users, the team doing the project, the people who approve the budget, and the people who will own the results.
 2. **Merge the lists.** Put everyone's notes together as a group and remove duplicates. Agree on the groups and people to involve, especially if most of them are named people.
 3. **Map them.** Place each group on a map by power and interest, or by power and sentiment.
 4. **Plan the communication.** For each quadrant, decide how to engage and communicate: who must be informed or consulted, who is responsible for engaging with the stakeholder, and how often.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/stakeholder-map-power-interest-photo.webp" alt="A photo of a hand-drawn stakeholder map on a large yellow sticky note, with power on the vertical axis and interest on the horizontal axis, and the quadrants consult, collaborate, inform and involve" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/stakeholder-map-power-interest-photo.webp" alt="A photo of a hand-drawn stakeholder map on a large yellow sticky note, with power on the vertical axis and interest on the horizontal axis, and the quadrants consult, collaborate, inform and involve"> %}
 ### The map
 
 The quadrants show how to work with each group: inform those with low power and low interest, involve those with high interest, consult those with high power, and collaborate closely with those who have both.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/stakeholder-map-communication-plan-photo.webp" alt="A photo of a hand-drawn communication plan on a large yellow sticky note, with the same power and interest axes and handwritten actions in each quadrant, such as keep informed and engage actively for decisions" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/stakeholder-map-communication-plan-photo.webp" alt="A photo of a hand-drawn communication plan on a large yellow sticky note, with the same power and interest axes and handwritten actions in each quadrant, such as keep informed and engage actively for decisions"> %}
 ### The communication plan
 
 Write the actions for each quadrant on the map, for example: meet their needs and keep them satisfied, engage them actively in decisions, keep them informed about their area of interest, or inform them through general communication.
-
-</div>
-</div>
+{% </example> %}
 
 ### Follow up
 

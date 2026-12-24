@@ -35,19 +35,14 @@ extra:
 
 The MoSCoW method is a prioritization technique, used in project management and product development, that sorts requirements or features into four categories. The name comes from their first letters: **M**ust, **S**hould, **C**ould and **W**on't.
 
-<div class="practice-example">
-<img src="/images/moscow-method-categories.webp" alt="A square of four coloured quadrants: a yellow star on dark blue, a white thumbs up on teal, a stopwatch on orange, and a red cross in a white circle on red" loading="lazy">
-<div>
-
+{% <example img="/images/moscow-method-categories.webp" alt="A square of four coloured quadrants: a yellow star on dark blue, a white thumbs up on teal, a stopwatch on orange, and a red cross in a white circle on red"> %}
 #### Four categories
 
 - **Must have** (star): essential to the success of the project. Non-negotiable: without them the project fails.
 - **Should have** (thumbs up): important and adds significant value, but not critical. Next in line after the musts.
 - **Could have** (stopwatch): nice to have. Only if there is time and money left after the musts and shoulds.
 - **Won't have** (cross): explicitly out of scope for now. Deferred to a later phase, or dropped.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -59,53 +54,28 @@ The MoSCoW method is a prioritization technique, used in project management and 
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/moscow-method-stakeholders.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Gather</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/moscow-method-stakeholders.webp" label="Gather"> %}
 The key stakeholders.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moscow-method-requirements.webp" alt="" loading="lazy">
-<p class="practice-stage__label">List</p>
-
+{% </stage> %}
+{% <stage img="/images/moscow-method-requirements.webp" label="List"> %}
 All requirements.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moscow-method-explain.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explain</p>
-
+{% </stage> %}
+{% <stage img="/images/moscow-method-explain.webp" label="Explain"> %}
 The four categories.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moscow-method-sort.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Sort</p>
-
+{% </stage> %}
+{% <stage img="/images/moscow-method-sort.webp" label="Sort"> %}
 Musts first.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moscow-method-validate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Validate</p>
-
+{% </stage> %}
+{% <stage img="/images/moscow-method-validate.webp" label="Validate"> %}
 With stakeholders.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moscow-method-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/moscow-method-review.webp" label="Review"> %}
 As things change.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Gather the stakeholders.** Bring together the key stakeholders: project managers, team members and the relevant decision makers.
 2. **List the requirements.** Clearly describe and document every possible requirement or feature: functionality, features or deliverables.
 3. **Explain the categories.** Introduce must, should, could and won't to the group, and what each one means.
@@ -118,19 +88,13 @@ As things change.
 6. **Validate and adjust.** Check the result with the stakeholders to make sure everyone agrees, and adjust it based on their feedback.
 7. **Record the list.** Document the final MoSCoW list. It is your reference throughout the project.
 8. **Review it regularly.** Update the list as the project progresses, priorities change, or new information comes in.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/moscow-method-illustration.webp" alt="A drawn square split into four coloured quadrants, dark blue, teal, orange and red, with the most sticky notes in the dark blue one and a new note being sorted in from the side" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### A living list
 
 The MoSCoW list is not fixed. New requirements get sorted in as they come up, and items move between categories when circumstances change. Keep talking with your stakeholders: that is what makes the method work.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Links we love
 

@@ -50,64 +50,37 @@ You can test an existing product, a prototype, or even a competitor's product. T
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/usability-testing-board.webp" alt="A board with three columns headed by a green plus, an orange minus and a blue question mark, each with coloured sticky notes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/usability-testing-board.webp" alt="A board with three columns headed by a green plus, an orange minus and a blue question mark, each with coloured sticky notes"> %}
 ### Capture what you see
 
 While they watch, team members write their observations on sticky notes, and sort them on a board: what went well (plus), what went wrong (minus), and open questions (question mark). Patterns that show up across several users are the ones to act on.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/usability-testing-plan.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plan</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/usability-testing-plan.webp" label="Plan"> %}
 Goals and tasks
-
-</div>
-<div class="practice-stage">
-<img src="/images/usability-testing-recruit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Recruit</p>
-
+{% </stage> %}
+{% <stage img="/images/usability-testing-recruit.webp" label="Recruit"> %}
 Real users
-
-</div>
-<div class="practice-stage">
-<img src="/images/usability-testing-test.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Test</p>
-
+{% </stage> %}
+{% <stage img="/images/usability-testing-test.webp" label="Test"> %}
 Think aloud
-
-</div>
-<div class="practice-stage">
-<img src="/images/usability-testing-observe.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Observe</p>
-
+{% </stage> %}
+{% <stage img="/images/usability-testing-observe.webp" label="Observe"> %}
 The whole team watches
-
-</div>
-<div class="practice-stage">
-<img src="/images/usability-testing-synthesize.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Synthesise</p>
-
+{% </stage> %}
+{% <stage img="/images/usability-testing-synthesize.webp" label="Synthesise"> %}
 Find the patterns
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Plan the test.** Decide what you want to learn, and write a few realistic tasks for the user. A test script, such as Steve Krug's, helps.
 2. **Recruit users.** Find a handful of people who match your users. Five users per round usually reveal most of the problems.
 3. **Run the session.** The facilitator welcomes the user, explains that the product is being tested, not them, and asks them to think aloud while they work through the tasks. Avoid helping or leading them.
 4. **Observe.** The rest of the team watches from another room, or remotely, and writes down observations, one per sticky note.
 5. **Synthesise.** After the sessions, sort the observations on the board, look for patterns, and decide what to change. Then test again.
-
-</div>
+{% </steps> %}
 
 ## Media
 

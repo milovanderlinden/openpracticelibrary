@@ -32,16 +32,11 @@ extra:
 
 Mutation testing changes a program in small ways, to check whether your tests notice. Each changed version is a **mutant**. When a test fails on a mutant, because its behaviour now differs from the original, the test has **killed** the mutant. A mutant that no test notices has **survived**.
 
-<div class="practice-example">
-<img src="/images/mutation-testing-illustration.webp" alt="Two drawn blocks of code side by side with an arrow between them; in the second block one line is changed and highlighted in orange, and an orange bug sits next to it. Below, one test passes with a green tick and one fails with a red cross, linked by a red dotted line to the bug" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### A mutant, and the test that kills it
 
 The tool copies the code and changes one small thing, for example a `<` into a `<=`. If one of your tests now fails, it has caught the change: the mutant is killed.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -50,60 +45,34 @@ The tool copies the code and changes one small thing, for example a `<` into a `
 - **Measure test quality** with the mutation score: the number of mutants killed divided by the total number of mutants.
 - **Learn how errors spread** through the program, and how a wrong state propagates.
 
-<div class="practice-example">
-<img src="/images/mutation-testing-killed-survived.webp" alt="Two drawn cases side by side. Left: a mutant with a crossed-out bug, one of its three tests failing, and a green tick at the bottom. Right: a mutant with a bug and an orange exclamation mark, all three tests passing, and a red cross at the bottom" loading="lazy">
-<div>
-
+{% <example img="/images/mutation-testing-killed-survived.webp" alt="Two drawn cases side by side. Left: a mutant with a crossed-out bug, one of its three tests failing, and a green tick at the bottom. Right: a mutant with a bug and an orange exclamation mark, all three tests passing, and a red cross at the bottom"> %}
 #### Killed or survived
 
 - **Killed** (left): a test fails on the mutant. Your tests protect this code. That's good.
 - **Survived** (right): every test still passes on the changed code. Your tests don't notice this change, so a real bug here could slip through as well.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/mutation-testing-mutate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Mutate</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/mutation-testing-mutate.webp" label="Mutate"> %}
 Small changes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mutation-testing-run.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Run the tests</p>
-
+{% </stage> %}
+{% <stage img="/images/mutation-testing-run.webp" label="Run the tests"> %}
 On every mutant.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mutation-testing-killed.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Killed</p>
-
+{% </stage> %}
+{% <stage img="/images/mutation-testing-killed.webp" label="Killed"> %}
 A test failed.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mutation-testing-survived.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Survived</p>
-
+{% </stage> %}
+{% <stage img="/images/mutation-testing-survived.webp" label="Survived"> %}
 Improve the tests.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mutation-testing-score.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Score</p>
-
+{% </stage> %}
+{% <stage img="/images/mutation-testing-score.webp" label="Score"> %}
 Killed out of total.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose a tool** for your language, for example:
    - Python: [Mutatest](https://mutatest.readthedocs.io/en/latest/), [MutPy](https://github.com/mutpy/mutpy) or [mutmut](https://github.com/boxed/mutmut);
    - Java: [PIT](https://pitest.org/);
@@ -112,8 +81,7 @@ Killed out of total.
 3. **Generate and test the mutants.** The tool creates the mutants and runs your tests against each one.
 4. **Study the survivors.** For each mutant that survived, decide whether the change matters. If it does, write or improve a test that kills it.
 5. **Track the mutation score.** Watch the score over time as a measure of how good your tests are.
-
-</div>
+{% </steps> %}
 
 {{ <youtube id="Ua97prXLohk" title="Mutation Testing: Did my test break my code ? 🤔 (Maha Alsayasneh, Olivier Leplus)" /> }}
 

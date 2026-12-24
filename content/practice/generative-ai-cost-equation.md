@@ -37,10 +37,7 @@ The equation puts the AI solution on one side of a balance and the task as it is
 
 **Cost of using AI + Cost of adaptation + Cost of detecting and fixing errors < Cost of the manual process**
 
-<div class="practice-example">
-<img src="/images/generative-ai-cost-equation-balance.webp" alt="A drawn balance. On the left, three stacked blocks with a cloud, a gear and a magnifying glass. On the right, a person with a stack of papers and an hourglass" loading="lazy">
-<div>
-
+{% <example img="/images/generative-ai-cost-equation-balance.webp" alt="A drawn balance. On the left, three stacked blocks with a cloud, a gear and a magnifying glass. On the right, a person with a stack of papers and an hourglass"> %}
 #### Three costs on the AI side
 
 - **Cost of using AI** (the cloud): what you pay for the technology, such as API fees per token, subscriptions, or the servers to run an open model yourself.
@@ -48,9 +45,7 @@ The equation puts the AI solution on one side of a balance and the task as it is
 - **Cost of detecting and fixing errors** (the magnifying glass): generative AI makes mistakes and can hallucinate. Someone must check the output and correct it, often a [human in the loop](/practice/human-in-the-loop/).
 
 On the other side is the manual process: people's time and the work they do today.
-
-</div>
-</div>
+{% </example> %}
 
 A separate check comes after the sum: the **cost of an error** that nobody catches.
 
@@ -62,52 +57,28 @@ New technology is exciting, and it is easy to start an AI project because it is 
 - **It brings hidden costs to light.** Adaptation and review are easy to overlook, but they can be large. If checking the output takes as long as doing the work, there is nothing to gain.
 - **It makes you think about risk.** Some mistakes are cheap and some are not.
 
-<div class="practice-example">
-<img src="/images/generative-ai-cost-equation-risk.webp" alt="Two cards. On the left, an envelope with a green tick. On the right, a medical cross with a red cross" loading="lazy">
-<div>
-
+{% <example img="/images/generative-ai-cost-equation-risk.webp" alt="Two cards. On the left, an envelope with a green tick. On the right, a medical cross with a red cross"> %}
 #### The cost of an error
 
 A slightly clumsy marketing email (the envelope) costs little. A wrong medical diagnosis (the cross) or a legal mistake can cost far more than all the money you saved.
 
 When the cost of an error is too high, the project is not viable, however low the other costs are.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
 Work through the steps with the people who know each cost. Use real figures where you have them and careful estimates where you do not.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/generative-ai-cost-equation-manual.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Manual cost</p>
-</div>
-<div class="practice-stage">
-<img src="/images/generative-ai-cost-equation-usage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Using AI</p>
-</div>
-<div class="practice-stage">
-<img src="/images/generative-ai-cost-equation-adapt.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Adaptation</p>
-</div>
-<div class="practice-stage">
-<img src="/images/generative-ai-cost-equation-errors.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Fixing errors</p>
-</div>
-<div class="practice-stage">
-<img src="/images/generative-ai-cost-equation-error-risk.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Cost of an error</p>
-</div>
-<div class="practice-stage">
-<img src="/images/generative-ai-cost-equation-compare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Compare</p>
-</div>
-</div>
+{% <stages count={3}> %}
+{{ <stage img="/images/generative-ai-cost-equation-manual.webp" label="1. Manual cost" /> }}
+{{ <stage img="/images/generative-ai-cost-equation-usage.webp" label="2. Using AI" /> }}
+{{ <stage img="/images/generative-ai-cost-equation-adapt.webp" label="3. Adaptation" /> }}
+{{ <stage img="/images/generative-ai-cost-equation-errors.webp" label="4. Fixing errors" /> }}
+{{ <stage img="/images/generative-ai-cost-equation-error-risk.webp" label="5. Cost of an error" /> }}
+{{ <stage img="/images/generative-ai-cost-equation-compare.webp" label="6. Compare" /> }}
+{% </stages> %}
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Calculate the cost of the manual process.** Start with the status quo, before you look at any technology. Work out what the task costs when it is done the way it is done today: the hours people spend, their salaries, and the overhead. A process owner or business analyst maps the current workflow and measures the time. Finance or HR provides the labour costs.
 
 2. **Estimate the cost of using AI.** Estimate what it costs to run the technology at the volume you expect: token or API fees, subscriptions to a provider, or the infrastructure for an open model on your own servers. A tech lead or architect chooses the model and estimates the usage. Procurement handles contracts and cloud budgets.
@@ -119,8 +90,7 @@ Work through the steps with the people who know each cost. Use real figures wher
 5. **Assess the cost of an error.** Some errors will get past the review. Ask what happens when the AI is wrong and nobody notices. If the consequences are small, you can go on. If they are serious, stop here, however much money the project would save. Legal or compliance assesses liability and regulation, and leadership decides whether the risk fits the organisation's appetite.
 
 6. **Compare and decide.** Add up the costs from steps 2, 3 and 4 and compare the total with step 1. If the AI side is cheaper and the cost of an error is acceptable, the task is a good candidate for generative AI. The sponsor makes the final decision. Run the equation again when prices, models or volumes change.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

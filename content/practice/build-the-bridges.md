@@ -48,50 +48,38 @@ The facilitator explains the purpose of the workshop:
 
 ### Build the bridges
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare the central island.** Write your team's name on it, and the names of the team members.
 2. **Identify cross-team collaboration.** List all the teams your team interacts with, and be thorough. Identify the key members of those teams.
 3. **Identify the connections.** For each team you work with, there is a bridge to build.
 4. **(Re)build each connection.** Place bricks on the bridge: each brick is an item that links the other team to yours. Use the rules below for its colour and position.
 5. **Decide who builds.** Name a person responsible for each brick: they are, or will be, responsible for improving that link. Every red or purple brick is a priority: the person in charge commits to a result and a deadline.
-
-</div>
+{% </steps> %}
 
 ### The rules
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Where the brick goes: who is responsible
 
 - **Near your island:** it's your responsibility.
 - **Near the other team's island:** it's their responsibility.
 - **In the middle:** the responsibility is shared.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### The colour of the brick: the quality of the link
 
 - **Green:** a good link.
 - **Orange:** a mediocre link.
 - **Red:** a bad link.
 - **Purple:** the link doesn't exist yet.
-
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/build-the-bridges-example.webp" alt="A bridge between our team and the finance team. Near our island, a green brick: Maria shares a status update every week. In the middle, an orange brick: we have a monthly meeting, but nobody knows what it is about. Near the finance team's island, a red brick: sometimes, Alex sends news about project X. Commitments: Alex sends information about project X systematically, from next week; Maria sends out an agenda before each monthly meeting, by 1 April" loading="lazy">
-<div>
-
+{% </option> %}
+{% </options> %}
+{% <example img="/images/build-the-bridges-example.webp" alt="A bridge between our team and the finance team. Near our island, a green brick: Maria shares a status update every week. In the middle, an orange brick: we have a monthly meeting, but nobody knows what it is about. Near the finance team's island, a red brick: sometimes, Alex sends news about project X. Commitments: Alex sends information about project X systematically, from next week; Maria sends out an agenda before each monthly meeting, by 1 April" wide={true}> %}
 #### One bridge, up close
 
 The green brick near our island is ours, and it works: Maria shares a weekly update. The orange brick in the middle is shared: a monthly meeting without a clear purpose. The red brick near the finance team's island is theirs: news about project X only arrives sometimes. The red and orange bricks get an owner, a commitment and a date.
-
-</div>
-</div>
+{% </example> %}
 
 ### Materials
 

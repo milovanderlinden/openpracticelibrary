@@ -58,75 +58,47 @@ When a team shows signs of:
 
 ### The scale
 
-<div class="practice-example practice-example--wide">
-<img src="/images/cognitive-loadometer-scale.webp" alt="The Subjective Cognitive Load Scale: a gauge with five segments from green 1 to red 5, with five faces below it, from happy to unhappy. On the left, 1: I can focus, get things done and still have time to learn. On the right, 5: I feel so overloaded, tired, I cannot focus" loading="lazy">
-<div>
-
+{% <example img="/images/cognitive-loadometer-scale.webp" alt="The Subjective Cognitive Load Scale: a gauge with five segments from green 1 to red 5, with five faces below it, from happy to unhappy. On the left, 1: I can focus, get things done and still have time to learn. On the right, 5: I feel so overloaded, tired, I cannot focus" wide={true}> %}
 #### Subjective Cognitive Load Scale
 
 Inspired by other subjective scales, such as the [pain scale](https://en.wikipedia.org/wiki/Pain_scale), Fabio Pereira and Jorge Galdino created the Subjective Cognitive Load Scale that this tool uses. It goes from 1, "I can focus, get things done and still have time to learn", to 5, "I feel so overloaded, tired, I cannot focus".
 
 <p class="practice-credit">Scale by <a href="http://fabiopereira.me/">Fabio Pereira</a> and <a href="https://www.linkedin.com/in/jorgegaldino/">Jorge Galdino</a>, inspired by Team Topologies</p>
-
-</div>
-</div>
+{% </example> %}
 
 ### Running the Loadometer
 
 The tool is built on Google Forms, and is simple to use.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/cognitive-loadometer-copy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Copy</p>
-
+{% <stages> %}
+{% <stage img="/images/cognitive-loadometer-copy.webp" label="1 · Copy"> %}
 Make your own copy of the form.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cognitive-loadometer-customise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Customise</p>
-
+{% </stage> %}
+{% <stage img="/images/cognitive-loadometer-customise.webp" label="2 · Customise"> %}
 Put in your team's name.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cognitive-loadometer-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Share</p>
-
+{% </stage> %}
+{% <stage img="/images/cognitive-loadometer-share.webp" label="3 · Share"> %}
 Send the link to your team.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cognitive-loadometer-analyse.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Analyse</p>
-
+{% </stage> %}
+{% <stage img="/images/cognitive-loadometer-analyse.webp" label="4 · Analyse"> %}
 Look at the answers together.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Copy.** [Make a copy of the tool](https://docs.google.com/forms/d/1JS-aJ3X7rfttWP-Jw_JXNXg0xqIJpUANKRHcrwSaJmo/copy). This copy is yours.
 2. **Customise.** Change the team name, `TEAM_X`, to the name of your team.
 3. **Share.** Send the form to your team: use the Send button at the top of the form, and copy the link ([step by step](https://support.google.com/docs/answer/2839588?hl=en)).
 4. **Analyse.** Analyse your team's responses [in a sheet](https://support.google.com/docs/answer/2917686?hl=en).
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/cognitive-loadometer-results.webp" alt="An example of results for Team Rocket, 10 responses: one person answered 1, three answered 2, four answered 3, two answered 4 and nobody answered 5, an average of 2.7. A small line chart shows the average over six sprints, rising from 2.2 to 3.5 in sprint 4 and falling back to 2.5" loading="lazy">
-<div>
-
+{% <example img="/images/cognitive-loadometer-results.webp" alt="An example of results for Team Rocket, 10 responses: one person answered 1, three answered 2, four answered 3, two answered 4 and nobody answered 5, an average of 2.7. A small line chart shows the average over six sprints, rising from 2.2 to 3.5 in sprint 4 and falling back to 2.5" wide={true}> %}
 #### Reading the results
 
 An example of how the results of one team could look. Most people answer 2 or 3, and two people feel heavily loaded. Asking the same question regularly, for example every sprint, shows how the load changes over time.
 
 Look at the spread as well as the average: one or two people at 4 or 5 may be a reason to talk about how work is divided, even when the average looks fine. Discuss the results with the team, for example in a [retrospective](/practice/retrospectives/), and agree on what could lower the load.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

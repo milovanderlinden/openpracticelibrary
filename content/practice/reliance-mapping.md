@@ -54,51 +54,33 @@ The biggest value isn't the finished map, but the conversation it takes to build
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/reliance-mapping-items.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Add items</p>
-
+{% <stages> %}
+{% <stage img="/images/reliance-mapping-items.webp" label="Add items"> %}
 Bring in the agreed outcomes
-
-</div>
-<div class="practice-stage">
-<img src="/images/reliance-mapping-scope.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Classify scope</p>
-
+{% </stage> %}
+{% <stage img="/images/reliance-mapping-scope.webp" label="Classify scope"> %}
 In scope, stretch or out of scope
-
-</div>
-<div class="practice-stage">
-<img src="/images/reliance-mapping-lines.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Draw dependencies</p>
-
+{% </stage> %}
+{% <stage img="/images/reliance-mapping-lines.webp" label="Draw dependencies"> %}
 Hard, soft or parallel
-
-</div>
-<div class="practice-stage">
-<img src="/images/reliance-mapping-bottleneck.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Find bottlenecks</p>
-
+{% </stage> %}
+{% <stage img="/images/reliance-mapping-bottleneck.webp" label="Find bottlenecks"> %}
 Items many others rely on
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Before you map
 
 You need outcomes to map. If you already have them from your own discovery, skip ahead. Often the customer knows most of what they need, and you only need to work out the rest.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Discuss the strategy.** Capture the executive intent for the next 3, 6 and 12 months.
 2. **Identify stakeholders and teams.** For example with a [Stakeholder RACI Map](/practice/stakeholder-raci-map/), noting who champions the effort.
 3. **Clarify the outcomes.** Agree on the high-value outcomes of the initiative.
 4. **Understand the constraints.** Look at the scope you can achieve with the time and people you have.
 5. **Expand the outcomes.** For example with [Five Whys (5 Whys)](/practice/five-whys-5-whys/) or an [Opportunity Solution Tree](/practice/opportunity-solution-tree/).
 6. **Refine and prioritise.** Choose the items to map, for example with [Priority Sliders](/practice/priority-sliders/).
-
-</div>
+{% </steps> %}
 
 If the outcomes are still unclear, run an [Outcome Mapping](/practice/outcome-mapping/) session first.
 
@@ -106,8 +88,7 @@ If the outcomes are still unclear, run an [Outcome Mapping](/practice/outcome-ma
 
 Build a map that reads from left to right and from top to bottom. Use a whiteboard with sticky notes, an online whiteboard, or the [OMA Reliance Mapping tool](https://ansible-ops-model.github.io/oma-workshop/reliance-map/), which is made for this practice.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Add your items.** Give each item a label and, if useful, a short description.
 2. **Classify the scope.** Agree together whether each item is in scope (the minimum viable product), a stretch (a next version), or out of scope for now.
 3. **Arrange them.** Group related items, for example by workstream or by phase. Number them to show the agreed order.
@@ -116,13 +97,9 @@ Build a map that reads from left to right and from top to bottom. Use a whiteboa
 6. **Flag sub-initiatives.** Mark large items that need their own breakdown, and map them separately so the main map stays readable.
 7. **Tag teams and phases.** Assign one or more teams to each item, and group the work into delivery phases.
 8. **Walk the map.** Follow the dependency chains from left to right as a group, and tell the story of the delivery sequence.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/reliance-mapping-dependencies.webp" alt="Three drawn pairs of cards, each connected by an arrow: a solid dark arrow, a dotted light blue arrow and a dashed grey arrow" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/reliance-mapping-dependencies.webp" alt="Three drawn pairs of cards, each connected by an arrow: a solid dark arrow, a dotted light blue arrow and a dashed grey arrow"> %}
 ### Three kinds of lines
 
 - **Hard dependency (solid line).** A must be finished before B can start. This blocks B.
@@ -130,20 +107,13 @@ Build a map that reads from left to right and from top to bottom. Use a whiteboa
 - **Parallel (dashed line).** No dependency. Independent teams can work at the same time.
 
 Items are coloured by scope: green for in scope, yellow for stretch and grey for out of scope.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/reliance-mapping-example-map.webp" alt="An example reliance map made with the OMA tool: cards for items such as product owner and platform governance, remediation work and toolchain standardisation, each labelled in scope, stretch or out of scope, with team names and numbers, connected by solid, dotted and dashed arrows. One card is outlined in red, and several are marked as needing their own initiative" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/reliance-mapping-example-map.webp" alt="An example reliance map made with the OMA tool: cards for items such as product owner and platform governance, remediation work and toolchain standardisation, each labelled in scope, stretch or out of scope, with team names and numbers, connected by solid, dotted and dashed arrows. One card is outlined in red, and several are marked as needing their own initiative"> %}
 ### An example map
 
 This map, made with the OMA tool, shows items in scope, stretch items and items out of scope, each with the teams involved and a number for its order. Items marked as needing their own initiative get a separate map.
-
-</div>
-</div>
+{% </example> %}
 
 ### After the map
 

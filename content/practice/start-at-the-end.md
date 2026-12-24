@@ -65,77 +65,45 @@ At the end, you have:
 
 You need no preparation from participants. Sticky notes and markers help if you want people to write on their own first, and then present.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/start-at-the-end-success.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Success</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/start-at-the-end-success.webp" label="Success"> %}
 What does it look like?
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-at-the-end-failure.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Failure</p>
-
+{% </stage> %}
+{% <stage img="/images/start-at-the-end-failure.webp" label="Failure"> %}
 What could go wrong?
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-at-the-end-questions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Questions</p>
-
+{% </stage> %}
+{% <stage img="/images/start-at-the-end-questions.webp" label="Questions"> %}
 What must we know?
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-at-the-end-assumptions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Assumptions</p>
-
+{% </stage> %}
+{% <stage img="/images/start-at-the-end-assumptions.webp" label="Assumptions"> %}
 What do we believe?
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-at-the-end-prioritise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prioritise</p>
-
+{% </stage> %}
+{% <stage img="/images/start-at-the-end-prioritise.webp" label="Prioritise"> %}
 What first?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Imagine success.** Ask: "It's 12 months from now, and this initiative has been wildly successful. What does that look like?" Look at it from the customer's point of view first, then from the business's.
 2. **Imagine failure.** Ask: "It's 12 months from now, and this initiative has been a total failure. What happened?"
 3. **List the questions.** Based on the success and failure stories, ask: what do we need to know to make sure we succeed? Write down the questions that uncover unknowns and uncertainties.
 4. **List the assumptions.** Which beliefs are you relying on that you haven't yet checked? Write them down as assumptions to verify.
 5. **Prioritise.** Choose the questions and assumptions to tackle first, for example with [dot voting](/practice/dot-voting/).
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/start-at-the-end-board-drawing.webp" alt="A drawn board in four parts: top left green, with a flag, a star and green sticky notes; top right red, with a warning sign and pink notes; bottom left blue, with a question mark and blue notes; bottom right yellow, with an exclamation mark and yellow notes; red voting dots on some notes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/start-at-the-end-board-drawing.webp" alt="A drawn board in four parts: top left green, with a flag, a star and green sticky notes; top right red, with a warning sign and pink notes; bottom left blue, with a question mark and blue notes; bottom right yellow, with an exclamation mark and yellow notes; red voting dots on some notes"> %}
 ### The board
 
 Divide a wall or a digital board into four areas: success, failure, questions and assumptions. Fill the top two first, then use them to fill the bottom two. Dots show which questions and assumptions the team will tackle first.
 
 Keep the board up in the team space throughout the work. You can also use the goal as the start of [Target Outcomes](/practice/target-outcomes/) or an [Impact Map](/practice/impact-mapping/).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/start-at-the-end-board-template.webp" alt="A screenshot of the Open Practice Library's digital Start at the End board, with the steps, hints and tips and materials on the left, and areas for success, failure, questions and assumptions" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/start-at-the-end-board-template.webp" alt="A screenshot of the Open Practice Library's digital Start at the End board, with the steps, hints and tips and materials on the left, and areas for success, failure, questions and assumptions"> %}
 ### The digital template
 
 The Open Practice Library's board for remote sessions has the steps and tips on the left, and room for success, failure, questions and assumptions on the right. A copy is available on [Miroverse](https://miro.com/miroverse/start-at-the-end/). See also the [tips for remote sessions](/blog/facilitation-tips-for-remote-sessions/).
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

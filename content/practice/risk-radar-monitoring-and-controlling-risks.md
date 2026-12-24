@@ -43,56 +43,31 @@ It is the last step of risk management: checking that your responses work, and w
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/risk-radar-watch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Watch</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/risk-radar-watch.webp" label="Watch"> %}
 Keep the risks in view.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-radar-new.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Spot changes</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-radar-new.webp" label="Spot changes"> %}
 New or growing risks.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-radar-burn.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Burn down</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-radar-burn.webp" label="Burn down"> %}
 Show the trend over time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-radar-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-radar-review.webp" label="Review"> %}
 Hold a risk retrospective.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-radar-update.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Update</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-radar-update.webp" label="Update"> %}
 Lists, scores and backlog.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/risk-radar-burn-down.webp" alt="A drawn stacked area chart over time, with red, orange and yellow layers that shrink from left to right; a purple layer appears halfway as a new risk, marked with an exclamation mark, and then shrinks too" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/risk-radar-burn-down.webp" alt="A drawn stacked area chart over time, with red, orange and yellow layers that shrink from left to right; a purple layer appears halfway as a new risk, marked with an exclamation mark, and then shrinks too"> %}
 ### Risk burn-down graph
 
 A risk burn-down graph shows the project's total risk, and how it changes over time. It is a stacked area graph of risk severity: each layer is a risk, and its height is how severe it is. You can see at a glance whether risk is going down, and spot new or growing risks, such as the purple layer here.
 
 A common way to score severity is the **expected monetary value (EMV)**: the probability of a risk times the cost of its impact.
-
-</div>
-</div>
+{% </example> %}
 
 ### Risk retrospectives
 
@@ -110,14 +85,12 @@ Hold regular risk retrospectives: reviews of the risk log, including opportuniti
 
 Reviewing alone is not enough.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Update the risk artifacts:** the risk list and the EMV scores.
 2. **Update the backlog** with new features and new risk responses, and rebalance the priorities. See [Backlog Refinement](/practice/backlog-refinement/).
 3. **Update the information radiators,** such as the risk burn-down graph.
 4. **Look at risks in new work.** When the team discusses new work, look not only at its size, but also at the risks it brings.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

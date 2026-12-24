@@ -34,16 +34,11 @@ extra:
 
 Jobs to be Done (JTBD) is an approach to developing products and services that focuses on the needs that make customers buy or use a product. Instead of looking at the features of the product, it looks at what customers are trying to get done when they "hire" a product or service for a task in their lives.
 
-<div class="practice-example">
-<img src="/images/jobs-to-be-done-illustration.webp" alt="A drawn orange drill, a green arrow to a small hole in the wall, and another green arrow to a framed picture hanging on the wall" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Nobody wants a drill
 
 A person may "hire" an electric drill, not because they want a drill, but because they need a hole in the wall to hang a picture. The job to be done is hanging the picture. The drill is just a tool that helps.
-
-</div>
-</div>
+{% </panel> %}
 
 [Tony Ulwick](https://www.linkedin.com/in/tonyulwick/) developed the framework, as part of his Outcome-Driven Innovation method, to help product and service teams understand customers' needs and motivations. Those insights lead to better decisions in design, marketing and product development. Clayton Christensen later made the idea widely known.
 
@@ -55,10 +50,7 @@ A person may "hire" an electric drill, not because they want a drill, but becaus
 - **Better product decisions.** You can prioritise features by how well they help customers get the job done.
 - **Better marketing.** Messages that speak to customers' motivations resonate more, and engage customers more.
 
-<div class="practice-example">
-<img src="/images/jobs-to-be-done-job-story.webp" alt="Three brackets in a row with grey arrows between them: an orange one with a location pin and a timer, a yellow one with a heart, and a teal one with a flag" loading="lazy">
-<div>
-
+{% <example img="/images/jobs-to-be-done-job-story.webp" alt="Three brackets in a row with grey arrows between them: an orange one with a location pin and a timer, a yellow one with a heart, and a teal one with a flag"> %}
 #### Write a job story
 
 A job story captures a job in one sentence: *"When [situation], I want to [motivation], so I can [expected outcome]."*
@@ -68,80 +60,54 @@ A job story captures a job in one sentence: *"When [situation], I want to [motiv
 - **Expected outcome** (the flag): what they will be able to do once the job is done.
 
 For example: *"When I have moved into a new home, I want to hang my pictures quickly, so I can feel at home."*
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/jobs-to-be-done-understand.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Focus</p>
-
+{% <stages> %}
+{% <stage img="/images/jobs-to-be-done-understand.webp" label="1. Focus"> %}
 Customers and their jobs.
-
-</div>
-<div class="practice-stage">
-<img src="/images/jobs-to-be-done-discover.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Discover</p>
-
+{% </stage> %}
+{% <stage img="/images/jobs-to-be-done-discover.webp" label="2. Discover"> %}
 Interview and analyse.
-
-</div>
-<div class="practice-stage">
-<img src="/images/jobs-to-be-done-create.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Create</p>
-
+{% </stage> %}
+{% <stage img="/images/jobs-to-be-done-create.webp" label="3. Create"> %}
 Personas and solutions.
-
-</div>
-<div class="practice-stage">
-<img src="/images/jobs-to-be-done-deliver.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Deliver</p>
-
+{% </stage> %}
+{% <stage img="/images/jobs-to-be-done-deliver.webp" label="4. Deliver"> %}
 Test, iterate, launch.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### 1. Focus on customers and their jobs
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Identify the target customers.** Define the customer segment or market you want to focus on, for example by demographics, attitudes or industry.
 2. **Define the job.** Identify the jobs these customers are trying to get done: the fundamental task or goal they want to achieve. Describe each job in clear, specific terms.
-
-</div>
+{% </steps> %}
 
 ### 2. Discover
 
-<div class="practice-steps" style="--step-start: 2">
-
+{% <steps start={2}> %}
 3. **Interview customers.** Use interviews or surveys to understand the context of the job. Ask open questions about the challenges, frustrations and desired outcomes. Find out what circumstances make customers "hire" a product or service for the job.
 4. **Map the job steps and outcomes.** Break the job into the steps customers take, and identify the outcomes they want. This shows the customer journey, and where customers run into obstacles or inefficiencies.
 5. **Analyse the data.** Look for patterns, themes and insights: common pain points, unmet needs and opportunities.
-
-</div>
+{% </steps> %}
 
 ### 3. Create
 
-<div class="practice-steps" style="--step-start: 5">
-
+{% <steps start={5}> %}
 6. **Create personas.** Base them on the insights: fictional characters that represent the characteristics, goals and challenges of your target customers. Use them to empathise with customers and guide decisions.
 7. **Generate solutions.** Brainstorm solutions or product concepts that address the jobs and needs, with a clear value proposition, and remove the pain points.
-
-</div>
+{% </steps> %}
 
 ### 4. Deliver
 
-<div class="practice-steps" style="--step-start: 7">
-
+{% <steps start={7}> %}
 8. **Prototype and test.** Build prototypes or minimum viable products (MVPs), and test them with real customers to validate your assumptions.
 9. **Iterate and refine.** Improve the product based on customer feedback and market insights, to improve usability and address new needs.
 10. **Launch and monitor.** Launch the product or service, and track usage, satisfaction and outcomes to find opportunities to improve or expand.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

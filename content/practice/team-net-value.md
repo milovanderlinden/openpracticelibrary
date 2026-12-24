@@ -60,39 +60,22 @@ Most team surveys measure happiness. But a happy team can deliver nothing, and a
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/team-net-value-survey.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Survey</p>
-
+{% <stages> %}
+{% <stage img="/images/team-net-value-survey.webp" label="Survey"> %}
 Every member answers anonymously
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-net-value-score.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Score</p>
-
+{% </stage> %}
+{% <stage img="/images/team-net-value-score.webp" label="Score"> %}
 Calculate the Team Net Value
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-net-value-consensus.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Check agreement</p>
-
+{% </stage> %}
+{% <stage img="/images/team-net-value-consensus.webp" label="Check agreement"> %}
 Read every score with its spread
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-net-value-one-thing.webp" alt="" loading="lazy">
-<p class="practice-stage__label">One Big Thing</p>
-
+{% </stage> %}
+{% <stage img="/images/team-net-value-one-thing.webp" label="One Big Thing"> %}
 Pick one focus, act, re-measure
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set up the team.** Name the team, add the members, and give everyone a personal, anonymous link to the survey.
 2. **Run the survey.** Each member answers around 57 questions on a scale from 1 to 5, which takes about 12 minutes. Wait until at least five members have answered, so no one's answers can be identified.
 3. **Score the KPIs.** Each KPI is the average of its questions. Then calculate input, process, output and friction.
@@ -101,13 +84,9 @@ Pick one focus, act, re-measure
 6. **Check agreement.** Plot every KPI in a consensus matrix, by its average score and by how much the answers agree.
 7. **Pick One Big Thing.** Check these in order, and stop at the first one that applies: psychological safety (stop the bleeding), clarity of goals (reset the compass), friction or burnout (cut the fat), hidden disagreement (bridge the gap). If none apply, push for impact. Turn the choice into three concrete actions, each with an owner and a timeframe.
 8. **Debrief and measure again.** Discuss the results with the whole team, work on the One Big Thing, and repeat the survey after about 90 days to compare.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/team-net-value-calculation.webp" alt="Three drawn bars for input, process and output, an arrow to a green value bar with a small orange slice at the top for the friction tax, and an arrow to a slightly lower dark blue bar for the Team Net Value" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-net-value-calculation.webp" alt="Three drawn bars for input, process and output, an arrow to a green value bar with a small orange slice at the top for the friction tax, and an arrow to a slightly lower dark blue bar for the Team Net Value"> %}
 ### The calculation
 
 - **Value** = (average of input, process and output − 1) ÷ 4 × 100
@@ -117,14 +96,9 @@ Pick one focus, act, re-measure
 For example, a team scores 3.8 on input, 3.8 on process and 3.6 on output. That creates 68 value points out of 100. With friction at 2.4 out of 5, the friction tax is 12%, so the Team Net Value is 60.
 
 Friction at 3.0 costs a quarter of the value; at 4.0 it costs more than half.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/team-net-value-consensus-matrix.webp" alt="A drawn consensus matrix with four coloured quadrants and dots for the KPIs: red at the top left, green with a check mark at the top right, grey at the bottom left, and yellow at the bottom right, which holds one red dot" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-net-value-consensus-matrix.webp" alt="A drawn consensus matrix with four coloured quadrants and dots for the KPIs: red at the top left, green with a check mark at the top right, grey at the bottom left, and yellow at the bottom right, which holds one red dot"> %}
 ### The consensus matrix
 
 Plot every KPI by its average score (from left to right) and by how much people agree (from bottom to top):
@@ -133,9 +107,7 @@ Plot every KPI by its average score (from left to right) and by how much people 
 - **High score, low agreement:** a hidden concern, or "silent killer". Some people are fine, others are not.
 - **Low score, high agreement:** a known challenge.
 - **Low score, low agreement:** unclear. Build a shared picture first.
-
-</div>
-</div>
+{% </example> %}
 
 Related practices are [Team Sentiment](/practice/team-sentiment/), [Measuring Psychological Safety](/practice/measuring-psychological-safety/) and the [Westrums Cultural Typology Assessment](/practice/westrums-cultural-typology-assessment/).
 

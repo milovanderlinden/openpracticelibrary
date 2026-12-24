@@ -29,10 +29,7 @@ extra:
 
 Dominating Forces is a facilitated practice that puts goals and strategies next to the reality of culture and execution. You can use it to communicate or validate existing strategies, or to establish new ones, while you take into account what could work against them. It surfaces risks and potential issues for any project, programme or product that follows.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/dominating-forces-canvas.webp" alt="A canvas of four areas. On the left, Goals, with a green flag. An arrow leads to Strategy, with a map. Strategy is linked both ways to Culture, with a group of people, and to Execution, with gears below. Culture and Execution are linked both ways too. Blue and pink sticky notes sit in Strategy, Culture and Execution" loading="lazy">
-<div>
-
+{% <example img="/images/dominating-forces-canvas.webp" alt="A canvas of four areas. On the left, Goals, with a green flag. An arrow leads to Strategy, with a map. Strategy is linked both ways to Culture, with a group of people, and to Execution, with gears below. Culture and Execution are linked both ways too. Blue and pink sticky notes sit in Strategy, Culture and Execution" wide={true}> %}
 #### The canvas
 
 - **Goals:** what are we aiming for?
@@ -41,9 +38,7 @@ Dominating Forces is a facilitated practice that puts goals and strategies next 
 - **Execution:** processes, capabilities, tools and metrics.
 
 On each area the group places **blue notes for challenges** (what challenges do you see when you look at this dimension?) and **pink notes for bright spots** (what bright spots and good things do you see?).
-
-</div>
-</div>
+{% </example> %}
 
 ### Before you start
 
@@ -62,66 +57,39 @@ Dominating Forces builds on goals and strategies. If they're missing, start with
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/dominating-forces-goals.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Agree the goals</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/dominating-forces-goals.webp" label="1 · Agree the goals"> %}
 What are we aiming for?
-
-</div>
-<div class="practice-stage">
-<img src="/images/dominating-forces-strategies.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Strategies</p>
-
+{% </stage> %}
+{% <stage img="/images/dominating-forces-strategies.webp" label="2 · Strategies"> %}
 New, or presented by the experts.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dominating-forces-challenges.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Challenges</p>
-
+{% </stage> %}
+{% <stage img="/images/dominating-forces-challenges.webp" label="3 · Challenges"> %}
 Blue notes, 3 to 7 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dominating-forces-bright.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Bright spots</p>
-
+{% </stage> %}
+{% <stage img="/images/dominating-forces-bright.webp" label="4 · Bright spots"> %}
 Pink notes, if useful.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dominating-forces-mitigate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5 · Plan mitigation</p>
-
+{% </stage> %}
+{% <stage img="/images/dominating-forces-mitigate.webp" label="5 · Plan mitigation"> %}
 Act on the risks found.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Agree the goals.** Write the goal or goals on the canvas.
 2. **Bring in the strategies.** To create new strategies, run a [10 for 10](/practice/10-for-10/) exercise. If strategies already exist, the subject matter experts present them, together with the goals they support.
 3. **Find the challenges.** Once goals and strategies are agreed, the facilitator gives the group 3 to 7 minutes to bring out the challenges in the culture and execution areas, on blue notes.
 4. **Add bright spots, if useful.** Use pink notes for what already works well.
 5. **Plan the mitigation.** Use the challenges to plan risk mitigation strategies before the work starts.
-
-</div>
+{% </steps> %}
 
 ### Example: legacy mindsets
 
-<div class="practice-example practice-example--wide">
-<img src="/images/dominating-forces-mindsets.webp" alt="Four strategic themes as dark blue circles on the outside: people, operational efficiencies, technical debt and financial management. From each, a wide arrow with a list of legacy mindsets points inward at four green goals with ticks in the centre" loading="lazy">
-<div>
-
+{% <example img="/images/dominating-forces-mindsets.webp" alt="Four strategic themes as dark blue circles on the outside: people, operational efficiencies, technical debt and financial management. From each, a wide arrow with a list of legacy mindsets points inward at four green goals with ticks in the centre" wide={true}> %}
 #### Culture works against strategy
 
 A financial services company found that the greatest obstacle in its agile transformation was legacy thinking. It linked four strategic themes (people, operational efficiencies, reducing technical debt, and financial management) to its agile goals, and named the legacy mindsets that stood in between: role identification, hero, waterfall, fatalistic, order taking, component and quick-and-dirty mindsets. That is exactly the kind of culture challenge Dominating Forces brings to the surface.
-
-</div>
-</div>
+{% </example> %}
 
 <p class="practice-credit">The example is redrawn from Figure 2 in <a href="https://agilealliance.org/resources/experience-reports/transforming-mindsets-to-accelerate-an-agile-transformation/">Transforming Mindsets to Accelerate an Agile Transformation</a>, an Agile Alliance experience report.</p>
 

@@ -47,66 +47,42 @@ Because you first look at urgency and value, and then at effort, the result show
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/vue-your-priorities-value.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Value</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/vue-your-priorities-value.webp" label="Value"> %}
 A game changer, a bonus, or meh?
-
-</div>
-<div class="practice-stage">
-<img src="/images/vue-your-priorities-urgency.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Urgency</p>
-
+{% </stage> %}
+{% <stage img="/images/vue-your-priorities-urgency.webp" label="Urgency"> %}
 As soon as possible, soon, or whenever?
-
-</div>
-<div class="practice-stage">
-<img src="/images/vue-your-priorities-effort.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Effort</p>
-
+{% </stage> %}
+{% <stage img="/images/vue-your-priorities-effort.webp" label="Effort"> %}
 A few days, weeks or months?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Make a list.** Write each item on a sticky note.
 2. **Sort by urgency.** Does this need to be done as soon as possible, soon, or whenever?
 3. **Sort by value.** Will this be a game changer, a bonus, or meh?
 4. **Consider the cost of delay.** Discuss how fast each item loses value over time.
 5. **Filter by effort.** Estimate the effort as a duration: a few days, a few weeks or a few months?
 6. **Reveal the CD3.** Divide the cost of delay by the duration (CD3) to see which items to do first. Discuss the result and adjust.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/vue-your-priorities-board-template.webp" alt="John Cutler's VUE board: three rows for value labelled killer, bonus and meh, three blocks for urgency labelled whenever, soon and ASAP, and within each block three columns for effort from one to three months to one to three years, with sticky notes for items" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/vue-your-priorities-board-template.webp" alt="John Cutler's VUE board: three rows for value labelled killer, bonus and meh, three blocks for urgency labelled whenever, soon and ASAP, and within each block three columns for effort from one to three months to one to three years, with sticky notes for items"> %}
 ### The board
 
 The rows show the value of an item, the blocks show its urgency, and the columns within each block show the effort.
 
 Place each item on the board as a team. The conversations about where an item belongs are often as valuable as the final position.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/vue-your-priorities-cd3-board.webp" alt="John Cutler's CD3 board, titled CD3 equals cost of delay divided by duration, with the same grid coloured green for the highest CD3, yellow for medium and red for the lowest, and descriptions of the three urgency bands below it" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/vue-your-priorities-cd3-board.webp" alt="John Cutler's CD3 board, titled CD3 equals cost of delay divided by duration, with the same grid coloured green for the highest CD3, yellow for medium and red for the lowest, and descriptions of the three urgency bands below it"> %}
 ### The CD3 board
 
 When the board is coloured by CD3, the items with the highest value and urgency and the least effort turn green. Those are the ones to do first.
 
 Below the board, the descriptions of the urgency bands help the team agree on what "whenever", "soon" and "as soon as possible" mean in their situation.
-
-</div>
-</div>
+{% </example> %}
 
 Related practices are [Weighted Shortest Job First](/practice/weighted-shortest-job-first/), the [Impact & Effort Prioritization (Matrix)](/practice/impact-effort-prioritization-matrix/) and the [MoSCoW Method](/practice/moscow-method/).
 

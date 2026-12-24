@@ -45,50 +45,31 @@ It is a sibling of the [5 Whys](/practice/five-whys-5-whys/): the 5 Whys looks b
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/seven-so-whats-idea.webp" alt="" loading="lazy">
-<p class="practice-stage__label">State the idea</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/seven-so-whats-idea.webp" label="State the idea"> %}
 Your idea or recommendation.
-
-</div>
-<div class="practice-stage">
-<img src="/images/seven-so-whats-ask.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ask "So what?"</p>
-
+{% </stage> %}
+{% <stage img="/images/seven-so-whats-ask.webp" label=`Ask "So what?"`> %}
 What happens next?
-
-</div>
-<div class="practice-stage">
-<img src="/images/seven-so-whats-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/seven-so-whats-repeat.webp" label="Repeat"> %}
 Seven times, one step deeper each time.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **State your idea** or recommendation.
 2. **Ask the first "So what?"** What is the immediate consequence of this? Write down the answer.
 3. **Ask again, six more times.** Take the last answer and ask "So what?" again. Each round peels back another layer of the idea's impact.
-
-</div>
+{% </steps> %}
 
 By the end, you understand the consequences of your idea much better, which leads to stronger, better-considered decisions.
 
-<div class="practice-example">
-<img src="/images/seven-so-whats-cascade.webp" alt="A drawn template: a green bar at the top with a light bulb for the idea; below it, seven boxes with question marks, each indented one step further than the one above and joined by a line, with a white answer box beside each" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/seven-so-whats-cascade.webp" alt="A drawn template: a green bar at the top with a light bulb for the idea; below it, seven boxes with question marks, each indented one step further than the one above and joined by a line, with a white answer box beside each"> %}
 ### A simple template
 
 Write the idea at the top. Below it, write seven "So what?" boxes, each one step further in, with room for the answer next to each. The answers form a chain from the idea to its far-reaching effects.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="NOokE9zamQY" title="Answer the 7  so whats" /> }}
 

@@ -49,16 +49,11 @@ In mob programming, the whole team comes together to build one feature or piece 
 
 You can also use it as **mob learning**, when you quickly want to share new information that everyone in the team needs.
 
-<div class="practice-example">
-<img src="/images/mob-programming-team.webp" alt="A photo of four developers around a desk with two large monitors full of code and a laptop; one points at the screen while another types" loading="lazy">
-<div>
-
+{% <example img="/images/mob-programming-team.webp" alt="A photo of four developers around a desk with two large monitors full of code and a laptop; one points at the screen while another types"> %}
 #### The whole team, one screen
 
 Everyone looks at the same code, and the team talks through the work together.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -68,74 +63,46 @@ Everyone looks at the same code, and the team talks through the work together.
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/mob-programming-screen.webp" alt="" loading="lazy">
-<p class="practice-stage__label">One screen</p>
-
+{% <stages> %}
+{% <stage img="/images/mob-programming-screen.webp" label="One screen"> %}
 Everyone can see it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mob-programming-driver.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Driver</p>
-
+{% </stage> %}
+{% <stage img="/images/mob-programming-driver.webp" label="Driver"> %}
 At the keyboard.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mob-programming-navigators.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Navigators</p>
-
+{% </stage> %}
+{% <stage img="/images/mob-programming-navigators.webp" label="Navigators"> %}
 Talk it through.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mob-programming-rotate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Rotate</p>
-
+{% </stage> %}
+{% <stage img="/images/mob-programming-rotate.webp" label="Rotate"> %}
 Short turns.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set up one screen.** The easiest way to mob is one laptop connected to a large screen or projector that the whole team can see.
 2. **Choose a driver.** The person at the keyboard and mouse is the **driver**. The others are **navigators**.
 3. **Build it together.** The team implements the feature by talking the development through together; the driver types.
 4. **Rotate.** When you are implementing, rotate the driver role regularly. Short rotations keep everyone focused and every opinion in the mix. For knowledge sharing, rotation isn't necessary.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/mob-programming-roles.webp" alt="A drawn team around a big screen with code: an orange driver at the keyboard in the middle, four navigators around them with speech bubbles, a green arrow passing along the row, and an orange stopwatch" loading="lazy">
-<div>
-
+{% <example img="/images/mob-programming-roles.webp" alt="A drawn team around a big screen with code: an orange driver at the keyboard in the middle, four navigators around them with speech bubbles, a green arrow passing along the row, and an orange stopwatch"> %}
 #### Driver and navigators
 
 The driver (orange) types; the navigators decide together what to type. When the stopwatch runs out, the keyboard passes to the next person.
 
 It's fine to have quiet periods where people think and work. Nobody needs to talk all the time.
-
-</div>
-</div>
+{% </example> %}
 
 ### Remote mobbing
 
-<div class="practice-example">
-<img src="/images/mob-programming-remote.webp" alt="A drawn video call: one large shared screen with code at the top, and six video tiles of team members below it, each with a green camera light" loading="lazy">
-<div>
-
+{% <example img="/images/mob-programming-remote.webp" alt="A drawn video call: one large shared screen with code at the top, and six video tiles of team members below it, each with a green camera light"> %}
 #### Tips for remote mobbing
 
 - **Keep cameras on,** and keep a continuous, open video call, as if you were in the same room. Video tools with breakout rooms make it possible to pair and mob in parallel.
 - **One shared screen.** One facilitator shares the main screen, so everyone sees where the focus is. Tools that show where everyone is on the page help keep the team on the same topic.
 - **Rotate the lead** of the sessions. This keeps the team engaged, reduces passive behaviour, and prevents one person from getting tired.
 - **Use the same tools** for documents and whiteboards, so everyone can join in easily.
-
-</div>
-</div>
+{% </example> %}
 
 ### Mobbing on documents
 

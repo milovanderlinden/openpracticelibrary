@@ -28,18 +28,13 @@ extra:
 
 Evals are systematic methods for measuring the quality of the output of AI systems and large language models (LLMs). They serve the same purpose as [Test Automation](/practice/test-automation/): giving you confidence that your system behaves correctly. But they work in a fundamentally different way.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/evals-confidence.webp" alt="Two cards side by side. On the left, one input with an arrow to one output, and a single large green tick. On the right, four speech bubbles with different answers, and below them a gauge that stands at about 85 percent" loading="lazy">
-<div>
-
+{% <example img="/images/evals-confidence.webp" alt="Two cards side by side. On the left, one input with an arrow to one output, and a single large green tick. On the right, four speech bubbles with different answers, and below them a gauge that stands at about 85 percent" wide={true}> %}
 #### Tests give certainty, evals give confidence
 
 A unit test is binary: the function returns 4 or it doesn't, and you can check that with complete accuracy. AI output is non-deterministic. The same prompt can produce a different response each time, and "correct" is a spectrum, not a yes or no.
 
 No single eval can tell you the system works perfectly. Instead, several evals across different dimensions together build a **level of confidence** in the system's quality. That confidence is measurable, you can track it, and it is enough to make decisions, but it is never 100% certain.
-
-</div>
-</div>
+{% </example> %}
 
 Leaders and stakeholders need to understand this difference. If they expect evals to give the same pass or fail certainty as traditional tests, they end up with false confidence or with needless disappointment. An eval tells you "we are 85% confident the system gives helpful, accurate responses across our test scenarios". That confidence, tracked over time, is what you use to decide whether to ship, roll back or invest more in quality.
 
@@ -47,10 +42,7 @@ Leaders and stakeholders need to understand this difference. If they expect eval
 
 ### What you can evaluate
 
-<div class="practice-example practice-example--wide">
-<img src="/images/evals-scope.webp" alt="A pipeline from left to right: a person, a database, a document, an AI chip and a speech bubble. Below it, three brackets: a short one under the chip only, a longer one from the database to the chip, and a long one under the whole pipeline" loading="lazy">
-<div>
-
+{% <example img="/images/evals-scope.webp" alt="A pipeline from left to right: a person, a database, a document, an AI chip and a speech bubble. Below it, three brackets: a short one under the chip only, a longer one from the database to the chip, and a long one under the whole pipeline" wide={true}> %}
 #### Components, segments and end to end
 
 An AI system is made of many parts, and you can evaluate it at different scopes:
@@ -60,16 +52,11 @@ An AI system is made of many parts, and you can evaluate it at different scopes:
 - **End-to-end evals** measure the whole system as a user experiences it, from input to final output. They are the most realistic, but the hardest to debug, because the failure could be anywhere.
 
 Start narrow and work outwards. Better components make better segments, and better segments make a better end result. When an end-to-end eval shows a regression, the narrower evals help you find where the problem is.
-
-</div>
-</div>
+{% </example> %}
 
 Not all evals are fuzzy. Much of the talk about evals is about subjective judgements, but some evals are fully deterministic. Is a required field present? Is the response valid JSON? Does the summary stay under a token limit? Does any forbidden content appear? These are simple checks, just like traditional tests: they pass or they fail. They are fast, cheap and reliable, and they form the base of the eval pyramid described below.
 
-<div class="practice-example">
-<img src="/images/evals-offline-online.webp" alt="Two cards side by side. On the left, a database with an arrow to a green tick, above a fixed row of coloured cards. On the right, three groups of people above a line chart that starts level and then falls" loading="lazy">
-<div>
-
+{% <example img="/images/evals-offline-online.webp" alt="Two cards side by side. On the left, a database with an arrow to a green tick, above a fixed row of coloured cards. On the right, three groups of people above a line chart that starts level and then falls"> %}
 #### Offline and online evals
 
 **Offline evals** run against a fixed dataset before you deploy. Because the inputs don't change, the results can be repeated and you can compare changes side by side. They give fast iteration and full control, which makes them your main tool for daily development. They may not reflect how real users behave, but they catch regressions before anything reaches users.
@@ -77,9 +64,7 @@ Not all evals are fuzzy. Much of the talk about evals is about subjective judgem
 **Online evals** run against live traffic or real user interactions. They catch drift: quality that slowly gets worse because your fixed dataset no longer matches how people really use the system. They capture real queries, edge cases and usage patterns, but give slower feedback and make it harder to isolate causes.
 
 Teams need both. Offline evals guard deployment; online evals watch production.
-
-</div>
-</div>
+{% </example> %}
 
 Evals and [A/B tests](/practice/split-testing-a-b-testing/) answer different questions. Evals measure quality against a rubric or a reference, and you can run them with no users at all. A/B tests compare two variants by measuring user behaviour at scale, so you need a lot of traffic to reach statistical significance. Low-traffic AI features may never get enough volume for a meaningful A/B test, which makes evals their main quality signal. High-traffic features can and should use both. Evals are also essential for high-risk or regulated use cases, where you need to show quality against specific criteria before users see a change, not after.
 
@@ -95,60 +80,31 @@ Evals and [A/B tests](/practice/split-testing-a-b-testing/) answer different que
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/evals-rubric.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Define good</p>
-
+{% <stages> %}
+{% <stage img="/images/evals-rubric.webp" label="1. Define good"> %}
 With domain experts, write a rubric of 3 to 5 criteria, with examples of good, acceptable and poor output for each.
-
-</div>
-<div class="practice-stage">
-<img src="/images/evals-dataset.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Build a dataset</p>
-
+{% </stage> %}
+{% <stage img="/images/evals-dataset.webp" label="2. Build a dataset"> %}
 Start with 20 to 50 test cases: common scenarios, edge cases, adversarial inputs and past failures.
-
-</div>
-<div class="practice-stage">
-<img src="/images/evals-layers.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Follow the pyramid</p>
-
+{% </stage> %}
+{% <stage img="/images/evals-layers.webp" label="3. Follow the pyramid"> %}
 Build cheap, deterministic checks first, and add model-graded and human evals only where needed.
-
-</div>
-<div class="practice-stage">
-<img src="/images/evals-pipeline.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Automate</p>
-
+{% </stage> %}
+{% <stage img="/images/evals-pipeline.webp" label="4. Automate"> %}
 Run evals locally and in continuous integration. A score below the threshold turns the build red.
-
-</div>
-<div class="practice-stage">
-<img src="/images/evals-monitor.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Monitor production</p>
-
+{% </stage> %}
+{% <stage img="/images/evals-monitor.webp" label="5. Monitor production"> %}
 Run online evals on sampled live traffic to spot drift and regressions.
-
-</div>
-<div class="practice-stage">
-<img src="/images/evals-feedback-step.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Use feedback</p>
-
+{% </stage> %}
+{% <stage img="/images/evals-feedback-step.webp" label="6. Use feedback"> %}
 Turn patterns in user feedback into new eval cases.
-
-</div>
-<div class="practice-stage">
-<img src="/images/evals-trend.webp" alt="" loading="lazy">
-<p class="practice-stage__label">7. Review and iterate</p>
-
+{% </stage> %}
+{% <stage img="/images/evals-trend.webp" label="7. Review and iterate"> %}
 Track scores as trends, share them, and keep the dataset fresh.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define what good looks like.** Work with domain experts to write a rubric with 3 to 5 criteria. For each criterion, write down examples of good, acceptable and poor output. Everything else builds on this rubric. Without it, evals give inconsistent results that you can't reproduce.
 2. **Build a representative dataset.** Start with 20 to 50 test cases that cover common scenarios, edge cases, adversarial inputs and past failures. It is fine to start with synthetic data: examples generated by a model, or real data changed to suit your needs. You don't need production traffic to begin. Grow the dataset over time from production data and [Human-in-the-Loop](/practice/human-in-the-loop/) reviews. A small, carefully chosen dataset is worth more than a large, sloppy one.
 3. **Follow the eval pyramid.** Build cheap, deterministic checks first, and add model-graded and human evals only where they are needed. See the eval pyramid below.
@@ -156,13 +112,9 @@ Track scores as trends, share them, and keep the dataset fresh.
 5. **Monitor production with online evals.** Run evals on a sample of live traffic to detect drift and regressions as they happen. Offline evals check before you deploy; online evals check that things work in the real world. When online scores move away from offline scores, your eval dataset no longer represents how people really use the system.
 6. **Close the loop with user feedback.** Turn patterns in explicit and implicit user feedback into new eval cases. See "From feedback to new evals" below.
 7. **Review, report and iterate.** Track eval scores as trends over time, not as one-off snapshots. Share the results with stakeholders to keep the work visible and trusted. Treat your evals as a living thing: refresh the dataset regularly with new cases from production and user feedback, so it doesn't go stale.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/evals-pyramid.webp" alt="A pyramid in three layers. The wide green base holds a code symbol and a tick, the blue middle layer holds an AI symbol, and the small orange top holds a person. Next to each layer a stack of coins: one coin at the base, three in the middle and five at the top. To the left of the pyramid, separated by a dashed line, an orange shield" loading="lazy">
-<div>
-
+{% <example img="/images/evals-pyramid.webp" alt="A pyramid in three layers. The wide green base holds a code symbol and a tick, the blue middle layer holds an AI symbol, and the small orange top holds a person. Next to each layer a stack of coins: one coin at the base, three in the middle and five at the top. To the left of the pyramid, separated by a dashed line, an orange shield" wide={true}> %}
 #### The eval pyramid
 
 Eval costs can grow quickly, so the order in which you build your evals matters. Like the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), start with many cheap evals at the base and work upwards. Each layer adds nuance, and cost.
@@ -173,22 +125,15 @@ Eval costs can grow quickly, so the order in which you build your evals matters.
 - **Separate track: adversarial evals (red-teaming).** For safety-critical applications, test systematically for jailbreaks, harmful output and policy violations.
 
 Start at the base. Don't pay for model-graded or human evals to catch problems a simple format check would catch for free.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/evals-feedback.webp" alt="A loop of four white circles around an AI chip, joined by a dashed circle with orange arrows going clockwise: a group of users, a thumbs up and a thumbs down, clusters of pink and blue sticky notes, and a database with a green plus" loading="lazy">
-<div>
-
+{% <example img="/images/evals-feedback.webp" alt="A loop of four white circles around an AI chip, joined by a dashed circle with orange arrows going clockwise: a group of users, a thumbs up and a thumbs down, clusters of pink and blue sticky notes, and a database with a green plus"> %}
 #### From feedback to new evals
 
 Use both explicit and implicit feedback as a source of new eval cases. Explicit feedback is a thumbs up or down, a correction, an escalation or a complaint. Implicit feedback is behaviour: users rephrasing a question, abandoning a flow, copying an answer or ignoring it, or asking for a human.
 
 **Group the feedback to find patterns.** A single complaint is noise; a cluster of similar feedback shows a real pattern. When you find one, turn it into a new eval case. Users bring up problems, patterns appear, new evals catch regressions and quality improves.
-
-</div>
-</div>
+{% </example> %}
 
 ### Pitfalls
 

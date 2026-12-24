@@ -44,63 +44,38 @@ Anyone who has facilitated a workshop or training knows how important it is to s
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/ice-breakers-introduce.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Introduce</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/ice-breakers-introduce.webp" label="1. Introduce"> %}
 Name and role.
-
-</div>
-<div class="practice-stage">
-<img src="/images/ice-breakers-activity.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Play</p>
-
+{% </stage> %}
+{% <stage img="/images/ice-breakers-activity.webp" label="2. Play"> %}
 A short, fun activity.
-
-</div>
-<div class="practice-stage">
-<img src="/images/ice-breakers-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Share</p>
-
+{% </stage> %}
+{% <stage img="/images/ice-breakers-share.webp" label="3. Share"> %}
 Everyone tells their story.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Many kinds of activities make good ice breakers. If you know something about your audience, choose one that fits them.
 
 A typical ice breaker starts with everyone introducing themselves, with their name and role. Then the main activity starts. Most ice breakers work both in the room and in remote workshops.
 
-<div class="practice-example">
-<img src="/images/ice-breakers-activities.webp" alt="Four cards: a pink sticky note with a drawn face, an orange animal head, a person in a red cape with a lightning bolt, and a world map with three pins" loading="lazy">
-<div>
-
+{% <example img="/images/ice-breakers-activities.webp" alt="Four cards: a pink sticky note with a drawn face, an orange animal head, a person in a red cape with a lightning bolt, and a world map with three pins"> %}
 #### Four easy ice breakers
 
 - **Agile Faces** (the drawn face): people draw a part of each other's faces while they introduce themselves.
 - **Spirit Animals** (the animal): everyone chooses an animal that represents their mood.
 - **Our Superpowers** (the cape): everyone names the superpower they bring to the group.
 - **World Map** (the map): everyone chooses a favourite place they have been to or want to visit, and tells a story about it.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/ice-breakers-agile-faces.webp" alt="A photo of six sticky notes in pink, red, yellow, green and orange, each with a hand-drawn face and a name" loading="lazy">
-<div>
-
+{% <example img="/images/ice-breakers-agile-faces.webp" alt="A photo of six sticky notes in pink, red, yellow, green and orange, each with a hand-drawn face and a name"> %}
 #### Agile Faces
 
 Each person gets a sticky note with their name on it. The notes are passed around, and each person adds a part of the face (the eyes, the nose, the hair, and so on) while someone introduces themselves. The result is a set of funny portraits, and a great start.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/ice-breakers-world-map.webp" alt="A world map with coloured pins on several continents, and three sticky notes next to some of the pins" loading="lazy">
-<div>
-
+{% <example img="/images/ice-breakers-world-map.webp" alt="A world map with coloured pins on several continents, and three sticky notes next to some of the pins"> %}
 #### World Map
 
 1. Think of a place you have been to, or dream of going to.
@@ -109,9 +84,7 @@ Each person gets a sticky note with their name on it. The notes are passed aroun
 4. Play back: introduce yourself, say what you do in your daily job, and tell the story of your place: a fun memory, or a planned trip.
 
 Nobody is judged on their geography!
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

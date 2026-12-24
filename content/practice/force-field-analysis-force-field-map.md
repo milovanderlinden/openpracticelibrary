@@ -35,16 +35,11 @@ Force Field Analysis is a simple way to weigh the forces for and against a chang
 
 The method comes from the social sciences: [Kurt Lewin](https://en.wikipedia.org/wiki/Kurt_Lewin) developed it. Dave Gray turned it into a map, the Force Field Map, which is an excellent canvas for a conversation with everyone in front of a flipchart or whiteboard.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/force-field.webp" alt="A photo of two whiteboard drawings. On the left, the words goal and change in the middle, with green arrows from the left labelled forces for, and red arrows from the right labelled forces against. On the right, a sailing boat with green arrows pushing it forward and red arrows pushing it back" loading="lazy">
-<div>
-
+{% <example img="/images/force-field.webp" alt="A photo of two whiteboard drawings. On the left, the words goal and change in the middle, with green arrows from the left labelled forces for, and red arrows from the right labelled forces against. On the right, a sailing boat with green arrows pushing it forward and red arrows pushing it back" wide={true}> %}
 #### Forces for and against
 
 Put the change in the middle. The forces that drive the change push from one side, and the forces that hold it back push from the other. The change happens when the driving forces are stronger than the restraining ones. The picture in the middle can be literal or a metaphor, like the boat in this photo.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -55,50 +50,26 @@ Put the change in the middle. The forces that drive the change push from one sid
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/force-field-analysis-force-field-map-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Prepare the map</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/force-field-analysis-force-field-map-prepare.webp" label="1. Prepare the map"> %}
 Draw the change in the middle, with large arrows on both sides.
-
-</div>
-<div class="practice-stage">
-<img src="/images/force-field-analysis-force-field-map-for.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Forces for</p>
-
+{% </stage> %}
+{% <stage img="/images/force-field-analysis-force-field-map-for.webp" label="2. Forces for"> %}
 Everyone silently writes the forces that drive the change.
-
-</div>
-<div class="practice-stage">
-<img src="/images/force-field-analysis-force-field-map-against.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Forces against</p>
-
+{% </stage> %}
+{% <stage img="/images/force-field-analysis-force-field-map-against.webp" label="3. Forces against"> %}
 Everyone silently writes the forces that hold it back.
-
-</div>
-<div class="practice-stage">
-<img src="/images/force-field-analysis-force-field-map-score.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Score</p>
-
+{% </stage> %}
+{% <stage img="/images/force-field-analysis-force-field-map-score.webp" label="4. Score"> %}
 Give each force a strength from 1 (weak) to 5 (strong).
-
-</div>
-<div class="practice-stage">
-<img src="/images/force-field-analysis-force-field-map-cluster.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Cluster and name</p>
-
+{% </stage> %}
+{% <stage img="/images/force-field-analysis-force-field-map-cluster.webp" label="5. Cluster and name"> %}
 Group similar forces and give each group a name in an arrow.
-
-</div>
-<div class="practice-stage">
-<img src="/images/force-field-analysis-force-field-map-balance.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Weigh and discuss</p>
-
+{% </stage> %}
+{% <stage img="/images/force-field-analysis-force-field-map-balance.webp" label="6. Weigh and discuss"> %}
 Add up both sides and discuss what it means for the change.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Before the meeting
 
@@ -108,8 +79,7 @@ Write "forces for change" at the top left and "forces against change" at the top
 
 ### During the meeting
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Introduce the change.** Present it, and explain that the goal is to judge how feasible it is.
 2. **Write the driving forces.** Give everyone 5 to 10 minutes to write, in silence, what drives the change. One idea per sticky note.
 3. **Write the restraining forces.** Give everyone another 5 to 10 minutes to write what holds the change back.
@@ -119,19 +89,13 @@ Write "forces for change" at the top left and "forces against change" at the top
 7. **Do the same for the restraining forces.** Repeat steps 5 and 6 for the notes against the change.
 8. **Add up the scores.** Add them up on each side and write the totals at the bottom of each side.
 9. **Discuss the result.** Summarise the findings with the group, including the totals, and discuss what they mean: should the change go ahead, and which forces can you strengthen or weaken?
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/force-field-analysis-force-field-map-example.webp" alt="A finished force field map. In the middle, a hierarchical organisation chart with an arrow down to a network with a hub. Five green arrows on the left and five red arrows on the right, each with a score shown as one to five filled dots. At the bottom, a long green bar and a shorter red bar for the totals" loading="lazy">
-<div>
-
+{% <example img="/images/force-field-analysis-force-field-map-example.webp" alt="A finished force field map. In the middle, a hierarchical organisation chart with an arrow down to a network with a hub. Five green arrows on the left and five red arrows on the right, each with a score shown as one to five filled dots. At the bottom, a long green bar and a shorter red bar for the totals" wide={true}> %}
 #### A finished map
 
 In this example the change is from a hierarchical organisation to a network around a central hub. Each arrow is a named group of forces with its average score. The totals at the bottom show that the forces for the change are stronger than the forces against it, so the change looks feasible. The strongest forces against it show where to focus.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

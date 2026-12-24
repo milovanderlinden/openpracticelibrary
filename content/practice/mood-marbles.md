@@ -35,10 +35,7 @@ extra:
 
 Mood Marbles is a team culture practice that lets everyone in a group show how they feel at any moment, by putting a coloured sticky note, a "marble", in a jar drawn on a chart. The chart, physical or digital, is open to all team members, and each of them adds one of three colours.
 
-<div class="practice-example">
-<img src="/images/mood-marbles-colours.webp" alt="Three cards, each with a big marble and a face: green with a smile, yellow with a straight mouth, and red with a frown" loading="lazy">
-<div>
-
+{% <example img="/images/mood-marbles-colours.webp" alt="Three cards, each with a big marble and a face: green with a smile, yellow with a straight mouth, and red with a frown"> %}
 #### Three colours
 
 - **Green:** I'm feeling good! Let's keep going!
@@ -46,9 +43,7 @@ Mood Marbles is a team culture practice that lets everyone in a group show how t
 - **Red:** I don't feel comfortable or safe right now.
 
 The marbles are anonymous, and together they show the current state of the team.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -58,46 +53,25 @@ The marbles are anonymous, and together they show the current state of the team.
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/mood-marbles-jar.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Draw a jar</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/mood-marbles-jar.webp" label="Draw a jar"> %}
 On the wall or a whiteboard.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-marbles-colours-stage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Hand out colours</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-marbles-colours-stage.webp" label="Hand out colours"> %}
 Green, yellow, red.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-marbles-anytime.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Any time</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-marbles-anytime.webp" label="Any time"> %}
 Add a marble.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-marbles-watch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Watch</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-marbles-watch.webp" label="Watch"> %}
 Do colours change?
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-marbles-address.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Address</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-marbles-address.webp" label="Address"> %}
 Talk about it.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw a jar.** Find some wall space and hang a large sheet of paper with a big jar drawn on it. Working remotely? Draw the jar on your digital whiteboard.
 2. **Hand out the colours.** Give everyone sticky notes in the three colours: green, yellow and red.
 3. **Invite marbles at any time.** Tell the team that, at any moment, they can put the colour that reflects how they feel in the jar.
@@ -106,19 +80,13 @@ Talk about it.
    - **Ask the room.** Ask whether people are comfortable sharing who added yellow or red, and why, and have the conversation on the spot.
    - **A blind confidence vote.** If the room isn't comfortable talking about it, run a [Confidence Vote](/practice/confidence-voting/) with everyone's heads down and eyes closed, so it stays anonymous. When you know who may feel uncomfortable, set up private conversations to learn more.
    - **A quick retrospective.** Run a short [retrospective](/practice/retrospectives/) to find what may have caused the yellow and red marbles.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/mood-marbles-flipchart.webp" alt="A photo of a flip chart with a hand-drawn jar and handwritten instructions; red, orange and green sticky notes are stacked at the side, and several orange and green notes are in the jar" loading="lazy">
-<div>
-
+{% <example img="/images/mood-marbles-flipchart.webp" alt="A photo of a flip chart with a hand-drawn jar and handwritten instructions; red, orange and green sticky notes are stacked at the side, and several orange and green notes are in the jar"> %}
 #### The jar on a flip chart
 
 The instructions at the top explain the colours, and that the jar is emptied each week. A week label sits on the left, and the stack of sticky notes on the right is ready to use.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="dtcKaVoKj2A" title="Agile Weekly Series: Mood Marbles" /> }}
 

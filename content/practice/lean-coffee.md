@@ -33,16 +33,11 @@ extra:
 
 Lean Coffee is a structured meeting without a set agenda. Participants gather, build an agenda together, and start talking. It is deliberately minimal: the least structure needed for a coherent and productive meeting. Jim Benson and Jeremy Lightsmith started it in Seattle in 2009.
 
-<div class="practice-example">
-<img src="/images/lean-coffee-illustration.webp" alt="A drawn steaming cup of coffee next to a board with three columns, four sticky notes in the first, one in the middle and two in the last, and an orange stopwatch below" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Coffee and a board
 
 All you need is a simple board, sticky notes, a timer and people who want to talk. Coffee is optional.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -59,10 +54,7 @@ All you need is a simple board, sticky notes, a timer and people who want to tal
 - A timer.
 - A wall or table.
 
-<div class="practice-example">
-<img src="/images/lean-coffee-board.webp" alt="A drawn board with three columns. The first holds four sticky notes and three magenta voting dots, the middle one sticky note, and the last three. Orange arrows point from each column to the next, and an orange stopwatch sits in the middle column" loading="lazy">
-<div>
-
+{% <example img="/images/lean-coffee-board.webp" alt="A drawn board with three columns. The first holds four sticky notes and three magenta voting dots, the middle one sticky note, and the last three. Orange arrows point from each column to the next, and an orange stopwatch sits in the middle column"> %}
 #### The board
 
 Set up a personal Kanban board with three columns:
@@ -70,50 +62,27 @@ Set up a personal Kanban board with three columns:
 - **To discuss:** the topics, in order of votes.
 - **Discussing:** the one topic you are talking about now, with the timer running.
 - **Discussed:** the topics you have finished.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/lean-coffee-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Write</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/lean-coffee-write.webp" label="1. Write"> %}
 One topic per note.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-coffee-group.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Group</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-coffee-group.webp" label="2. Group"> %}
 Combine duplicates.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-coffee-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Vote</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-coffee-vote.webp" label="3. Vote"> %}
 Dot vote the topics.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-coffee-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Discuss</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-coffee-discuss.webp" label="4. Discuss"> %}
 Start the timer.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-coffee-thumbs.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Continue?</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-coffee-thumbs.webp" label="5. Continue?"> %}
 Thumbs up, sideways or down.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Write.** Ask each person to write the topics they would like to talk about, one per sticky note. Timebox this to a few minutes, ideally 3–5.
 2. **Group.** Lay out the topics, and group duplicates or similar topics.
 3. **Vote.** Use [Dot Voting](/practice/dot-voting/) to prioritise the topics.
@@ -122,8 +91,7 @@ Thumbs up, sideways or down.
    - **Thumbs up:** keep talking about this topic.
    - **Thumbs sideways:** no strong opinion either way.
    - **Thumbs down:** end the discussion and switch to the next topic.
-
-</div>
+{% </steps> %}
 
 Keep the board up to date. Continue until you run out of time or topics.
 

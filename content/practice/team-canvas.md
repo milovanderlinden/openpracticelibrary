@@ -47,10 +47,7 @@ The Team Canvas was created by Alex Ivanov and Mitya Voloshchuk, inspired by Ale
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/team-canvas-sections.webp" alt="A drawn canvas layout: a top row with sections marked by a person, a target, a gem and a checklist; a middle area with a flag and a speech bubble around a central circle with a heart; and a bottom row with a green up arrow and a red exclamation mark" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-canvas-sections.webp" alt="A drawn canvas layout: a top row with sections marked by a person, a target, a gem and a checklist; a middle area with a flag and a speech bubble around a central circle with a heart; and a bottom row with a green up arrow and a red exclamation mark"> %}
 ### The sections
 
 - **People and roles:** who is on the team, and what are their roles, responsibilities and expertise?
@@ -62,50 +59,27 @@ The Team Canvas was created by Alex Ivanov and Mitya Voloshchuk, inspired by Ale
 - **Rules and activities:** how do we make decisions, resolve conflicts and communicate? Which meetings and rituals do we keep?
 - **Strengths and assets:** what skills and resources do we bring?
 - **Weaknesses and risks:** what could get in our way?
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/team-canvas-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/team-canvas-prepare.webp" label="Prepare"> %}
 Get the canvas
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-canvas-fill.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Fill in</p>
-
+{% </stage> %}
+{% <stage img="/images/team-canvas-fill.webp" label="Fill in"> %}
 Section by section
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-canvas-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Discuss</p>
-
+{% </stage> %}
+{% <stage img="/images/team-canvas-discuss.webp" label="Discuss"> %}
 Everyone contributes
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-canvas-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/team-canvas-review.webp" label="Review"> %}
 Agree together
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-canvas-revisit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Revisit</p>
-
+{% </stage> %}
+{% <stage img="/images/team-canvas-revisit.webp" label="Revisit"> %}
 Keep it current
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Get the canvas.** Print the template large, draw it on a wall, or use a digital template.
 2. **Explain the sections.** Walk the team through the purpose of each section before you start.
 3. **Fill it in.** Work through the sections one at a time. Everyone writes on sticky notes, then puts them on the canvas and reads them aloud.
@@ -113,8 +87,7 @@ Keep it current
 5. **Review and adjust.** Look at the whole canvas together, and adjust it until everyone agrees.
 6. **Save and share.** Keep the completed canvas where the whole team can see it.
 7. **Revisit it.** Check regularly whether the canvas still reflects the team, and update it when roles, goals or other things change.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

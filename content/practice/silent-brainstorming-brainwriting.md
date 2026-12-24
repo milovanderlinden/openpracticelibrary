@@ -48,64 +48,37 @@ In the discovery part of the [Mobius Loop](https://mobiusloop.com/), you want as
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/silent-brainstorming-question.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set the question</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/silent-brainstorming-question.webp" label="Set the question"> %}
 Phrase it with care.
-
-</div>
-<div class="practice-stage">
-<img src="/images/silent-brainstorming-materials.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Hand out notes</p>
-
+{% </stage> %}
+{% <stage img="/images/silent-brainstorming-materials.webp" label="Hand out notes"> %}
 Sticky notes and pens.
-
-</div>
-<div class="practice-stage">
-<img src="/images/silent-brainstorming-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write in silence</p>
-
+{% </stage> %}
+{% <stage img="/images/silent-brainstorming-write.webp" label="Write in silence"> %}
 Against a timer.
-
-</div>
-<div class="practice-stage">
-<img src="/images/silent-brainstorming-quantity.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Go for quantity</p>
-
+{% </stage> %}
+{% <stage img="/images/silent-brainstorming-quantity.webp" label="Go for quantity"> %}
 Wild ideas welcome.
-
-</div>
-<div class="practice-stage">
-<img src="/images/silent-brainstorming-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Put them up</p>
-
+{% </stage> %}
+{% <stage img="/images/silent-brainstorming-share.webp" label="Put them up"> %}
 Where everyone can see them.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set the question.** Write down the problem, challenge or subject you want ideas for. Phrase it carefully: a [How Might We](/practice/hmw/) question helps a lot.
 2. **Hand out materials:** sticky notes and pens, or an online whiteboard.
 3. **Set a timer** and ask everyone to write down their ideas, one per note, without talking.
 4. **Go for quantity, not quality.** Encourage people to write a lot, even ideas that seem impractical. You will build on them later, so variety matters more than polish. Where you can, also invite a diverse group.
 5. **Put the notes up** when the time is up, somewhere everyone can see them, such as a wall or a flip chart.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/silent-brainstorming-next.webp" alt="Drawn sticky notes grouped into three dashed circles, one per colour, with red voting dots above each group: five above the first, two above the second, three above the third; a group of people below discuss them, with speech bubbles" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/silent-brainstorming-next.webp" alt="Drawn sticky notes grouped into three dashed circles, one per colour, with red voting dots above each group: five above the first, two above the second, three above the third; a group of people below discuss them, with speech bubbles"> %}
 ### What comes next
 
 Group similar ideas with [Affinity Mapping](/practice/affinity-mapping/), vote with [Dot Voting](/practice/dot-voting/) to find the most promising ones, and discuss them together. Silent brainstorming is also the first step of other practices, such as [10-for-10](/practice/10-for-10/) and [Retrospectives](/practice/retrospectives/).
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

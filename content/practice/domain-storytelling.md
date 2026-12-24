@@ -43,10 +43,7 @@ Domain Storytelling is a workshop format that helps people understand how other 
 
 The workshop is driven by domain experts. They tell typical examples of how they work: these are the *domain stories*. While they talk, a moderator records each story with a simple pictographic language, so the experts can see straight away whether the moderator has understood them. The moderator guides the experts with questions: *who* does *what*, *with what*, and *why*?
 
-<div class="practice-example practice-example--wide">
-<img src="/images/domain-storytelling-story.webp" alt="A domain story drawn in pictograms. On the left a customer, in the middle a cashier, on the right a laptop for the ticket system. Speech bubbles, two documents for the screen plan and an information sign for the reservation number lie between them, linked by arrows. Orange markers on the arrows show the order of the sentences" loading="lazy">
-<div>
-
+{% <example img="/images/domain-storytelling-story.webp" alt="A domain story drawn in pictograms. On the left a customer, in the middle a cashier, on the right a laptop for the ticket system. Speech bubbles, two documents for the screen plan and an information sign for the reservation number lie between them, linked by arrows. Orange markers on the arrows show the order of the sentences" wide={true}> %}
 #### A domain story: booking cinema tickets
 
 1. The customer asks the cashier for a reservation: movie, time and number of seats.
@@ -58,9 +55,7 @@ The workshop is driven by domain experts. They tell typical examples of how they
 7. The cashier tells the customer the reservation number.
 
 People and systems are *actors*. The speech bubbles, documents and the information sign are *work objects*. Each arrow is an *activity*, and the orange markers give the order of the sentences.
-
-</div>
-</div>
+{% </example> %}
 
 A domain story covers *one concrete example*. It shows what *actually* happens, rather than everything that could *possibly* happen. After a few stories, the participants can talk about the people, activities, tools, work objects and events in the domain. The conversation that starts with Domain Storytelling often continues with [user story mapping](/practice/user-story-mapping/), [example mapping](/practice/example-mapping/) or [event storming](/practice/event-storming/).
 
@@ -74,53 +69,31 @@ A domain story covers *one concrete example*. It shows what *actually* happens, 
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/domain-storytelling-example.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Pick an example</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/domain-storytelling-example.webp" label="1 · Pick an example"> %}
 One concrete, typical case.
-
-</div>
-<div class="practice-stage">
-<img src="/images/domain-storytelling-questions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Ask</p>
-
+{% </stage> %}
+{% <stage img="/images/domain-storytelling-questions.webp" label="2 · Ask"> %}
 Who does what, with what, why?
-
-</div>
-<div class="practice-stage">
-<img src="/images/domain-storytelling-draw.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Draw while listening</p>
-
+{% </stage> %}
+{% <stage img="/images/domain-storytelling-draw.webp" label="3 · Draw while listening"> %}
 One sentence at a time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/domain-storytelling-check.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Check</p>
-
+{% </stage> %}
+{% <stage img="/images/domain-storytelling-check.webp" label="4 · Check"> %}
 The experts confirm the story.
-
-</div>
-<div class="practice-stage">
-<img src="/images/domain-storytelling-next.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5 · Continue</p>
-
+{% </stage> %}
+{% <stage img="/images/domain-storytelling-next.webp" label="5 · Continue"> %}
 Use it in the next practice.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Pick a concrete example.** Ask the domain experts for a typical case of their work, not for every variation. Each story takes 10 to 30 minutes.
 2. **Ask who does what, with what, and why.** The moderator guides the experts through the story, one step at a time.
 3. **Draw while listening.** Record each sentence as actor, activity and work object, and number the sentences in order.
 4. **Check with the experts.** Because they see the picture grow, the experts correct misunderstandings straight away. Retell the finished story from the picture to confirm it.
 5. **Tell the next story, and continue.** After a few stories, use what you learned in requirements, user stories, or the design of services and bounded contexts.
-
-</div>
+{% </steps> %}
 
 ### Adapt it to your purpose
 

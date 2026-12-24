@@ -49,83 +49,50 @@ Stakeholder Mapping helps you identify:
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/stakeholder-mapping-circles.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Circles</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/stakeholder-mapping-circles.webp" label="Circles"> %}
 Three rings
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholder-mapping-primary.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Primary</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholder-mapping-primary.webp" label="Primary"> %}
 One person
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholder-mapping-secondary.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Secondary</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholder-mapping-secondary.webp" label="Secondary"> %}
 Direct contacts
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw the circles.** Draw three concentric circles. Label the inner one "primary stakeholder", the middle one "secondary stakeholders" and the outer one "other stakeholders".
 2. **Name the primary stakeholder.** Put one sticky note in the centre for the primary stakeholder. This may be the end user, or someone you target directly. Be as specific as you can: avoid generic words like "customer" or "user".
 3. **Add the secondary stakeholders.** Who does the primary stakeholder deal with when using your product or working with your business? A salesperson, an online chat agent or an agency, for example. Draw a line from the primary stakeholder to each of them.
+{% </steps> %}
 
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/stakeholder-mapping-others.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Others</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/stakeholder-mapping-others.webp" label="Others"> %}
 Behind the scenes
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholder-mapping-focus.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Focus</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholder-mapping-focus.webp" label="Focus"> %}
 Circle it
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholder-mapping-display.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Display</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholder-mapping-display.webp" label="Display"> %}
 Keep it current
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 3">
-
+{% <steps start={3}> %}
 4. **Add the other stakeholders.** Who do the secondary stakeholders deal with? A loan officer, an actuary or an internal decision-maker, for example. Draw lines to show these interactions.
 5. **Choose your focus.** Look at the connections and pick the interaction you want to design for, then draw a circle around it.
 6. **Display it.** Hang the map where the team, department or organization can always see it. It is not a static document but a status board, so update it regularly.
 7. **Explore motivations.** Next, create [Motivation Maps](/practice/motivation-mapping/) for the stakeholders in the interactions you chose.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/stakeholder-mapping-example.webp" alt="A drawn stakeholder map: a traveller with a suitcase in the centre, linked to a phone, a chat bubble, an office building and a social network on the middle ring; these link to documents, a chart and a bell on the outer ring; a red loop circles the link between the traveller and the phone" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/stakeholder-mapping-example.webp" alt="A drawn stakeholder map: a traveller with a suitcase in the centre, linked to a phone, a chat bubble, an office building and a social network on the middle ring; these link to documents, a chart and a bell on the outer ring; a red loop circles the link between the traveller and the phone"> %}
 ### Example: travel insurance
 
 The primary stakeholder is a traveller. They deal with the customer service team, live chat, an agency and social media. Behind those are the claims team, the sales team, the policies team and the marketing team.
 
 The team chose to focus on the traveller calling customer service, and on how customer service then works with the claims team.
-
-</div>
-</div>
+{% </example> %}
 
 ### Choosing a focus
 

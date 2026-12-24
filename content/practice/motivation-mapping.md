@@ -35,10 +35,7 @@ Motivation Mapping is an exercise to understand the motivation of your own organ
 
 *Attribution: this practice comes from Gabrielle Benefield's Mobius Navigator Toolkit.*
 
-<div class="practice-example">
-<img src="/images/motivation-mapping-canvas.webp" alt="An empty drawn canvas: two sections on top with a person and a globe, and three sections below with a heart, a target and a wall" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/motivation-mapping-canvas.webp" alt="An empty drawn canvas: two sections on top with a person and a globe, and three sections below with a heart, a target and a wall"> %}
 #### The canvas
 
 - **Persona** (person, top left): who is the map for? Your own organization, a specific target customer, or a corporate client.
@@ -46,9 +43,7 @@ Motivation Mapping is an exercise to understand the motivation of your own organ
 - **Outcomes** (target, bottom middle): what goals does the persona have? What state would tell them they have reached them?
 - **Motivations** (heart, bottom left): why did they set these outcomes? Why are they pursuing these goals?
 - **Obstacles** (wall, bottom right): what stops them from making progress? What are the impediments?
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -58,46 +53,25 @@ Motivation Mapping is an exercise to understand the motivation of your own organ
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/motivation-mapping-persona.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Persona</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/motivation-mapping-persona.webp" label="Persona"> %}
 Who is it for?
-
-</div>
-<div class="practice-stage">
-<img src="/images/motivation-mapping-context.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Context</p>
-
+{% </stage> %}
+{% <stage img="/images/motivation-mapping-context.webp" label="Context"> %}
 Their environment.
-
-</div>
-<div class="practice-stage">
-<img src="/images/motivation-mapping-outcomes.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Outcomes</p>
-
+{% </stage> %}
+{% <stage img="/images/motivation-mapping-outcomes.webp" label="Outcomes"> %}
 What they want to achieve.
-
-</div>
-<div class="practice-stage">
-<img src="/images/motivation-mapping-motivations.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Motivations</p>
-
+{% </stage> %}
+{% <stage img="/images/motivation-mapping-motivations.webp" label="Motivations"> %}
 Why they want it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/motivation-mapping-obstacles.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Obstacles</p>
-
+{% </stage> %}
+{% <stage img="/images/motivation-mapping-obstacles.webp" label="Obstacles"> %}
 What is in the way.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw the canvas.** Divide a canvas into five sections: two on top, three below, as in the panel above.
 2. **Gather the group.** Bring the team, department, business unit or organization together in one place.
 3. **Start with the persona** (top left): who the map is for. For a specific customer, narrow the persona down, and don't forget to give them a name!
@@ -106,19 +80,13 @@ What is in the way.
 6. **Find the motivations** (bottom left). For each outcome, write at least one motivation: why does the persona want it?
 7. **Name the obstacles** (bottom right). For each outcome, write what stops the persona from reaching it.
 8. **Keep it visible.** Hang the finished map where the group can see it at all times. It's not a static document but a status board of the current state: update it regularly.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/motivationmapexample.webp" alt="A photo of a filled-in Motivation Map for a pet insurance provider, with sticky notes in each section and lines linking the outcomes to their motivations and to their obstacles, a section labelled Barriers in this photo" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/motivationmapexample.webp" alt="A photo of a filled-in Motivation Map for a pet insurance provider, with sticky notes in each section and lines linking the outcomes to their motivations and to their obstacles, a section labelled Barriers in this photo"> %}
 #### An example: a pet insurance provider
 
 The persona is a new pet insurance provider. Each outcome in the middle is linked by a line to the motivations behind it on the left, and to the obstacles on the right. In this photo the obstacles section is labelled "Barriers".
-
-</div>
-</div>
+{% </example> %}
 
 **Start with your own organization.** Make a Motivation Map for your own organization first, then one for the customer or other business clients. Then make sure the customer's outcomes link to your own outcomes.
 

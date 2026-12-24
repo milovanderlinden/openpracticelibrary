@@ -62,10 +62,7 @@ At the end of an event storm you have:
   - a first list of [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html): groups of objects that belong together and change together.
 - A physical model on the wall, which you can then transfer to a digital format.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/event-storming-key.webp" alt="Eight sticky notes, each with a white symbol: an orange note with a lightning bolt, a blue note with an exclamation mark, a small yellow note with a person, a wide yellow note with a box, a purple note with a gear, a green note with a screen, a wide pink note with a plug, and a magenta note turned on its corner with a question mark" loading="lazy">
-<div>
-
+{% <example img="/images/event-storming-key.webp" alt="Eight sticky notes, each with a white symbol: an orange note with a lightning bolt, a blue note with an exclamation mark, a small yellow note with a person, a wide yellow note with a box, a purple note with a gear, a green note with a screen, a wide pink note with a plug, and a magenta note turned on its corner with a question mark" wide={true}> %}
 #### The colours
 
 Each kind of sticky note has its own colour:
@@ -78,20 +75,13 @@ Each kind of sticky note has its own colour:
 - **Read models** (green): the information someone needs to make a decision.
 - **External systems** (large pink): services outside your own system, such as a payment provider.
 - **Hot spots** (magenta, turned on the corner): questions, pain points, assumptions and disagreements.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/eventstorm-key.webp" alt="A photo of four hand-made posters on a wall that explain the key of an event storm: questions, commands, actors, events, external systems and read models, each with sticky notes in its colour" loading="lazy">
-<div>
-
+{% <example img="/images/eventstorm-key.webp" alt="A photo of four hand-made posters on a wall that explain the key of an event storm: questions, commands, actors, events, external systems and read models, each with sticky notes in its colour"> %}
 #### Put the key on the wall
 
 Hang a key next to the wall, like these hand-made posters, so everyone can see what each colour means while they work.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -105,70 +95,40 @@ Hang a key next to the wall, like these hand-made posters, so everyone can see w
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/event-storming-explore.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explore</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/event-storming-explore.webp" label="Explore"> %}
 Everyone writes the events they know on orange notes and puts them on the wall.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-timeline.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Timeline</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-timeline.webp" label="Timeline"> %}
 Put the events in order and remove duplicates. Start with the happy path.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-hotspots.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Hot spots</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-hotspots.webp" label="Hot spots"> %}
 Mark questions, problems and disagreements with a hot spot.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-commands.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Commands and actors</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-commands.webp" label="Commands and actors"> %}
 Add who does what to cause each event, and the data they need.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-aggregates.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Aggregates</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-aggregates.webp" label="Aggregates"> %}
 Group what belongs together, and draw the boundaries.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Map the business process.** The business team maps out the business process from the user's point of view. Start with the "happy scenario", where the user reaches their goal. For example: a student buys movie tickets online.
 2. **Name the data.** The business team also names the data needed for the process to succeed, such as the movie name, the session time and the student discount.
 3. **Bring in IT.** Once the business process is clear, the IT team joins in and adds events, data and user interfaces. This builds a shared understanding of what is needed.
 4. **Find the services.** The architect groups objects that belong together, to find the services to build.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/eventstorm.webp" alt="A photo of a long black wall, covered from end to end with hundreds of orange, yellow, blue, pink and white sticky notes in rows, with chalk lines between groups. A man stands at the right end of the wall" loading="lazy">
-<div>
-
+{% <example img="/images/eventstorm.webp" alt="A photo of a long black wall, covered from end to end with hundreds of orange, yellow, blue, pink and white sticky notes in rows, with chalk lines between groups. A man stands at the right end of the wall" wide={true}> %}
 #### A real event storm
 
 A finished event storm can cover a whole wall. The orange events run in a line from left to right, with commands, actors, data and hot spots around them, and chalk lines around the groups that belong together.
-
-</div>
-</div>
+{% </example> %}
 
 ### What you need
 
-<div class="practice-example">
-<img src="/images/event-storming-materials.webp" alt="A roll of paper being unrolled, two wide sticky notes in orange and blue, four small square sticky notes in yellow, purple, green and magenta, and three markers" loading="lazy">
-<div>
-
+{% <example img="/images/event-storming-materials.webp" alt="A roll of paper being unrolled, two wide sticky notes in orange and blue, four small square sticky notes in yellow, purple, green and magenta, and three markers"> %}
 #### Materials
 
 - A roll of drawing paper for the wall. Sticky notes tend to fall off walls otherwise.
@@ -176,16 +136,11 @@ A finished event storm can cover a whole wall. The orange events run in a line f
 - Small square sticky notes (for example 7.5 × 7.5 cm) in 4 colours.
 - Permanent markers for the sticky notes.
 - Whiteboard markers for a whiteboard roll, or charcoal pencils for drawing paper, to add lines, arrows and notes.
-
-</div>
-</div>
+{% </example> %}
 
 ### Running it remotely
 
-<div class="practice-example">
-<img src="/images/event-storming-remote.webp" alt="A laptop showing an online board with orange, blue, yellow and green sticky notes, and two small video tiles of participants" loading="lazy">
-<div>
-
+{% <example img="/images/event-storming-remote.webp" alt="A laptop showing an online board with orange, blue, yellow and green sticky notes, and two small video tiles of participants"> %}
 #### Tips for remote sessions
 
 - You still need the right people from different areas, but keep the group small: too many people makes it hard for everyone to contribute.
@@ -199,9 +154,7 @@ A finished event storm can cover a whole wall. The orange events run in a line f
 - Ideally everyone works on the board. If the technique and the tool are both new, let the facilitators move the notes at first.
 - Walk through the event storm, forwards and backwards, more often than you would in a room.
 - For a large event storm, split into groups that each work on a part, and come together regularly to share progress and swap areas.
-
-</div>
-</div>
+{% </example> %}
 
 Want to run it remotely? Here is a [Mural template](https://app.mural.co/template/5cf73c69-1709-4c8f-b2d4-d9dcc7142694/f1708695-c17b-4f38-a301-fcb25da81afa) to jump-start your session. For more help, see the [remote facilitation tips](/blog/facilitation-tips-for-remote-sessions/).
 

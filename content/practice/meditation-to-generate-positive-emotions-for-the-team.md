@@ -32,16 +32,11 @@ extra:
 
 This practice is a 10-minute meditation based on the Buddhist practice of Metta Bhavana (loving-kindness). It can help to develop an empathetic mindset towards team members, calm thoughts, stimulate positive emotions, reduce stress and relieve anxiety. The most common form has five stages, each lasting about 2 minutes for a beginner.
 
-<div class="practice-example">
-<img src="/images/meditation-jpg.webp" alt="A photo of a woman meditating at her desk with her eyes closed and her hands resting on her knees, next to a laptop and a notebook" loading="lazy">
-<div>
-
+{% <example img="/images/meditation-jpg.webp" alt="A photo of a woman meditating at her desk with her eyes closed and her hands resting on her knees, next to a laptop and a notebook"> %}
 #### Ten minutes before the retrospective
 
 A short meditation before a retrospective helps people arrive calm, receptive and empathetic.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -51,48 +46,27 @@ Do this practice before the start of a [retrospective](/practice/retrospectives/
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/meditation-self.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Self</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/meditation-self.webp" label="1. Self"> %}
 Kindness to yourself.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-friend.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Friend</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-friend.webp" label="2. Friend"> %}
 Who you get along with best.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-neutral.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Neutral person</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-neutral.webp" label="3. Neutral person"> %}
 No strong feelings either way.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-difficult.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Difficult person</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-difficult.webp" label="4. Difficult person"> %}
 Someone hard to work with.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-everyone.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Everyone</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-everyone.webp" label="5. Everyone"> %}
 The whole team.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Invite the team.** Invite the group to a 10-minute meditation to generate positive emotions for the team.
 2. **Explain the five stages.** The meditation has five stages of 2 minutes each: self, friend, neutral person, difficult person, and everyone in the team.
 3. **Choose three people.** Choose the people for the stages before you begin, so minds don't wander during the meditation. Ask participants to think of three team members, see the panel below.
@@ -103,26 +77,19 @@ The whole team.
    - **Body sensations** that go with loving-kindness, such as openness, warmth and relaxation.
 5. **Get comfortable.** Make sure everyone is seated comfortably.
 6. **Set a timer.** Set a timer for 2 minutes and repeat it five times. A meditation app with programmable meditation bells, such as Insight Timer, works well.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/meditation-choose.webp" alt="A drawn person sits cross-legged under a thought bubble with three colleagues in it: a green one with a pink heart, a grey one with a grey dot, and an orange one with a grey cloud" loading="lazy">
-<div>
-
+{% <example img="/images/meditation-choose.webp" alt="A drawn person sits cross-legged under a thought bubble with three colleagues in it: a green one with a pink heart, a grey one with a grey dot, and an orange one with a grey cloud"> %}
 #### The three people
 
 - **A friend** (green): the team member they get along with best. It can be someone they consider a friend.
 - **A neutral person** (grey): someone they have some contact with, but no particular feelings of like or dislike for. It may be the person they have the least contact with on the team.
 - **A difficult person** (orange): the team member they like least, someone they may have had a problem or disagreement with, or who can be difficult to work with. Wishing someone well does not mean approving of everything they do.
-
-</div>
-</div>
+{% </example> %}
 
 ### Guide the meditation
 
-<div class="practice-steps" style="--step-start: 6">
-
+{% <steps start={6}> %}
 7. **Breathe.** Ask participants to close their eyes and focus on their breath: in slowly through the nose, and out slowly through the mouth.
 8. **Begin.** Guide the meditation. Here is an example:
 
@@ -134,8 +101,7 @@ The whole team.
    - ***Everyone.** First spread your well-wishing equally across all four people so far: yourself, your friend, the neutral person and the difficult person. Then gradually extend it to all members of the team. Feel waves of loving-kindness spreading from your heart to the team: may we be happy, may we be well.*
 9. **Close.** *Gradually relax out of the meditation, bring the practice to an end, and slowly open your eyes.*
 10. **Carry on.** When the 10 minutes are over, carry on with your sprint events.
-
-</div>
+{% </steps> %}
 
 ### Variations
 
@@ -144,16 +110,11 @@ The whole team.
 
 ### Remote meditation
 
-<div class="practice-example">
-<img src="/images/virtual-meditation.webp" alt="A screenshot of a video call with four participants sitting quietly in front of their cameras during a guided meditation" loading="lazy">
-<div>
-
+{% <example img="/images/virtual-meditation.webp" alt="A screenshot of a video call with four participants sitting quietly in front of their cameras during a guided meditation"> %}
 #### It works remotely too
 
 This works well remotely. Make sure all microphones are muted, and ask participants to move to a quiet room and close the door.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

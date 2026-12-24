@@ -33,33 +33,23 @@ extra:
 
 MBO stands for Management by Objective. MBOs aim to boost employee commitment and increase productivity through clarity and shared understanding.
 
-<div class="practice-example">
-<img src="/images/mbos-illustration.webp" alt="A large red target on the left branches out into three smaller targets, each with a person next to it" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### From company objectives to individual objectives
 
 - **Leaders define company objectives** for a cycle, typically 12 months, and share them widely.
 - **Leaders then set individual objectives,** privately.
 - **Employees have autonomy** in how they achieve them.
 - **100% achievement is expected,** and it is linked to compensation.
+{% </panel> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/mbos-examples.webp" alt="Four cards, each with a green arrow pointing up: a rising line chart, a thumbs up, a smiling face, and an office building with a person" loading="lazy">
-<div>
-
+{% <example img="/images/mbos-examples.webp" alt="Four cards, each with a green arrow pointing up: a rising line chart, a thumbs up, a smiling face, and an office building with a person"> %}
 #### Examples
 
 - **Sales:** increase the average sale to $10,000.
 - **Marketing:** increase social media likes by 40%.
 - **Customer service:** increase customer satisfaction by 30%.
 - **Human resources:** improve the retention rate by 15%.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -76,45 +66,27 @@ To compare MBOs with a framework that separates goals from compensation, see [Ob
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/mbos-company.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Company objectives</p>
-
+{% <stages> %}
+{% <stage img="/images/mbos-company.webp" label="Company objectives"> %}
 Shared widely.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mbos-individual.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Individual objectives</p>
-
+{% </stage> %}
+{% <stage img="/images/mbos-individual.webp" label="Individual objectives"> %}
 Set privately.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mbos-autonomy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Autonomy</p>
-
+{% </stage> %}
+{% <stage img="/images/mbos-autonomy.webp" label="Autonomy"> %}
 Your own way there.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mbos-reward.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Achieve</p>
-
+{% </stage> %}
+{% <stage img="/images/mbos-reward.webp" label="Achieve"> %}
 Linked to compensation.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define company objectives.** The leadership team defines the company objectives for a cycle, typically 12 months, and shares them widely throughout the organization.
 2. **Set individual objectives.** Leaders at team level then set individual objectives with each employee, privately.
 3. **Give autonomy.** Employees decide for themselves how they will achieve their objectives.
 4. **Assess achievement.** At the end of the cycle, achievement is assessed. Full achievement is expected, and it is linked to compensation.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

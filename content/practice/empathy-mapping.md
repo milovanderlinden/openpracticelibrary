@@ -46,10 +46,7 @@ An empathy map is a collaborative tool to gain insight into people: customers, u
 
 The Empathy Map was created by Dave Gray of [XPLANE](https://www.xplane.com/).
 
-<div class="practice-example practice-example--wide">
-<img src="/images/empathy-mapping-canvas.webp" alt="The Empathy Map Canvas redrawn: a rectangle divided by diagonal lines, with a large head in profile in the middle. In the grey top band, a person for who we empathise with, and a flag for what they need to do. Around the head: an eye for what they see, a speech bubble for what they say, a hand for what they do, and an ear for what they hear. Inside the head, a lightning bolt for pains and a star for gains" loading="lazy">
-<div>
-
+{% <example img="/images/empathy-mapping-canvas.webp" alt="The Empathy Map Canvas redrawn: a rectangle divided by diagonal lines, with a large head in profile in the middle. In the grey top band, a person for who we empathise with, and a flag for what they need to do. Around the head: an eye for what they see, a speech bubble for what they say, a hand for what they do, and an ear for what they hear. Inside the head, a lightning bolt for pains and a star for gains" wide={true}> %}
 #### The Empathy Map Canvas
 
 Fill in the canvas in this order:
@@ -61,9 +58,7 @@ Fill in the canvas in this order:
 5. **What do they do?** Today, in the behaviour we observed, and in what we can imagine them doing.
 6. **What do they hear?** From others, friends and colleagues, and second-hand.
 7. **What do they think and feel?** Their *pains*: fears, frustrations and anxieties. Their *gains*: wants, needs, hopes and dreams. And what other thoughts and feelings might drive their behaviour?
-
-</div>
-</div>
+{% </example> %}
 
 <p class="practice-credit">The canvas is redrawn from the <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> by Dave Gray, XPLANE (2017), where you can download the original.</p>
 
@@ -92,77 +87,45 @@ Use it whenever you need new understanding of the people who affect the growth o
 
 Prepare the team: this activity is about gaining empathy for the person the team is solving a problem for. Everyone is there to step into that person's shoes.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/empathy-mapping-paper.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Go big</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/empathy-mapping-paper.webp" label="Go big"> %}
 Large paper or a whiteboard.
-
-</div>
-<div class="practice-stage">
-<img src="/images/empathy-mapping-notes.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Sticky notes</p>
-
+{% </stage> %}
+{% <stage img="/images/empathy-mapping-notes.webp" label="Sticky notes"> %}
 Everyone writes their assumptions.
-
-</div>
-<div class="practice-stage">
-<img src="/images/empathy-mapping-colours.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Colours</p>
-
+{% </stage> %}
+{% <stage img="/images/empathy-mapping-colours.webp" label="Colours"> %}
 Different colours for different ideas.
-
-</div>
-<div class="practice-stage">
-<img src="/images/empathy-mapping-face.webp" alt="" loading="lazy">
-<p class="practice-stage__label">A face</p>
-
+{% </stage> %}
+{% <stage img="/images/empathy-mapping-face.webp" label="A face"> %}
 Drawn to fit the pain points.
-
-</div>
-<div class="practice-stage">
-<img src="/images/empathy-mapping-name.webp" alt="" loading="lazy">
-<p class="practice-stage__label">A name</p>
-
+{% </stage> %}
+{% <stage img="/images/empathy-mapping-name.webp" label="A name"> %}
 It makes the human connection.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. For an immersive activity, draw the map on large craft paper or a whiteboard.
 2. Have everyone write on sticky notes to build up their assumptions on the map. If you use it to collect feedback from an interview, do the same.
 3. Use different colours of sticky notes for different ideas from the team.
 4. Draw a face in the middle of the map. Its expression should reflect the pain points.
 5. Give your empathy map a name. As with a persona, a name makes it easier to make a human connection.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/empathymap-brainstorm.webp" alt="A photo of an empathy map on a large sheet of paper, covered in colourful sticky notes. In the middle, a drawn face with blue hair, named Ada. The sections are labelled tasks, feelings, influences, pain points and overall goal" loading="lazy">
-<div>
-
+{% <example img="/images/empathymap-brainstorm.webp" alt="A photo of an empathy map on a large sheet of paper, covered in colourful sticky notes. In the middle, a drawn face with blue hair, named Ada. The sections are labelled tasks, feelings, influences, pain points and overall goal" wide={true}> %}
 #### Example: Ada books meeting rooms
 
 A team mapped Ada, who books meeting rooms for her boss and for large meetings. Her **tasks** include seeing all open rooms, viewing everyone's schedules and booking up to 30 days ahead. Her **feelings**: she wants ease of use, feels successful when she gets the room, and annoyed or stressed when her booking gets bumped. Her **influences**: emails about desired times, her workload, and her slow internet when she works from home. Her **pain points**: the current system is hard to use, there is no user manual, and she wants to know when she gets bumped. Her **overall goal**: an easy scheduling system to organise meetings and events for many people.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left" loading="lazy">
-<div>
-
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left"> %}
 #### A printable empathy map
 
 When you observe people at work, use this empathy map from the [AEIOU Observation Framework](/practice/aeiou-observation-framework/). It puts the person in the middle, with what you observe around them (environment, activities, interactions, objects and users) and room for their pains and goal. For the classic canvas with see, hear, say, do, think and feel, download Dave Gray's [Empathy Map Canvas](https://gamestorming.com/empathy-map/).
 
 <p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Download the empathy map for printing <span>PDF · black and white · A4 landscape</span></a></p>
-
-</div>
-</div>
+{% </example> %}
 
 ## Media
 

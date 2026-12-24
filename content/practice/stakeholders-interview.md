@@ -52,58 +52,35 @@ A stakeholder interview is a one-to-one conversation to understand what a stakeh
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/stakeholders-interview-lenses.webp" alt="A drawn flow: three round icons, a person, a bar chart and a gear, flow into two people talking, with a speech bubble holding a question mark; an arrow leads on to a cluster of sticky notes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/stakeholders-interview-lenses.webp" alt="A drawn flow: three round icons, a person, a bar chart and a gear, flow into two people talking, with a speech bubble holding a question mark; an arrow leads on to a cluster of sticky notes"> %}
 ### Three lenses
 
 Use the interview to learn about **user needs**, **business goals** and **technical limitations**. Afterwards, turn what you heard into insights with [Empathy Mapping](/practice/empathy-mapping/), [Affinity Mapping](/practice/affinity-mapping/), an [Emotional Journey](/practice/emotional-journey/) or a [Proto-Persona](/practice/proto-persona/).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/stakeholders-interview-outcome.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Outcome</p>
-
+{% <stages> %}
+{% <stage img="/images/stakeholders-interview-outcome.webp" label="Outcome"> %}
 The big why
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholders-interview-map.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Map</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholders-interview-map.webp" label="Map"> %}
 Who to talk to
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholders-interview-questions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Questions</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholders-interview-questions.webp" label="Questions"> %}
 Open-ended
-
-</div>
-<div class="practice-stage">
-<img src="/images/stakeholders-interview-logistics.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Logistics</p>
-
+{% </stage> %}
+{% <stage img="/images/stakeholders-interview-logistics.webp" label="Logistics"> %}
 When and where
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Agree on the outcome.** Align with the product owner on the purpose of the interviews. Understand the big *why*.
 2. **Find the right stakeholders.** Finding the relevant people is key. Run a [Stakeholder Mapping](/practice/stakeholder-mapping/) workshop to understand their roles, and how they affect the project.
 3. **Prepare your questions.** Write them together and group them by the areas you want to explore, for example with [Affinity Mapping](/practice/affinity-mapping/).
 4. **Sort out the logistics.** Agree on a date, a time and a setting: face to face, or a video call with tools that work for both sides.
 5. **Hold the interview.** Keep it under 45 to 60 minutes. Ask open questions, listen, and take notes.
 6. **Make sense of it.** Bring the notes from all interviews together, and look for patterns and priorities.
-
-</div>
+{% </steps> %}
 
 ### Tips
 

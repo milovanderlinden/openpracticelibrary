@@ -42,87 +42,58 @@ Over time, as we work in a particular industry, we build up mental barriers arou
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/what-if-rules.webp" alt="" loading="lazy">
-<p class="practice-stage__label">List the rules</p>
-
+{% <stages> %}
+{% <stage img="/images/what-if-rules.webp" label="List the rules"> %}
 The norms and barriers around the challenge
-
-</div>
-<div class="practice-stage">
-<img src="/images/what-if-break.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Break one</p>
-
+{% </stage> %}
+{% <stage img="/images/what-if-break.webp" label="Break one"> %}
 Pick the rule that limits you most
-
-</div>
-<div class="practice-stage">
-<img src="/images/what-if-imagine.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Imagine if</p>
-
+{% </stage> %}
+{% <stage img="/images/what-if-imagine.webp" label="Imagine if"> %}
 Ideas for a world without that rule
-
-</div>
-<div class="practice-stage">
-<img src="/images/what-if-next-steps.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Next steps</p>
-
+{% </stage> %}
+{% <stage img="/images/what-if-next-steps.webp" label="Next steps"> %}
 Turn the best idea into an experiment
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/what-if-board.webp" alt="A drawn board with three columns: yellow sticky notes in the first column, two of them with red voting dots; a large pink note moved into the middle column under a question mark; and green, blue and orange notes in the third column under a yellow circle" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/what-if-board.webp" alt="A drawn board with three columns: yellow sticky notes in the first column, two of them with red voting dots; a large pink note moved into the middle column under a question mark; and green, blue and orange notes in the third column under a yellow circle"> %}
 ### The board
 
 Choose a challenge to focus on, such as a problem statement, a customer journey or the industry you work in.
 
 On a wall, a whiteboard or an online whiteboard, draw three columns and label them, from left to right, "Rules", "What if..." and "Imagine if...". If you meet in person, give everyone a pad of sticky notes and a marker.
-
-</div>
-</div>
+{% </example> %}
 
 ### List the rules
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **List the rules (5 minutes).** Set a timer and ask everyone to write down all the rules, norms and barriers around the challenge, one per sticky note. Put them in the "Rules" column.
 2. **Read them out.** When the time is up, read all the notes together.
-
-</div>
+{% </steps> %}
 
 ### Pick a rule to break
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Vote (2 minutes).** Give everyone three dots. Ask them to vote for the rules that would most widen the range of ideas if they were removed. Move the note with the most votes to the "What if..." column.
 2. **Rephrase it.** Ask everyone to think: "What if this rule didn't apply?" On a separate sticky note, reword the rule as a provocative "What if..." statement.
-
-</div>
+{% </steps> %}
 
 ### Imagine if...
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Generate ideas (10 minutes).** Ask everyone to write down ideas for what a future solution could look like if the rule didn't apply. Put them in the "Imagine if..." column.
 2. **Select (3 minutes, optional).** With a large group, many ideas or little time, ask everyone to pick their two or three most ambitious ideas.
 3. **Present.** Ask everyone to present their ideas to the group.
 4. **Vote.** Hold another round of dot voting, with three dots each, to choose the ideas the team wants to experiment with.
-
-</div>
+{% </steps> %}
 
 ### Create next steps
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Plan the experiment.** For the idea with the most votes, list the actions needed to create and run an experiment. Give ownership to someone, ideally the person who had the idea.
 2. **Follow up.** Let the team carry out the next steps, and check on progress after one or two weeks.
-
-</div>
+{% </steps> %}
 
 {{ <youtube id="1EL1bove_bs" /> }}
 

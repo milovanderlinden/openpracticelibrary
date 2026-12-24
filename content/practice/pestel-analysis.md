@@ -36,10 +36,7 @@ A PESTEL analysis scans the environment of an organization for factors that coul
 
 That context helps to explain *why* an organization should pursue a particular strategy.
 
-<div class="practice-example">
-<img src="/images/pestel-analysis-lenses.webp" alt="A drawn office building in the middle, surrounded by six coloured circles with white symbols; clockwise from the top a government building, a stack of coins, a group of people, a microchip, a leaf and a pair of scales" loading="lazy">
-<div>
-
+{% <example img="/images/pestel-analysis-lenses.webp" alt="A drawn office building in the middle, surrounded by six coloured circles with white symbols; clockwise from the top a government building, a stack of coins, a group of people, a microchip, a leaf and a pair of scales"> %}
 #### Six lenses on the environment
 
 Clockwise from the top:
@@ -50,9 +47,7 @@ Clockwise from the top:
 - **Technological** (microchip): the rise of public cloud, connected devices, new security threats.
 - **Environmental** (leaf): pandemics, drought or flooding.
 - **Legal** (scales): data protection laws, data sovereignty.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -63,53 +58,31 @@ Clockwise from the top:
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/pestel-analysis-scope.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Scope</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/pestel-analysis-scope.webp" label="Scope"> %}
 What to analyse.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pestel-analysis-experts.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Experts</p>
-
+{% </stage> %}
+{% <stage img="/images/pestel-analysis-experts.webp" label="Experts"> %}
 A diverse group.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pestel-analysis-brainstorm.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Brainstorm</p>
-
+{% </stage> %}
+{% <stage img="/images/pestel-analysis-brainstorm.webp" label="Brainstorm"> %}
 Six lenses.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pestel-analysis-group.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Group</p>
-
+{% </stage> %}
+{% <stage img="/images/pestel-analysis-group.webp" label="Group"> %}
 And discuss.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pestel-analysis-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Vote</p>
-
+{% </stage> %}
+{% <stage img="/images/pestel-analysis-vote.webp" label="Vote"> %}
 Most impact.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set the scope.** With a sponsor or key stakeholders, decide what to analyse: a business unit, the whole company, a new market.
 2. **Bring together a diverse group of experts,** for a broad set of viewpoints, for example business, marketing, product, operations and technical people.
 3. **Brainstorm** factors, trends and changes through each of the six lenses.
 4. **Group and discuss.** Combine similar factors, for example with [Affinity Mapping](/practice/affinity-mapping/). Discuss and restate each factor, so everyone understands it the same way.
 5. **Find the factors with most impact** on the organization, for example with [Dot Voting](/practice/dot-voting/).
-
-</div>
+{% </steps> %}
 
 {{ <youtube id="bYn4CyL3r5w" title="PESTEL Analysis EXPLAINED | B2U | Business To You" /> }}
 

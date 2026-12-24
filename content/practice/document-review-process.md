@@ -45,10 +45,7 @@ Three roles take part:
 - **The review manager** organises the review and makes sure its rules are respected. The author can take this role, but a strong and neutral review manager makes it easier to keep to the rules.
 - **The reviewers** read the document and give feedback.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/document-review-process-lanes.webp" alt="Three swimlanes: the author at the top, the review manager in the middle, the reviewers at the bottom. From left to right: a new document and a calendar with two review sessions; the author presenting on a screen to the reviewers; three copies of the document with feedback bubbles, sent up to the author, who changes two lines; the second review of only the changed lines, a list of action items and a green tick from the reviewers; a decision diamond leading either to a green sign-off tick or back to the author to act on remaining action items. Below, a timeline: a short session, a long period of about two weeks, and another short session" loading="lazy">
-<div>
-
+{% <example img="/images/document-review-process-lanes.webp" alt="Three swimlanes: the author at the top, the review manager in the middle, the reviewers at the bottom. From left to right: a new document and a calendar with two review sessions; the author presenting on a screen to the reviewers; three copies of the document with feedback bubbles, sent up to the author, who changes two lines; the second review of only the changed lines, a list of action items and a green tick from the reviewers; a decision diamond leading either to a green sign-off tick or back to the author to act on remaining action items. Below, a timeline: a short session, a long period of about two weeks, and another short session" wide={true}> %}
 #### Two sessions, one feedback period
 
 1. The author creates a new document, or a new version.
@@ -58,62 +55,37 @@ Three roles take part:
 5. The author consolidates the feedback and acts on it.
 6. **Second review, 30 to 60 minutes.** The author presents the modifications made because of the feedback. The reviewers agree to them, and the review manager writes down the open points and agreed action items.
 7. If no action items remain, the document is signed off. If some do, the author acts on them, and closing them signs off the document.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/document-review-process-present.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Explain the document</p>
-
+{% <stages> %}
+{% <stage img="/images/document-review-process-present.webp" label="1 · Explain the document"> %}
 Purpose, scope and structure.
-
-</div>
-<div class="practice-stage">
-<img src="/images/document-review-process-parallel.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Feedback in parallel</p>
-
+{% </stage> %}
+{% <stage img="/images/document-review-process-parallel.webp" label="2 · Feedback in parallel"> %}
 Nobody waits for anybody.
-
-</div>
-<div class="practice-stage">
-<img src="/images/document-review-process-second.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Review the changes</p>
-
+{% </stage> %}
+{% <stage img="/images/document-review-process-second.webp" label="3 · Review the changes"> %}
 Only the modified parts.
-
-</div>
-<div class="practice-stage">
-<img src="/images/document-review-process-signoff.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Concrete actions</p>
-
+{% </stage> %}
+{% <stage img="/images/document-review-process-signoff.webp" label="4 · Concrete actions"> %}
 Closing them is the sign-off.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 The most important rules:
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **The first review is for understanding.** It makes sure that all reviewers understand the purpose, the scope and the structure of the document, or of its changes, so that they can focus their review on what matters.
 2. **Feedback happens in parallel.** Several reviewers give feedback at the same time, without blocking the author's time.
 3. **The second review is only for the feedback.** The author has prepared modifications that address the feedback given beforehand. No further changes are accepted in this session; anything new should be discussed separately. This keeps the second review properly time-boxed.
 4. **Action items are the exception.** Keep follow-up action items concrete enough that closing them automatically leads to the sign-off of the document.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/document-review-process-changes.webp" alt="A large document with grey lines and two orange changed lines. A magnifying glass looks at the orange lines, with a green tick below" loading="lazy">
-<div>
-
+{% <example img="/images/document-review-process-changes.webp" alt="A large document with grey lines and two orange changed lines. A magnifying glass looks at the orange lines, with a green tick below" wide={true}> %}
 #### Only review what changed
 
 In the second review, do *not* review the complete document again. Look only at the modified parts. Everything else was implicitly agreed during the feedback period.
-
-</div>
-</div>
+{% </example> %}
 
 ### Timing
 

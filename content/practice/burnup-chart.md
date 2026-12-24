@@ -41,79 +41,52 @@ Because the scope has its own line, a burnup chart shows something that a [Burnd
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/burnup-chart-scope.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Draw the scope</p>
-
+{% <stages> %}
+{% <stage img="/images/burnup-chart-scope.webp" label="1 · Draw the scope"> %}
 A line at the total amount of work.
-
-</div>
-<div class="practice-stage">
-<img src="/images/burnup-chart-done.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Track the work done</p>
-
+{% </stage> %}
+{% <stage img="/images/burnup-chart-done.webp" label="2 · Track the work done"> %}
 At a regular interval, mark what is completed.
-
-</div>
-<div class="practice-stage">
-<img src="/images/burnup-chart-change.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Move the scope</p>
-
+{% </stage> %}
+{% <stage img="/images/burnup-chart-change.webp" label="3 · Move the scope"> %}
 When work is added or removed, move the scope line.
-
-</div>
-<div class="practice-stage">
-<img src="/images/burnup-chart-forecast.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Forecast</p>
-
+{% </stage> %}
+{% <stage img="/images/burnup-chart-forecast.webp" label="4 · Forecast"> %}
 Extend the done line to see where it meets the scope.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Step by step
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Identify the total scope.** Begin by identifying all the tasks, user stories or features that need to be completed. Draw this as the upper line on your chart.
 2. **Track the completed work.** Regularly update the chart with the amount of work completed: at the end of each day, each sprint, or another consistent time interval. This is the rising line, which ideally moves closer to the scope line over time.
 3. **Update for scope changes.** When the scope changes, move the scope line up or down, so the chart reflects the current state of the project.
 4. **Review and analyse.** Regularly review the Burnup Chart with the team and stakeholders. Use it to discuss the progress, forecast completion, and make any necessary adjustments to the plan.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/burnup-chart-example.webp" alt="A release burnup chart over ten sprints. The scope line starts at 40 stories, goes up by 8 stories after sprint 3 and by 4 stories after sprint 6, to 52. The done line rises steadily to 38 stories in sprint 7. A dashed forecast line meets the scope line just before sprint 10" loading="lazy">
-<div>
-
+{% <example img="/images/burnup-chart-example.webp" alt="A release burnup chart over ten sprints. The scope line starts at 40 stories, goes up by 8 stories after sprint 3 and by 4 stories after sprint 6, to 52. The done line rises steadily to 38 stories in sprint 7. A dashed forecast line meets the scope line just before sprint 10" wide={true}> %}
 #### A release, burned up
 
 The team planned a release of 40 stories. After sprint 3, the product owner added 8 stories, and after sprint 6 another 4: the scope line steps up to 52. The done line kept rising at about 5 stories per sprint, and reached 38 in sprint 7.
 
 Extending the done line at the same pace, the forecast meets the scope line just before the end of sprint 10. Without the added stories, the team would have been done in sprint 8. The chart makes that trade-off visible, so it can be a conscious choice.
-
-</div>
-</div>
+{% </example> %}
 
 ### Burnup or burndown?
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Burnup
 
 Shows the work done and the total scope as separate lines. Use it when the scope changes, or when you want to show what was added and when.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Burndown
 
 Shows only the work that is left. Simple, and enough when the scope is fixed, such as within one sprint. See [Burndown](/practice/burndown/).
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 ### Tools
 

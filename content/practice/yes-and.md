@@ -45,50 +45,31 @@ The principle helps teams build on each other's ideas. Ideas are accepted withou
 
 This exercise is described by [Fearless Culture](https://www.fearlessculture.design/blog-posts/yes-and-improv). It shows the difference between three ways of responding to an idea.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/yes-and-no.webp" alt="" loading="lazy">
-<p class="practice-stage__label">No</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/yes-and-no.webp" label="No"> %}
 "No, what we need to do is..."
-
-</div>
-<div class="practice-stage">
-<img src="/images/yes-and-yes-but.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Yes, but</p>
-
+{% </stage> %}
+{% <stage img="/images/yes-and-yes-but.webp" label="Yes, but"> %}
 "Yes, but..."
-
-</div>
-<div class="practice-stage">
-<img src="/images/yes-and-yes-and.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Yes, and</p>
-
+{% </stage> %}
+{% <stage img="/images/yes-and-yes-and.webp" label="Yes, and"> %}
 "Yes, and we can also..."
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Form teams.** Split the group into small teams of four to six people, and give them a challenge, such as planning a party to celebrate last quarter's achievements.
 2. **Round 1: "No".** People share an idea one at a time. Every time someone shares an idea, someone else replies "No, what we need to do is..." and explains another idea.
 3. **Round 2: "Yes, but".** Same approach, but now the reply is "Yes, but...". Everyone raises an objection and then shares their own idea.
 4. **Round 3: "Yes, and".** Now people build on each other's ideas by replying "Yes, and we can also...".
 5. **Reflect.** Talk about how each round felt, and how many ideas each round produced.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/yes-and-building.webp" alt="A drawn tower of coloured blocks of decreasing size with a yellow ball on top, four people around it, and two speech bubbles with a green plus sign" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/yes-and-building.webp" alt="A drawn tower of coloured blocks of decreasing size with a yellow ball on top, four people around it, and two speech bubbles with a green plus sign"> %}
 ### Building on each other's ideas
 
 In the "Yes, and" round, every idea becomes a block that the next person builds on. The result is usually bigger, and more fun, than any single idea in the other rounds.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="KA447nZpVzs" /> }}
 

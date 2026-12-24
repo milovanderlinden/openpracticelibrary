@@ -47,40 +47,26 @@ It is not complete. It isn't meant as a teaching tool on its own, a way to hold 
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/security-checklist-push.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Before pushing</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/security-checklist-push.webp" label="Before pushing"> %}
 The author removes all secrets.
-
-</div>
-<div class="practice-stage">
-<img src="/images/security-checklist-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">During review</p>
-
+{% </stage> %}
+{% <stage img="/images/security-checklist-review.webp" label="During review"> %}
 Reviewers and testers check the code.
-
-</div>
-<div class="practice-stage">
-<img src="/images/security-checklist-complete.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Before completing</p>
-
+{% </stage> %}
+{% <stage img="/images/security-checklist-complete.webp" label="Before completing"> %}
 Open risks are raised and logged.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Introduce it step by step
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Find enthusiasts.** Start with a core group of people who want to improve their code review culture.
 2. **Start small.** Begin with a single system, and expand step by step.
 3. **Measure.** Choose a few key quality metrics, and track them.
 4. **Build it in.** Add the checklist to your code review requests as a template, and set up the review tools to require it. Printed copies near the team's desks can help too.
-
-</div>
+{% </steps> %}
 
 ### The checklist
 
@@ -103,16 +89,11 @@ Open risks are raised and logged.
 
 - Have risks that this review cannot fix been raised with the team, and logged somewhere they will be reviewed?
 
-<div class="practice-example">
-<img src="/images/security-checklist-in-review.webp" alt="A drawn code editor window next to a checklist with seven boxes, five of them ticked" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/security-checklist-in-review.webp" alt="A drawn code editor window next to a checklist with seven boxes, five of them ticked"> %}
 ### Change it to fit your team
 
 Teams should adapt the checklist to their needs, but never drop a safety step just because they can't or don't want to do it. Involve the whole team in changes, and test the new version on a single system first. A good checklist is focused, brief, actionable, collaborative, tested and built into the workflow.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

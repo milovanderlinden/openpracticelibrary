@@ -47,45 +47,27 @@ The first diamond is about **getting the right idea**: finding the problem worth
 
 A Double Diamond workshop typically combines people with different skills, to bring together creativity and rationality. Put the voice of the customer at the centre of the idea and the design.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/double-diamond-discover.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Discover</p>
-
+{% <stages> %}
+{% <stage img="/images/double-diamond-discover.webp" label="1 · Discover"> %}
 Diverge: research.
-
-</div>
-<div class="practice-stage">
-<img src="/images/double-diamond-define.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Define</p>
-
+{% </stage> %}
+{% <stage img="/images/double-diamond-define.webp" label="2 · Define"> %}
 Converge: synthesis.
-
-</div>
-<div class="practice-stage">
-<img src="/images/double-diamond-develop.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Develop</p>
-
+{% </stage> %}
+{% <stage img="/images/double-diamond-develop.webp" label="3 · Develop"> %}
 Diverge: ideation.
-
-</div>
-<div class="practice-stage">
-<img src="/images/double-diamond-deliver.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Deliver</p>
-
+{% </stage> %}
+{% <stage img="/images/double-diamond-deliver.webp" label="4 · Deliver"> %}
 Converge: implementation.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Discover, or research.** Diverge: explore the problem through analysis, brainstorming and prioritising. The result is insight into the problem.
 2. **Define, or synthesis.** Converge: focus on the right idea, the area to focus on.
 3. **Develop, or ideation.** Diverge: generate potential solutions, for example as prototypes.
 4. **Deliver, or implementation.** Converge: iterate on the solution that works, through validation.
-
-</div>
+{% </steps> %}
 
 Be ready to iterate, or even to go back a phase, at any point.
 
@@ -93,19 +75,14 @@ Be ready to iterate, or even to go back a phase, at any point.
 
 You can also use the Double Diamond for visual thinking and sketchnoting. When you build a poster, you diverge and converge again and again: on the content, the metaphors, the icons, the colours and the layout. Here it was used to explain the journey of a residency on one large page, for the final demo and for visitors to the lab. The flow of the journey was one of the most important things to show.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare the visual.** Identify the goal, the target audience and how you'll deliver it. Collect the content, from the most to the least important (diverge), then decide what to keep and group it into categories (converge).
 2. **Metaphors.** Come up with metaphors (diverge), and select the best one or ones (converge).
 3. **Layout and coherence.** Build or copy a collection of simple icons (diverge). Then decide on a coherent layout, colours, lettering and pen sizes (diverge and converge).
 4. **Visual hierarchy.** Work in as many iterations as you need. The flow mattered most, because the board would be used as a reference for the storytelling.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/the-flow.webp" alt="Two A4 sheets taped to a wall with a pencil sketch of the residency journey: preparation, kick-off, sprints, demo day and follow-up, with small figures and icons along the way" loading="lazy">
-<div>
-
+{% <example img="/images/the-flow.webp" alt="Two A4 sheets taped to a wall with a pencil sketch of the residency journey: preparation, kick-off, sprints, demo day and follow-up, with small figures and icons along the way" wide={true}> %}
 #### Sketching the flow
 
 The flow was tested and changed on small A4 sheets before the content was final. At every iteration, someone else looked at it and gave feedback, which was extremely important.
@@ -113,20 +90,13 @@ The flow was tested and changed on small A4 sheets before the content was final.
 1. A first sketch in pencil on A4.
 2. A second on a long sheet of brown paper, with sticky notes and pencil, to decide the size and type of the support.
 3. The last on thick paper on the final board, 120 by 240 cm.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/screenshot-2021-04-27-at-11.09.20.webp" alt="A large hand-drawn poster on a board, showing the residency journey as a dotted path from preparation and kick-off through sprints to demo day and follow-up. A person sits in front of it, adding drawings with a marker and holding a sheet with colour tests" loading="lazy">
-<div>
-
+{% <example img="/images/screenshot-2021-04-27-at-11.09.20.webp" alt="A large hand-drawn poster on a board, showing the residency journey as a dotted path from preparation and kick-off through sprints to demo day and follow-up. A person sits in front of it, adding drawings with a marker and holding a sheet with colour tests" wide={true}> %}
 #### Building the layout with consistency
 
 The final poster on the board. The same icons, colours and lettering return throughout, so the journey reads as one story.
-
-</div>
-</div>
+{% </example> %}
 
 <p class="practice-credit">The Double Diamond drawing is new. The original page used a sketch based on the work of Dan Nessler and Willemien Brand.</p>
 

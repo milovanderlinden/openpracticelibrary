@@ -65,77 +65,45 @@ There are countless formats. Mix them up, so retrospectives don't go stale and p
 
 Many retrospectives follow five phases, as described by Esther Derby and Diana Larsen:
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/retrospectives-set.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set the stage</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/retrospectives-set.webp" label="Set the stage"> %}
 Welcome everyone and check in.
-
-</div>
-<div class="practice-stage">
-<img src="/images/retrospectives-gather.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Gather data</p>
-
+{% </stage> %}
+{% <stage img="/images/retrospectives-gather.webp" label="Gather data"> %}
 What happened?
-
-</div>
-<div class="practice-stage">
-<img src="/images/retrospectives-insights.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Generate insights</p>
-
+{% </stage> %}
+{% <stage img="/images/retrospectives-insights.webp" label="Generate insights"> %}
 Why did it happen?
-
-</div>
-<div class="practice-stage">
-<img src="/images/retrospectives-decide.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Decide what to do</p>
-
+{% </stage> %}
+{% <stage img="/images/retrospectives-decide.webp" label="Decide what to do"> %}
 Actions with an owner and a date.
-
-</div>
-<div class="practice-stage">
-<img src="/images/retrospectives-close.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Close</p>
-
+{% </stage> %}
+{% <stage img="/images/retrospectives-close.webp" label="Close"> %}
 Thank everyone and wrap up.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare.** Choose a format, and set up a flat surface that will hold sticky notes, such as a wall or a whiteboard.
 2. **Review earlier actions.** Start by checking the improvement actions from the previous retrospective.
 3. **Run the format.** Let the team add their notes, group them, and talk about what stands out.
 4. **Agree on actions.** Decide together what to improve, who owns each action, and when it is due. Agree on their priority before they go into the [backlog](/practice/backlog-refinement/), and who will add them.
 5. **Close.** Thank everyone, and celebrate what went well.
-
-</div>
+{% </steps> %}
 
 You'll need sticky notes, preferably in many colours, markers, whiteboard markers if you use a whiteboard or whiteboard sheets, and a clock for timeboxing.
 
-<div class="practice-example">
-<img src="/images/retrospectives-heroes-journey-photo.webp" alt="Photo of a whiteboard split into four areas for heroes, inventory, treasure and quests, each full of sticky notes, with a column of action items on the right" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/retrospectives-heroes-journey-photo.webp" alt="Photo of a whiteboard split into four areas for heroes, inventory, treasure and quests, each full of sticky notes, with a column of action items on the right"> %}
 ### A Hero's Journey
 
 This team told the story of their sprint as a quest: who were the heroes, what was in the inventory, what treasure did they find, and which quests are still open? The actions on the right came out of the discussion.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/retrospectives-sailboat.webp" alt="A drawn sailboat on the sea, heading for an island with a palm tree; wind blows from behind, an anchor hangs from the boat, and rocks stick out of the water; a sticky note sits near each" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/retrospectives-sailboat.webp" alt="A drawn sailboat on the sea, heading for an island with a palm tree; wind blows from behind, an anchor hangs from the boat, and rocks stick out of the water; a sticky note sits near each"> %}
 ### A sailboat
 
 The team is the boat, sailing towards an island: its goal. What is the wind that helps you along? What is the anchor that holds you back? Which rocks, or risks, are ahead?
-
-</div>
-</div>
+{% </example> %}
 
 ### Advice
 

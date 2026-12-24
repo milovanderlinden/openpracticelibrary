@@ -50,34 +50,19 @@ Scrum is often summed up as **3-5-3**, a bit like a formation for a rugby team: 
 
 ### Three roles
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/scrum-product-owner.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Product owner</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/scrum-product-owner.webp" label="Product owner"> %}
 Shares the vision of the product, and sets the priorities.
-
-</div>
-<div class="practice-stage">
-<img src="/images/scrum-scrum-master.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Scrum master</p>
-
+{% </stage> %}
+{% <stage img="/images/scrum-scrum-master.webp" label="Scrum master"> %}
 Coaches the team on Scrum, and helps create a productive environment.
-
-</div>
-<div class="practice-stage">
-<img src="/images/scrum-developers.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Developers</p>
-
+{% </stage> %}
+{% <stage img="/images/scrum-developers.webp" label="Developers"> %}
 Organize themselves to turn backlog items into a releasable increment.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/scrum-events.webp" alt="A drawn cycle: a dashed green circle around a team, with four events on it: a short stack of notes for planning at the top, a small orange loop with a stopwatch for the daily meeting on the right, a product box with two people for the review at the bottom, and a magnifying glass for the retrospective on the left" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/scrum-events.webp" alt="A drawn cycle: a dashed green circle around a team, with four events on it: a short stack of notes for planning at the top, a small orange loop with a stopwatch for the daily meeting on the right, a product box with two people for the review at the bottom, and a magnifying glass for the retrospective on the left"> %}
 ### Five events
 
 - **Sprint:** a timebox that moves the team towards the goal of that sprint. It holds all the other events.
@@ -85,34 +70,25 @@ Organize themselves to turn backlog items into a releasable increment.
 - **[Daily Scrum](/practice/daily-standup/)** (or daily stand-up): a short daily sync to share progress towards the goal, coordinate, and raise problems.
 - **Sprint Review:** the team shows what it completed to the stakeholders, and collects feedback. See [Showcase](/practice/showcase/).
 - **[Sprint Retrospective](/practice/retrospectives/):** the team reflects on how it works, to keep improving.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/scrum-artifacts.webp" alt="A drawn tall stack of yellow sticky notes, an arrow to a short stack of blue notes, and another arrow to an orange product box" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/scrum-artifacts.webp" alt="A drawn tall stack of yellow sticky notes, an arrow to a short stack of blue notes, and another arrow to an orange product box"> %}
 ### Three artifacts
 
 - **Product backlog:** everything the product might need, ordered by priority.
 - **Sprint backlog:** the part of the product backlog the team pulls into the sprint.
 - **Increment:** the most important artifact: a working, usable step forward in the product, made during the sprint. The [Definition of Done](/practice/definition-of-done/) says when it is finished.
-
-</div>
-</div>
+{% </example> %}
 
 ### A sprint, step by step
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Plan.** In Sprint Planning, the product owner and the developers go through the ordered product backlog, and create the sprint backlog for the coming sprint.
 2. **Work and sync daily.** The developers meet every day to check progress and spot obstacles. The scrum master helps remove them.
 3. **Review.** At the end of the sprint, the developers show the increment to the stakeholders in the Sprint Review, and gather feedback for the backlog.
 4. **Reflect.** In the Sprint Retrospective, the team looks at how it worked, and agrees on improvements.
 5. **Start the next sprint.**
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

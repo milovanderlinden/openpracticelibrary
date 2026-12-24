@@ -39,10 +39,7 @@ OKRs are a collaborative way for organizations, teams and individuals to set cha
 
 OKRs usually run in cycles of about three months, back to back.
 
-<div class="practice-example">
-<img src="/images/okrs-illustration.webp" alt="A drawn pyramid of five coloured layers, each with a white symbol; from the bottom up a heart, a compass, a flag, a gauge and three small squares" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Where OKRs fit
 
 From the bottom up:
@@ -52,9 +49,7 @@ From the bottom up:
 - **Objectives** (the flag): the prioritised goals that realize the strategy.
 - **Key Results** (the gauge): how you will measure success.
 - **Execution** (the squares): the projects and tasks.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -69,53 +64,31 @@ From the bottom up:
 
 Writing OKRs is mostly bottom-up (about 80%) and partly top-down (about 20%). For the top-down part, make sure your team sees the draft OKRs of the level above, so you can align. If they are unclear, talk to someone, or better, ask them to present to your team: everyone needs to understand the bigger outcomes the team contributes to.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/okrs-ideas.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ideas</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/okrs-ideas.webp" label="Ideas"> %}
 What do we want to achieve?
-
-</div>
-<div class="practice-stage">
-<img src="/images/okrs-prioritise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prioritise</p>
-
+{% </stage> %}
+{% <stage img="/images/okrs-prioritise.webp" label="Prioritise"> %}
 The top three to five.
-
-</div>
-<div class="practice-stage">
-<img src="/images/okrs-objectives.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Objectives</p>
-
+{% </stage> %}
+{% <stage img="/images/okrs-objectives.webp" label="Objectives"> %}
 Inspiring outcomes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/okrs-key-results.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Key Results</p>
-
+{% </stage> %}
+{% <stage img="/images/okrs-key-results.webp" label="Key Results"> %}
 Measure each one.
-
-</div>
-<div class="practice-stage">
-<img src="/images/okrs-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Own and share</p>
-
+{% </stage> %}
+{% <stage img="/images/okrs-share.webp" label="Own and share"> %}
 Visible to all.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Gather ideas.** Bring the whole team together, in a room or on a call. Start by restating your mission and vision; if you don't know them, get enough clarity first that you all point in roughly the same direction. Then think about what you want to achieve as a team in the medium to long term. Use sticky notes, [1-2-4-All](/practice/1-2-4-all/) to avoid groupthink, and [Dot Voting](/practice/dot-voting/) to keep momentum. Don't word them as objectives yet; just capture the ideas.
 2. **Prioritise.** Once you have a list of five to eight ideas, think about what could block success, and check whether that brings up other key areas. Then choose the top three to five, for example with [Priority Sliders](/practice/priority-sliders/) or [$100 Prioritisation](/practice/100-prioritisation/).
 3. **Write the Objectives.** Rephrase each of your top outcomes as an Objective, and iterate on the wording. A good Objective gets people jumping out of bed in the morning. It tells everyone what you are aiming to achieve.
 4. **Write the Key Results.** For each Objective, brainstorm Key Results by asking: *how would we know we met our Objective?* Use Dot Voting and 1-2-4-All to get to three to five. Ideate as a group; work out the final wording and numbers alone or in pairs.
 5. **Assign owners and share.** Give every Objective and Key Result an owner, who iterates, finalizes and writes them down where everyone can see them.
-
-</div>
+{% </steps> %}
 
 ### Good Objectives
 
@@ -129,16 +102,11 @@ Visible to all.
 - **Owned by the team:** a team that helps define its Objectives is motivated and takes responsibility.
 - **Supporting the mission:** it is clear how each Objective supports the mission of the organization.
 
-<div class="practice-example">
-<img src="/images/okrs-objective-key-results.webp" alt="A drawn card with a flag on the left, linked to three cards on the right, each with a gauge: the first almost full and green, the second about two thirds and green, the third about one third and orange" loading="lazy">
-<div>
-
+{% <example img="/images/okrs-objective-key-results.webp" alt="A drawn card with a flag on the left, linked to three cards on the right, each with a gauge: the first almost full and green, the second about two thirds and green, the third about one third and orange"> %}
 #### One Objective, three Key Results
 
 Key Results take the inspiring language of the Objective and put a number on it. Stretch goals mean you rarely reach 100%: over time, an average of 50 to 70% is about right.
-
-</div>
-</div>
+{% </example> %}
 
 ### Good Key Results
 

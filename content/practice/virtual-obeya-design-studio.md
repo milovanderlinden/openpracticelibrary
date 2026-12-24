@@ -53,94 +53,62 @@ A Virtual Obeya:
 
 Each perspective in the Obeya is called a "mado", Japanese for "window". The design studio works through four of them.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/virtual-obeya-design-studio-strategy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Strategy</p>
-
+{% <stages> %}
+{% <stage img="/images/virtual-obeya-design-studio-strategy.webp" label="Strategy"> %}
 How the strategy breaks down into goals
-
-</div>
-<div class="practice-stage">
-<img src="/images/virtual-obeya-design-studio-data.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Data</p>
-
+{% </stage> %}
+{% <stage img="/images/virtual-obeya-design-studio-data.webp" label="Data"> %}
 Progress, flow and performance metrics
-
-</div>
-<div class="practice-stage">
-<img src="/images/virtual-obeya-design-studio-work.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Work</p>
-
+{% </stage> %}
+{% <stage img="/images/virtual-obeya-design-studio-work.webp" label="Work"> %}
 The work across teams
-
-</div>
-<div class="practice-stage">
-<img src="/images/virtual-obeya-design-studio-culture.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Culture</p>
-
+{% </stage> %}
+{% <stage img="/images/virtual-obeya-design-studio-culture.webp" label="Culture"> %}
 Team health and social connections
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Preparation
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Communicate before the session.** Share background materials, such as what an Obeya is, so people can read them in their own time. Make clear what you expect people to contribute during and outside the session.
 2. **Set up the boards.** Prepare a digital board for each mado: strategy, data, work and culture. Add facilitation notes, frameworks and instructions for access.
 3. **Pre-load data.** Collect what you already know through surveys or existing tools, to save time in the session.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/virtual-obeya-design-studio-remote.webp" alt="A drawn large screen divided into four areas, with a target, a bar chart, a board with sticky notes and a heart, connected by dashed lines to four people, each at their own laptop" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/virtual-obeya-design-studio-remote.webp" alt="A drawn large screen divided into four areas, with a target, a bar chart, a board with sticky notes and a heart, connected by dashed lines to four people, each at their own laptop"> %}
 ### The session
 
 Run a synchronous session of no more than 120 minutes. Split it into four parts, one for each mado, and timebox each part. Spend the most time on the activities with the highest value.
 
 Work done outside the session is just as important. Write down constraints and outcomes, so the team can refer back to them.
-
-</div>
-</div>
+{% </example> %}
 
 ### For each mado
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Capture the information.** Brainstorm what information people need, such as OKRs or risk dashboards.
 2. **Group and vote.** Group the ideas and vote to pick the top five needs.
 3. **Validate and assign owners.** Agree how often the information is refreshed, who owns it, and where data or tools are missing.
 4. **Address the risks.** Discuss risks to the confidentiality, integrity and availability of the information.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/virtual-obeya-design-studio-work-mado-canvas.webp" alt="The work mado canvas: rows asking what management information is needed, how often it should be refreshed (quarterly or more, monthly, weekly, daily or real time), who owns it, what information and tooling gaps there are, and what confidentiality, integrity or availability risks are known" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/virtual-obeya-design-studio-work-mado-canvas.webp" alt="The work mado canvas: rows asking what management information is needed, how often it should be refreshed (quarterly or more, monthly, weekly, daily or real time), who owns it, what information and tooling gaps there are, and what confidentiality, integrity or availability risks are known"> %}
 ### The work mado canvas
 
 The canvas for each mado has a row for each question: what information you need, how often it should be refreshed, who owns it, which information and tooling gaps there are, and which risks you are aware of.
 
 The canvas is published under the Creative Commons Attribution 4.0 licence.
-
-</div>
-</div>
+{% </example> %}
 
 ### After the session
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Track the actions.** Prioritise and complete the decisions from the session.
 2. **Update the group memory.** Move the workshop outputs into the tool you use for the Virtual Obeya.
 3. **Schedule reviews.** Revisit the Obeya regularly, so it keeps up with changes in the organisation.
 4. **Onboard new members.** Include a tour of the Virtual Obeya when people join.
-
-</div>
+{% </steps> %}
 
 ### Things to keep in mind
 

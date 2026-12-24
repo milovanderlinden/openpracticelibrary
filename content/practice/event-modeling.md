@@ -39,24 +39,16 @@ Event Modeling is a way to draw a blueprint of an information system of any size
 
 You build it with sticky notes on a wall or an online whiteboard. It uses only three kinds of sticky notes, plus wireframes of the screens.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/event-modeling-blocks.webp" alt="A wireframe of a screen at the top, with an arrow down to a blue sticky note, then an orange sticky note, then a green sticky note. A curved arrow leads from the green note back to the screen. A gear at the top right also points to the blue note" loading="lazy">
-<div>
-
+{% <example img="/images/event-modeling-blocks.webp" alt="A wireframe of a screen at the top, with an arrow down to a blue sticky note, then an orange sticky note, then a green sticky note. A curved arrow leads from the green note back to the screen. A gear at the top right also points to the blue note" wide={true}> %}
 #### The building blocks
 
 - **Wireframes** across the top show what each person sees. A gear stands for automation: something the system does behind the scenes, such as taking a payment.
 - **Commands** (blue) are the intention to change the system, such as "book room". They show what the user can do.
 - **Events** (orange) are facts the system stores, in the past tense, such as "room booked".
 - **Views** (green), also called read models, show the user what the system knows, such as a calendar of free rooms. They feed the next screen.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/event-modeling-patterns.webp" alt="Four cards. Top left: a screen, a blue command and an orange event. Top right: two orange events feeding a green view, which feeds a screen with a calendar. Bottom left: four grey notes from outside feeding a green view, which produces an orange event. Bottom right: an orange event feeding a green to-do view, read by a gear, which sends a blue command that produces an orange event" loading="lazy">
-<div>
-
+{% <example img="/images/event-modeling-patterns.webp" alt="Four cards. Top left: a screen, a blue command and an orange event. Top right: two orange events feeding a green view, which feeds a screen with a calendar. Bottom left: four grey notes from outside feeding a green view, which produces an orange event. Bottom right: an orange event feeding a green to-do view, read by a gear, which sends a blue command that produces an orange event" wide={true}> %}
 #### Four patterns
 
 Almost any system can be described with four patterns:
@@ -65,9 +57,7 @@ Almost any system can be described with four patterns:
 - **State view:** events update a view, and the view informs a screen.
 - **Translation:** information from an outside system is translated into events that mean something to you. A stream of GPS coordinates becomes "guest left hotel".
 - **Automation:** a process reads a to-do list (a view), sends a command for each item, for example to a payment provider, and stores the reply as an event.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -81,77 +71,41 @@ Almost any system can be described with four patterns:
 
 Event Modeling is done in seven steps, with representatives of every role in the room.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/event-modeling-brainstorm.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Brainstorm</p>
-
+{% <stages> %}
+{% <stage img="/images/event-modeling-brainstorm.webp" label="1. Brainstorm"> %}
 Explain the goal, then write down every event you can think of. Only things that change the system count.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-modeling-plot.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. The plot</p>
-
+{% </stage> %}
+{% <stage img="/images/event-modeling-plot.webp" label="2. The plot"> %}
 Arrange the events on a timeline into a plausible story, and check together that the order makes sense.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-modeling-storyboard.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Storyboard</p>
-
+{% </stage> %}
+{% <stage img="/images/event-modeling-storyboard.webp" label="3. Storyboard"> %}
 Add wireframes above the timeline, with every field, in a swimlane per type of user.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-modeling-inputs.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Inputs</p>
-
+{% </stage> %}
+{% <stage img="/images/event-modeling-inputs.webp" label="4. Inputs"> %}
 Link each screen to the events it causes with a blue command.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-modeling-outputs.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Outputs</p>
-
+{% </stage> %}
+{% <stage img="/images/event-modeling-outputs.webp" label="5. Outputs"> %}
 Link events back to screens with green views.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-modeling-conway.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Conway's law</p>
-
+{% </stage> %}
+{% <stage img="/images/event-modeling-conway.webp" label="6. Conway's law"> %}
 Group the events into swimlanes that separate teams can own.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-modeling-scenarios.webp" alt="" loading="lazy">
-<p class="practice-stage__label">7. Scenarios</p>
-
+{% </stage> %}
+{% <stage img="/images/event-modeling-scenarios.webp" label="7. Scenarios"> %}
 Write given, when, then scenarios for each command and each view.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Imagine the system already exists, and ask: what facts did it store as time went by? In a brainstorm, people often name things like "guest viewed the calendar". Put those aside: viewing something changes nothing, so it isn't an event.
 
 Keep one screen per moment on the timeline. Every change of state gets its own vertical slice of the blueprint, so screens are never stacked on top of each other. If an alternative flow is important, add it as a separate flow.
 
-<div class="practice-example">
-<img src="/images/event-modeling-lanes.webp" alt="A timeline arrow across the top. Below it three coloured swimlanes, blue, green and orange, each with a group of people at the left and orange events placed along the lane" loading="lazy">
-<div>
-
+{% <example img="/images/event-modeling-lanes.webp" alt="A timeline arrow across the top. Below it three coloured swimlanes, blue, green and orange, each with a group of people at the left and orange events placed along the lane"> %}
 #### Swimlanes for teams
 
 Once you know how information gets in and out of the system, group the events into swimlanes, such as inventory, payment and authentication. Each lane is a part of the system that one team can own. This puts you in control of how the system is divided, instead of letting it follow from how the teams happen to be organised. That is Conway's law: systems tend to mirror the structure of the organisation that builds them.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/event-modeling-gwt.webp" alt="Three rows. A dark blue circle with two orange events next to it, an orange circle with an arrow and a blue command, and a green circle with a tick and an orange event. A dashed line joins the three circles" loading="lazy">
-<div>
-
+{% <example img="/images/event-modeling-gwt.webp" alt="Three rows. A dark blue circle with two orange events next to it, an orange circle with an arrow and a blue command, and a green circle with a tick and an orange event. A dashed line joins the three circles"> %}
 #### Given, when, then
 
 Each scenario belongs to exactly one command or one view:
@@ -161,9 +115,7 @@ Each scenario belongs to exactly one command or one view:
 - **Automation:** given this to-do list, when the command is sent for each item, then these events come back.
 
 Write them together, quickly, while people from different roles review them. This replaces writing user stories alone in a text document. The style is the same as in [Behaviour Driven Development](/practice/behavior-driven-development/).
-
-</div>
-</div>
+{% </example> %}
 
 Finish with a completeness check: every field needs an origin and a destination, and the events must carry the fields to get it there. The result is a set of very small projects, one per command or view with its scenarios.
 

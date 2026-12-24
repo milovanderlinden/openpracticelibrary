@@ -49,67 +49,40 @@ SMART is more a guideline than a framework. It is about *what* you want to achie
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/smart-goals-specific.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Specific</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/smart-goals-specific.webp" label="Specific"> %}
 What exactly?
-
-</div>
-<div class="practice-stage">
-<img src="/images/smart-goals-measurable.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Measurable</p>
-
+{% </stage> %}
+{% <stage img="/images/smart-goals-measurable.webp" label="Measurable"> %}
 How much?
-
-</div>
-<div class="practice-stage">
-<img src="/images/smart-goals-assignable.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Assignable</p>
-
+{% </stage> %}
+{% <stage img="/images/smart-goals-assignable.webp" label="Assignable"> %}
 Who?
-
-</div>
-<div class="practice-stage">
-<img src="/images/smart-goals-realistic.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Realistic</p>
-
+{% </stage> %}
+{% <stage img="/images/smart-goals-realistic.webp" label="Realistic"> %}
 Within reach?
-
-</div>
-<div class="practice-stage">
-<img src="/images/smart-goals-time.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Time-related</p>
-
+{% </stage> %}
+{% <stage img="/images/smart-goals-time.webp" label="Time-related"> %}
 By when?
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Start with a rough goal, and check it against each of the five criteria in turn, sharpening it each time. Here is an example:
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Start with a rough goal:** "Better typing."
 2. **Make it specific:** "Increase typing speed."
 3. **Make it measurable:** "Increase typing speed to 100 words per minute."
 4. **Make it assignable:** "Increase *my* typing speed to 100 words per minute."
 5. **Make it realistic:** "Increase my typing speed from 50 to 75 words per minute."
 6. **Make it time-related:** "Increase my typing speed from 50 to 75 words per minute in 3 months."
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/smart-goals-refine.webp" alt="A drawn row: a grey cloud with a question mark for a vague goal, followed by arrows to five circles with a target, a ruler, a person with a tick, a small hill with a flag and a stopwatch; under each, a description that grows longer" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/smart-goals-refine.webp" alt="A drawn row: a grey cloud with a question mark for a vague goal, followed by arrows to five circles with a target, a ruler, a person with a tick, a small hill with a flag and a stopwatch; under each, a description that grows longer" wide={true}> %}
 ### From vague to SMART
 
 Each criterion adds a little to the goal, until a vague wish has become a clear goal that someone owns, that you can measure, and that has a deadline.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="1-SvuFIQjK8" title="SMART Goals - Quick Overview" /> }}
 

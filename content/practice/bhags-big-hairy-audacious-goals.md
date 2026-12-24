@@ -42,68 +42,30 @@ On 25 May 1961, President John F. Kennedy said that "this Nation should commit i
 
 Four categories can guide you when you create a BHAG:
 
-<div class="practice-elements">
-<div class="practice-element">
-<img src="/images/bhags-role-model.webp" alt="" loading="lazy">
-<div>
-
-#### Role model
-
-<p class="practice-element__position">Become like someone you admire</p>
-
+{% <elements> %}
+{% <element img="/images/bhags-role-model.webp" title="Role model" position="Become like someone you admire"> %}
 Choose a role model, usually another business or organisation, and set out to emulate its traits and success.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/bhags-common-enemy.webp" alt="" loading="lazy">
-<div>
-
-#### Common enemy
-
-<p class="practice-element__position">David against Goliath</p>
-
+{% </element> %}
+{% <element img="/images/bhags-common-enemy.webp" title="Common enemy" position="David against Goliath"> %}
 The motivation is to defeat a common enemy. Collins and Porras cite Nike's mission in the 1960s: "Crush Adidas".
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/bhags-targeting.webp" alt="" loading="lazy">
-<div>
-
-#### Targeting
-
-<p class="practice-element__position">A huge, clear target</p>
-
+{% </element> %}
+{% <element img="/images/bhags-targeting.webp" title="Targeting" position="A huge, clear target"> %}
 Set a huge, clear and definable target, such as a number to reach by a certain year. Walmart is a well-known example.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/bhags-internal-transformation.webp" alt="" loading="lazy">
-<div>
-
-#### Internal transformation
-
-<p class="practice-element__position">Revitalise from within</p>
-
+{% </element> %}
+{% <element img="/images/bhags-internal-transformation.webp" title="Internal transformation" position="Revitalise from within"> %}
 Focused inward rather than outward: transform the organisation from within to stay competitive, as Apple did in the 1990s.
-
-</div>
-</div>
-</div>
+{% </element> %}
+{% </elements> %}
 
 ### Create your BHAG
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Start from your purpose.** Why does your team or organisation exist? A [vision statement](/practice/vision-statement/) is a good starting point.
 2. **Brainstorm candidates.** Use the four categories as prompts, and write down as many audacious goals as you can.
 3. **Test them.** Is the goal clear without explanation? Does it look 10 to 30 years ahead? Is it hard enough to stretch you, but not impossible? Does it excite people?
 4. **Choose one, and say it simply.** Like the Moon landing: one sentence that everyone understands.
 5. **Connect it to the next steps.** Break the BHAG down into shorter-term goals, and revisit it regularly.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

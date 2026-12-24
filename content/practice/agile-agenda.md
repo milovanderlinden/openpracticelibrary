@@ -39,16 +39,11 @@ Workshops rarely go exactly to plan. A discussion takes longer than expected, a 
 
 Draw a day's calendar on a whiteboard and split it into two or more tracks. Write each agenda item on a sticky note, with its owner, and place it in the right time slot. Review the agenda together in the morning, and come back to it throughout the day to update it as needed.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/agile-agenda-example.webp" alt="A whiteboard agenda for day 1 with hours from 9:00 to 16:00 and two tracks. Business track: breakfast and safety briefing, everyone; way of working, Anna; business process outline, Justin; lunch; business process details, Helen; introduce the screen flow, Brid; end of the day. Technical track: kick-off, Jeremy; technical discovery, Bilal; logistics for weeks 2 to 4, Anna" loading="lazy">
-<div>
-
+{% <example img="/images/agile-agenda-example.webp" alt="A whiteboard agenda for day 1 with hours from 9:00 to 16:00 and two tracks. Business track: breakfast and safety briefing, everyone; way of working, Anna; business process outline, Justin; lunch; business process details, Helen; introduce the screen flow, Brid; end of the day. Technical track: kick-off, Jeremy; technical discovery, Bilal; logistics for weeks 2 to 4, Anna" wide={true}> %}
 #### A day on the whiteboard
 
 The hours run down the left side, the tracks across the top. Each note has a topic and the name of its owner, so everyone knows who leads it. Items that concern everyone, such as breakfast, lunch and the end of the day, sit in the first track. Not every slot is filled: the gaps leave room for what comes up during the day.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -60,14 +55,12 @@ The hours run down the left side, the tracks across the top. Each note has a top
 
 ### Set up the board
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw the day.** Write the hours down the left side of a whiteboard.
 2. **Split it into tracks.** Draw two or more columns, for example one per group or topic that runs in parallel.
 3. **Write the items.** Put each agenda item on a sticky note, with the name of its owner.
 4. **Place them.** Stick each note in the right time slot and track.
-
-</div>
+{% </steps> %}
 
 ### Use it during the day
 
@@ -75,27 +68,17 @@ Review the agenda together at the start of the day. Then come back to it through
 
 ### Variations
 
-<div class="practice-example">
-<img src="/images/agenda_with_faces.webp" alt="A whiteboard agenda with pink sticky notes in time slots, and hand-drawn portraits of the attendees on sticky notes along the top" loading="lazy">
-<div>
-
+{% <example img="/images/agenda_with_faces.webp" alt="A whiteboard agenda with pink sticky notes in time slots, and hand-drawn portraits of the attendees on sticky notes along the top"> %}
 #### Add faces
 
 Start the workshop with [collaborative face drawing](http://www.funretrospectives.com/collaborative-face-drawing): attendees draw each other's portraits on sticky notes. Put the portraits on the board next to the agenda, so everyone can see who is there and who owns what. It is a fun icebreaker, too.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/Agile%20Agenda.webp" alt="An agenda on a wall with green tape dividing it into To Do, Doing and Done. Pink notes are people and process topics, green notes are tech practices; most notes are in Done" loading="lazy">
-<div>
-
+{% <example img="/images/Agile%20Agenda.webp" alt="An agenda on a wall with green tape dividing it into To Do, Doing and Done. Pink notes are people and process topics, green notes are tech practices; most notes are in Done"> %}
 #### To do, doing, done
 
 For a longer engagement without fixed times, use columns instead of hours. Topics move from To Do, through Doing, to Done. Here the colour of the note shows the kind of topic: pink for people and process, green for tech practices. The Done column shows at a glance how much ground the team has covered.
-
-</div>
-</div>
+{% </example> %}
 
 ### Facilitation materials
 

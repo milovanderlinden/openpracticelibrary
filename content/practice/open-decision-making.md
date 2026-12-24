@@ -50,16 +50,11 @@ An open leadership mindset unlocks the potential of your team. When everyone is 
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/open-leadership-mindset-map.webp" alt="A drawn open door in the middle of four arrows pointing outwards; around it four coloured circles: purple with a group of people, orange with a person raising a hand, pink with a young plant, and blue with an office building" loading="lazy">
-<div>
-
+{% <example img="/images/open-leadership-mindset-map.webp" alt="A drawn open door in the middle of four arrows pointing outwards; around it four coloured circles: purple with a group of people, orange with a person raising a hand, pink with a young plant, and blue with an office building"> %}
 #### Default to open, and four mindsets
 
 The open door in the middle is the default to open. Around it, the four mindsets of open leaders: **inclusive** (the group), **opt-in** (the raised hand), **growth** (the plant) and **enterprise** (the building).
-
-</div>
-</div>
+{% </example> %}
 
 ### Default to open
 

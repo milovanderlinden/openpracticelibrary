@@ -52,52 +52,30 @@ A good coaching conversation helps someone solve a problem, set a goal or improv
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/grow-model-for-1-1-coaching-conversation.webp" alt="Two people facing each other. Above the coach, a speech bubble with a question mark. Above the coachee, a speech bubble with a light bulb. Below them, four circles on a line: a flag, a magnifying glass, a path that branches three ways and an arrow" loading="lazy">
-<div>
-
+{% <example img="/images/grow-model-for-1-1-coaching-conversation.webp" alt="Two people facing each other. Above the coach, a speech bubble with a question mark. Above the coachee, a speech bubble with a light bulb. Below them, four circles on a line: a flag, a magnifying glass, a path that branches three ways and an arrow"> %}
 #### A coaching conversation
 
 The coach asks questions. The coachee finds the answers. The conversation moves through four stages: the goal (the flag), the reality (the magnifying glass), the options (the branching path) and the way forward (the arrow).
 
 Plan 30 to 60 minutes for a session. You can go back to an earlier stage at any time: exploring the reality often sharpens the goal.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/grow-model-for-1-1-coaching-goal.webp" alt="" loading="lazy">
-<p class="practice-stage__label">G: Goal</p>
-
+{% <stages> %}
+{% <stage img="/images/grow-model-for-1-1-coaching-goal.webp" label="G: Goal"> %}
 What do you want to achieve?
-
-</div>
-<div class="practice-stage">
-<img src="/images/grow-model-for-1-1-coaching-reality.webp" alt="" loading="lazy">
-<p class="practice-stage__label">R: Reality</p>
-
+{% </stage> %}
+{% <stage img="/images/grow-model-for-1-1-coaching-reality.webp" label="R: Reality"> %}
 Where are you now?
-
-</div>
-<div class="practice-stage">
-<img src="/images/grow-model-for-1-1-coaching-options.webp" alt="" loading="lazy">
-<p class="practice-stage__label">O: Options</p>
-
+{% </stage> %}
+{% <stage img="/images/grow-model-for-1-1-coaching-options.webp" label="O: Options"> %}
 What could you do?
-
-</div>
-<div class="practice-stage">
-<img src="/images/grow-model-for-1-1-coaching-will.webp" alt="" loading="lazy">
-<p class="practice-stage__label">W: Way forward</p>
-
+{% </stage> %}
+{% <stage img="/images/grow-model-for-1-1-coaching-will.webp" label="W: Way forward"> %}
 What will you do?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps practice-steps--grow">
-
+{% <steps grow={true}> %}
 1. **Goal.** Agree on what the coachee wants to get out of the session, and out of the longer term. Questions you can ask:
 
    - What would you like to achieve?
@@ -120,13 +98,9 @@ What will you do?
    - What will you do, and when?
    - What might get in the way, and how will you deal with that?
    - On a scale of 1 to 10, how committed are you? How will I know you did it?
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/grow-model-for-1-1-coaching-skills.webp" alt="Four cards: a green shield with a tick, an ear with sound waves, an orange question mark and a pause symbol" loading="lazy">
-<div>
-
+{% <example img="/images/grow-model-for-1-1-coaching-skills.webp" alt="Four cards: a green shield with a tick, an ear with sound waves, an orange question mark and a pause symbol"> %}
 #### Skills of a coach
 
 GROW is only a structure. As a coach, you also need to:
@@ -135,9 +109,7 @@ GROW is only a structure. As a coach, you also need to:
 - listen actively (the ear);
 - ask effective, open questions (the question mark);
 - suspend judgement (the pause).
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="_TMM0lhukBg" title="How to Coach with the GROW Model" /> }}
 

@@ -43,76 +43,55 @@ The limited budget also makes trade-offs visible. Someone who puts $70 on a sing
 
 Start by writing each option on its own card or sticky note and placing them where everyone can see them, with enough space next to each one for the money. Talk through the list before anyone spends anything, so that people share an understanding of what each item means. Merge duplicates and make sure the items are of a similar kind and size, because it is difficult to compare a broad objective with a small task.
 
-<div class="practice-example">
-<img src="/images/100-prioritise-item.webp" alt="Sticky notes about becoming a loved and trusted brand, grouped on a green card at the top of a flip chart sheet, with the total of £9.5K circled beside them" loading="lazy">
-<div>
-
+{% <example img="/images/100-prioritise-item.webp" alt="Sticky notes about becoming a loved and trusted brand, grouped on a green card at the top of a flip chart sheet, with the total of £9.5K circled beside them"> %}
 #### Example: one item, one sheet
 
 The item here is an objective: to make a loved and trusted brand. Similar sticky notes have been grouped on one green card, which sits at the top of its own flip chart sheet. That leaves plenty of room for the money underneath.
 
 The circled £9.5K is the total the group spent on this item, added after the money was counted. Comparing it with the totals on the other sheets shows how important the item is to the group.
-
-</div>
-</div>
+{% </example> %}
 
 You also need a way of giving people their $100. Monopoly money works well and is easy to find second-hand, but sticky notes with amounts written on them do the job too. A favourite is to create a custom currency that personalises the exercise for the group, such as Bella Bucks or Red Hat Rupees.
 
-<div class="practice-example">
-<img src="/images/100-prioritise-money.webp" alt="Custom play money in several currencies, with the same smiling person's portrait on the notes" loading="lazy">
-<div>
-
+{% <example img="/images/100-prioritise-money.webp" alt="Custom play money in several currencies, with the same smiling person's portrait on the notes"> %}
 #### Example: a custom currency
 
 These notes carry a familiar face in place of the usual portrait. They also show that the budget doesn't have to be $100. Larger amounts work just as well, as long as everyone gets the same.
-
-</div>
-</div>
+{% </example> %}
 
 ### Run the exercise
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Hand out the money.** Give everyone $100 and explain the question they are answering, for example "Which of these should we work on first?". A clear question ensures that everyone is judging the items on the same basis.
 2. **Let people decide on their own.** Each person works out how to divide their money. They can put it all on one item or spread it around, as long as the amounts reflect how much they value each item. Ask them to keep their choices secret for now, which avoids tactical voting and maintains the suspense.
 3. **Place the money together.** Once everybody has decided, ask them all to put their money on the items at the same time.
 4. **Add up the totals.** Count the money for each item, write the total next to it and put the items in order. The result is usually a well-spread priority list.
 5. **Talk about the result.** Look at what came out on top, what received little or nothing, and where opinions were divided. Invite people to explain their choices, then agree on what the group will do with the outcome.
-
-</div>
+{% </steps> %}
 
 ### Read the result
 
-<div class="practice-example">
-<img src="/images/100-prioritise-spend.webp" alt="Three rows on a flip chart sheet with play money in each, initials beside the money and subtotals of 5K, 1.5K and 2K on the right" loading="lazy">
-<div>
-
+{% <example img="/images/100-prioritise-spend.webp" alt="Three rows on a flip chart sheet with play money in each, initials beside the money and subtotals of 5K, 1.5K and 2K on the right"> %}
 #### Example: comparing contributions
 
 Each row holds the money from one contribution, with initials next to it and the subtotal on the right. One is a single large note and another is a pile of small ones, but the subtotals make them easy to compare. The initials also show who to ask about their reasons.
 
 [See the complete sheet](/images/100-prioritise-1.webp)
-
-</div>
-</div>
+{% </example> %}
 
 When you share the final results, consider converting the totals to percentages. If five people spent $500 between them and one item received $150, saying that it attracted 30% of the money is easier to understand than the raw number.
 
 ### Variations
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Use fixed notes to force a choice
 
 The notes you hand out influence how people spend. With two $50 notes, they can back two items at most, which makes them pick a clear top priority. Ten $10 notes give them more flexibility to spread their money or to back certain items more heavily. A combination of one $50, one $20, two $10 and two $5 notes offers a good balance between the two.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Share the $100
 
 Instead of giving everyone their own money, you can ask pairs, small groups or the whole group to agree on how to spend a single $100. This makes counting easier in large groups and gives rise to some really good conversations. The [1-2-4-All](/practice/1-2-4-all/) practice is a good way to structure this. As with planning poker, the conversation is as valuable as the numbers, because it drives alignment.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}

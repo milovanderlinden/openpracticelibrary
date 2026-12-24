@@ -49,51 +49,30 @@ Wardley maps fit well with domain-driven design practices, as [this presentation
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/wardley-mapping-users.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Users</p>
-
+{% <stages> %}
+{% <stage img="/images/wardley-mapping-users.webp" label="Users"> %}
 Who does the business serve?
-
-</div>
-<div class="practice-stage">
-<img src="/images/wardley-mapping-needs.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Needs</p>
-
+{% </stage> %}
+{% <stage img="/images/wardley-mapping-needs.webp" label="Needs"> %}
 What do those users need?
-
-</div>
-<div class="practice-stage">
-<img src="/images/wardley-mapping-capabilities.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Capabilities</p>
-
+{% </stage> %}
+{% <stage img="/images/wardley-mapping-capabilities.webp" label="Capabilities"> %}
 What is needed to meet those needs?
-
-</div>
-<div class="practice-stage">
-<img src="/images/wardley-mapping-evolution.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Evolution</p>
-
+{% </stage> %}
+{% <stage img="/images/wardley-mapping-evolution.webp" label="Evolution"> %}
 How evolved is each capability?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Identify the users.** Who does the business serve?
 2. **Identify their needs.** What needs must be met? Think of these as the top-level product offerings.
 3. **Identify the capabilities.** What capabilities are needed to meet those needs, and what do they depend on in turn?
 4. **Determine the evolution.** For each capability, decide which stage of evolution it is in: genesis, custom built, product or commodity. If that is hard to decide, break the capability down into smaller ones.
 5. **Draw the map.** Put the users at the top, with the needs and capabilities below them, connected by their dependencies. Place each capability in its stage of evolution, from left to right.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/wardley-mapping-map.webp" alt="A drawn Wardley map: a vertical axis for the value chain and a horizontal axis for evolution, divided into four coloured bands by dashed lines. A user at the top is connected by lines to circles for needs and capabilities, placed across the bands. A dashed red arrow shows one capability moving to the right" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/wardley-mapping-map.webp" alt="A drawn Wardley map: a vertical axis for the value chain and a horizontal axis for evolution, divided into four coloured bands by dashed lines. A user at the top is connected by lines to circles for needs and capabilities, placed across the bands. A dashed red arrow shows one capability moving to the right"> %}
 ### Reading the map
 
 The vertical axis is the value chain. Things near the top are visible to the user; things near the bottom are further away from them.
@@ -101,9 +80,7 @@ The vertical axis is the value chain. Things near the top are visible to the use
 The horizontal axis is evolution. From left to right, the four bands are genesis, custom built, product (and rental) and commodity (and utility).
 
 Over time, everything moves to the right. An arrow on the map shows how you expect a capability to evolve, which helps you anticipate change and choose where to invest.
-
-</div>
-</div>
+{% </example> %}
 
 ### Videos
 

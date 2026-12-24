@@ -32,16 +32,11 @@ extra:
 
 A Parking Lot, or car park, is a visible place, on a wall or a shared whiteboard, where a group captures topics that don't fit the discussion right now, but are worth coming back to. The thought is heard and understood, then "parked" somewhere it won't be forgotten, so the group can follow up on it later.
 
-<div class="practice-example">
-<img src="/images/parking-lot-wall-photo.webp" alt="A flip chart with a hand-drawn banner and a blue car, with colourful sticky notes below it" loading="lazy">
-<div>
-
+{% <example img="/images/parking-lot-wall-photo.webp" alt="A flip chart with a hand-drawn banner and a blue car, with colourful sticky notes below it"> %}
 #### A parking lot on the wall
 
 A flip chart near the group, with sticky notes for the parked topics.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -52,72 +47,44 @@ A flip chart near the group, with sticky notes for the parked topics.
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/parking-lot-place.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Choose a place</p>
-
+{% <stages> %}
+{% <stage img="/images/parking-lot-place.webp" label="Choose a place"> %}
 Visible to all.
-
-</div>
-<div class="practice-stage">
-<img src="/images/parking-lot-agree.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Agree</p>
-
+{% </stage> %}
+{% <stage img="/images/parking-lot-agree.webp" label="Agree"> %}
 How to park items.
-
-</div>
-<div class="practice-stage">
-<img src="/images/parking-lot-capture.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Capture</p>
-
+{% </stage> %}
+{% <stage img="/images/parking-lot-capture.webp" label="Capture"> %}
 Anyone, any time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/parking-lot-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/parking-lot-review.webp" label="Review"> %}
 Before the end.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose a visible place.** In the room, use a space on the wall and sticky notes. Remotely, use a shared document or whiteboard everyone can see during the discussion.
 2. **Agree how to park items.** Anyone can say at any time that a topic is off-topic and should be parked. The group then decides, by majority, whether to park it or resolve it now.
 3. **Capture.** Whoever raised the topic adds it to the parking lot. Don't make one person write down every item; rotate the scribe if you need one.
 4. **Review before the end.** Keep some time at the end of the meeting to go through the parked items and decide the next step for each. Five to ten minutes is a good start, depending on how many items there are.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/parking-lot-follow-up.webp" alt="Three drawn sticky notes, yellow, pink and green, each with a small person next to it and a card below: one with a green tick, two with a calendar" loading="lazy">
-<div>
-
+{% <example img="/images/parking-lot-follow-up.webp" alt="Three drawn sticky notes, yellow, pink and green, each with a small person next to it and a card below: one with a green tick, two with a calendar"> %}
 #### Every item gets an owner
 
 Give each item someone who owns it, or can speak for what it meant, and a next step: resolved (the tick), or planned for later (the calendar).
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 
 - **Keep it in sight:** put the parking lot where people often look, in the room or online.
 - **Watch it during the meeting:** some items get resolved naturally later in the discussion. Say so when that happens, and remove them.
 
-<div class="practice-example">
-<img src="/images/parking-lot-car-park-photo.webp" alt="A wall with a handwritten heading, two pink sticky notes, and a car drawn in orange at the bottom" loading="lazy">
-<div>
-
+{% <example img="/images/parking-lot-car-park-photo.webp" alt="A wall with a handwritten heading, two pink sticky notes, and a car drawn in orange at the bottom"> %}
 #### A car park
 
 A simpler version: a heading, a drawn car, and space for notes.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

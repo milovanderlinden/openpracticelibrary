@@ -47,54 +47,33 @@ On top of the benefits of [Pair Programming](/practice/pair-programming/) itself
 
 Say there are two developers, A and B.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/ping-pong-programming-red.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Red</p>
-
+{% <stages> %}
+{% <stage img="/images/ping-pong-programming-red.webp" label="Red"> %}
 A writes a failing test.
-
-</div>
-<div class="practice-stage">
-<img src="/images/ping-pong-programming-green.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Green</p>
-
+{% </stage> %}
+{% <stage img="/images/ping-pong-programming-green.webp" label="Green"> %}
 B makes it pass.
-
-</div>
-<div class="practice-stage">
-<img src="/images/ping-pong-programming-next.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Serve back</p>
-
+{% </stage> %}
+{% <stage img="/images/ping-pong-programming-next.webp" label="Serve back"> %}
 B writes the next failing test.
-
-</div>
-<div class="practice-stage">
-<img src="/images/ping-pong-programming-refactor.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Refactor</p>
-
+{% </stage> %}
+{% <stage img="/images/ping-pong-programming-refactor.webp" label="Refactor"> %}
 Either tidies up, tests green.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **A writes a failing test.**
 2. **B makes it pass,** writing only enough code to do so.
 3. **B writes the next failing test.**
 4. **A makes that one pass,** again with only enough code.
 5. **Refactor when it helps.** Either developer can refactor, but only while all tests pass.
 6. **Keep going** until both agree there are no more tests to write for the unit you are working on.
-
-</div>
+{% </steps> %}
 
 The best setup is two developers side by side at one computer, with two monitors, two keyboards and two mice. Remote pairs can do the same with a shared editing tool, such as [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare).
 
-<div class="practice-example">
-<img src="/images/ping-pong-programming-mob.webp" alt="Five drawn developers in a ring around one screen, with a dashed line passing from each to the next; red crosses and a green tick near some of them show failing and passing tests going round" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/ping-pong-programming-mob.webp" alt="Five drawn developers in a ring around one screen, with a dashed line passing from each to the next; red crosses and a green tick near some of them show failing and passing tests going round"> %}
 ### Ping-Pong Mob Programming
 
 You can play Ping-Pong with a whole group too, as a form of [Mob Programming](/practice/mob-programming/):
@@ -104,9 +83,7 @@ You can play Ping-Pong with a whole group too, as a form of [Mob Programming](/p
 - The developer after that writes the next failing test, and so it goes round.
 - Anyone can refactor any code when needed, but only while the tests pass.
 - When the person at the keyboard asks for help, the rest of the group helps out, without other interruptions.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

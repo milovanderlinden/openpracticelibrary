@@ -64,58 +64,35 @@ It is an ideal way to start a workshop, because it sets the stage for meaningful
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/why-do-we-exist-question.webp" alt="" loading="lazy">
-<p class="practice-stage__label">The question</p>
-
+{% <stages> %}
+{% <stage img="/images/why-do-we-exist-question.webp" label="The question"> %}
 How would you explain your organisation to someone from another planet?
-
-</div>
-<div class="practice-stage">
-<img src="/images/why-do-we-exist-reflect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Reflect</p>
-
+{% </stage> %}
+{% <stage img="/images/why-do-we-exist-reflect.webp" label="Reflect"> %}
 Write down your own thoughts
-
-</div>
-<div class="practice-stage">
-<img src="/images/why-do-we-exist-create.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Create</p>
-
+{% </stage> %}
+{% <stage img="/images/why-do-we-exist-create.webp" label="Create"> %}
 Build a story together
-
-</div>
-<div class="practice-stage">
-<img src="/images/why-do-we-exist-present.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Present</p>
-
+{% </stage> %}
+{% <stage img="/images/why-do-we-exist-present.webp" label="Present"> %}
 Share it with the whole group
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Show the question.** On a flip chart or slide, show the question: "How would you communicate with someone from another planet to tell them about your organisation?"
 2. **Reflect on your own (3 minutes).** Ask everyone to think about the question for at least 3 minutes, and to write their thoughts on separate sticky notes.
 3. **Create together (10 to 15 minutes).** Depending on the size of the group, split into small groups or pairs. Ask them to create a story or message that answers the question, using pictures, drawings, mime, sounds, icons and their imagination. Encourage them to discuss the thoughts they wrote down, so they align their ideas into one story. Remind them to cover the purpose, values, customers, potential and challenges of the organisation.
 4. **Present (10 to 15 minutes).** Each group or pair presents their creation to the whole group.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/why-do-we-exist-story.webp" alt="Five drawn picture cards in blue, yellow, pink, green and purple, showing a planet, a heart, a building, a person and a rocket, above a group of four people" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/why-do-we-exist-story.webp" alt="Five drawn picture cards in blue, yellow, pink, green and purple, showing a planet, a heart, a building, a person and a rocket, above a group of four people"> %}
 ### Tell it with pictures
 
 To build the story, people can use any visual aid that keeps the message simple and engaging: pictures, drawings, or a deck of picture cards with dreamlike images.
 
 The exercise sparks creativity and builds a shared understanding. It is a great way to explore different views on the organisation's present and future.
-
-</div>
-</div>
+{% </example> %}
 
 To put the purpose into words afterwards, see [Start With Why](/practice/start-with-why/) and [Mission Statements](/practice/mission-statements/).
 

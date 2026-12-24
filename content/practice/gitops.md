@@ -34,18 +34,13 @@ GitOps is a way to manage the flow of work from development to production throug
 - **Every change goes through Git.** Deployments, tests and rollbacks happen through Git operations, such as a commit or a pull request.
 - **No manual changes.** Nobody changes the platform by hand. An agent watches the repository and makes the platform match it.
 
-<div class="practice-example">
-<img src="/images/gitops-loops.webp" alt="Two loops joined in the middle by a dark Git repository. The orange loop on the left has cards with code brackets, a gear and a tick. The light blue loop on the right has cards with a hexagon, a chart and a gear" loading="lazy">
-<div>
-
+{% <example img="/images/gitops-loops.webp" alt="Two loops joined in the middle by a dark Git repository. The orange loop on the left has cards with code brackets, a gear and a tick. The light blue loop on the right has cards with a hexagon, a chart and a gear"> %}
 #### Git in the middle
 
 On the left is the development loop of continuous integration: write code, build and test. On the right is the deployment loop: deploy to clusters, observe with monitoring, tracing and logs, and operate.
 
 Git joins the two. Developers push to Git, and the platform is updated from Git. The best-known GitOps tools are [Argo CD](https://argoproj.github.io/argo-cd/) and [Flux](https://fluxcd.io/).
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -57,16 +52,11 @@ GitOps answers one question: how do I make my platform reflect what is in Git? P
 - **Self-documenting.** You can see what runs on the platform by looking at the repositories.
 - **Quick recovery.** A rollback is a return to an earlier commit, which lowers the mean time to recovery.
 
-<div class="practice-example">
-<img src="/images/gitops-drift.webp" alt="Two cards with green sync arrows between them. The left card has a Git repository and three green blocks. The right card has a cluster hexagon and three blocks, the middle one orange and circled, with a red bell above" loading="lazy">
-<div>
-
+{% <example img="/images/gitops-drift.webp" alt="Two cards with green sync arrows between them. The left card has a Git repository and three green blocks. The right card has a cluster hexagon and three blocks, the middle one orange and circled, with a red bell above"> %}
 #### Less drift
 
 When someone changes the platform by hand, it no longer matches Git: the configuration has drifted. GitOps tools notice the difference, warn you, and can put the platform back the way Git describes it.
-
-</div>
-</div>
+{% </example> %}
 
 GitOps is not only about Git hashes and pull requests. It also gives visibility into products and teams. When environments and tooling are described in Git, new teams can get a repeatable setup quickly, and existing applications are easier to migrate. That makes it easier to respond to changes in the market.
 
@@ -74,45 +64,26 @@ GitOps is not only about Git hashes and pull requests. It also gives visibility 
 
 GitOps rests on four principles, described by the [OpenGitOps](https://opengitops.dev/) project:
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/gitops-declarative.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Declarative</p>
-
+{% <stages> %}
+{% <stage img="/images/gitops-declarative.webp" label="1. Declarative"> %}
 Describe the desired state, not the steps to get there.
-
-</div>
-<div class="practice-stage">
-<img src="/images/gitops-versioned.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Versioned and immutable</p>
-
+{% </stage> %}
+{% <stage img="/images/gitops-versioned.webp" label="2. Versioned and immutable"> %}
 Keep the desired state in Git, with its full history.
-
-</div>
-<div class="practice-stage">
-<img src="/images/gitops-pulled.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Pulled automatically</p>
-
+{% </stage> %}
+{% <stage img="/images/gitops-pulled.webp" label="3. Pulled automatically"> %}
 An agent pulls the desired state from Git.
-
-</div>
-<div class="practice-stage">
-<img src="/images/gitops-reconciled.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Continuously reconciled</p>
-
+{% </stage> %}
+{% <stage img="/images/gitops-reconciled.webp" label="4. Continuously reconciled"> %}
 The agent keeps making the platform match Git.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 In cloud-native continuous delivery, every commit can go to production without manual steps. GitOps is a natural fit for that.
 
 As a team, discuss and agree on what GitOps means for you. Decide how to structure your repositories and where each configuration file lives. Then choose the tools that fit your needs. There are many ways to set up repositories. A common one keeps the application source code and the deployment configuration in separate repositories.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/gitops-flow.webp" alt="A flow. A person, an arrow to an orange Git repository, an arrow to a card with an orange gear, an arrow to an orange package. A dashed line runs from the package down to a dark Git repository. From there, an arrow to a gear inside green sync arrows, and arrows to two cluster hexagons, each with a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/gitops-flow.webp" alt="A flow. A person, an arrow to an orange Git repository, an arrow to a card with an orange gear, an arrow to an orange package. A dashed line runs from the package down to a dark Git repository. From there, an arrow to a gear inside green sync arrows, and arrows to two cluster hexagons, each with a green tick" wide={true}> %}
 #### An example flow
 
 1. A developer pushes code to the application repository.
@@ -121,9 +92,7 @@ As a team, discuss and agree on what GitOps means for you. Decide how to structu
 4. The pipeline updates the version in the configuration repository.
 5. A GitOps agent, such as Argo CD, sees the change and syncs it to the test cluster.
 6. After the system tests pass, the change is promoted to staging, again through a change in Git.
-
-</div>
-</div>
+{% </example> %}
 
 The earlier version of the Open Practice Library worked this way. Its microservices and front end were defined as manifests in [Git repositories](https://github.com/openpracticelibrary/opl-cd). GitHub Actions updated the manifests for each release, and Argo CD updated the apps on Red Hat OpenShift.
 

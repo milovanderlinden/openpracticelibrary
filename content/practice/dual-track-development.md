@@ -35,16 +35,11 @@ Dual Track Delivery, also called dual-track agile, brings user experience design
 
 Lynn Miller described the approach in 2006, in her paper *[Case Study of Customer Input For a Successful Product](https://research.cs.vt.edu/ns/cs5724papers/miller.agile.pdf)*. Jeff Patton and Marty Cagan later made it popular.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/img_1863.webp" alt="A photo of a notebook page with a hand sketch. Above a line, the discovery track: small looping arrows, with a bin for throw-away ideas and an arrow down to the release backlog. Below the line, the delivery track: large loops ending in shippable software, labelled release, measure, learn. Signed: Dual Track approach, Jeff Patton" loading="lazy">
-<div>
-
+{% <example img="/images/img_1863.webp" alt="A photo of a notebook page with a hand sketch. Above a line, the discovery track: small looping arrows, with a bin for throw-away ideas and an arrow down to the release backlog. Below the line, the delivery track: large loops ending in shippable software, labelled release, measure, learn. Signed: Dual Track approach, Jeff Patton" wide={true}> %}
 #### Jeff Patton's picture, sketched
 
 In discovery, many small learning loops test ideas quickly. Ideas that don't hold up are thrown away; the ones that do go into the release backlog. In delivery, the team builds shippable software from that backlog, then releases it, measures and learns, which feeds the next round of discovery.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -65,83 +60,47 @@ With it, you get:
 
 ## In practice
 
-<div class="practice-example practice-example--wide">
-<img src="/images/dual-track-delivery-tracks.webp" alt="A timeline split into sprints by short marks. Above the line, discovery: flasks for experiments alternating with loops for measuring. Below the line, delivery: a box for each sprint. Between each pair of sprints, arrows cross the line: discovered features go down into delivery, and delivered features go up to be measured" loading="lazy">
-<div>
-
+{% <example img="/images/dual-track-delivery-tracks.webp" alt="A timeline split into sprints by short marks. Above the line, discovery: flasks for experiments alternating with loops for measuring. Below the line, delivery: a box for each sprint. Between each pair of sprints, arrows cross the line: discovered features go down into delivery, and delivered features go up to be measured" wide={true}> %}
 #### Discover a sprint ahead
 
 In each sprint of, for example, two weeks, the discovery track explores the next feature while the delivery track builds the feature discovered in the sprint before. The discovery track also measures the features that were delivered. In the first sprint, the delivery track can set up the test and live environments and pick up tasks with little user interface.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/dual-track-delivery-one-team.webp" alt="" loading="lazy">
-<p class="practice-stage__label">One team</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/dual-track-delivery-one-team.webp" label="One team"> %}
 Design and development together.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dual-track-delivery-backlog.webp" alt="" loading="lazy">
-<p class="practice-stage__label">One backlog</p>
-
+{% </stage> %}
+{% <stage img="/images/dual-track-delivery-backlog.webp" label="One backlog"> %}
 Design and delivery tasks.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dual-track-delivery-designops.webp" alt="" loading="lazy">
-<p class="practice-stage__label">DesignOps</p>
-
+{% </stage> %}
+{% <stage img="/images/dual-track-delivery-designops.webp" label="DesignOps"> %}
 Standards, tools and processes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dual-track-delivery-storymap.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Story mapping</p>
-
+{% </stage> %}
+{% <stage img="/images/dual-track-delivery-storymap.webp" label="Story mapping"> %}
 Map the stories together.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dual-track-delivery-time.webp" alt="" loading="lazy">
-<p class="practice-stage__label">10% of the sprint</p>
-
+{% </stage> %}
+{% <stage img="/images/dual-track-delivery-time.webp" label="10% of the sprint"> %}
 Developers join the design work.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dual-track-delivery-start.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Just start</p>
-
+{% </stage> %}
+{% <stage img="/images/dual-track-delivery-start.webp" label="Just start"> %}
 Pick one and begin.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Form one team.** Combine the design and development teams. Sit together, and set up spaces for collaboration, ideally with wall space and whiteboards.
 2. **Use one backlog.** Merge the design tasks into the same product backlog as the delivery tasks.
 3. **Enable DesignOps.** DesignOps sets standards and refines the processes for design: design tools and systems, communication, and recruiting and scheduling participants for testing.
 4. **Map the stories together.** Bake in collaborative [story mapping](/practice/user-story-mapping/).
 5. **Share time.** Delivery team members spend 10% of their time each sprint collaborating with the designers on the stories in the design Kanban.
 6. **Just start.** Or pick one of the steps above, and get started!
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/dual-track-delivery-team.webp" alt="Four people, two designers and two developers, stand in front of one shared board with three columns. Pink cards for design tasks and yellow cards for delivery tasks are mixed in the same columns" loading="lazy">
-<div>
-
+{% <example img="/images/dual-track-delivery-team.webp" alt="Four people, two designers and two developers, stand in front of one shared board with three columns. Pink cards for design tasks and yellow cards for delivery tasks are mixed in the same columns" wide={true}> %}
 #### One team, one backlog
 
 Designers and developers work as one team, from one shared board. Design tasks (pink) and delivery tasks (yellow) sit side by side in the same columns.
-
-</div>
-</div>
+{% </example> %}
 
 <p class="practice-credit">The timeline drawing is redrawn from a diagram signed @kristysachse.</p>
 

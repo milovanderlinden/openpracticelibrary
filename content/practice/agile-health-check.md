@@ -43,28 +43,21 @@ The result is not a grade, but a shared picture: where the team agrees it is doi
 
 ## In practice
 
-<div class="practice-example practice-example--wide">
-<img src="/images/agile-health-check-example.webp" alt="One principle, working software is the primary measure of progress, on a scale from 1 to 10. A pink note at 1, terrible: we report percentages done, but nothing works until the very end. A green note at 10, great: every sprint ends with working software that users can try. Nine dots: one at 3, two at 4, three at 5, two at 6 and one at 9. The median is 5, and the dot at 9 is circled as an outlier to talk about" loading="lazy">
-<div>
-
+{% <example img="/images/agile-health-check-example.webp" alt="One principle, working software is the primary measure of progress, on a scale from 1 to 10. A pink note at 1, terrible: we report percentages done, but nothing works until the very end. A green note at 10, great: every sprint ends with working software that users can try. Nine dots: one at 3, two at 4, three at 5, two at 6 and one at 9. The median is 5, and the dot at 9 is circled as an outlier to talk about" wide={true}> %}
 #### One principle, one scale
 
 For each principle, the team describes the two ends of a scale from 1 to 10: what it would look like if this were as terrible as it could be, and as great as possible. Then everyone places a dot where they see the team today. The score is the median of the dots: here, 5. The single dot at 9 is an outlier, and worth a conversation.
-
-</div>
-</div>
+{% </example> %}
 
 ### Run the health check
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose the principles.** Start from the twelve principles behind the Agile Manifesto. If the team wishes, they can amend or summarise principles to fit their context.
 2. **Describe great and terrible.** Principle by principle, ask the team how things would work in their ecosystem if the principle were as great as possible, and as terrible as it could be. Write both ends on the scale.
 3. **Vote.** Everyone places a dot on the scale from 1 to 10 where they see the team operating today.
 4. **Score.** The score of each principle is the median of its dots: put the dots in order and take the middle one.
 5. **Discuss the outliers.** Don't ignore them: a dot far from the rest often means someone sees something the others don't.
-
-</div>
+{% </steps> %}
 
 <details>
 <summary>The twelve principles behind the Agile Manifesto, in short</summary>

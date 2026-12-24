@@ -26,51 +26,30 @@ Product ownership doesn't stand alone. Many other practices support it, to find,
 - **Long-lived teams:** it gives long-lived, cross-functional teams a strong foundation to discover and deliver the product step by step, releasing value early and often.
 - **Room to adapt:** the team can respond to feedback and to changes in the market, rather than follow a fixed plan.
 
-<div class="practice-example">
-<img src="/images/product-ownership-backlog.webp" alt="A drawn person next to a list of six backlog cards, each with a coloured bar that gets shorter from top to bottom: green, then yellow, then grey. An arrow beside the list points up to a heart" loading="lazy">
-<div>
-
+{% <example img="/images/product-ownership-backlog.webp" alt="A drawn person next to a list of six backlog cards, each with a coloured bar that gets shorter from top to bottom: green, then yellow, then grey. An arrow beside the list points up to a heart"> %}
 #### Ordered by value
 
 The product owner keeps one backlog, ordered by value: what brings the most value to users and the business comes first.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
 Product ownership runs through the whole loop of discovery, options, delivery and learning. These practices in the library support it:
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/product-ownership-discover.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Discover</p>
-
+{% <stages> %}
+{% <stage img="/images/product-ownership-discover.webp" label="Discover"> %}
 Why, and for whom?
-
-</div>
-<div class="practice-stage">
-<img src="/images/product-ownership-options.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Choose</p>
-
+{% </stage> %}
+{% <stage img="/images/product-ownership-options.webp" label="Choose"> %}
 What first?
-
-</div>
-<div class="practice-stage">
-<img src="/images/product-ownership-deliver.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Deliver</p>
-
+{% </stage> %}
+{% <stage img="/images/product-ownership-deliver.webp" label="Deliver"> %}
 In small increments.
-
-</div>
-<div class="practice-stage">
-<img src="/images/product-ownership-measure.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Learn</p>
-
+{% </stage> %}
+{% <stage img="/images/product-ownership-measure.webp" label="Learn"> %}
 Did it work?
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 - **Discover:** [Lean Canvas](/practice/lean-canvas/), [News Headlines](/practice/news-headlines-aka-cover-story/), [Lean Value Tree](/practice/lean-value-tree/), [Service Blueprint](/practice/service-blueprint/) and [Design Sprint](/practice/design-sprint/).
 - **Choose:** [Impact and Effort Prioritization](/practice/impact-effort-prioritization-matrix/), [How-Now-Wow Prioritization](/practice/how-now-wow-prioritization-matrix/) and the [Kano Model](/practice/kano-model/).

@@ -46,10 +46,7 @@ A hackathon gives people the chance to explore, discover and tackle problems tha
 
 If your team enjoys working sessions together and mobbing on challenges, a hackathon is a great way to work together and to unlock synergy across teams.
 
-<div class="practice-example">
-<img src="/images/hackathon-lifecycle.webp" alt="Seven diamond-shaped tiles in a zigzag, from dark blue to light blue: a light bulb, two people, a drawing tablet, a cube, a tick, a gear and a speech bubble" loading="lazy">
-<div>
-
+{% <example img="/images/hackathon-lifecycle.webp" alt="Seven diamond-shaped tiles in a zigzag, from dark blue to light blue: a light bulb, two people, a drawing tablet, a cube, a tick, a gear and a speech bubble"> %}
 #### The life cycle of a hackathon
 
 In a short time, teams go through a whole life cycle:
@@ -61,9 +58,7 @@ In a short time, teams go through a whole life cycle:
 5. test (the tick);
 6. iterate (the gear);
 7. pitch the result (the speech bubble).
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
@@ -78,8 +73,7 @@ In a short time, teams go through a whole life cycle:
 
 On the day before, hold a team building social, such as a quiz. On the day itself:
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Energiser.** Start the day with an energiser.
 2. **The brief.** Explain the goal of the hackathon.
 3. **Lean Coffee.** This is the heart of the event. Participants propose, choose and prepare the topics together, in the open, with [Lean Coffee](/practice/lean-coffee/). They also agree how they will work.
@@ -90,19 +84,13 @@ On the day before, hold a team building social, such as a quiz. On the day itsel
 8. **Working session two.**
 9. **Presentations.** Show what you made.
 10. **What's next.** Agree on what happens after the hackathon.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/hackathon-agenda.webp" alt="A day as a row of coloured blocks under the arc of the sun: a lightning bolt, a document, a cup, two people, a plate, a laptop, a short break, a laptop, a presentation and a flag" loading="lazy">
-<div>
-
+{% <example img="/images/hackathon-agenda.webp" alt="A day as a row of coloured blocks under the arc of the sun: a lightning bolt, a document, a cup, two people, a plate, a laptop, a short break, a laptop, a presentation and a flag"> %}
 #### A one-day hackathon
 
 The day under the arc of the sun, from left to right: the energiser (the lightning bolt), the brief (the document), Lean Coffee (the cup), pairs and mobs (two people), lunch (the plate), two working sessions (the laptops) with a short break between them, the presentations and what's next (the flag).
-
-</div>
-</div>
+{% </example> %}
 
 ### Practices that help
 

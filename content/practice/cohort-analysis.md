@@ -48,67 +48,39 @@ Instead of treating all users as one population, cohort analysis splits them int
 
 ### Running a cohort analysis
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/cohort-analysis-define.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Define cohorts</p>
-
+{% <stages> %}
+{% <stage img="/images/cohort-analysis-define.webp" label="1 · Define cohorts"> %}
 Group users by a shared characteristic.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cohort-analysis-metric.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Choose a metric</p>
-
+{% </stage> %}
+{% <stage img="/images/cohort-analysis-metric.webp" label="2 · Choose a metric"> %}
 For example: do they come back?
-
-</div>
-<div class="practice-stage">
-<img src="/images/cohort-analysis-table.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Build the table</p>
-
+{% </stage> %}
+{% <stage img="/images/cohort-analysis-table.webp" label="3 · Build the table"> %}
 One row per cohort, one column per period.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cohort-analysis-compare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Compare</p>
-
+{% </stage> %}
+{% <stage img="/images/cohort-analysis-compare.webp" label="4 · Compare"> %}
 What changed for the newer cohorts?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define the cohorts.** Choose the characteristic that splits your users: the week or month they signed up, the channel they came from, or a persona such as skill level.
 2. **Choose a metric.** Pick the behaviour that matters for your goal, such as retention (do users come back?), conversion, or the use of a feature.
 3. **Build the table.** Put one cohort on each row and one period on each column: week 0, week 1, week 2, and so on. Newer cohorts have fewer periods, which gives the table its triangle shape.
 4. **Compare the cohorts.** Look down the columns: do newer cohorts behave differently from older ones? Connect the differences to the changes you made, and decide what to do next.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/cohort-analysis-retention.webp" alt="An example cohort table: weekly retention for six sign-up cohorts, from 1 to 7 March to 5 to 11 April, each with about 1,200 to 1,500 new users. Every cohort starts at 100% in week 0. The first three cohorts keep about 60% in week 1, dropping to 30% by week 5. A dashed line marks 22 March, when a new onboarding was released: the cohorts after it keep 74% and 77% in week 1" loading="lazy">
-<div>
-
+{% <example img="/images/cohort-analysis-retention.webp" alt="An example cohort table: weekly retention for six sign-up cohorts, from 1 to 7 March to 5 to 11 April, each with about 1,200 to 1,500 new users. Every cohort starts at 100% in week 0. The first three cohorts keep about 60% in week 1, dropping to 30% by week 5. A dashed line marks 22 March, when a new onboarding was released: the cohorts after it keep 74% and 77% in week 1" wide={true}> %}
 #### Reading a cohort table
 
 An example of weekly retention for users who signed up in the same week. Every cohort starts at 100%; the darker a cell, the more of those users came back. On 22 March the team released a new onboarding. In the cohorts after the dashed line, week 1 retention rises from about 60% to about 75%, which shows the change worked. An average over all users would have hidden this.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/cohort-analysis-whiteboard.webp" alt="Photo of a handwritten cohort table on a whiteboard: new users per week in December, with the number of users and the percentage still active in weeks 0 to 4" loading="lazy">
-<div>
-
+{% <example img="/images/cohort-analysis-whiteboard.webp" alt="Photo of a handwritten cohort table on a whiteboard: new users per week in December, with the number of users and the percentage still active in weeks 0 to 4"> %}
 #### A cohort table on a whiteboard
 
 An example of a cohort table written by hand: four weekly cohorts of new users in December, with the percentage of each cohort that is still active in the weeks after.
-
-</div>
-</div>
+{% </example> %}
 
 ### Making it a habit
 

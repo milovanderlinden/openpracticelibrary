@@ -59,78 +59,46 @@ In pair programming, two team members work together on one task at one workstati
 - **Trust:** working this closely builds trust between team members.
 - **Faster flow:** there is no waiting for a review afterwards. Review happens as the code is written, so work is finished sooner.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/pair-programming-async-vs-pair.webp" alt="Two drawn timelines. At the top, two people with one long bar each: short pieces of work bounce back and forth between them with dashed lines, with long waits in between, and a long double arrow underneath. At the bottom, a group works on one bar without interruption, with a short double arrow and a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/pair-programming-async-vs-pair.webp" alt="Two drawn timelines. At the top, two people with one long bar each: short pieces of work bounce back and forth between them with dashed lines, with long waits in between, and a long double arrow underneath. At the bottom, a group works on one bar without interruption, with a short double arrow and a green tick" wide={true}> %}
 #### Waiting for reviews, or pairing
 
 At the top, one person writes code and asks the other for a review. Every question and change bounces back and forth, with waiting in between, so the work takes a long time to finish. At the bottom, the pair reviews while they work, and finishes much sooner.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/pair-programming-driver-navigator.webp" alt="Two drawn people at a desk with one screen. Above the person on the left, who has the keyboard, a bubble with code brackets; above the person on the right, a bubble with a compass, a flag and a dotted route" loading="lazy">
-<div>
-
+{% <example img="/images/pair-programming-driver-navigator.webp" alt="Two drawn people at a desk with one screen. Above the person on the left, who has the keyboard, a bubble with code brackets; above the person on the right, a bubble with a compass, a flag and a dotted route"> %}
 #### Driver and navigator
 
 - **The driver** (left) has the keyboard and mouse, and focuses on the work at hand: writing the code.
 - **The navigator** (right) focuses on the bigger picture: reviewing the code as it is written, keeping the goal in mind, and making sure the current task works towards it.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/pair-programming-task.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pick a task</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/pair-programming-task.webp" label="Pick a task"> %}
 One at a time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pair-programming-roles.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Take roles</p>
-
+{% </stage> %}
+{% <stage img="/images/pair-programming-roles.webp" label="Take roles"> %}
 Driver and navigator.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pair-programming-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/pair-programming-review.webp" label="Review"> %}
 As you go.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pair-programming-switch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Switch</p>
-
+{% </stage> %}
+{% <stage img="/images/pair-programming-switch.webp" label="Switch"> %}
 Every 15 minutes or so.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pair-programming-integrate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Integrate</p>
-
+{% </stage> %}
+{% <stage img="/images/pair-programming-integrate.webp" label="Integrate"> %}
 Small, often.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Pick a task** together, and agree on what done looks like.
 2. **Take roles.** One person drives, at the keyboard; the other navigates.
 3. **Review as you go.** The navigator reviews the work while it is done, asks questions, and keeps the goal in view.
 4. **Switch roles often**, for example every 15 minutes, so both experience both sides of the work.
 5. **Integrate often.** Commit and integrate small changes; the review has already happened.
-
-</div>
+{% </steps> %}
 
 ### What pairing is not
 

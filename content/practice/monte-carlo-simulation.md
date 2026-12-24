@@ -38,16 +38,11 @@ extra:
 
 A Monte Carlo simulation assesses how uncertainty and risk affect a project's schedule, cost or other key metrics. You run the project model many times, often thousands, each time with random values for the uncertain variables, drawn from ranges you define. Together, the runs show the range of possible outcomes and how likely each one is.
 
-<div class="practice-example">
-<img src="/images/monte-carlo-simulation-illustration.webp" alt="Two drawn dice on the left, with many coloured lines fanning out from one point to the right, ending in a blue histogram that is highest in the middle" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Many possible futures
 
 Each line is one run of the simulation with different random values. Counting where all the runs end gives a histogram of possible outcomes: most land in the middle, a few at the extremes.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -59,100 +54,60 @@ Each line is one run of the simulation with different random values. Counting wh
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/monte-carlo-simulation-variables.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Variables</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/monte-carlo-simulation-variables.webp" label="Variables"> %}
 What is uncertain?
-
-</div>
-<div class="practice-stage">
-<img src="/images/monte-carlo-simulation-distribution.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Distributions</p>
-
+{% </stage> %}
+{% <stage img="/images/monte-carlo-simulation-distribution.webp" label="Distributions"> %}
 How uncertain is it?
-
-</div>
-<div class="practice-stage">
-<img src="/images/monte-carlo-simulation-run.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Run</p>
-
+{% </stage> %}
+{% <stage img="/images/monte-carlo-simulation-run.webp" label="Run"> %}
 Thousands of times.
-
-</div>
-<div class="practice-stage">
-<img src="/images/monte-carlo-simulation-analyse.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Analyze</p>
-
+{% </stage> %}
+{% <stage img="/images/monte-carlo-simulation-analyse.webp" label="Analyze"> %}
 The range of outcomes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/monte-carlo-simulation-mitigate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Act</p>
-
+{% </stage> %}
+{% <stage img="/images/monte-carlo-simulation-mitigate.webp" label="Act"> %}
 Mitigate and optimize.
-
-</div>
-<div class="practice-stage">
-<img src="/images/monte-carlo-simulation-communicate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Communicate</p>
-
+{% </stage> %}
+{% <stage img="/images/monte-carlo-simulation-communicate.webp" label="Communicate"> %}
 Share with stakeholders.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Identify the uncertain variables.** Find the key uncertain variables in your project, such as task durations, resource availability, external dependencies, market conditions, or anything else that could affect the outcome.
 2. **Define probability distributions.** For each variable, choose the distribution that represents its uncertainty, see the panel below.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/monte-carlo-simulation-distributions.webp" alt="Three cards with distribution curves: an orange triangle with its peak left of centre, a blue bell curve, and a green flat rectangle" loading="lazy">
-<div>
-
+{% <example img="/images/monte-carlo-simulation-distributions.webp" alt="Three cards with distribution curves: an orange triangle with its peak left of centre, a blue bell curve, and a green flat rectangle"> %}
 #### Common distributions
 
 - **Triangular** (orange): for three-point estimates, optimistic, most likely and pessimistic. Task durations are often modelled this way.
 - **Normal or Gaussian** (blue): for data that follows a bell-shaped curve.
 - **Uniform** (green): for values that are equally likely anywhere in a range.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 2">
-
+{% <steps start={2}> %}
 3. **Set up the simulation.** Build the model in a simulation tool, such as Microsoft Excel, Palisade @RISK, Oracle Crystal Ball, Simul8, AnyLogic, Python or R. Enter the uncertain variables with their distributions.
 4. **Define the parameters.**
    - **Number of iterations.** More iterations give more accurate and reliable results, but need more computing power.
    - **Confidence level.** Usually 90% or 95%.
 5. **Run the simulation.** The tool samples random values for each variable and calculates the outcome of every iteration.
 6. **Analyze the results.** Calculate summary statistics, such as the mean, standard deviation and percentiles of duration, cost and resource use. Visualize the results in charts and histograms to see how variable and uncertain the outcomes are.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/monte-carlo-simulation-results.webp" alt="A drawn histogram of simulation results. A red dashed line cuts off the grey bars on the left; the blue bars to the right of it are highlighted, with a red arrow pointing right to a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/monte-carlo-simulation-results.webp" alt="A drawn histogram of simulation results. A red dashed line cuts off the grey bars on the left; the blue bars to the right of it are highlighted, with a red arrow pointing right to a green tick"> %}
 #### Reading the results
 
 The highlighted bars to the right of the dashed line are the runs that reach a given result, for example 25 or more items finished in the next 20 days. If they make up 95% of all runs, you can say: "There is a 95% chance the team will finish 25 or more items in the next 20 days."
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 6">
-
+{% <steps start={6}> %}
 7. **Identify risks and opportunities.** Find the parts of the project most sensitive to uncertainty and risk. Assess their impact on the objectives, and look for ways to mitigate or exploit them.
 8. **Optimize the plans.** Use the insights to adjust schedules, budgets, resource allocation or contingency plans. Consider alternative strategies or scenarios.
 9. **Communicate the results.** Share the findings with stakeholders: the level of uncertainty and risk, and what it means for planning and decisions. Charts and histograms help explain complex information.
-
-</div>
+{% </steps> %}
 
 {{ <youtube id="F507_UiCOyU" title="Monte Carlo Simulation Explained" /> }}
 

@@ -43,10 +43,7 @@ Personas also build a shared understanding of the users within the team, and hel
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/user-persona-card.webp" alt="A drawn persona card: a portrait silhouette on a blue background, a red name bar with a few lines of key facts, three rating bars, and four sections with headings and lines of text" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/user-persona-card.webp" alt="A drawn persona card: a portrait silhouette on a blue background, a red name bar with a few lines of key facts, three rating bars, and four sections with headings and lines of text"> %}
 ### A persona card
 
 Each persona gets a card with:
@@ -58,65 +55,37 @@ Each persona gets a card with:
 - a short story that brings the persona to life and builds empathy
 
 For example, "Budget-Conscious Brenda" wants to pay off her student loans and save for a house, but finds it hard to stick to a budget. "Retirement-Ready Robert" runs his own business and wants to secure a comfortable retirement, but finds the many investment options daunting.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/user-persona-research.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Research</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/user-persona-research.webp" label="Research"> %}
 Learn about your users
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-persona-groups.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Group</p>
-
+{% </stage> %}
+{% <stage img="/images/user-persona-groups.webp" label="Group"> %}
 Find the segments
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-persona-define.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Define</p>
-
+{% </stage> %}
+{% <stage img="/images/user-persona-define.webp" label="Define"> %}
 Write the personas
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-persona-scenario.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Scenarios</p>
-
+{% </stage> %}
+{% <stage img="/images/user-persona-scenario.webp" label="Scenarios"> %}
 Put them in context
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-persona-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Share</p>
-
+{% </stage> %}
+{% <stage img="/images/user-persona-share.webp" label="Share"> %}
 Involve the team
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-persona-update.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Update</p>
-
+{% </stage> %}
+{% <stage img="/images/user-persona-update.webp" label="Update"> %}
 Keep them current
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Research your users.** Gather detailed information about your target users through surveys, interviews and market analysis. Identify the key qualities, behaviours and distinctive traits of the different user groups.
 2. **Form user groups and agree on them.** Develop first hypotheses about the user groups from your research, and agree with stakeholders on these groups and on the direction for the personas.
 3. **Define the personas.** Choose the type of persona that suits your product: goal-directed personas, with specific goals that guide design; role-based personas, centred on a user's role in their organisation; or engaging personas, rich and relatable characters that build empathy. Focus on one or two key personas, while acknowledging the others, and fill in a card for each.
 4. **Add scenarios.** Write scenarios that show how each persona would use your product, with their specific problems, needs and use cases. [Empathy Mapping](/practice/empathy-mapping/) helps to understand the persona better.
 5. **Involve the team.** Let the whole team review the personas and give feedback, and share the final personas so they are used in daily work and decisions.
 6. **Keep them up to date.** Refine the personas with new insights and market trends. Add new personas when needed, and retire the ones that are no longer relevant.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

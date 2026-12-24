@@ -34,16 +34,11 @@ A Niko Niko Calendar is a simple way to track the mood of a team. Each day, ever
 
 With this information, you can deal early with what affects morale, and build a better place to work together.
 
-<div class="practice-example">
-<img src="/images/niko-niko-calendar-illustration.webp" alt="A drawn calendar grid with a small person at the start of each row and a column for each day; the cells hold green smiling, yellow neutral and red sad faces, and the last two columns are hatched for the weekend" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### The calendar
 
 One row for each team member, one column for each day. Days off, like the weekend, are hatched.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -54,85 +49,54 @@ One row for each team member, one column for each day. Days off, like the weeken
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/niko-niko-calendar-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/niko-niko-calendar-prepare.webp" label="Prepare"> %}
 People and days.
-
-</div>
-<div class="practice-stage">
-<img src="/images/niko-niko-calendar-daily.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Every day</p>
-
+{% </stage> %}
+{% <stage img="/images/niko-niko-calendar-daily.webp" label="Every day"> %}
 Add your face.
-
-</div>
-<div class="practice-stage">
-<img src="/images/niko-niko-calendar-spot.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Spot patterns</p>
-
+{% </stage> %}
+{% <stage img="/images/niko-niko-calendar-spot.webp" label="Spot patterns"> %}
 Days and trends.
-
-</div>
-<div class="practice-stage">
-<img src="/images/niko-niko-calendar-talk.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Talk</p>
-
+{% </stage> %}
+{% <stage img="/images/niko-niko-calendar-talk.webp" label="Talk"> %}
 As a team.
-
-</div>
-<div class="practice-stage">
-<img src="/images/niko-niko-calendar-act.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Act</p>
-
+{% </stage> %}
+{% <stage img="/images/niko-niko-calendar-act.webp" label="Act"> %}
 And celebrate.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Gather materials.** You need a whiteboard or flip chart, markers, and sticky notes if you like. A remote team can use a shared spreadsheet or digital whiteboard.
 2. **Involve the team.** Explain the purpose of the calendar and ask for the team's feedback before you start.
 3. **Draw the board.** Draw one row for each team member and one column for each day of the period you want to track.
 4. **Choose a rating.** Keep it simple: three faces (happy, neutral, sad), or a scale from 1 (unhappy) to 5 (happy).
-
-</div>
+{% </steps> %}
 
 ### Every day
 
-<div class="practice-steps" style="--step-start: 4">
-
+{% <steps start={4}> %}
 5. **Make it quick.** Choose a moment each day, for example at the start of the day, when everyone adds their face.
 6. **Respect privacy.** Don't pressure anyone to explain their face. If the team prefers, people can rate their mood anonymously, on a board without names.
-
-</div>
+{% </steps> %}
 
 ### Review and act
 
-<div class="practice-steps" style="--step-start: 6">
-
+{% <steps start={6}> %}
 7. **Review the board regularly**, for example in the retrospective. Look for patterns: are moods low on certain days, or for a whole week?
 8. **Talk about it as a team.** Share what you see, but don't single anyone out.
 9. **Look for causes together.** Brainstorm what might be affecting the mood of the team.
 10. **Take action.** Agree on what to change, for example the workload, how the team communicates, or time together as a team.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/niko-niko-calendar-patterns.webp" alt="A drawn calendar with four people and five days; one day has only red sad faces and is circled with a dashed line. An arrow leads to a group of people with speech bubbles and three sticky notes" loading="lazy">
-<div>
-
+{% <example img="/images/niko-niko-calendar-patterns.webp" alt="A drawn calendar with four people and five days; one day has only red sad faces and is circled with a dashed line. An arrow leads to a group of people with speech bubbles and three sticky notes"> %}
 #### From a pattern to a conversation
 
 On this board, the whole team had a bad day. That is a good reason to talk: what happened that day, and how can you prevent it next time?
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 

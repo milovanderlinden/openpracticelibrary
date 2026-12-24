@@ -50,10 +50,7 @@ The RICE score is reach times impact times confidence, divided by effort. The hi
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/the-rice-scoring-model-formula.webp" alt="A formula drawn with symbols: a group of people, times a lightning bolt, times a gauge, above a line, and a weight below the line" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-rice-scoring-model-formula.webp" alt="A formula drawn with symbols: a group of people, times a lightning bolt, times a gauge, above a line, and a weight below the line"> %}
 ### The formula
 
 Reach, impact and confidence are multiplied, and the result is divided by effort:
@@ -61,57 +58,33 @@ Reach, impact and confidence are multiplied, and the result is divided by effort
 RICE score = (Reach × Impact × Confidence) ÷ Effort
 
 An option that reaches many people with a big impact, and that you are confident about, scores high. A lot of effort brings the score down.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/the-rice-scoring-model-list.webp" alt="" loading="lazy">
-<p class="practice-stage__label">List</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/the-rice-scoring-model-list.webp" label="List"> %}
 The options
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-rice-scoring-model-scale.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Define</p>
-
+{% </stage> %}
+{% <stage img="/images/the-rice-scoring-model-scale.webp" label="Define"> %}
 The scales
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-rice-scoring-model-score.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Score</p>
-
+{% </stage> %}
+{% <stage img="/images/the-rice-scoring-model-score.webp" label="Score"> %}
 Each factor
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-rice-scoring-model-calculate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Calculate</p>
-
+{% </stage> %}
+{% <stage img="/images/the-rice-scoring-model-calculate.webp" label="Calculate"> %}
 The RICE score
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-rice-scoring-model-compare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Compare</p>
-
+{% </stage> %}
+{% <stage img="/images/the-rice-scoring-model-compare.webp" label="Compare"> %}
 And prioritise
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **List the options.** Write down all the projects, features or decisions you need to prioritise, each with a clear, short description.
 2. **Define the scales.** Agree how to score each factor. Reach is a number of people or events in a set period. Impact often uses a fixed scale, such as 3 for massive, 2 for high, 1 for medium, 0.5 for low and 0.25 for minimal. Confidence is a percentage, such as 100% for high, 80% for medium and 50% for low. Effort is an estimate in person-weeks or person-months.
 3. **Score each option.** Go through the list and score each factor. Discuss and agree on the scores as a team where you can, so that different perspectives are heard.
 4. **Calculate the RICE scores.** Multiply reach, impact and confidence, and divide the result by effort.
 5. **Compare and prioritise.** Sort the options by their score. Options with higher scores generally deserve a higher priority. Use the ranking as input for a conversation, not as the final answer.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

@@ -52,21 +52,13 @@ It works best when several perspectives come together: developers, architects, o
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/threat-modeling-data-flow.webp" alt="A data flow diagram: a person in a box, two circles with gears for processes, and two data stores drawn as a database between two lines, connected by arrows, with dashed red trust boundaries around the person and the data stores" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/threat-modeling-data-flow.webp" alt="A data flow diagram: a person in a box, two circles with gears for processes, and two data stores drawn as a database between two lines, connected by arrows, with dashed red trust boundaries around the person and the data stores"> %}
 ### Draw the data flow
 
 A common, design-centred approach starts with a data flow diagram of the system. It focuses on the places where data crosses a trust boundary, between trusted and untrusted parts of the system. That is where threats are most likely.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/threat-modeling-elements.webp" alt="Four circles, each holding one element of a data flow diagram: a box with a person, a circle with a gear, two lines around a database, and a dashed red rectangle" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/threat-modeling-elements.webp" alt="Four circles, each holding one element of a data flow diagram: a box with a person, a circle with a gear, two lines around a database, and a dashed red rectangle"> %}
 ### The elements
 
 - **External entity:** a person or system outside the application that interacts with it, such as a user's browser.
@@ -74,49 +66,29 @@ A common, design-centred approach starts with a data flow diagram of the system.
 - **Data store:** a place where data is stored, such as a database or a message queue.
 - **Data flow:** an arrow that shows data moving between the elements.
 - **Trust boundary:** a dashed line where the privilege level changes as data flows through the system.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/threat-modeling-working.webp" alt="" loading="lazy">
-<p class="practice-stage__label">What are we working on?</p>
-
+{% <stages> %}
+{% <stage img="/images/threat-modeling-working.webp" label="What are we working on?"> %}
 Model the system
-
-</div>
-<div class="practice-stage">
-<img src="/images/threat-modeling-wrong.webp" alt="" loading="lazy">
-<p class="practice-stage__label">What can go wrong?</p>
-
+{% </stage> %}
+{% <stage img="/images/threat-modeling-wrong.webp" label="What can go wrong?"> %}
 Find the threats
-
-</div>
-<div class="practice-stage">
-<img src="/images/threat-modeling-do.webp" alt="" loading="lazy">
-<p class="practice-stage__label">What will we do about it?</p>
-
+{% </stage> %}
+{% <stage img="/images/threat-modeling-do.webp" label="What will we do about it?"> %}
 Mitigate
-
-</div>
-<div class="practice-stage">
-<img src="/images/threat-modeling-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Did we do a good job?</p>
-
+{% </stage> %}
+{% <stage img="/images/threat-modeling-review.webp" label="Did we do a good job?"> %}
 Review
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **What are we working on?** Understand the system architecture, down to the level of single components. Draw a data flow diagram with the external entities, processes, data stores, data flows and trust boundaries.
 2. **What can go wrong?** Brainstorm threats as a group, especially where data crosses a trust boundary. Think about threats that are unique to this service, compare the design and configuration with industry standards, and think like an attacker trying to reach a goal. Card games such as the Security Cards or Elevation of Privilege help.
 3. **What are we going to do about it?** Rate the threats, and propose realistic mitigations before release. Add them to the backlog.
 4. **Did we do a good job?** Review the model and the mitigations, and feed the results into the rest of the security work, such as penetration testing and code review.
-
-</div>
+{% </steps> %}
 
 ### One threat model or many?
 

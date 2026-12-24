@@ -40,70 +40,42 @@ Reflecting on the management principles lets the team share their beliefs about 
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/the-matrix-of-principles-quadrants.webp" alt="A two-by-two matrix: a horizontal axis from a red thumbs down on the left to a green thumbs up on the right, and a vertical axis from a crossed-out grey gear at the bottom to a green gear at the top. The top right quadrant is green, the top left orange, the bottom right yellow and the bottom left grey" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-matrix-of-principles-quadrants.webp" alt="A two-by-two matrix: a horizontal axis from a red thumbs down on the left to a green thumbs up on the right, and a vertical axis from a crossed-out grey gear at the bottom to a green gear at the top. The top right quadrant is green, the top left orange, the bottom right yellow and the bottom left grey"> %}
 ### Reading the matrix
 
 - **The horizontal axis** shows whether you agree with the principle: disagree on the left, agree on the right.
 - **The vertical axis** shows whether the principle is applied in your organisation: not applied at the bottom, applied at the top.
 
 Principles in the bottom right, where people agree but the organisation does not apply them, are often the best starting points for improvement.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/the-matrix-of-principles-whiteboard-photo.webp" alt="A whiteboard with two hand-drawn axes, and seven numbered green dots spread over the four quadrants" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-matrix-of-principles-whiteboard-photo.webp" alt="A whiteboard with two hand-drawn axes, and seven numbered green dots spread over the four quadrants"> %}
 ### On a whiteboard
 
 One person's matrix: each number is one of Deming's principles, placed by agreement and by how well it is applied.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/the-matrix-of-principles-draw.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Draw</p>
-
+{% <stages> %}
+{% <stage img="/images/the-matrix-of-principles-draw.webp" label="Draw"> %}
 A two-by-two matrix
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-matrix-of-principles-place.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Place</p>
-
+{% </stage> %}
+{% <stage img="/images/the-matrix-of-principles-place.webp" label="Place"> %}
 One colour per person
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-matrix-of-principles-outliers.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explain</p>
-
+{% </stage> %}
+{% <stage img="/images/the-matrix-of-principles-outliers.webp" label="Explain"> %}
 Hear the outliers
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-matrix-of-principles-ideas.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ideas</p>
-
+{% </stage> %}
+{% <stage img="/images/the-matrix-of-principles-ideas.webp" label="Ideas"> %}
 What can we change?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw the matrix.** Take a blank sheet of paper or a whiteboard, and draw a two-by-two matrix. The horizontal axis is agreement with the principle, from disagree on the left to agree on the right. The vertical axis is how the principle is applied in your organisation, from not applied at the bottom to applied at the top.
 2. **Place the principles.** Each team member places the numbers of Deming's 14 principles on the matrix, in their own colour.
 3. **Explain the outliers.** After each principle is placed, the facilitator asks the people whose position stands out to explain it.
 4. **Look for ideas.** The facilitator asks the group whether the matrix inspires ideas for the team.
-
-</div>
+{% </steps> %}
 
 You can also use the matrix for self-reflection. As a facilitator, try it by yourself first, so that you can choose the principles that will resonate most with your team.
 

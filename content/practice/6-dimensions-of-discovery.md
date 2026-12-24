@@ -41,80 +41,26 @@ extra:
 
 Before a team can improve anything, it needs a shared picture of where it stands: what is holding it back, and what is already working well. 6 Dimensions of Discovery is a facilitated activity to build that picture quickly. The group explores, documents and prioritises the current **challenges** and **bright spots** in an organisation, team or project, across six related dimensions.
 
-<div class="practice-elements">
-<div class="practice-element">
-<img src="/images/6-dimensions-people.webp" alt="" loading="lazy">
-<div>
-
-#### People &amp; culture
-
-<p class="practice-element__position">Organisation design, performance management, professional development, hiring, retention, values, contribution practices</p>
-
+{% <elements> %}
+{% <element img="/images/6-dimensions-people.webp" title="People &amp; culture" position="Organisation design, performance management, professional development, hiring, retention, values, contribution practices"> %}
 How people are organised, grow, work together and behave.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/6-dimensions-tools.webp" alt="" loading="lazy">
-<div>
-
-#### Tools &amp; technology
-
-<p class="practice-element__position">Platforms, networks, interfaces, infrastructure, applications</p>
-
+{% </element> %}
+{% <element img="/images/6-dimensions-tools.webp" title="Tools &amp; technology" position="Platforms, networks, interfaces, infrastructure, applications"> %}
 The technology the work depends on, and the tools used to apply it.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/6-dimensions-process.webp" alt="" loading="lazy">
-<div>
-
-#### Process
-
-<p class="practice-element__position">Operations, management, support, release practices, guides and frameworks</p>
-
+{% </element> %}
+{% <element img="/images/6-dimensions-process.webp" title="Process" position="Operations, management, support, release practices, guides and frameworks"> %}
 The steps and decisions involved in getting the work done.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/6-dimensions-environment.webp" alt="" loading="lazy">
-<div>
-
-#### Work environment
-
-<p class="practice-element__position">Physical environments, working styles, open plan, hot desks, remote or distributed</p>
-
+{% </element> %}
+{% <element img="/images/6-dimensions-environment.webp" title="Work environment" position="Physical environments, working styles, open plan, hot desks, remote or distributed"> %}
 Everything around people while they work, physical and psychological.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/6-dimensions-communication.webp" alt="" loading="lazy">
-<div>
-
-#### Communication
-
-<p class="practice-element__position">Stakeholder, staff and customer engagement, meeting cadence, online and offline, one-to-one and one-to-many, feedback loops, real-time and asynchronous</p>
-
+{% </element> %}
+{% <element img="/images/6-dimensions-communication.webp" title="Communication" position="Stakeholder, staff and customer engagement, meeting cadence, online and offline, one-to-one and one-to-many, feedback loops, real-time and asynchronous"> %}
 How information and ideas are shared, and how quickly.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/6-dimensions-governance.webp" alt="" loading="lazy">
-<div>
-
-#### Governance
-
-<p class="practice-element__position">Direction, decisions, approval checkpoints, policy, budgeting, reporting, metrics, values and principles</p>
-
+{% </element> %}
+{% <element img="/images/6-dimensions-governance.webp" title="Governance" position="Direction, decisions, approval checkpoints, policy, budgeting, reporting, metrics, values and principles"> %}
 How direction is set, decisions are made and authority is exercised.
-
-</div>
-</div>
-</div>
+{% </element> %}
+{% </elements> %}
 
 **Yes, the dimensions overlap.** People communicate in governance processes, about and with tools and technologies, according to their culture and environment. The aim is not to sort everything perfectly into one dimension, but to think about bright spots and challenges from these different angles. A debate about where something belongs can itself lead to useful insights and solutions.
 
@@ -145,36 +91,30 @@ Before people start writing, make sure the group is clear about where to focus:
 
 ### Run the session
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Think.** Ask the group to think about the bright spots and challenges they currently experience.
 2. **Write.** Everyone writes their own bright spots and challenges on sticky notes, one per note.
 3. **Post.** Everyone posts their notes in the dimension where they fit best.
 4. **Review and summarise.** The facilitator, or a volunteer, reviews the notes, clusters them and summarises each cluster. [Affinity mapping](/practice/affinity-mapping/) works well for this.
 5. **Vote.** Everyone votes for the most pressing challenges and the most useful bright spots to focus on.
-
-</div>
+{% </steps> %}
 
 **Optional:** give everyone dots in two colours to create a prioritisation matrix, such as important and urgent, [effort and impact](/practice/impact-effort-prioritization-matrix/), or risk and value.
 
 ### One by one, or all at once?
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Together, one dimension at a time
 
 The whole group goes through the dimensions together, spending about five minutes on each one.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Everyone at their own pace
 
 Everyone works independently for about 30 minutes to fill all six dimensions, and the group then reviews each dimension together.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 ### Definitions
 

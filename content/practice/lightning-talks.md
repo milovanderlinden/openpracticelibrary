@@ -34,16 +34,11 @@ extra:
 
 Lightning talks are short, highly focused presentations. Done well, they get your point across in a very short time. The time limit forces speakers to edit their message until only the essential parts remain. Scientists and tech communities use them a lot, to switch the focus from "look at everything I know" to "what is the most important thing for you to know right now?"
 
-<div class="practice-example">
-<img src="/images/lightning-talks-illustration.webp" alt="A drawn speaker in orange pointing at a slide with a yellow lightning bolt on an easel, with an orange stopwatch next to it" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Short and to the point
 
 Lightning talks have a fixed format and a recommended structure, which make them different from other short talks.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -58,70 +53,40 @@ Lightning talks have a fixed format and a recommended structure, which make them
 
 ### Choose a format
 
-<div class="practice-example practice-example--wide">
-<img src="/images/lightning-talks-formats.webp" alt="Three cards, each with a stopwatch above a slide. The orange card has one slide with a play button. The blue and green cards each have a stack of slides with an arrow, and their stopwatches are almost full and three-quarters full" loading="lazy">
-<div>
-
+{% <example img="/images/lightning-talks-formats.webp" alt="Three cards, each with a stopwatch above a slide. The orange card has one slide with a play button. The blue and green cards each have a stack of slides with an arrow, and their stopwatches are almost full and three-quarters full" wide={true}> %}
 #### Lightning talk, PechaKucha and Ignite
 
 - **Lightning talk** (orange): usually 5 minutes, at most 10, agreed in advance. Slides are optional, and so is their number. The speaker moves on to the next slide, with no limit on how long a slide is shown.
 - **PechaKucha** (blue): Japanese for "chit chat", from the wish to "talk less, show more". It uses exactly 20 slides, which move on automatically every 20 seconds, so the talk always takes 6 minutes 40 seconds.
 - **[Ignite](https://www.ignitetalks.io/)** (green): like PechaKucha, with 20 slides, but they move on every 15 seconds, so the talk always takes exactly 5 minutes.
-
-</div>
-</div>
+{% </example> %}
 
 ### Structure your talk
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/lightning-talks-format.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Format</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/lightning-talks-format.webp" label="Format"> %}
 Which format, and how long?
-
-</div>
-<div class="practice-stage">
-<img src="/images/lightning-talks-destination.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Conclusion</p>
-
+{% </stage> %}
+{% <stage img="/images/lightning-talks-destination.webp" label="Conclusion"> %}
 Mark your destination.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lightning-talks-idea.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Idea</p>
-
+{% </stage> %}
+{% <stage img="/images/lightning-talks-idea.webp" label="Idea"> %}
 One line only.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lightning-talks-objection.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Main objection</p>
-
+{% </stage> %}
+{% <stage img="/images/lightning-talks-objection.webp" label="Main objection"> %}
 One line only.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lightning-talks-balance.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Bring them together</p>
-
+{% </stage> %}
+{% <stage img="/images/lightning-talks-balance.webp" label="Bring them together"> %}
 Acknowledge the tension.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lightning-talks-landmarks.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Landmarks</p>
-
+{% </stage> %}
+{% <stage img="/images/lightning-talks-landmarks.webp" label="Landmarks"> %}
 Only what is crucial.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 This structure makes your talk a lightning talk, rather than anything else.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Confirm the format** your talk will follow, and the time you have.
 2. **Write your title.**
 3. **Write your conclusion.** Think of it as marking your destination on a map.
@@ -130,23 +95,17 @@ This structure makes your talk a lightning talk, rather than anything else.
 6. **Bring the idea and the objection together.** There is often a tension between them. Acknowledge it, and focus on the outcome you want.
 7. **Add only what is crucial.** Go back and work out what else you absolutely must say, and nothing more. Think of it as mapping the landmarks on a journey: the most important points that guide the audience from the start to the destination, without getting lost on the way.
 8. **Choose the words for your slides,** if you use slides. Use words only when you really need them, and as few as possible.
-
-</div>
+{% </steps> %}
 
 ### Present it with your eyes closed
 
 Once your content is ready, the final challenge is to be able to give the whole talk **with your eyes closed**, literally: without looking at your notes, and even without your slides. Then you are ready. Even if something goes badly wrong on the day, which can happen despite the best preparation, you can still give your audience what matters most: the most important thing for them to know right now.
 
-<div class="practice-example">
-<img src="/images/SF_LightningTalks_edited.webp" alt="A photo of a speaker with a microphone in front of a seated audience in a bright room with large windows" loading="lazy">
-<div>
-
+{% <example img="/images/SF_LightningTalks_edited.webp" alt="A photo of a speaker with a microphone in front of a seated audience in a bright room with large windows"> %}
 #### A lightning talk event
 
 A speaker gives a lightning talk to a full room.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

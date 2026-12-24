@@ -34,18 +34,13 @@ NCTs are a way to set goals for a team. The letters stand for **Narrative**, **C
 
 NCTs help product teams that work on ambiguous initiatives and need more context than a list of numbers.
 
-<div class="practice-example">
-<img src="/images/ncts-layers.webp" alt="A drawn speech bubble with wavy lines branching down to three coloured targets, each with a small calendar; below each target three sticky notes and a circular arrow" loading="lazy">
-<div>
-
+{% <example img="/images/ncts-layers.webp" alt="A drawn speech bubble with wavy lines branching down to three coloured targets, each with a small calendar; below each target three sticky notes and a circular arrow"> %}
 #### Three layers
 
 - **Narrative** (the speech bubble): one or two sentences that describe, in words rather than numbers, what the team wants to achieve this quarter.
 - **Commitments** (the targets): three to five measurable goals the team commits to, each by a set date.
 - **Tasks** (the notes): the work needed to meet the commitments. Tasks may change during the cycle (the circular arrows).
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -55,38 +50,24 @@ NCTs help product teams that work on ambiguous initiatives and need more context
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/ncts-narrative.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Narrative</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/ncts-narrative.webp" label="Narrative"> %}
 Why this quarter matters.
-
-</div>
-<div class="practice-stage">
-<img src="/images/ncts-commitments.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Commitments</p>
-
+{% </stage> %}
+{% <stage img="/images/ncts-commitments.webp" label="Commitments"> %}
 Measurable, with a date.
-
-</div>
-<div class="practice-stage">
-<img src="/images/ncts-tasks.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Tasks</p>
-
+{% </stage> %}
+{% <stage img="/images/ncts-tasks.webp" label="Tasks"> %}
 The work; can change.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Write the narrative.** Together, write one or two sentences that describe what the team wants to achieve this quarter, and why.
 2. **Draft the commitments.** Agree on three to five measurable goals the team commits to, each by a specific date.
 3. **Define the tasks.** List the work needed to meet each commitment.
 4. **Review during the cycle.** Check progress on the commitments regularly, and change the tasks when you learn something new.
-
-</div>
+{% </steps> %}
 
 ### Example
 

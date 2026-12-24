@@ -29,16 +29,11 @@ extra:
 
 Dissent Cards are a way to encourage a greater diversity of ideas, and to build the psychological safety a group needs to disagree productively. Each person gets a card at random, and the card gives them a role: dissent, or free choice. The practice comes from L. David Marquet's book *[Leadership Is Language](https://www.goodreads.com/book/show/42774083-leadership-is-language)*.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/dissent-cards-deal.webp" alt="A face-down deck of cards on the left. Six people each hold a card: five dark cards and one red card. Only the holder can see their own card" loading="lazy">
-<div>
-
+{% <example img="/images/dissent-cards-deal.webp" alt="A face-down deck of cards on the left. Six people each hold a card: five dark cards and one red card. Only the holder can see their own card" wide={true}> %}
 #### One red card for every five black
 
 The cards can take any form, as long as they show a role: you have a free choice, or you must dissent. Marquet uses playing cards, one red for every five black. Deal them at random and face down, so that nobody knows how many red cards there are, or who has one.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -50,51 +45,30 @@ The cards can take any form, as long as they show a role: you have a free choice
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/dissent-cards-deal-stage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Deal</p>
-
+{% <stages> %}
+{% <stage img="/images/dissent-cards-deal-stage.webp" label="1 · Deal"> %}
 Everyone gets a card, face down.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dissent-cards-option.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Discuss an option</p>
-
+{% </stage> %}
+{% <stage img="/images/dissent-cards-option.webp" label="2 · Discuss an option"> %}
 Put one option on the table.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dissent-cards-dissent.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Red must dissent</p>
-
+{% </stage> %}
+{% <stage img="/images/dissent-cards-dissent.webp" label="3 · Red must dissent"> %}
 It's their role, so it's safe.
-
-</div>
-<div class="practice-stage">
-<img src="/images/dissent-cards-curious-stage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Be curious</p>
-
+{% </stage> %}
+{% <stage img="/images/dissent-cards-curious-stage.webp" label="4 · Be curious"> %}
 The others ask, rather than argue.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Deal the cards.** In a session where you're generating options, hand out a card at random to each member of the team.
 2. **Discuss an option.**
 3. **Red cards must dissent.** Anybody with a red card *must* disagree. The card makes it safe to do so: they're not being difficult, the card made them do it. It's their role.
 4. **Black cards may dissent.** Anybody with a black card can still dissent if they want to; they're free to choose.
 5. **Be curious, not compelling.** Those with black cards stay open to the idea that the dissenter has a valid point.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/dissent-cards-curious.webp" alt="A person in red, holding a red card, with an exclamation mark in a speech bubble, the dissent. Around them, four people each with a question mark in a speech bubble" loading="lazy">
-<div>
-
+{% <example img="/images/dissent-cards-curious.webp" alt="A person in red, holding a red card, with an exclamation mark in a speech bubble, the dissent. Around them, four people each with a question mark in a speech bubble" wide={true}> %}
 #### Respond with curiosity
 
 The practice only lasts if the response to the dissenter is positive and objective. Try these questions to stay curious:
@@ -104,9 +78,7 @@ The practice only lasts if the response to the dissenter is positive and objecti
 - "What do you see as the risks here?"
 
 Within a few sessions, the group moves from feeling that dissent is hard, to feeling that it's easy, and that the team values it.
-
-</div>
-</div>
+{% </example> %}
 
 The practice shares some characteristics with Edward de Bono's [Six Thinking Hats](https://en.wikipedia.org/wiki/Six_Thinking_Hats): it encourages people to think from a specific point of view.
 

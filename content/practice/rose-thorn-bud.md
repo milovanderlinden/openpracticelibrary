@@ -47,46 +47,25 @@ It is very versatile. You can use it as a team [retrospective](/practice/retrosp
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/rose-thorn-bud-topic.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set the topic</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/rose-thorn-bud-topic.webp" label="Set the topic"> %}
 Above three columns.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rose-thorn-bud-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write</p>
-
+{% </stage> %}
+{% <stage img="/images/rose-thorn-bud-write.webp" label="Write"> %}
 In silence, one thought per note.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rose-thorn-bud-post.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Post</p>
-
+{% </stage> %}
+{% <stage img="/images/rose-thorn-bud-post.webp" label="Post"> %}
 In the right column.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rose-thorn-bud-cluster.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Cluster</p>
-
+{% </stage> %}
+{% <stage img="/images/rose-thorn-bud-cluster.webp" label="Cluster"> %}
 Group by theme.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rose-thorn-bud-act.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Act</p>
-
+{% </stage> %}
+{% <stage img="/images/rose-thorn-bud-act.webp" label="Act"> %}
 Agree on actions and owners.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Make three columns** on a whiteboard or an online whiteboard: rose, thorn and bud.
 2. **Write the topic above them,** to give the team direction. For example: "How did last week go as a team?" or "Our customers' journey to discovering our application".
 3. **Hand out three colours of sticky notes** to everyone, for example pink for roses, blue for thorns and green for buds, and a marker. Remotely, just agree on three colours.
@@ -95,8 +74,7 @@ Agree on actions and owners.
 6. **Cluster them by theme,** and give each cluster a label on a note of another colour. See [Affinity Mapping](/practice/affinity-mapping/).
 7. **Find actions.** Review the notes together and agree on actions to improve, for example ways to remove the pain of a thorn, or to develop a bud.
 8. **Assign and follow up.** Give each action an owner, and plan a follow-up meeting to discuss the progress.
-
-</div>
+{% </steps> %}
 
 {{ <youtube id="h9IgcCDAQRw" title="Rose Thorn Bud--Design Thinking for Education & Work" /> }}
 

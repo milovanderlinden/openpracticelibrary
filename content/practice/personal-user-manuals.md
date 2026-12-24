@@ -42,10 +42,7 @@ We often assume how others work, and get it wrong. That costs time and energy, a
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/personal-user-manuals-sections.webp" alt="A drawn manual with a blue spine, a small portrait and a title bar at the top, and five sections below, each with a symbol and a few lines: headphones, a speech bubble, a thumbs-up, a star and a heart" loading="lazy">
-<div>
-
+{% <example img="/images/personal-user-manuals-sections.webp" alt="A drawn manual with a blue spine, a small portrait and a title bar at the top, and five sections below, each with a symbol and a few lines: headphones, a speech bubble, a thumbs-up, a star and a heart"> %}
 #### What goes in a manual
 
 For example:
@@ -55,57 +52,33 @@ For example:
 - **How I like feedback** (the thumbs-up).
 - **My strengths and weaknesses** (the star).
 - **What I value** (the heart).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/personal-user-manuals-template.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Template</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/personal-user-manuals-template.webp" label="Template"> %}
 Or a blank page.
-
-</div>
-<div class="practice-stage">
-<img src="/images/personal-user-manuals-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write</p>
-
+{% </stage> %}
+{% <stage img="/images/personal-user-manuals-write.webp" label="Write"> %}
 Just 5 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/personal-user-manuals-ask.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ask</p>
-
+{% </stage> %}
+{% <stage img="/images/personal-user-manuals-ask.webp" label="Ask"> %}
 How others see you.
-
-</div>
-<div class="practice-stage">
-<img src="/images/personal-user-manuals-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Share</p>
-
+{% </stage> %}
+{% <stage img="/images/personal-user-manuals-share.webp" label="Share"> %}
 With your team.
-
-</div>
-<div class="practice-stage">
-<img src="/images/personal-user-manuals-update.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Update</p>
-
+{% </stage> %}
+{% <stage img="/images/personal-user-manuals-update.webp" label="Update"> %}
 As you change.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Grab a template,** such as [Atlassian's My User Manual](https://www.atlassian.com/team-playbook/plays/my-user-manual), or open a blank document.
 2. **Write for five minutes.** Don't overthink it: once you start writing, the words come. Some people find it easier to write in the third person.
 3. **Ask others** how they see you, to cover your blind spots.
 4. **Share it** with your team, when you are ready. Encourage one or two people to start; others often follow.
 5. **Keep it up to date** as you learn more about yourself, or as things change.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

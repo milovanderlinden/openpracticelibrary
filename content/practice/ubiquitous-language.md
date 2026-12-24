@@ -53,58 +53,35 @@ A Ubiquitous Language helps to:
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/ubiquitous-language-glossary.webp" alt="An open book with three entries, each a coloured shape, a green square, a blue circle and an orange triangle, followed by lines of text on both pages" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/ubiquitous-language-glossary.webp" alt="An open book with three entries, each a coloured shape, a green square, a blue circle and an orange triangle, followed by lines of text on both pages"> %}
 ### The glossary
 
 The result of the practice is a glossary of terms and concepts, with their definitions. Make it available to everyone involved, not only the developers, so they can read and review it. A git repository works well, because changes can be tracked and suggested.
 
 Do not be afraid to draw instead of write: some concepts are easier to explain in a diagram than in words.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/ubiquitous-language-collect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Collect</p>
-
+{% <stages> %}
+{% <stage img="/images/ubiquitous-language-collect.webp" label="Collect"> %}
 Concepts from other practices
-
-</div>
-<div class="practice-stage">
-<img src="/images/ubiquitous-language-define.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Define</p>
-
+{% </stage> %}
+{% <stage img="/images/ubiquitous-language-define.webp" label="Define"> %}
 Write the definitions
-
-</div>
-<div class="practice-stage">
-<img src="/images/ubiquitous-language-validate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Validate</p>
-
+{% </stage> %}
+{% <stage img="/images/ubiquitous-language-validate.webp" label="Validate"> %}
 Ask for feedback
-
-</div>
-<div class="practice-stage">
-<img src="/images/ubiquitous-language-iterate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Iterate</p>
-
+{% </stage> %}
+{% <stage img="/images/ubiquitous-language-iterate.webp" label="Iterate"> %}
 Keep it alive
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Collect domain concepts.** Gather them from other practices. [Event Storming](/practice/event-storming/) is the perfect place to start: listen for concepts that matter for the domain, but that not all participants understand in the same way. Other discovery practices, such as [Impact Mapping](/practice/impact-mapping/) and [Empathy Mapping](/practice/empathy-mapping/), work well too.
 2. **Define them.** Write a definition for each concept, or draw it.
 3. **Validate them.** Check the definitions with the development team, the users, the Product Owner and others, and ask for feedback.
 4. **Iterate.** Keep refining the glossary, and use the same words in conversations, in the backlog and in the code.
-
-</div>
+{% </steps> %}
 
 ## Media
 

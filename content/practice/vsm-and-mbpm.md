@@ -69,41 +69,22 @@ A value stream map helps to:
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/value-stream-mapping-walk.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Walk the stream</p>
-
+{% <stages> %}
+{% <stage img="/images/value-stream-mapping-walk.webp" label="Walk the stream"> %}
 Follow one request from start to end
-
-</div>
-<div class="practice-stage">
-<img src="/images/value-stream-mapping-measure.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Measure</p>
-
+{% </stage> %}
+{% <stage img="/images/value-stream-mapping-measure.webp" label="Measure"> %}
 Record process and wait times
-
-</div>
-<div class="practice-stage">
-<img src="/images/value-stream-mapping-waste.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Find waste</p>
-
+{% </stage> %}
+{% <stage img="/images/value-stream-mapping-waste.webp" label="Find waste"> %}
 Spot queues, hand-offs and rework
-
-</div>
-<div class="practice-stage">
-<img src="/images/value-stream-mapping-future.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Future state</p>
-
+{% </stage> %}
+{% <stage img="/images/value-stream-mapping-future.webp" label="Future state"> %}
 Design a better flow and plan it
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/value-stream-mapping-current-state.webp" alt="A drawn value stream map: a customer building at the top, an arrow from it to the first of four process boxes and from the last box back to it, dashed arrows and yellow queue triangles between the boxes, and a timeline below with green steps for work and orange lines for waiting" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/value-stream-mapping-current-state.webp" alt="A drawn value stream map: a customer building at the top, an arrow from it to the first of four process boxes and from the last box back to it, dashed arrows and yellow queue triangles between the boxes, and a timeline below with green steps for work and orange lines for waiting"> %}
 ### The current-state map
 
 Draw the customer at the top. Below, draw the main processes from left to right, usually five to fifteen of them, with the flow of work between them. Mark the queues of work waiting between processes.
@@ -111,20 +92,16 @@ Draw the customer at the top. Below, draw the main processes from left to right,
 Under each process, note its data: the lead time (from the moment work arrives until it moves on), the process time (the time actually spent working on it) and the percentage of work that arrives complete and accurate.
 
 The timeline at the bottom adds these up. Most teams are surprised to see how small the working time is compared to the waiting time.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose the value stream.** Pick one product or service, and agree where the stream starts and ends.
 2. **Bring the right people.** Invite people who do the work in each part of the stream, and a leader who can act on the result.
 3. **Map the current state.** Walk through the stream together and draw each process, the hand-offs, and the information flow.
 4. **Add the metrics.** Record lead time, process time and the percentage complete and accurate for each process, then total them on the timeline.
 5. **Design the future state.** Draw how the stream should work, with less waiting, fewer hand-offs and less rework.
 6. **Plan the improvements.** Turn the differences between the two maps into a plan with owners and dates.
-
-</div>
+{% </steps> %}
 
 ### Materials
 

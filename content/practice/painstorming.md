@@ -40,68 +40,41 @@ Painstorming is a workshop technique to uncover the pain points in a process, pr
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/painstorming-safe-space.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Safe space</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/painstorming-safe-space.webp" label="Safe space"> %}
 The what, not the who.
-
-</div>
-<div class="practice-stage">
-<img src="/images/painstorming-silent.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write</p>
-
+{% </stage> %}
+{% <stage img="/images/painstorming-silent.webp" label="Write"> %}
 In silence.
-
-</div>
-<div class="practice-stage">
-<img src="/images/painstorming-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Share</p>
-
+{% </stage> %}
+{% <stage img="/images/painstorming-share.webp" label="Share"> %}
 Read each note out.
-
-</div>
-<div class="practice-stage">
-<img src="/images/painstorming-group.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Group</p>
-
+{% </stage> %}
+{% <stage img="/images/painstorming-group.webp" label="Group"> %}
 By theme.
-
-</div>
-<div class="practice-stage">
-<img src="/images/painstorming-next.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Next steps</p>
-
+{% </stage> %}
+{% <stage img="/images/painstorming-next.webp" label="Next steps"> %}
 Prioritise.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Create a safe space.** Before anyone writes a note, establish psychological safety (see the script below).
 2. **Write in silence** for 15 to 20 minutes. Ask people to think about their daily work, or the product journey you are looking at, and write as many pain points as they can, one per sticky note. Prompts: "What slows you down?", "What frustrates you?", "What feels unnecessarily manual?"
 3. **Share and post.** When time is up, everyone brings their notes to the board, and briefly says what each pain point is, so the group hears it.
 4. **Understand and group**, in about 10 minutes. If a note is vague, ask its author to explain. Use [Affinity Mapping](/practice/affinity-mapping/) to cluster the notes by theme, for example communication, tooling or approvals, and give each cluster a name.
 5. **Decide the next steps.** Use the result as input for prioritisation, for example an [Impact and Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/), or for a session to brainstorm solutions.
-
-</div>
+{% </steps> %}
 
 ### A script for the safe space
 
 > "Before we begin, I want to stress that this is a safe space. We are not here to point fingers, assign blame, or complain about individuals. We are here to uncover the systemic pain points you experience, so we can design a better experience for everyone. Honesty is our best tool today, but we focus on the *what* and the *how*, not the *who*."
 
-<div class="practice-example">
-<img src="/images/painstorming-themes.webp" alt="Three drawn dashed ovals, each with sticky notes with sad faces inside, and an icon on top: a speech bubble, a gear and a stamp" loading="lazy">
-<div>
-
+{% <example img="/images/painstorming-themes.webp" alt="Three drawn dashed ovals, each with sticky notes with sad faces inside, and an icon on top: a speech bubble, a gear and a stamp"> %}
 #### Pains grouped by theme
 
 For example **communication** (the speech bubble), **tooling** (the gear) and **approvals** (the stamp). The biggest clusters often point to the problems most worth solving.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

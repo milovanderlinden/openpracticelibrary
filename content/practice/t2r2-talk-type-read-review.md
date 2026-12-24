@@ -44,58 +44,35 @@ T2R2 adapts the Talk-Type-Read-Review etiquette that John Findlay developed to h
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/t2r2-talk-type-read-review-talk.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Talk</p>
-
+{% <stages> %}
+{% <stage img="/images/t2r2-talk-type-read-review-talk.webp" label="Talk"> %}
 Discuss briefly
-
-</div>
-<div class="practice-stage">
-<img src="/images/t2r2-talk-type-read-review-type.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Type</p>
-
+{% </stage> %}
+{% <stage img="/images/t2r2-talk-type-read-review-type.webp" label="Type"> %}
 Everyone writes
-
-</div>
-<div class="practice-stage">
-<img src="/images/t2r2-talk-type-read-review-read.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Read</p>
-
+{% </stage> %}
+{% <stage img="/images/t2r2-talk-type-read-review-read.webp" label="Read"> %}
 Take it in
-
-</div>
-<div class="practice-stage">
-<img src="/images/t2r2-talk-type-read-review-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/t2r2-talk-type-read-review-review.webp" label="Review"> %}
 Make sense of it
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Pose a question, or start a new topic or agenda item. Then take the group through the four steps:
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Talk.** Invite a short discussion. Give people the chance to clarify the topic, and build a shared understanding.
 2. **Type.** Everyone writes their response in a shared space, such as a shared document, spreadsheet, slide or whiteboard. A private space can work too, as long as there is a way to report back.
 3. **Read.** Give people time to read silently, or ask volunteers to read the responses aloud. Encourage questions that clarify or expand on what has been shared.
 4. **Review.** Based on what has been shared, summarise, group the responses into themes, pick actions, identify decisions to make, or prepare for what comes next.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/t2r2-talk-type-read-review-timebox.webp" alt="Four drawn circles in a row, joined by arrows: speech bubbles in yellow, a keyboard in blue, a person reading in pink, and a magnifying glass over a star in orange; each has a stopwatch below it" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/t2r2-talk-type-read-review-timebox.webp" alt="Four drawn circles in a row, joined by arrows: speech bubbles in yellow, a keyboard in blue, a person reading in pink, and a magnifying glass over a star in orange; each has a stopwatch below it"> %}
 ### Timebox each step
 
 Give each step a timebox, and make sure everyone knows how much time they have. Check in to see whether people need more. How long depends on the topic and the purpose, but 2 to 10 minutes per step works well for most things.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

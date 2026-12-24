@@ -57,97 +57,54 @@ Where to Start focuses on people and their ability to say how they feel about th
 
 The practice is built around four questions.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/where-to-start-operation.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Operation</p>
-
+{% <stages> %}
+{% <stage img="/images/where-to-start-operation.webp" label="Operation"> %}
 How is your operation?
-
-</div>
-<div class="practice-stage">
-<img src="/images/where-to-start-value.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Value</p>
-
+{% </stage> %}
+{% <stage img="/images/where-to-start-value.webp" label="Value"> %}
 What is the value of this system or process?
-
-</div>
-<div class="practice-stage">
-<img src="/images/where-to-start-pain.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pain</p>
-
+{% </stage> %}
+{% <stage img="/images/where-to-start-pain.webp" label="Pain"> %}
 What is your pain?
-
-</div>
-<div class="practice-stage">
-<img src="/images/where-to-start-strategy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Strategy</p>
-
+{% </stage> %}
+{% <stage img="/images/where-to-start-strategy.webp" label="Strategy"> %}
 What is your strategy?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/where-to-start-venn-diagram.webp" alt="The Where to Start diagram: four overlapping circles for the questions how is your operation, what is the value of the system or process, what is your pain and what is your strategy, with design thinking, culture, technology and DevOps where they overlap, and transformation in the centre" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/where-to-start-venn-diagram.webp" alt="The Where to Start diagram: four overlapping circles for the questions how is your operation, what is the value of the system or process, what is your pain and what is your strategy, with design thinking, culture, technology and DevOps where they overlap, and transformation in the centre"> %}
 ### Four questions, one transformation
 
 Where the questions overlap, you find design thinking, culture, technology and DevOps. Together they lead to transformation.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set the focus.** Start with relative priorities, and focus the team on deciding which system to tackle first.
 2. **Map the operation.** Using sticky notes, visualise together how the operation works: the users, the systems and the processes between them.
 3. **Find value, pain and desires.** For each system, list the value it brings, its pain points, and what people want to improve.
 4. **Plan the strategy.** Place the improvements on a timeline and prioritise the most important ones.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/where-to-start-operation-board.webp" alt="A board titled how is your operation, with yellow sticky notes for four systems connected by process notes, blue notes asking what each system is used for, and orange notes for the user areas" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/where-to-start-operation-board.webp" alt="A board titled how is your operation, with yellow sticky notes for four systems connected by process notes, blue notes asking what each system is used for, and orange notes for the user areas"> %}
 ### How is your operation?
 
 Put each system on a sticky note and connect them with the processes between them. For each system, add what it is used for and which user areas depend on it.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/where-to-start-value-pain-board.webp" alt="A board with the questions what is the value of a system or process and what is your pain, with a yellow sticky note for each of four systems, each followed by green notes for value, red notes for pain points and blue notes for desires" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/where-to-start-value-pain-board.webp" alt="A board with the questions what is the value of a system or process and what is your pain, with a yellow sticky note for each of four systems, each followed by green notes for value, red notes for pain points and blue notes for desires"> %}
 ### Value, pain and desires
 
 For each system, add green notes for the value it brings, red notes for its pain points, and blue notes for the improvements people want.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/where-to-start-strategy-timeline.webp" alt="A board titled what is your strategy, with a dotted timeline marked at 3, 6, 12 and 18 months and blue sticky notes for improvements placed along it" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/where-to-start-strategy-timeline.webp" alt="A board titled what is your strategy, with a dotted timeline marked at 3, 6, 12 and 18 months and blue sticky notes for improvements placed along it"> %}
 ### What is your strategy?
 
 Place the desired improvements on a timeline, for example at 3, 6, 12 and 18 months.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/where-to-start-prioritisation-board.webp" alt="A board titled group session prioritisation, with yellow sticky notes for four systems, each with a black circle showing its rank" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/where-to-start-prioritisation-board.webp" alt="A board titled group session prioritisation, with yellow sticky notes for four systems, each with a black circle showing its rank"> %}
 ### Prioritise together
 
 Finally, rank the systems as a group to decide where to start. [Priority Sliders](/practice/priority-sliders/) can help to prioritise the improvements on the timeline.
-
-</div>
-</div>
+{% </example> %}

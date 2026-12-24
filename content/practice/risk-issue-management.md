@@ -43,53 +43,31 @@ Risk management helps a team spot problems that might happen during a project, b
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/risk-management-brainstorm.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Brainstorm</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/risk-management-brainstorm.webp" label="Brainstorm"> %}
 In a workshop.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-management-identify.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Identify</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-management-identify.webp" label="Identify"> %}
 One risk per sticky note.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-management-rate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Rate</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-management-rate.webp" label="Rate"> %}
 Likelihood and impact.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-management-mitigate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Mitigate</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-management-mitigate.webp" label="Mitigate"> %}
 Find ways to avoid or reduce.
-
-</div>
-<div class="practice-stage">
-<img src="/images/risk-management-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/risk-management-review.webp" label="Review"> %}
 Every day at the stand-up.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Hold a workshop.** The best way to find risks is a workshop in which everyone brainstorms possible future risks.
 2. **Identify the risks** that could affect the project or its outcome. Write each one on a sticky note. Examples are in the list below.
 3. **Rate each risk** on how likely it is, and how big its impact would be, as things stand today. Place it on a grid with likelihood along the bottom and impact up the side.
 4. **Find mitigations.** For each risk, starting with the top right of the grid, agree how to avoid it or reduce its impact, and who will act.
 5. **Keep it visible.** Put the grid up in the team's space, where the [daily stand-up](/practice/daily-standup/) happens, so you can review the risks every day and act if, or when, one happens.
-
-</div>
+{% </steps> %}
 
 ### Example risks
 
@@ -101,27 +79,17 @@ Every day at the stand-up.
 - **Dependencies are missed,** because of poor communication.
 - **External suppliers fail,** because of poor engagement.
 
-<div class="practice-example">
-<img src="/images/risk-management-matrix-photo.webp" alt="Photo of a hand-drawn risk grid on a large sheet, with consequence up the side and likelihood along the bottom, and sticky notes for risks placed in different areas" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/risk-management-matrix-photo.webp" alt="Photo of a hand-drawn risk grid on a large sheet, with consequence up the side and likelihood along the bottom, and sticky notes for risks placed in different areas"> %}
 ### A risk grid on the wall
 
 This team drew their grid on a large sheet, with consequence from low to extreme up the side, and likelihood from rare to almost certain along the bottom. Each sticky note is a risk, with the name of who raised it.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/risk-management-mitigation.webp" alt="A drawn grid coloured from green to red, with faded sticky notes in the top right squares and dashed lines leading to the same notes further down and to the left; a green shield stands beside it" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/risk-management-mitigation.webp" alt="A drawn grid coloured from green to red, with faded sticky notes in the top right squares and dashed lines leading to the same notes further down and to the left; a green shield stands beside it"> %}
 ### Mitigation moves risks
 
 A good mitigation makes a risk less likely, less harmful, or both. When you review the grid, move the notes to show this. A risk that stays in the red corner needs more attention.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

@@ -36,18 +36,13 @@ A Design Retro : Active is a retrospective on the design work of an engagement, 
 
 The Product Owner brings what the customer thought of each practice: what it cost, what it delivered and how it felt. Together, the room turns that feedback into improvements for the next design journey.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/design-retro-active-board.webp" alt="A retro board. On top, the design journey: five yellow sticky notes on a dotted line, with blue action notes under the first two. Below, under a green thumb up, eight green notes with what worked; under an orange thumb down, eight orange notes with what to improve" loading="lazy">
-<div>
-
+{% <example img="/images/design-retro-active-board.webp" alt="A retro board. On top, the design journey: five yellow sticky notes on a dotted line, with blue action notes under the first two. Below, under a green thumb up, eight green notes with what worked; under an orange thumb down, eight orange notes with what to improve" wide={true}> %}
 #### An example board
 
 The design journey runs along the top: each practice the team used, labelled Learn or Build. For each practice, the Product Owner's feedback goes under *what worked* and *what to improve*. The blue notes are the actions the guild agreed on: continue a practice, update it, start or stop one.
 
 On this board, the journey was: *Learn: EL interviews*, *Learn: dashboard interviews and survey*, *Build: prototype-to-prototype*, *Learn: card sorting* and *Build: UI workshop*. What worked included a great facilitator, vision and direction, a user-centred approach, direction from the PO's point of view, and fluid communication. To improve: the time spent, upskilling people to facilitate, narrowing the context, recording the session, and a clearer scope.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -60,61 +55,38 @@ On this board, the journey was: *Learn: EL interviews*, *Learn: dashboard interv
 
 ### Before the retro
 
-<div class="practice-example practice-example--wide">
-<img src="/images/design-retro-active-before.webp" alt="Four preparation steps with arrows between them: a document and a pen for the diary, a screen and a presenter for the lightning talks, two people talking for the briefing, and a chart with a sticky note for the feedback the Product Owner gathers" loading="lazy">
-<div>
-
+{% <example img="/images/design-retro-active-before.webp" alt="Four preparation steps with arrows between them: a document and a pen for the diary, a screen and a presenter for the lightning talks, two people talking for the briefing, and a chart with a sticky note for the feedback the Product Owner gathers" wide={true}> %}
 #### Prepare during the engagement
 
 1. **Keep a diary** of the process and practices you use in the design journey.
 2. **Share new practices early.** Present any practice that is new to the guild in [lightning talks](/practice/lightning-talks/) during the engagement. That keeps the retro itself shorter.
 3. **Brief the Product Owner** on the practices you'll cover in the retro.
 4. **The Product Owner reflects** on those practices, and gathers quantitative and qualitative feedback on how well each one worked and what it cost.
-
-</div>
-</div>
+{% </example> %}
 
 ### During the retro
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/design-retro-active-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Review</p>
-
+{% <stages> %}
+{% <stage img="/images/design-retro-active-review.webp" label="1 · Review"> %}
 Walk through each practice with the PO's feedback.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-retro-active-iterate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Iterate</p>
-
+{% </stage> %}
+{% <stage img="/images/design-retro-active-iterate.webp" label="2 · Iterate"> %}
 Repeat until the whole journey is covered.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-retro-active-ideate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Ideate</p>
-
+{% </stage> %}
+{% <stage img="/images/design-retro-active-ideate.webp" label="3 · Ideate"> %}
 How could practices be better, or added?
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-retro-active-act.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Take action</p>
-
+{% </stage> %}
+{% <stage img="/images/design-retro-active-act.webp" label="4 · Take action"> %}
 Update the design journey.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Review, step by step,** each practice and the Product Owner's feedback on it. Anyone in the guild can stop the presentation to ask a question or to sharpen the diagnosis.
 2. **Iterate** until every practice in the journey is covered.
 3. **Ideate** with the guild and the Product Owner: how could each practice have been better, and which practices could have been added to the design journey?
 4. **Take action.** Update the design journey with improved or new practices, so the whole guild's design toolkit keeps getting better.
-
-</div>
+{% </steps> %}
 
 ### Tips
 

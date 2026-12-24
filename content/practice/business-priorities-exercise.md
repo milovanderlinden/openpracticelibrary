@@ -53,90 +53,53 @@ While discussing the priorities, current challenges, but also positives, come to
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/business-priorities-exercise-lay-out.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Lay out the cards</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/business-priorities-exercise-lay-out.webp" label="1 · Lay out the cards"> %}
 Possible priorities, plus a few empty cards.
-
-</div>
-<div class="practice-stage">
-<img src="/images/business-priorities-exercise-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Discuss each term</p>
-
+{% </stage> %}
+{% <stage img="/images/business-priorities-exercise-discuss.webp" label="2 · Discuss each term"> %}
 What do we mean by it?
-
-</div>
-<div class="practice-stage">
-<img src="/images/business-priorities-exercise-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Vote for the top 3</p>
-
+{% </stage> %}
+{% <stage img="/images/business-priorities-exercise-vote.webp" label="3 · Vote for the top 3"> %}
 With dots, everyone at once.
-
-</div>
-<div class="practice-stage">
-<img src="/images/business-priorities-exercise-map.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Explore each one</p>
-
+{% </stage> %}
+{% <stage img="/images/business-priorities-exercise-map.webp" label="4 · Explore each one"> %}
 Positives, challenges and hopes in a mind map.
-
-</div>
-<div class="practice-stage">
-<img src="/images/business-priorities-exercise-sliders.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5 · Next: weigh them</p>
-
+{% </stage> %}
+{% <stage img="/images/business-priorities-exercise-sliders.webp" label="5 · Next: weigh them"> %}
 Continue with Priority Sliders.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Step by step
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Lay out the priorities.** Put cards with possible business priorities on the table or wall. Add a couple of empty cards, so the group can add new priorities if something is missing.
 2. **Discuss each term.** Run through each of the priorities with the group and give an example, but don't lead the witness! Have an open discussion on what the participants understand by the term, and start to frame it more clearly.
 3. **Vote for the top 3.** Once there is a shared understanding of the terms, use [Dot Voting](/practice/dot-voting/): ask everyone to vote for the three priorities that matter most for the project in question.
 4. **Explore each priority.** Once the group has settled on its top 3, take each priority in turn and have a more detailed discussion about it. Work up a mind map that shows what the participants actually mean. Use different coloured markers or sticky notes for the positives and challenges they have today, and for their hopes for the future.
 5. **Weigh the results.** As a next step, try out [Priority Sliders](/practice/priority-sliders/) to understand which challenges and hopes are most important for the participants.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/business-priorities-exercise.webp" alt="Photo of twelve grey priority cards laid out on a floor: Innovation, Culture Change, Customer Satisfaction, Improve Product Quality, Efficiency, Operational Excellence, Revenue, Business Growth, Brand Perception, Business Development, People and Competitive Advantage" loading="lazy">
-<div>
-
+{% <example img="/images/business-priorities-exercise.webp" alt="Photo of twelve grey priority cards laid out on a floor: Innovation, Culture Change, Customer Satisfaction, Improve Product Quality, Efficiency, Operational Excellence, Revenue, Business Growth, Brand Perception, Business Development, People and Competitive Advantage"> %}
 #### A set of priority cards
 
 An example of a set of priority cards: Innovation, Culture Change, Customer Satisfaction, Improve Product Quality, Efficiency, Operational Excellence, Revenue, Business Growth, Brand Perception, Business Development, People and Competitive Advantage. Open the photo to see it full size.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/business-priorities-cards-printable.webp" alt="A printable page with four priority cards, separated by dashed cutting lines: Innovation, Culture Change, Customer Satisfaction and Improve Product Quality" loading="lazy">
-<div>
-
+{% <example img="/images/business-priorities-cards-printable.webp" alt="A printable page with four priority cards, separated by dashed cutting lines: Innovation, Culture Change, Customer Satisfaction and Improve Product Quality"> %}
 #### Print your own cards
 
 The same twelve priorities, plus four empty cards for priorities of your own. Each A4 page holds four cards: cut along the dashed lines.
 
 <p><a class="practice-download" href="/downloads/business-priorities-cards.pdf" download>Download the cards for printing <span>PDF · 4 pages · A4 landscape</span></a></p>
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/business-priorities-exercise-example.webp" alt="A mind map around the priority Customer Satisfaction. Positives today, in green: loyal customers in the region, and a friendly service desk. Challenges today, in pink: slow response to complaints, and no view of what customers think. Hopes for the future, in blue: answer every question within a day, and ask for feedback after each order" loading="lazy">
-<div>
-
+{% <example img="/images/business-priorities-exercise-example.webp" alt="A mind map around the priority Customer Satisfaction. Positives today, in green: loyal customers in the region, and a friendly service desk. Challenges today, in pink: slow response to complaints, and no view of what customers think. Hopes for the future, in blue: answer every question within a day, and ask for feedback after each order" wide={true}> %}
 #### One priority, explored
 
 The group voted Customer Satisfaction into its top 3. In the mind map, green notes show what is going well today, pink notes the challenges, and blue notes the hopes for the future. The challenges and hopes are good input for the next step, such as Priority Sliders or [Target Outcomes](/practice/target-outcomes/).
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 

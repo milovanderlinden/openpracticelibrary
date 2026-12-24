@@ -38,10 +38,7 @@ Feature flags, also called feature toggles, bits, flipping or controls, are an e
 
 In software, a flag is a value that is either true or false. A feature is a piece of functionality that delivers some kind of value. In its simplest form, a feature flag is just an `if` statement around a piece of functionality.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/feature-toggles-config.webp" alt="A configuration file with a green switch that is on, and an arrow to a screen that now shows a yellow banner with a star at the top" loading="lazy">
-<div>
-
+{% <example img="/images/feature-toggles-config.webp" alt="A configuration file with a green switch that is on, and an arrow to a screen that now shows a yellow banner with a star at the top" wide={true}> %}
 #### A simple example
 
 This pseudo-code comes from the [CloudBees guide to feature flags](https://www.cloudbees.com/blog/ultimate-feature-flag-guide), formerly Rollout:
@@ -55,9 +52,7 @@ if(configFile["IsHoliday"] == true) {
 The code reads the variable `IsHoliday` from a configuration file, outside the program's source code. When it is `true`, the code calls `writeGreetingMessage()` with the message "Happy holidays!".
 
 You change what the software does by updating the configuration file while it runs. You don't change or redeploy the code.
-
-</div>
-</div>
+{% </example> %}
 
 So feature flags separate **deploying** code from **releasing** a feature. The decision can come from a configuration file, from a screen at runtime, or be made per request, based on the context: a specific user or organisation, for example.
 
@@ -69,83 +64,49 @@ So feature flags separate **deploying** code from **releasing** a feature. The d
 - **Control in production.** Operators can turn off or reduce an expensive or risky feature without a new release.
 - **The business decides when.** The product owner can release a feature when it suits the business, not when the deployment happens.
 
-<div class="practice-example">
-<img src="/images/feature-toggles-release.webp" alt="A timeline. At the start, a rocket for the deployment with a switch that is off. Further along, three points with switches that are on, with first one person, then two people, then four people above them" loading="lazy">
-<div>
-
+{% <example img="/images/feature-toggles-release.webp" alt="A timeline. At the start, a rocket for the deployment with a switch that is off. Further along, three points with switches that are on, with first one person, then two people, then four people above them"> %}
 #### Deploy first, release later
 
 The code is deployed with the flag switched off: nobody sees the feature yet. Later you switch it on, for one person, for a group, and finally for everyone. If something goes wrong, you switch it off again.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
 Feature flags are used in many ways:
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/feature-toggles-canary.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Canary releases</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/feature-toggles-canary.webp" label="Canary releases"> %}
 Release to a small group first. See [Canary Release](/practice/canary-release/).
-
-</div>
-<div class="practice-stage">
-<img src="/images/feature-toggles-dark.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Dark launches</p>
-
+{% </stage> %}
+{% <stage img="/images/feature-toggles-dark.webp" label="Dark launches"> %}
 Run new code in production without users seeing it. See [Dark Launches](/practice/dark-launches/).
-
-</div>
-<div class="practice-stage">
-<img src="/images/feature-toggles-ab.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Experiments</p>
-
+{% </stage> %}
+{% <stage img="/images/feature-toggles-ab.webp" label="Experiments"> %}
 [A/B tests](/practice/split-testing-a-b-testing/) and [multivariate tests](/practice/split-testing-multivari-testing/).
-
-</div>
-<div class="practice-stage">
-<img src="/images/feature-toggles-kill.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Kill switches</p>
-
+{% </stage> %}
+{% <stage img="/images/feature-toggles-kill.webp" label="Kill switches"> %}
 Turn something off immediately when it misbehaves.
-
-</div>
-<div class="practice-stage">
-<img src="/images/feature-toggles-migrate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Migrations</p>
-
+{% </stage> %}
+{% <stage img="/images/feature-toggles-migrate.webp" label="Migrations"> %}
 Switch between an old and a new service during a migration or upgrade.
-
-</div>
-<div class="practice-stage">
-<img src="/images/feature-toggles-trunk.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Trunk-based development</p>
-
+{% </stage> %}
+{% <stage img="/images/feature-toggles-trunk.webp" label="Trunk-based development"> %}
 Merge unfinished work daily, switched off. See [Continuous Deployment](/practice/continuous-deployment/).
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Four kinds of flags
 
 [Pete Hodgson's article on martinfowler.com](https://www.martinfowler.com/articles/feature-toggles.html) sorts feature flags along two dimensions: **how long the flag lives** (days to years) and **how dynamic the decision is** (fixed at deployment, changed by reconfiguring at runtime, or decided for each request).
 
-<div class="practice-example practice-example--wide">
-<img src="/images/feature-toggles-kinds.webp" alt="A chart with two axes. Along the horizontal axis the decision becomes more dynamic, along the vertical axis the flag lives longer. A wide area near the bottom left holds a rocket, a tall area in the middle holds a gear, an area at the top right holds a lock and an area at the middle right holds a flask" loading="lazy">
-<div>
-
+{% <example img="/images/feature-toggles-kinds.webp" alt="A chart with two axes. Along the horizontal axis the decision becomes more dynamic, along the vertical axis the flag lives longer. A wide area near the bottom left holds a rocket, a tall area in the middle holds a gear, an area at the top right holds a lock and an area at the middle right holds a flask" wide={true}> %}
 #### Release, experiment, ops and permission flags
 
 - **Release flags** (rocket) let you ship unfinished or untested code to production, switched off. They should live for days or weeks.
 - **Experiment flags** (flask) are used for A/B and multivariate tests. Each user is placed in a group, and at runtime each group gets its own code path. The decision is made per request.
 - **Ops flags** (gear) control how the system behaves in operation. You might add one when releasing a feature whose effect on performance is unclear, so operators can turn it off or degrade it quickly. Some live for a long time.
 - **Permission flags** (lock) change the features or experience certain users get, such as premium features for paying customers, or alpha and beta features for internal users and beta testers. They often live for years and are decided per request.
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 

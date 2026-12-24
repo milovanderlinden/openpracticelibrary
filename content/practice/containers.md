@@ -37,16 +37,11 @@ A container is a way of packaging an application or service with everything it n
 
 Technically, a Linux container is a sandboxed process, or group of processes, isolated on a [virtual machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine) or a [bare-metal server](https://en.wikipedia.org/wiki/Bare-metal_server). The processes are isolated with the tried and tested mechanisms of Linux namespaces, cgroups and SELinux contexts.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/containers-analogy.webp" alt="Two scenes side by side. Before: a mixed load of barrels, crates, sacks and cases, loaded and unloaded piece by piece. After: six identical shipping containers in different colours, stacked neatly: any content, the same handling everywhere" loading="lazy">
-<div>
-
+{% <example img="/images/containers-analogy.webp" alt="Two scenes side by side. Before: a mixed load of barrels, crates, sacks and cases, loaded and unloaded piece by piece. After: six identical shipping containers in different colours, stacked neatly: any content, the same handling everywhere" wide={true}> %}
 #### Like a shipping container
 
 Before the shipping container, every load was different: barrels, crates and sacks were loaded and unloaded piece by piece, and every port handled them its own way. The standard container changed that. What's inside no longer matters to the ship, the crane or the truck. Software containers do the same for applications: whatever the language or framework inside, every container is built, shipped and run the same way.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -55,59 +50,36 @@ Before the shipping container, every load was different: barrels, crates and sac
 - **Speed.** A container starts very quickly, in most cases in less than a second, compared to minutes or longer for a traditional system to boot.
 - **An enabler for DevSecOps.** Developers only build the code that is specific to their application or service. The security team scans the image to ensure it is compliant. The operations team runs it, and only needs to know how to run containers, not how each application works.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/containers-vm-comparison.webp" alt="Virtual machines compared to containers. On the left, three virtual machines on a hypervisor and hardware; each VM holds an app, its libraries, and a guest operating system with its own kernel. On the right, five containers on a container engine, a host operating system with the Linux kernel, and hardware; each container holds only an app and its libraries" loading="lazy">
-<div>
-
+{% <example img="/images/containers-vm-comparison.webp" alt="Virtual machines compared to containers. On the left, three virtual machines on a hypervisor and hardware; each VM holds an app, its libraries, and a guest operating system with its own kernel. On the right, five containers on a container engine, a host operating system with the Linux kernel, and hardware; each container holds only an app and its libraries" wide={true}> %}
 #### Virtual machines and containers
 
 Each virtual machine runs a complete operating system, with its own kernel, on top of a hypervisor. Containers leave that out: they share the kernel of the host, and only contain the application and its libraries. That is why the same hardware can run more containers than VMs, and why containers start so fast.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/containers-build.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Build</p>
-
+{% <stages> %}
+{% <stage img="/images/containers-build.webp" label="1 · Build"> %}
 Describe the image in a Containerfile, and build it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/containers-scan.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Scan</p>
-
+{% </stage> %}
+{% <stage img="/images/containers-scan.webp" label="2 · Scan"> %}
 Check the image for vulnerabilities and compliance.
-
-</div>
-<div class="practice-stage">
-<img src="/images/containers-store.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Store</p>
-
+{% </stage> %}
+{% <stage img="/images/containers-store.webp" label="3 · Store"> %}
 Push it to a container registry.
-
-</div>
-<div class="practice-stage">
-<img src="/images/containers-run.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Run</p>
-
+{% </stage> %}
+{% <stage img="/images/containers-run.webp" label="4 · Run"> %}
 Run the same image anywhere.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Describe the image.** Write a `Containerfile` (also known as a `Dockerfile`): start from a trusted base image, add your application and what it needs, and say how to start it.
 2. **Build it.** A container engine such as Podman or Docker turns the file into an image. Give every build a version tag.
 3. **Scan it.** Check the image for known vulnerabilities and for compliance, preferably automatically, in your [continuous integration](/practice/continuous-integration/) pipeline.
 4. **Store it.** Push the image to a container registry, so every environment can pull the exact same image.
 5. **Run it.** Run the image locally, or on a container platform such as Kubernetes or OpenShift. The image doesn't change between test and production; only the configuration does.
-
-</div>
+{% </steps> %}
 
 ### An example
 

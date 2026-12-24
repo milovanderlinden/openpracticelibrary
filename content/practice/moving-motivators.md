@@ -34,16 +34,11 @@ Moving Motivators is a practice to uncover what motivates your colleagues and yo
 
 The ten motivators are curiosity, honor, acceptance, mastery, power, freedom, relatedness, order, goal and status.
 
-<div class="practice-example">
-<img src="/images/moving-motivators-cards-photo.webp" alt="A photo of motivator cards laid out on a grey carpet in a row, some placed higher and some lower" loading="lazy">
-<div>
-
+{% <example img="/images/moving-motivators-cards-photo.webp" alt="A photo of motivator cards laid out on a grey carpet in a row, some placed higher and some lower"> %}
 #### Cards on the floor
 
 A set of motivator cards laid out by importance, with some cards moved up or down for a change.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -53,64 +48,37 @@ A set of motivator cards laid out by importance, with some cards moved up or dow
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/moving-motivators-cards.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Get the cards</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/moving-motivators-cards.webp" label="Get the cards"> %}
 Print or buy them.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moving-motivators-alone.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Play alone first</p>
-
+{% </stage> %}
+{% <stage img="/images/moving-motivators-alone.webp" label="Play alone first"> %}
 Your training.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moving-motivators-sort.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Sort</p>
-
+{% </stage> %}
+{% <stage img="/images/moving-motivators-sort.webp" label="Sort"> %}
 By importance.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moving-motivators-change.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Move</p>
-
+{% </stage> %}
+{% <stage img="/images/moving-motivators-change.webp" label="Move"> %}
 Up or down for a change.
-
-</div>
-<div class="practice-stage">
-<img src="/images/moving-motivators-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Share</p>
-
+{% </stage> %}
+{% <stage img="/images/moving-motivators-share.webp" label="Share"> %}
 With the team.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Get the cards.** Download and print the cards from the [Management 3.0 website](https://management30.com/practice/moving-motivators/), or buy a set.
 2. **Play alone first.** Once you have the cards, play the game on your own. That is your training.
 3. **Sort the cards.** Lay the cards in a row from left to right: the most important motivator on the left, the least important on the right.
 4. **Move them for a change.** Think of a change in your life and how it affects each motivator. Move a card up if the effect is positive, and down if it is negative.
 5. **Look at the team's transformation.** Consider the transformation you would like your team to commit to, and look at how it affects your motivators. Share and discuss the results with the team.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/moving-motivators-board.webp" alt="A drawn row of ten motivator cards along an arrow. Some cards have moved up with green arrows, towards a green thumbs up at the top left; others have moved down with red arrows, towards a red thumbs down at the bottom left" loading="lazy">
-<div>
-
+{% <example img="/images/moving-motivators-board.webp" alt="A drawn row of ten motivator cards along an arrow. Some cards have moved up with green arrows, towards a green thumbs up at the top left; others have moved down with red arrows, towards a red thumbs down at the bottom left"> %}
 #### Running it remotely
 
 Make the same layout on a digital whiteboard: a line for the order of importance, room above for motivators a change makes stronger (green), and room below for those it weakens (red). The [Moving Motivators template](https://miro.com/templates/moving-motivators/) on Miro gives you a head start.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

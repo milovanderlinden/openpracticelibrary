@@ -42,16 +42,11 @@ extra:
 
 In a Lean UX Workshop, participants practise interviewing a user and learning about their needs. Then they prototype and refine a product that solves a real problem that person has. The prototype is built from toy building bricks, so everyone can join in, whatever their background.
 
-<div class="practice-example">
-<img src="/images/lean-ux-workshop-illustration.webp" alt="Three drawn people around a table with a model of coloured building bricks, a yellow user with a speech bubble holding a question mark, a pink designer and a blue developer" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### User, designer and developer
 
 Participants work in groups of three. One is the **user** (yellow), one the **designer** (pink) and one the **developer** (blue). The designer interviews the user, and the designer and developer build a solution together.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -69,53 +64,28 @@ Participants work in groups of three. One is the **user** (yellow), one the **de
 
 The workshop takes about an hour. Before each step, spend a minute or two explaining what participants will do, and answer their questions.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/lean-ux-workshop-trios.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Form trios</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/lean-ux-workshop-trios.webp" label="Form trios"> %}
 User, designer and developer.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-ux-workshop-interview.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Interview</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-ux-workshop-interview.webp" label="Interview"> %}
 3 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-ux-workshop-prototype.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prototype</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-ux-workshop-prototype.webp" label="Prototype"> %}
 7 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-ux-workshop-test.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Test</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-ux-workshop-test.webp" label="Test"> %}
 3 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-ux-workshop-refine.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Refine</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-ux-workshop-refine.webp" label="Refine"> %}
 7 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-ux-workshop-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Share</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-ux-workshop-share.webp" label="Share"> %}
 5 minutes.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Introduce Lean UX and user-centred design (10–15 minutes).** Depending on the audience, do one or more of these:
 
    - demonstrate a mock user interview;
@@ -128,15 +98,11 @@ User, designer and developer.
 5. **Test with the user (3 minutes).** The developer and designer present their solution to the user and get feedback. If possible, let the user try out the product!
 6. **Refine (7 minutes).** The team improves the solution and gathers more feedback.
 7. **Share (5 minutes).** Ask two or three teams to present their solutions to everyone.
-
-</div>
+{% </steps> %}
 
 The facilitator moves from table to table to make sure the teams make progress. Teams that finish early can build another prototype, and A/B test the two solutions.
 
-<div class="practice-example">
-<img src="/images/lean-ux-workshop-tips.webp" alt="Three cards: a speech bubble with a question mark above two grey lines, a ladder with question marks on two rungs, and a slider over a row of eleven dots" loading="lazy">
-<div>
-
+{% <example img="/images/lean-ux-workshop-tips.webp" alt="Three cards: a speech bubble with a question mark above two grey lines, a ladder with question marks on two rungs, and a slider over a row of eleven dots"> %}
 #### Interview tips
 
 Consider writing these tips on a whiteboard.
@@ -144,20 +110,13 @@ Consider writing these tips on a whiteboard.
 - **Ask open questions** (the speech bubble), not closed yes-or-no questions.
 - **Climb the ladder** (the ladder): keep asking "why?" to learn more.
 - **Rate on a scale from 1 to 11** (the slider), when you have something to measure. Participants then give honest feedback, instead of treating the rating like a school grade.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/img_20190402_114951.webp" alt="A photo of hands building a scene from toy bricks on a pink base plate, with small figures around a red table, a blue and yellow arch and loose bricks on the table" loading="lazy">
-<div>
-
+{% <example img="/images/img_20190402_114951.webp" alt="A photo of hands building a scene from toy bricks on a pink base plate, with small figures around a red table, a blue and yellow arch and loose bricks on the table"> %}
 #### In a workshop
 
 A team builds its prototype during a Lean UX Workshop.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="cn81m-2wXqw" title="Lean UX Workshop featuring Lane Halley and Jaime Levy" /> }}
 

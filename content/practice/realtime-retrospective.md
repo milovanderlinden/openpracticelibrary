@@ -51,36 +51,20 @@ By the middle of your event, you will already have:
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/realtime-retrospective-setup.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set up</p>
-
+{% <stages> %}
+{% <stage img="/images/realtime-retrospective-setup.webp" label="Set up"> %}
 A timeline and three faces.
-
-</div>
-<div class="practice-stage">
-<img src="/images/realtime-retrospective-explain.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explain</p>
-
+{% </stage> %}
+{% <stage img="/images/realtime-retrospective-explain.webp" label="Explain"> %}
 How and where to add feedback.
-
-</div>
-<div class="practice-stage">
-<img src="/images/realtime-retrospective-add.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Add feedback</p>
-
+{% </stage> %}
+{% <stage img="/images/realtime-retrospective-add.webp" label="Add feedback"> %}
 Any time, one note per point.
-
-</div>
-<div class="practice-stage">
-<img src="/images/realtime-retrospective-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review and improve</p>
-
+{% </stage> %}
+{% <stage img="/images/realtime-retrospective-review.webp" label="Review and improve"> %}
 Check often and act on it.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### What you need
 
@@ -91,44 +75,30 @@ Check often and act on it.
 
 ### Prepare the wall
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Find a long wall** that can hold all the feedback you expect.
 2. **Draw a long line** across it to stand for time, from the start of the event to the end.
 3. **Draw three faces:** a happy face above the line for positive feedback, a sad face below it for negative feedback, and a surprised face on the line for surprises.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/realtime-retrospective-setup-photo.webp" alt="Photo of a whiteboard prepared for a Realtime Retrospective: a pink arrow runs from left to right, with a happy face drawn above it, a surprised face at its start and a sad face below it; stacks of sticky notes wait at the bottom" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/realtime-retrospective-setup-photo.webp" alt="Photo of a whiteboard prepared for a Realtime Retrospective: a pink arrow runs from left to right, with a happy face drawn above it, a surprised face at its start and a sad face below it; stacks of sticky notes wait at the bottom"> %}
 ### A prepared whiteboard
 
 The timeline and the three faces, ready for the first feedback.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 3">
-
+{% <steps start={3}> %}
 4. **Explain it to everyone** at the start. Show where to find the materials, how the timeline runs from left to right until the end of the event, and that all feedback is welcome, one sticky note per point.
 5. **Let people add feedback** whenever they want, during the whole event.
 6. **Review often.** Come back to the wall regularly, and make improvements based on what you read.
 7. **Clear away** at the end, and keep a photo of the wall for the event's own retrospective.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/realtime-retrospective-wall-photo.webp" alt="Photo of a Realtime Retrospective during an event: a yellow tape line runs along a wall, with a pink note with a smiling face above it and a yellow note with a sad face below; many colourful sticky notes are spread above and below the line" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/realtime-retrospective-wall-photo.webp" alt="Photo of a Realtime Retrospective during an event: a yellow tape line runs along a wall, with a pink note with a smiling face above it and a yellow note with a sad face below; many colourful sticky notes are spread above and below the line"> %}
 ### Halfway through an event
 
 The wall fills up over time. The colours and the positions above or below the line show at a glance how the event is going.
-
-</div>
-</div>
+{% </example> %}
 
 ### Related ideas
 

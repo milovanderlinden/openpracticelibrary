@@ -45,86 +45,52 @@ The outputs are updated project documents and new items for the [backlog](/pract
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/plan-your-trip-costs.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Costs</p>
-
+{% <stages> %}
+{% <stage img="/images/plan-your-trip-costs.webp" label="Costs"> %}
 Everything you bring has to be carried.
-
-</div>
-<div class="practice-stage">
-<img src="/images/plan-your-trip-consequences.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Consequences</p>
-
+{% </stage> %}
+{% <stage img="/images/plan-your-trip-consequences.webp" label="Consequences"> %}
 What happens if you don't have it?
-
-</div>
-<div class="practice-stage">
-<img src="/images/plan-your-trip-context.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Context</p>
-
+{% </stage> %}
+{% <stage img="/images/plan-your-trip-context.webp" label="Context"> %}
 Where you go and who goes along.
-
-</div>
-<div class="practice-stage">
-<img src="/images/plan-your-trip-choices.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Choices</p>
-
+{% </stage> %}
+{% <stage img="/images/plan-your-trip-choices.webp" label="Choices"> %}
 Weigh the cost against the consequence.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/plan-your-trip-two-trips.webp" alt="Two drawn trips side by side: on the left a short, sunny walk through a meadow with only a water bottle; an arrow leads to the right, where snowy mountains need a big backpack, a water bottle, a map and two jackets" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/plan-your-trip-two-trips.webp" alt="Two drawn trips side by side: on the left a short, sunny walk through a meadow with only a water bottle; an arrow leads to the right, where snowy mountains need a big backpack, a water bottle, a map and two jackets"> %}
 ### Pack for a walk
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Pack alone.** Ask everyone to think, on their own, about what they would pack for a short walk in the country on a warm day. Working alone keeps everyone engaged and avoids groupthink. Give them a couple of minutes to write their items on sticky notes.
 2. **Compare as a group.** Some people take nothing, or just a bottle of water. Others bring rain jackets, bear spray and more.
 3. **Discuss the pros and cons.** Every item is useful if you need it, but a burden to carry.
 4. **Change the trip.** Make it a long hike, a trip of several days, in the mountains, in winter. The lists get longer as people prepare for more things that could go wrong.
+{% </steps> %}
+{% </example> %}
 
-</div>
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 4">
-
+{% <steps start={4}> %}
 5. **Review the 4Cs for each trip.** What you bring depends on the **cost** of bringing it and the **consequence** of not having it: no rain coat means getting wet; no warm jacket can mean hypothermia. Then look at the **context**: experienced, resourceful long-distance runners need less than a group of children. The **choices** you make are an informed balance of cost and consequence, in that context.
 6. **Bring it back to the project.** Ask the team which kind of trip their project is, and what they should pack for it.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/plan-your-trip-purchases.webp" alt="A drawn row of four purchases from cheap to expensive: a coffee cup, a couch, a car and a house; above each, a growing row of coins shows the price and a growing row of magnifying glasses shows how much research goes into the choice" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/plan-your-trip-purchases.webp" alt="A drawn row of four purchases from cheap to expensive: a coffee cup, a couch, a car and a house; above each, a growing row of coins shows the price and a growing row of magnifying glasses shows how much research goes into the choice" wide={true}> %}
 ### Coffee, couch, car or condo
 
 Another way to show why the process should fit the project is to ask how much thought people put into a purchase. Think of a coffee (about US$2), a couch (US$2,000), a car (US$20,000) and a condo (US$200,000).
 
 For a coffee, most people go to the nearest place, or their favourite. For a couch, they shop around and buy the one they like best. For a car, they look at safety, running costs and resale value. For a condo, the stakes are so high that most people hire professionals, such as home inspectors. A project needs the same question: what is appropriate for this one?
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/plan-your-trip-bank.webp" alt="A drawn bank account in the middle; on the left, gold coins flow in along a green arrow, marked with a tick; on the right, faded coins flow out along a red arrow, marked with a cross" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/plan-your-trip-bank.webp" alt="A drawn bank account in the middle; on the left, gold coins flow in along a green arrow, marked with a tick; on the right, faded coins flow out along a red arrow, marked with a cross"> %}
 ### Value in, risk out
 
 If the team is new to risk management, talk about the trade-off between business value and risk. We usually start projects for the upside, or, for compliance work, to avoid a downside.
 
 Business value is like deposits into a bank account: we want them as often and as large as possible, and as early as possible, before something changes that could threaten future deposits. Risks are like withdrawals or bank fees. When they happen, they set the project back, take resources away from delivering value, and threaten value still to come. To get the most out of a project, maximize value while avoiding or reducing risk.
-
-</div>
-</div>
+{% </example> %}
 
 These exercises and discussions help the team agree on the right level of risk management for their project, and support the approach they choose. Capture what you agree on, and turn the actions into backlog items.
 

@@ -36,16 +36,11 @@ Network Mapping makes visible what the members of a team or organization have in
 
 The goal is to spark follow-on conversations between people who have not met before, and to deepen the relationship between those who have.
 
-<div class="practice-example">
-<img src="/images/network-mapping.webp" alt="A whiteboard full of sticky notes with names, connected by many hand-drawn lines with words written along them" loading="lazy">
-<div>
-
+{% <example img="/images/network-mapping.webp" alt="A whiteboard full of sticky notes with names, connected by many hand-drawn lines with words written along them"> %}
 #### A map after a few rounds
 
 Every line is a conversation between two people, with what they found in common written along it.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -56,90 +51,53 @@ Every line is a conversation between two people, with what they found in common 
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/network-mapping-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/network-mapping-write.webp" label="Write"> %}
 Your name and a few facts.
-
-</div>
-<div class="practice-stage">
-<img src="/images/network-mapping-wall.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Spread out</p>
-
+{% </stage> %}
+{% <stage img="/images/network-mapping-wall.webp" label="Spread out"> %}
 Use the whole wall.
-
-</div>
-<div class="practice-stage">
-<img src="/images/network-mapping-pairup.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pair up</p>
-
+{% </stage> %}
+{% <stage img="/images/network-mapping-pairup.webp" label="Pair up"> %}
 Two lines, facing each other.
-
-</div>
-<div class="practice-stage">
-<img src="/images/network-mapping-connect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Connect</p>
-
+{% </stage> %}
+{% <stage img="/images/network-mapping-connect.webp" label="Connect"> %}
 Draw what you share.
-
-</div>
-<div class="practice-stage">
-<img src="/images/network-mapping-rotate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Rotate</p>
-
+{% </stage> %}
+{% <stage img="/images/network-mapping-rotate.webp" label="Rotate"> %}
 New partner, next round.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Write a note.** Everyone writes their name and a few personal facts on a sticky note, for example where they are from or their favourite fictional character.
 2. **Spread the notes out.** Put the notes on a whiteboard or another surface you can write on. Use the whole space, so there is room for lines.
 3. **Pair up.** Find a partner and face each other, so the pairs form two lines facing each other.
 4. **Find something in common.** Each pair has one or two minutes to find something they share. They draw a line between their two notes and write what they have in common along it.
 5. **Rotate.** One line moves one place to the left, and everyone repeats step 4 with their new partner.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/network-mapping-pair.webp" alt="A group of people standing in pairs in a room, talking, with a whiteboard full of sticky notes in the background" loading="lazy">
-<div>
-
+{% <example img="/images/network-mapping-pair.webp" alt="A group of people standing in pairs in a room, talking, with a whiteboard full of sticky notes in the background"> %}
 #### Pairs in two lines
 
 Three or four rounds are enough for a good map. Not everyone needs to be connected to everyone the first time.
-
-</div>
-</div>
+{% </example> %}
 
 ### Keep the map alive
 
 In a large team or organization, you can run the exercise again later. The map can be a living document: hang it in the team room, or keep the digital version where people can find it.
 
-<div class="practice-example">
-<img src="/images/network-mapping-map.webp" alt="A drawn network of eight sticky notes with people on them, joined by curved lines with small symbols such as hearts, stars and triangles" loading="lazy">
-<div>
-
+{% <example img="/images/network-mapping-map.webp" alt="A drawn network of eight sticky notes with people on them, joined by curved lines with small symbols such as hearts, stars and triangles"> %}
 #### Remote teams
 
 For a remote team, use a digital whiteboard. Each person adds a note, and the pairs draw their lines in breakout rooms.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/network-mapping-remote-canvas.webp" alt="A digital canvas with many coloured sticky notes, connected by curved lines with small labels" loading="lazy">
-<div>
-
+{% <example img="/images/network-mapping-remote-canvas.webp" alt="A digital canvas with many coloured sticky notes, connected by curved lines with small labels"> %}
 #### A digital network map
 
 A finished map on a digital whiteboard.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

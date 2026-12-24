@@ -45,10 +45,7 @@ Beware of the technical debt cycle. All too often it becomes the end of a produc
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/technical-debt-cycle.webp" alt="A cycle of six circles around a heavy iron ball: a backlog with technical items pushed down, a stack of debt blocks, a timer, a shortcut arrow, a bigger stack of debt blocks, and a growing backlog with a warning sign" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/technical-debt-cycle.webp" alt="A cycle of six circles around a heavy iron ball: a backlog with technical items pushed down, a stack of debt blocks, a timer, a shortcut arrow, a bigger stack of debt blocks, and a growing backlog with a warning sign"> %}
 ### The technical debt cycle
 
 - **Pushed down:** technical work in the backlog drops down the priority list, in favour of business features that seem more valuable.
@@ -57,68 +54,39 @@ Beware of the technical debt cycle. All too often it becomes the end of a produc
 - **Shortcuts:** because work takes longer, the team is forced to take shortcuts to meet immediate business needs.
 - **More debt:** these shortcuts increase the technical debt again, so features take even more time.
 - **More pressure:** the business backlog grows, and with it the pressure to deliver features. And the cycle starts again.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/technical-debt-radar-template.webp" alt="A technical debt radar: a cross of two axes, effort from most at the top to least at the bottom, and pain from least on the left to most on the right; the top left corner is marked least important and the bottom right corner most important" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/technical-debt-radar-template.webp" alt="A technical debt radar: a cross of two axes, effort from most at the top to least at the bottom, and pain from least on the left to most on the right; the top left corner is marked least important and the bottom right corner most important"> %}
 ### The technical debt radar
 
 Use the radar to decide which debt to pay off first. Place each item by the effort it takes to fix, and by the pain it causes now. Items with little effort and a lot of pain, in the bottom right corner, are the most important. Items with a lot of effort and little pain, in the top left corner, are the least important.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/technical-debt-visible.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Make it visible</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/technical-debt-visible.webp" label="Make it visible"> %}
 Collect the debt
-
-</div>
-<div class="practice-stage">
-<img src="/images/technical-debt-prioritise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prioritise</p>
-
+{% </stage> %}
+{% <stage img="/images/technical-debt-prioritise.webp" label="Prioritise"> %}
 Pain and effort
-
-</div>
-<div class="practice-stage">
-<img src="/images/technical-debt-plan.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plan</p>
-
+{% </stage> %}
+{% <stage img="/images/technical-debt-plan.webp" label="Plan"> %}
 Into the backlog
-
-</div>
-<div class="practice-stage">
-<img src="/images/technical-debt-paydown.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pay down</p>
-
+{% </stage> %}
+{% <stage img="/images/technical-debt-paydown.webp" label="Pay down"> %}
 A bit every sprint
-
-</div>
-<div class="practice-stage">
-<img src="/images/technical-debt-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/technical-debt-repeat.webp" label="Repeat"> %}
 Keep it under control
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Make it visible.** Collect the technical debt with the team. Write each item on a sticky note or backlog item, and note where it came from and what it costs you now.
 2. **Prioritise.** Place the items on the radar by pain and effort, and start with the most painful items that are easiest to fix.
 3. **Plan it into the backlog.** Add the debt to the product backlog, and agree with the Product Owner how much of each sprint goes to paying it down.
 4. **Pay it down.** Fix the debt a bit at a time, together with the feature work, rather than in a single big clean-up.
 5. **Repeat.** When you choose to take a shortcut, add the new debt to the backlog straight away, and review the radar regularly.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

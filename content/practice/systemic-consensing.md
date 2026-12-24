@@ -64,66 +64,39 @@ Systemic Consensing takes a different, creative approach that avoids these drawb
 
 All participants should be affected by the decision to a similar degree, and have similar information about the problem. You need a flip chart or whiteboard to show the results, and for larger groups a spreadsheet that adds up the scores.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/systemic-consensing-question.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Question</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/systemic-consensing-question.webp" label="Question"> %}
 Not yes or no
-
-</div>
-<div class="practice-stage">
-<img src="/images/systemic-consensing-collect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Collect</p>
-
+{% </stage> %}
+{% <stage img="/images/systemic-consensing-collect.webp" label="Collect"> %}
 Many proposals
-
-</div>
-<div class="practice-stage">
-<img src="/images/systemic-consensing-assess.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Assess</p>
-
+{% </stage> %}
+{% <stage img="/images/systemic-consensing-assess.webp" label="Assess"> %}
 Rate resistance
-
-</div>
-<div class="practice-stage">
-<img src="/images/systemic-consensing-sum.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Evaluate</p>
-
+{% </stage> %}
+{% <stage img="/images/systemic-consensing-sum.webp" label="Evaluate"> %}
 Least resistance
-
-</div>
-<div class="practice-stage">
-<img src="/images/systemic-consensing-iterate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Iterate</p>
-
+{% </stage> %}
+{% <stage img="/images/systemic-consensing-iterate.webp" label="Iterate"> %}
 If needed
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Frame the question.** The group formulates a question that can't be answered with yes or no. Sometimes the question is already in the room, and only needs to be put into words.
 2. **Collect proposals.** Brainstorm solutions, with attention to creativity and variety. All ideas and wishes stand side by side as equals, and nobody comments on or discusses them yet. It's fine to take an existing proposal and change it a little. Always include a **default option**, such as "leave everything as it is" or "decide next time".
 3. **Rate the resistance.** Every member rates their resistance to every proposal, from 0 ("no resistance, I can support this") to 10 ("strong resistance, I strongly disagree"). Record the scores in a matrix.
 4. **Add up the scores.** Add the scores for each proposal. The one with the lowest total has the least resistance in the group, and is closest to consensus.
 5. **Iterate if needed.** For complex situations, repeat steps 2 to 4 until a solution has a reasonably low resistance. The facilitator asks the group what it wants to do with the results, and iterates.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/systemic-consensing-matrix-photo.webp" alt="Photo of a hand-drawn matrix on paper: five proposals for spending 10 euros given for free, don't take the money, put it in the coffee till, distribute equally, buy an ice cream for everyone, and donate to charity, each scored by five people; the lowest total, 11 for the ice cream, is circled" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/systemic-consensing-matrix-photo.webp" alt="Photo of a hand-drawn matrix on paper: five proposals for spending 10 euros given for free, don't take the money, put it in the coffee till, distribute equally, buy an ice cream for everyone, and donate to charity, each scored by five people; the lowest total, 11 for the ice cream, is circled"> %}
 ### Example: ten euros
 
 A training group was given a real 10 euro note, and asked to decide how to spend it. "Don't take the money" was the default option, and drew the most resistance. Buying an ice cream for everyone had the lowest total, and won.
 
 The surprise of real money helped the group approach the question without bias. It also showed how the method deals with unrealistic power plays, such as "give the money to me".
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 
@@ -133,27 +106,17 @@ The surprise of real money helped the group approach the question without bias. 
 - **Prepare a vote.** Where a formal vote is required, prepare it with Systemic Consensing: the proposal you find should win a large majority.
 - **Practise first.** The method only works if everyone understands it. Do a test run with a simple question.
 
-<div class="practice-example">
-<img src="/images/systemic-consensing-quick-vote.webp" alt="Three drawn cards: on the first, a green one, a person with arms down and no filled squares; on the second, a yellow one, a person with one arm raised and one filled square; on the third, an orange one, a person with both arms raised and two filled squares" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/systemic-consensing-quick-vote.webp" alt="Three drawn cards: on the first, a green one, a person with arms down and no filled squares; on the second, a yellow one, a person with one arm raised and one filled square; on the third, an orange one, a person with both arms raised and two filled squares"> %}
 ### Quick vote
 
 For a fast decision, use a three-point scale with arm gestures: arms down for 0 (no resistance), one arm up for 1 (I have doubts), both arms up for 2 (I feel resistance). A quick vote takes only a few minutes.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/systemic-consensing-session-photo.webp" alt="Photo of a team in a meeting room, seated around a table with laptops, while a facilitator stands by a whiteboard covered in sticky notes and a screen at the front of the room" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/systemic-consensing-session-photo.webp" alt="Photo of a team in a meeting room, seated around a table with laptops, while a facilitator stands by a whiteboard covered in sticky notes and a screen at the front of the room"> %}
 ### In a team session
 
 Systemic Consensing works well in a workshop, once the options are on the wall and everyone is ready to rate them.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

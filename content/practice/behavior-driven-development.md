@@ -33,16 +33,11 @@ A business person and a developer read the same requirement, and picture two dif
 
 BDD focuses on business value. The behaviour is captured in a conversation between business and technical people, using a simple pattern: *Given* a context, *When* an event happens, *Then* this is the outcome.
 
-<div class="practice-example">
-<img src="/images/bdd.webp" alt="A drawing of a developer with a gear for a head and a product owner in a top hat. Their shared speech bubble reads: given context, when event, then outcome. Labels: systems behaviors, and understanding requirements" loading="lazy">
-<div>
-
+{% <example img="/images/bdd.webp" alt="A drawing of a developer with a gear for a head and a product owner in a top hat. Their shared speech bubble reads: given context, when event, then outcome. Labels: systems behaviors, and understanding requirements"> %}
 #### One conversation, one language
 
 The developer and the product owner describe the system's behaviour together, in the same words: the context, the event, and the expected outcome.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -56,44 +51,27 @@ BDD is a way for product teams to work that closes the gap between business and 
 
 BDD specifies the tests of any software in terms of its desired behaviour. That behaviour comes from the requirements set by the business, which have business value for the software under construction. This is called working "outside in".
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/behavior-driven-development-discover.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Discover</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/behavior-driven-development-discover.webp" label="1 · Discover"> %}
 Business and technical people explore the desired behaviour together, with concrete examples.
-
-</div>
-<div class="practice-stage">
-<img src="/images/behavior-driven-development-formulate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Formulate</p>
-
+{% </stage> %}
+{% <stage img="/images/behavior-driven-development-formulate.webp" label="2 · Formulate"> %}
 Write the examples down as scenarios: Given, When, Then.
-
-</div>
-<div class="practice-stage">
-<img src="/images/behavior-driven-development-automate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Automate</p>
-
+{% </stage> %}
+{% <stage img="/images/behavior-driven-development-automate.webp" label="3 · Automate"> %}
 Use the scenarios as acceptance criteria, or automate them as tests that guide development.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Discover the behaviour with examples
 
 The process is based on conversations between business and technical people, sometimes called discovery workshops. One of them is [Example Mapping](/practice/example-mapping/), based on the idea that several examples of specific cases convey information better than a single, poor abstraction of a concept.
 
-<div class="practice-example">
-<img src="/images/example-mapping.webp" alt="An example map: a yellow story card at the top, three blue rule cards below it, green example scenario cards under each rule, and red question cards on the side" loading="lazy">
-<div>
-
+{% <example img="/images/example-mapping.webp" alt="An example map: a yellow story card at the top, three blue rule cards below it, green example scenario cards under each rule, and red question cards on the side"> %}
 #### An example map
 
 A story (yellow) is broken down into the rules it must follow (blue). Each rule gets concrete examples (green), which become scenarios. Questions that nobody can answer yet go on red cards, so they don't block the conversation.
-
-</div>
-</div>
+{% </example> %}
 
 ### Formulate the scenarios
 

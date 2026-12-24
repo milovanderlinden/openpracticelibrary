@@ -46,66 +46,39 @@ Using the Theory of Constraints to find the bottleneck tells teams and organisat
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/the-theory-of-constraints-bottleneck.webp" alt="A process of four stages connected by arrows, with a column of sticky notes piling up in front of one small dark red stage, a magnifying glass above it, and a green tick at the end" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-theory-of-constraints-bottleneck.webp" alt="A process of four stages connected by arrows, with a column of sticky notes piling up in front of one small dark red stage, a magnifying glass above it, and a green tick at the end"> %}
 ### Look for the pile
 
 You need a way to see and measure the process first, such as tickets in a work tracker or cards on a kanban board. If you do not have one, use techniques such as [Metrics Based Process Mapping (MBPM)](/practice/metrics-based-process-mapping/) or [value stream mapping](/practice/rapid-value-stream-mapping/) to find where the bottlenecks could be.
 
 The constraint is usually where work in progress piles up.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/the-theory-of-constraints-identify.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Identify</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/the-theory-of-constraints-identify.webp" label="Identify"> %}
 Find the constraint
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-theory-of-constraints-exploit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Exploit</p>
-
+{% </stage> %}
+{% <stage img="/images/the-theory-of-constraints-exploit.webp" label="Exploit"> %}
 Make the most of it
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-theory-of-constraints-subordinate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Subordinate</p>
-
+{% </stage> %}
+{% <stage img="/images/the-theory-of-constraints-subordinate.webp" label="Subordinate"> %}
 Align everything else
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-theory-of-constraints-elevate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Elevate</p>
-
+{% </stage> %}
+{% <stage img="/images/the-theory-of-constraints-elevate.webp" label="Elevate"> %}
 Add capacity
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-theory-of-constraints-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/the-theory-of-constraints-repeat.webp" label="Repeat"> %}
 Find the next one
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Identify the constraint.** Look at where work in progress piles up.
 2. **Exploit the constraint.** Are there quick improvements to the throughput of this stage? Make the most of what you have. Then check whether the constraint is solved and the bottleneck has moved.
 3. **Subordinate everything to the constraint.** Look at the rest of the process. Are the other stages aligned with this one? Could another stage help the flow through it, for example by adding documentation, tweaking its own process, or taking on some of the work? Check again whether the bottleneck has moved.
 4. **Elevate the constraint.** Add capacity: can the stage grow in size or scale, with more people, machines or other resources? Keep going until the bottleneck has moved.
 5. **Repeat.** The bottleneck is now somewhere else. Find it, and start again. This is a continuous process: there is always a bottleneck somewhere.
-
-</div>
+{% </steps> %}
 
 ## Media
 

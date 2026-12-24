@@ -41,61 +41,35 @@ How easy it is to hold a "Hello, World!" also says something about an organisati
 - **A bigger network, faster.** Each meeting adds a person, and their connections.
 - **A better working life.** Knowing more people makes it easier to find help, share ideas and enjoy your work.
 
-<div class="practice-example">
-<img src="/images/hello-world-event-growth.webp" alt="Three cards side by side. In the first, an orange person with one connection. In the second, the orange person with three connections. In the third, the orange person with five connections, who each have one or two connections of their own" loading="lazy">
-<div>
-
+{% <example img="/images/hello-world-event-growth.webp" alt="Three cards side by side. In the first, an orange person with one connection. In the second, the orange person with three connections. In the third, the orange person with five connections, who each have one or two connections of their own"> %}
 #### Let the network grow
 
 Every "Hello, World!" adds a connection. Over time, those people introduce you to others, and your network grows much faster than the number of meetings you hold.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/hello-world-event-notice.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Notice the spark</p>
-
+{% <stages> %}
+{% <stage img="/images/hello-world-event-notice.webp" label="1. Notice the spark"> %}
 Someone interests you.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hello-world-event-invite.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Invite</p>
-
+{% </stage> %}
+{% <stage img="/images/hello-world-event-invite.webp" label="2. Invite"> %}
 Send the invitation straight away.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hello-world-event-meet.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Say hello</p>
-
+{% </stage> %}
+{% <stage img="/images/hello-world-event-meet.webp" label="3. Say hello"> %}
 20 to 30 minutes of conversation.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hello-world-event-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/hello-world-event-repeat.webp" label="4. Repeat"> %}
 Again and again.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/hello-world-event-spark.webp" alt="A card with four people at a meeting table. Above one of them, in dark blue, yellow rays. An orange arrow leads to an envelope with a green plus, and two people below it" loading="lazy">
-<div>
-
+{% <example img="/images/hello-world-event-spark.webp" alt="A card with four people at a meeting table. Above one of them, in dark blue, yellow rays. An orange arrow leads to an envelope with a green plus, and two people below it"> %}
 #### Follow the spark
 
 Use your intuition, and some discipline. You are in a meeting and notice someone talking about something important or interesting to you. Perhaps they impress you, or you are just curious.
 
 Don't overthink it or weigh the pros and cons. Send an invitation for a "Hello, World!" meeting. Explain that you would like to meet, have a short chat or talk about a particular subject.
-
-</div>
-</div>
+{% </example> %}
 
 Every time you feel that spark, do it again. Don't keep a to-meet list: just send the invitation. The key is to keep going, contacting new people again and again, so your network keeps growing.

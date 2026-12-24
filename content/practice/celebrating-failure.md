@@ -47,69 +47,41 @@ Each root cause is written or drawn on a large sticky note and put on a wall: th
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/celebrating-failure-gather.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Gather in a safe setting</p>
-
+{% <stages> %}
+{% <stage img="/images/celebrating-failure-gather.webp" label="1 · Gather in a safe setting"> %}
 Informal, at the inception of a new product.
-
-</div>
-<div class="practice-stage">
-<img src="/images/celebrating-failure-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Write the root cause</p>
-
+{% </stage> %}
+{% <stage img="/images/celebrating-failure-write.webp" label="2 · Write the root cause"> %}
 One large sticky note per story.
-
-</div>
-<div class="practice-stage">
-<img src="/images/celebrating-failure-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Share and post it</p>
-
+{% </stage> %}
+{% <stage img="/images/celebrating-failure-share.webp" label="3 · Share and post it"> %}
 Tell the story briefly, then put it on the wall.
-
-</div>
-<div class="practice-stage">
-<img src="/images/celebrating-failure-keep.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Keep the wall alive</p>
-
+{% </stage> %}
+{% <stage img="/images/celebrating-failure-keep.webp" label="4 · Keep the wall alive"> %}
 Keep it visible, and add new failures.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Step by step
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Gather the team.** Bring the team together in an informal and safe environment, as part of the inception of a new product. Product owners, sponsors and users are also welcome to share their experiences of where products went wrong.
 2. **Summarise the root causes.** Each person writes the root cause of their story on a large sticky note.
 3. **Share the stories.** Take turns to share a story, and attach the sticky note to a highly visible board. Only share stories you were part of, with first-hand experience. Keep each story concise: a brief context, the root cause, and the impact on the product.
 4. **Keep adding to the wall.** If and when new failures are identified during the product development, add them to the board, and bring the team back together to raise awareness. This can be on the fly, or part of the [retrospective](/practice/retrospectives/).
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/celebrating-failure-story.webp" alt="A large orange sticky note with one story. Context: a mobile app for a large retailer, launched before the holiday season. Root cause: no load test before going live, we'll scale it when we need to. Impact: the app went down on the busiest shopping day, two days to recover, and many bad reviews" loading="lazy">
-<div>
-
+{% <example img="/images/celebrating-failure-story.webp" alt="A large orange sticky note with one story. Context: a mobile app for a large retailer, launched before the holiday season. Root cause: no load test before going live, we'll scale it when we need to. Impact: the app went down on the busiest shopping day, two days to recover, and many bad reviews"> %}
 #### One story, in three parts
 
 An example of a story told in three parts: a brief context, the root cause, and the impact on the product. Only the root cause needs to go on the wall, because that is what the team wants to recognise next time.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/fail-wall.webp" alt="Photo of a fail wall: a sheet of paper covered in orange, yellow, pink and green sticky notes with handwritten root causes, next to a big red F minus" loading="lazy">
-<div>
-
+{% <example img="/images/fail-wall.webp" alt="Photo of a fail wall: a sheet of paper covered in orange, yellow, pink and green sticky notes with handwritten root causes, next to a big red F minus"> %}
 #### A fail wall
 
 An example of a fail wall, with a big F− in the corner. Root causes on this wall include "tightly coupled teams and architecture", "gold plating and over-engineering", "trying to perfect estimates", "technologies that couple to other technologies" and "making lasting decisions without assessing the consequences". Open the photo to see it full size.
-
-</div>
-</div>
+{% </example> %}
 
 ### Keep it safe
 

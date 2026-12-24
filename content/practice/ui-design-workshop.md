@@ -53,64 +53,34 @@ You can run the workshop with just a facilitator and a UX designer, but includin
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/ui-design-workshop-flow.webp" alt="Three tall yellow sticky notes with hand-drawn screen sketches connected by arrows, with a green and a pink feedback note and red voting dots below" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/ui-design-workshop-flow.webp" alt="Three tall yellow sticky notes with hand-drawn screen sketches connected by arrows, with a green and a pink feedback note and red voting dots below"> %}
 ### Sketch the flow
 
 Use several sticky notes to show the user's flow from screen to screen. Feedback goes on green notes for what people like, and red or pink notes for what they do not. Dots show the votes.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/ui-design-workshop-brief.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Brief</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/ui-design-workshop-brief.webp" label="Brief"> %}
 What we sketch
-
-</div>
-<div class="practice-stage">
-<img src="/images/ui-design-workshop-sketch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Sketch</p>
-
+{% </stage> %}
+{% <stage img="/images/ui-design-workshop-sketch.webp" label="Sketch"> %}
 10 minutes
-
-</div>
-<div class="practice-stage">
-<img src="/images/ui-design-workshop-playback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Play back</p>
-
+{% </stage> %}
+{% <stage img="/images/ui-design-workshop-playback.webp" label="Play back"> %}
 2 minutes each
-
-</div>
-<div class="practice-stage">
-<img src="/images/ui-design-workshop-feedback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Feedback</p>
-
+{% </stage> %}
+{% <stage img="/images/ui-design-workshop-feedback.webp" label="Feedback"> %}
 Likes and dislikes
-
-</div>
-<div class="practice-stage">
-<img src="/images/ui-design-workshop-again.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Sketch again</p>
-
+{% </stage> %}
+{% <stage img="/images/ui-design-workshop-again.webp" label="Sketch again"> %}
 5 to 7 minutes
-
-</div>
-<div class="practice-stage">
-<img src="/images/ui-design-workshop-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Vote and merge</p>
-
+{% </stage> %}
+{% <stage img="/images/ui-design-workshop-vote.webp" label="Vote and merge"> %}
 Pick the best
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Explain what to sketch.** Describe the user goal, the size of sticky note to use, whether to design mobile first, and how much time people have. Ask them to use several sticky notes to show the user flow.
 2. **Sketch.** Everyone sketches for 10 minutes.
 3. **Play back.** Each person presents their sketches and puts them on the board, about 2 minutes per person.
@@ -119,8 +89,7 @@ Pick the best
 6. **Label the screens.** Mark each screen with a letter and a number.
 7. **Play back again.** Each person presents again, about 2 minutes each. Everyone writes down the letters and numbers of the screens they like.
 8. **Merge.** Combine the designs, based on the votes.
-
-</div>
+{% </steps> %}
 
 ### Alternative: dot voting
 

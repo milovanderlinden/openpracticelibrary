@@ -36,18 +36,13 @@ Kanban is a method to manage and improve the flow of work. It is used a lot in a
 - Make the process policies explicit.
 - Use feedback loops.
 
-<div class="practice-example">
-<img src="/images/kanban-illustration.webp" alt="A drawn Kanban board with three columns of coloured cards, three dots above the middle column as its limit, an orange arrow moving a card into the middle column and a green tick in the last column" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### The Kanban board
 
 The **Kanban board** shows the process as a set of columns, one for each step or stage of the flow. Each **Kanban card** is a work item, requested or already in progress. Everybody can see the status of every item, at any time.
 
 The **work in progress (WIP)** is the number of items the team is working on in a stage. A WIP limit (the dots) caps it. This frames the capacity of the workflow, shows bottlenecks, and leads to a stable workflow and predictable delivery.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -61,43 +56,23 @@ Kanban fits situations where work arrives unpredictably, or where each work item
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/kanban-visualize.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Visualise</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/kanban-visualize.webp" label="Visualise"> %}
 Put all the work on the board.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-limit-wip.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Limit WIP</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-limit-wip.webp" label="Limit WIP"> %}
 Cap the work in each stage.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-manage-flow.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Manage flow</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-manage-flow.webp" label="Manage flow"> %}
 Keep the work moving.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-policies.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explicit policies</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-policies.webp" label="Explicit policies"> %}
 Agree how you work.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-feedback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Feedback loops</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-feedback.webp" label="Feedback loops"> %}
 Review and improve.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Who do you need?
 
@@ -110,25 +85,17 @@ The whole team that works on development, delivery and deployment, the Product O
 - **A Kanban board,** physical or virtual, with a column for each step of the process. Everybody in the team knows what each column means.
 - **A Kanban card template.** The properties that describe a work item during the process. The team uses it to create the cards.
 
-<div class="practice-example">
-<img src="/images/kanban-card.webp" alt="A large yellow card with a dark title bar, three grey lines of text, a person icon and an orange stopwatch" loading="lazy">
-<div>
-
+{% <example img="/images/kanban-card.webp" alt="A large yellow card with a dark title bar, three grey lines of text, a person icon and an orange stopwatch"> %}
 #### A Kanban card
 
 A card holds the useful information about a work item and its status: for example a summary, the person responsible and a deadline. Use the same template for every card, so everybody can read the board at a glance.
-
-</div>
-</div>
+{% </example> %}
 
 ### What will you get?
 
 Kanban gives you metrics to measure your process. They help you improve the flow, and find where it fails.
 
-<div class="practice-example">
-<img src="/images/kanban-metrics.webp" alt="A board with four columns holding a yellow, a blue and a green card and a parcel. Below it a long orange bar from the first column to the last, a shorter blue bar from the second column to the last, and a stopwatch" loading="lazy">
-<div>
-
+{% <example img="/images/kanban-metrics.webp" alt="A board with four columns holding a yellow, a blue and a green card and a parcel. Below it a long orange bar from the first column to the last, a shorter blue bar from the second column to the last, and a stopwatch"> %}
 #### Lead time, cycle time and throughput
 
 - **Lead time** (the long orange bar): how long a task is on the board, from when it comes in until it goes out. This is the measure your customers notice.
@@ -136,16 +103,11 @@ Kanban gives you metrics to measure your process. They help you improve the flow
 - **Throughput** (the parcel): the number of work items completed in a period.
 
 Little's Law connects these metrics: **cycle time = WIP / throughput**. With less work in progress, each item gets done sooner.
-
-</div>
-</div>
+{% </example> %}
 
 ### Kanban with a remote team
 
-<div class="practice-example">
-<img src="/images/kanban-remote.webp" alt="A monitor showing a shared Kanban board with an orange mouse pointer, with four people in video tiles around it" loading="lazy">
-<div>
-
+{% <example img="/images/kanban-remote.webp" alt="A monitor showing a shared Kanban board with an orange mouse pointer, with four people in video tiles around it"> %}
 #### One shared board
 
 Kanban works for remote teams too.
@@ -153,9 +115,7 @@ Kanban works for remote teams too.
 - It is easiest when the whole team uses the same tools for documents and the whiteboard.
 - One facilitator shares their screen with the board, so everybody knows where the focus is.
 - If the tool shows where everyone is on the board, use it to keep everybody on the same topic.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

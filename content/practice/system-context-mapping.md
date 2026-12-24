@@ -47,80 +47,47 @@ The system under consideration sits in the middle. Around it are the external sy
 
 Work alone or as a team, on a large sheet of paper or with a digital drawing tool. Revisit the diagram throughout the project as you learn more.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/system-context-mapping-system.webp" alt="" loading="lazy">
-<p class="practice-stage__label">System</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/system-context-mapping-system.webp" label="System"> %}
 In the middle
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-context-mapping-surroundings.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Surroundings</p>
-
+{% </stage> %}
+{% <stage img="/images/system-context-mapping-surroundings.webp" label="Surroundings"> %}
 People and systems
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-context-mapping-connect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Connect</p>
-
+{% </stage> %}
+{% <stage img="/images/system-context-mapping-connect.webp" label="Connect"> %}
 Draw the lines
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw the system.** Put the system under consideration in the middle, as a square, a circle or a rounded rectangle.
 2. **Add the surroundings.** Place the external systems and the human actors (roles) around it. Give each a unique ID if you want to link it to more details in a table.
 3. **Connect them.** Draw a line between the system and each external system or actor.
+{% </steps> %}
 
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/system-context-mapping-flows.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Flows</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/system-context-mapping-flows.webp" label="Flows"> %}
 What goes where
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-context-mapping-compare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Compare</p>
-
+{% </stage> %}
+{% <stage img="/images/system-context-mapping-compare.webp" label="Compare"> %}
 Swap drawings
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-context-mapping-table.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Table</p>
-
+{% </stage> %}
+{% <stage img="/images/system-context-mapping-table.webp" label="Table"> %}
 Capture details
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 3">
-
+{% <steps start={3}> %}
 4. **Add data flows.** Optionally, label the lines with the data that flows along them, and its direction.
 5. **Compare understanding.** In a team, let everyone draw their own diagram after a discovery conversation with stakeholders. Then swap drawings, and discuss what is the same and what differs.
 6. **Capture details.** Once the diagram is stable and the team agrees on it, record more information, for example about information flows, or in a table.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/system-context-mapping-online-bank-sketch.webp" alt="A hand-drawn system context diagram: a circle labelled Online Bank in the middle, linked to two people, Customer and Call Center Staff, and to five services: Authentication Service, Account List Service, Statement Archive, Fraud Analysis Service and Promotion/Offer Service" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/system-context-mapping-online-bank-sketch.webp" alt="A hand-drawn system context diagram: a circle labelled Online Bank in the middle, linked to two people, Customer and Call Center Staff, and to five services: Authentication Service, Account List Service, Statement Archive, Fraud Analysis Service and Promotion/Offer Service"> %}
 ### Example: an online bank
 
 The online bank sits in the middle. The customer and the call centre staff use it. It connects to services for authentication, account lists, statements, fraud analysis and promotions. What happens *inside* the bank isn't shown.
-
-</div>
-</div>
+{% </example> %}
 
 ### The table
 

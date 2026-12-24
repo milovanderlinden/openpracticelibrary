@@ -44,10 +44,7 @@ The way you design a workspace has a big influence on how your teams get things 
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/team-spaces-zones.webp" alt="A top-down floor plan: an open team area with walls covered in sticky notes and two long tables with team members and screens, a movable board, and a separate breakout area with a sofa, a small round table, a plant and a quiet room" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-spaces-zones.webp" alt="A top-down floor plan: an open team area with walls covered in sticky notes and two long tables with team members and screens, a movable board, and a separate breakout area with a sofa, a small round table, a plant and a quiet room"> %}
 ### Open plan
 
 An open plan space lets teams and team members talk to each other immediately and constantly, and fosters creativity and collaboration. It should be big enough for the whole team to sit together, without distance, walls or objects between them, and leave room for visitors, users and experts to sit next to the team.
@@ -58,14 +55,9 @@ If the team shares an open space with other teams, think about:
 
 - **Confidentiality:** is it OK if others overhear or see the work?
 - **Noise:** the team can disturb other teams, or be disturbed by them. A team that has to move to a meeting room for every discussion loses a lot of its flow.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/team-spaces-wall-photo.webp" alt="A long white wall covered with rows of colourful sticky notes, next to high tables and chairs in an otherwise empty team room" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-spaces-wall-photo.webp" alt="A long white wall covered with rows of colourful sticky notes, next to high tables and chairs in an otherwise empty team room"> %}
 ### Wall space
 
 To [visualise the work](/practice/visualisation-of-work/), the team needs a lot of wall space, and windows or glass walls work too. Information radiators show the work being done, so that anyone can see where things stand by "walking the walls". Prefer visual cues on the wall over status hidden in computer systems.
@@ -73,70 +65,36 @@ To [visualise the work](/practice/visualisation-of-work/), the team needs a lot 
 - Agree with the landlord or the facility team that the walls may be used for whiteboard foil, paper and sticky notes.
 - Leave enough free space in front of the walls for stand-ups around the boards.
 - Hang the boards so the whole team can see them from their seats.
-
-</div>
-</div>
+{% </example> %}
 
 ### The spaces you need
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/team-spaces-open.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Open plan</p>
-
+{% <stages> %}
+{% <stage img="/images/team-spaces-open.webp" label="Open plan"> %}
 The team sits together
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-spaces-walls.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Walls</p>
-
+{% </stage> %}
+{% <stage img="/images/team-spaces-walls.webp" label="Walls"> %}
 Visualise the work
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-spaces-flexible.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Flexible</p>
-
+{% </stage> %}
+{% <stage img="/images/team-spaces-flexible.webp" label="Flexible"> %}
 Everything on wheels
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-spaces-breakout.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Breakout</p>
-
+{% </stage> %}
+{% <stage img="/images/team-spaces-breakout.webp" label="Breakout"> %}
 Informal and creative
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-spaces-meeting.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Meeting rooms</p>
-
+{% </stage> %}
+{% <stage img="/images/team-spaces-meeting.webp" label="Meeting rooms"> %}
 From pods to demo days
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-spaces-quiet.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Quiet zones</p>
-
+{% </stage> %}
+{% <stage img="/images/team-spaces-quiet.webp" label="Quiet zones"> %}
 Room to focus
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-spaces-tech.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Technology</p>
-
+{% </stage> %}
+{% <stage img="/images/team-spaces-tech.webp" label="Technology"> %}
 Screens and network
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-spaces-environment.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Environment</p>
-
+{% </stage> %}
+{% <stage img="/images/team-spaces-environment.webp" label="Environment"> %}
 Coffee and comfort
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 - **Flexible spaces.** Choose spaces you can reconfigure for different team and program activities. Put desks and boards on wheels, and use folding desks and stackable chairs, so the team can move boards to breakout areas and meeting rooms. Flexibility matters more than a polished finish. For inspiration, see the Make Space book below.
 - **Breakout areas.** Multi-purpose spaces for informal meetings, lunch or a break, and ideal for brainstorming. They are more creative than traditional meeting rooms, and should have power and internet. Place them in or next to the team space. They can be noisy, so they are less suited to client meetings or sensitive topics.
@@ -144,10 +102,7 @@ Coffee and comfort
 - **Quiet zones.** Give people a place for privacy and focus, for personal or confidential work. Agree rules, or others will take them over.
 - **Hoteling spaces.** Overflow desks for remote team members and visitors, often combined with breakout areas. They absorb peaks in occupancy, but are not meant for long-term use.
 
-<div class="practice-example">
-<img src="/images/team-spaces-lab-photo.webp" alt="An empty, bright team room with long shared desks and chairs, a large screen on a stand, plants and a whiteboard, and colourful panels along the walls" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-spaces-lab-photo.webp" alt="An empty, bright team room with long shared desks and chairs, a large screen on a stand, plants and a whiteboard, and colourful panels along the walls"> %}
 ### Furniture and equipment
 
 - **Desks** big enough for two people side by side at one screen, for pairing, reviews and user interviews. Standing desks help productivity and wellbeing.
@@ -157,9 +112,7 @@ Coffee and comfort
 - **External screens** for developers. A second screen makes a big difference, especially when pair programming.
 - **Video cameras.** Cameras make remote team members, vendors and partners feel included. A 360-degree conference camera works well; add a separate microphone if its own is not good enough.
 - Check that wireless presentation systems work with the team's operating systems.
-
-</div>
-</div>
+{% </example> %}
 
 ### Network and power
 

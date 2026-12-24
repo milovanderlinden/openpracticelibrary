@@ -50,44 +50,27 @@ Your *why* is already within you. Finding it is a process of discovery, not inve
 
 Organisations often express their purpose in dry terms, such as "maximising shareholder value", that neither customers nor employees can connect to. Does a weather service exist to give you the most accurate extended forecast, or to keep you safe?
 
-<div class="practice-example practice-example--wide">
-<img src="/images/start-with-why-drill.webp" alt="A drawn sequence linked by arrows: a power drill, a wall with a small hole, the wall with a shelf holding books and a plant, and a person with a heart above their head" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/start-with-why-drill.webp" alt="A drawn sequence linked by arrows: a power drill, a wall with a small hole, the wall with a shelf holding books and a plant, and a person with a heart above their head" wide={true}> %}
 ### Nobody wants a drill
 
 Marketing professor Theodore Levitt famously said that people don't want a quarter-inch drill, they want a quarter-inch hole. In *This Is Marketing*, Seth Godin takes it further. Nobody wants the hole either. They want the shelf on the wall, the tidy room once their things are on it, the pride of having done it themselves, and the peace of mind of a safe, clean home. In the end, Godin says, people "want to feel safe and respected."
-
-</div>
-</div>
+{% </example> %}
 
 ### Purpose motivates
 
 In his book [*Drive*](https://en.wikipedia.org/wiki/Drive:_The_Surprising_Truth_About_What_Motivates_Us), Dan Pink describes [studies at MIT and other universities](http://people.duke.edu/~dandan/webfiles/PapersUpside/Large%20Stakes%20Big%20Mistakes.pdf) which found that higher pay and bonuses improved performance *only* for basic, mechanical tasks with a set of steps and a single answer. For tasks that need thinking, decisions or creativity, higher rewards led to *lower* performance. Pay people fairly, Pink says, enough "to take the issue of money off the table". Then, to motivate people beyond basic tasks, give them:
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/start-with-why-autonomy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Autonomy</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/start-with-why-autonomy.webp" label="Autonomy"> %}
 The desire to direct our own lives, which builds engagement rather than compliance
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-with-why-mastery.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Mastery</p>
-
+{% </stage> %}
+{% <stage img="/images/start-with-why-mastery.webp" label="Mastery"> %}
 The urge to get better and better at something that matters
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-with-why-purpose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Purpose</p>
-
+{% </stage> %}
+{% <stage img="/images/start-with-why-purpose.webp" label="Purpose"> %}
 The desire to do something meaningful, in service of something bigger
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Purpose builds trust
 
@@ -99,41 +82,27 @@ All organisations start with a *why*, but only the great ones keep it clear year
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/start-with-why-why.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Why</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/start-with-why-why.webp" label="Why"> %}
 Purpose and belief
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-with-why-how.webp" alt="" loading="lazy">
-<p class="practice-stage__label">How</p>
-
+{% </stage> %}
+{% <stage img="/images/start-with-why-how.webp" label="How"> %}
 Values and approach
-
-</div>
-<div class="practice-stage">
-<img src="/images/start-with-why-what.webp" alt="" loading="lazy">
-<p class="practice-stage__label">What</p>
-
+{% </stage> %}
+{% <stage img="/images/start-with-why-what.webp" label="What"> %}
 Products and services
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Every person or organisation can take a different approach to finding their *why*. According to Sinek, it doesn't come from looking ahead at what you want to achieve, from market research, or even from extensive interviews. It comes from looking back, at where you came from and at the moments when you were at your best.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Gather stories.** Collect specific stories of moments when you, the team or the organisation were at your best, and proudest of the work.
 2. **Find the themes.** Share the stories and look for what keeps coming back: what was the contribution, and what difference did it make?
 3. **Draft your why.** Write a short statement in the form "to [contribution] so that [impact]". Keep it simple and clear.
 4. **Test it.** Share the draft with others and refine it until it rings true for the people it is about.
 5. **Live it.** Make the *how* and the *what* follow from the *why*. Once you know your *why*, the hardest part is staying true to it.
-
-</div>
+{% </steps> %}
 
 ### Vision and mission
 

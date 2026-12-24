@@ -49,16 +49,11 @@ extra:
 
 With Continuous Integration (CI), developers submit small, frequent changes instead of large, infrequent ones. Every change is merged into the shared main branch, and every time, automated build steps and tests run to make sure the code still works as expected. This happens many times a day, so the code base is integrated continuously, rather than in one big and painful step at the end.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/continuous-integration-small-changes.webp" alt="Two ways of working. Top: six short branches leave the main line and come back quickly, each with a green tick. Bottom: three long branches, each with many commits, all come back at the same point, marked with a red exclamation mark" loading="lazy">
-<div>
-
+{% <example img="/images/continuous-integration-small-changes.webp" alt="Two ways of working. Top: six short branches leave the main line and come back quickly, each with a green tick. Bottom: three long branches, each with many commits, all come back at the same point, marked with a red exclamation mark" wide={true}> %}
 #### Small and often, not big and rare
 
 When work stays on a separate branch for weeks, all the changes meet at once when it's merged. Conflicts pile up, and when the build breaks, nobody knows which change did it. When each change is small and merged within a day, it is checked on its own, and a problem is found while the developer still remembers what they changed.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -71,52 +66,30 @@ When work stays on a separate branch for weeks, all the changes meet at once whe
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/continuous-integration-code.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Code</p>
-
+{% <stages> %}
+{% <stage img="/images/continuous-integration-code.webp" label="1 · Code"> %}
 Make a small change on a short-lived branch.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-integration-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Review</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-integration-review.webp" label="2 · Review"> %}
 A colleague reviews and accepts it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-integration-build.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Build and test</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-integration-build.webp" label="3 · Build and test"> %}
 The automation builds and tests it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-integration-feedback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Feedback</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-integration-feedback.webp" label="4 · Feedback"> %}
 Green: merge. Red: fix it first.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/continuous-integration-loop.webp" alt="Five cards in a loop: code brackets for a small change, a colleague with a tick for the review, a gear for the build, a flask for the tests and three ticks for the feedback. A dotted arrow runs from the feedback back to the code. Below, a green tick and a red cross" loading="lazy">
-<div>
-
+{% <example img="/images/continuous-integration-loop.webp" alt="Five cards in a loop: code brackets for a small change, a colleague with a tick for the review, a gear for the build, a flask for the tests and three ticks for the feedback. A dotted arrow runs from the feedback back to the code. Below, a green tick and a red cross" wide={true}> %}
 #### The integration loop
 
 The loop is short on purpose: a small change, a quick review, an automatic build and test, and an answer within minutes. Green means the change is merged and the developer starts on the next one. Red means fixing it comes first, before anyone builds more on top of it.
-
-</div>
-</div>
+{% </example> %}
 
 The tests and build steps typically run on an automation server such as [Jenkins](https://www.jenkins.io/) or [Travis CI](https://www.travis-ci.com/), or in the pipelines that come with code platforms such as [GitLab CI/CD](https://docs.gitlab.com/ci/) and [GitHub Actions](https://docs.github.com/en/actions). There are also cloud-native solutions for Kubernetes, such as [Tekton](https://tekton.dev/).
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Keep everything in version control.** The code, the tests, the build scripts and the pipeline itself, as in [Everything as Code](/practice/everything-as-code/).
 2. **Automate the build.** One command, or one push, builds the software from scratch, with no manual steps.
 3. **Make the build test itself.** Add automated tests that run on every build. [Test-Driven Development](/practice/test-driven-development/) helps you grow them along with the code.
@@ -124,8 +97,7 @@ The tests and build steps typically run on an automation server such as [Jenkins
 5. **Run the checks on every change,** before and after it is merged. A [code review](/practice/code-review/), or [pairing](/practice/pair-programming/), adds a second pair of eyes.
 6. **Keep it fast.** Aim for feedback within about ten minutes. Run the quickest tests first, and move slow ones to a later stage.
 7. **Fix a broken build at once.** A red main branch is the team's first priority, because nobody can integrate safely until it is green again.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

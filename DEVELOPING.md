@@ -81,6 +81,39 @@ Colors and font are set in `tailwind.config.js`. The dark theme is off; `dark_mo
 
 Mobius loop descriptions and license text live in `content/mobius/`. UI strings live in `data/i18n/en.toml` (copied to `i18n/` during build for Zola templates).
 
+### Blocks in pages
+
+Practice pages, blog posts and the About page lay out drawings and text with Tera components from `templates/components.html`, so the Markdown has no `<div>` tags. A block opens with `{% <name ...> %}` and closes with `{% </name> %}`, and the text between them is Markdown.
+
+```
+{% <panel page> %}
+#### A heading next to the header image
+Text.
+{% </panel> %}
+
+{% <example img="/images/x.webp" alt="What the drawing shows"> %}
+#### A heading next to a drawing of its own
+Text.
+{% </example> %}
+
+{% <stages count={3}> %}
+{% <stage img="/images/x-plan.webp" label="Plan"> %}
+One line.
+{% </stage> %}
+{{ <stage img="/images/x-do.webp" label="Do" /> }}
+{% </stages> %}
+
+{% <steps> %}
+1. **A step.** Text.
+{% </steps> %}
+```
+
+- `panel` always shows the page's `extra.icon` with `extra.jumbotronAlt`, so a translation shows its own alt text. `example` shows a drawing of its own. Both take `wide={true}` for a wider drawing.
+- `stages` takes `count={3}` or `count={5}` for those layouts. A `stage` without text is written as `{{ <stage ... /> }}`.
+- `steps` takes `start={3}` when the list goes on from step 3, and `grow={true}` for the GROW letters.
+- `elements` with `element img=… title=… position=…` (and `centre={true}`) show the parts of a canvas. `options` with `option` (optionally `img=…`) show alternatives side by side, with `count={3}` for three columns. `gallery` holds a grid of `<img>` lines.
+- Arguments with a `"` in them use backticks: ``label=`Ask "So what?"` ``. Numbers and `true` go in braces.
+
 ### Translations
 
 The site is in English, Spanish (`es`) and Dutch (`nl`). Each language has its own home page, library, tag pages and search index. A page that is not translated is left out of that language: it is not listed or built under `/es/`, and the header menu hides it. Links to it in the content go to the English page.

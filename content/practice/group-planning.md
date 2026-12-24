@@ -49,54 +49,32 @@ Long-cycle plans often stop being valid long before the cycle ends: priorities s
 - **Realistic capacity.** Capability gaps and competing priorities become visible, so demand can be balanced against what the teams can actually deliver.
 - **Collaboration across silos.** Teams must coordinate to resolve overlapping work and dependencies.
 
-<div class="practice-example">
-<img src="/images/group-planning-illustration.webp" alt="A drawn roadmap with narrow columns full of cards on the left, wider columns with fewer cards in the middle and two wide, almost empty columns on the right, under a green arrow that rolls forward" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Now, next, later
 
 The group plan has three horizons. **Now** is planned in weeks and in detail. **Next** is planned in months, with less detail. **Later** is planned in quarters, with only the big items.
 
 Every cycle, the plan rolls forward: items move from later to next and from next to now, and get more detail as they get closer.
-
-</div>
-</div>
+{% </panel> %}
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/group-planning-pre-planning.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Pre-planning</p>
-
+{% <stages> %}
+{% <stage img="/images/group-planning-pre-planning.webp" label="1. Pre-planning"> %}
 Share the strategy and the constraints.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-planning-planning.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Planning</p>
-
+{% </stage> %}
+{% <stage img="/images/group-planning-planning.webp" label="2. Planning"> %}
 Each team drafts its own plan.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-planning-synchronisation.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Synchronisation</p>
-
+{% </stage> %}
+{% <stage img="/images/group-planning-synchronisation.webp" label="3. Synchronisation"> %}
 Bring the plans together and resolve complications.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-planning-post-planning.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Post-planning</p>
-
+{% </stage> %}
+{% <stage img="/images/group-planning-post-planning.webp" label="4. Post-planning"> %}
 Update tools, track actions, improve.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Pre-planning.**
 
    - **Share the strategic inputs:** the updated roadmaps, OKRs and prioritised backlogs, with all teams.
@@ -112,42 +90,29 @@ Update tools, track actions, improve.
    Share the draft plans with stakeholders across the portfolio and the organisation, and ask for feedback.
 
 3. **Synchronisation.** Collate the team plans in a group plan canvas, with sections for now, next and later.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/group-planning-sync.webp" alt="Four circles with a team each, blue, orange, green and grey-blue, linked to a shared board in the middle. On the board, a dashed red line joins a card in one column to a card in another, with a red exclamation mark above it" loading="lazy">
-<div>
-
+{% <example img="/images/group-planning-sync.webp" alt="Four circles with a team each, blue, orange, green and grey-blue, linked to a shared board in the middle. On the board, a dashed red line joins a card in one column to a card in another, with a red exclamation mark above it"> %}
 #### Playback and refine
 
 Each team presents its plan, its complications and the actions it proposes, in about 15 minutes. Then the other teams and stakeholders spend about 20 minutes finding gaps and dependencies (the dashed red line) and ways to reduce the risks.
 
 Write down every action, with an owner and a date.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 3">
-
+{% <steps start={3}> %}
 4. **Post-planning.**
 
    - Update the backlogs, the workflow tools and the RAID logs.
    - Make sure the agreed actions are completed quickly.
    - Hold a [retrospective](/practice/retrospectives/) to improve the process for the next cycle.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/OPL-remoteaf-groupplan.webp" alt="Three grey canvases. Two are titled group plan: roadmap, one with eight week columns under now, the other with four month columns under next and three quarter columns under later. The canvas in the middle, group plan: context, has sections for group complications, action target and group landscape" loading="lazy">
-<div>
-
+{% <example img="/images/OPL-remoteaf-groupplan.webp" alt="Three grey canvases. Two are titled group plan: roadmap, one with eight week columns under now, the other with four month columns under next and three quarter columns under later. The canvas in the middle, group plan: context, has sections for group complications, action target and group landscape" wide={true}> %}
 #### The canvases
 
 The roadmap canvases hold the now, next and later plan. The context canvas holds the group's complications, an action target (do now, do soon, do later) and the group landscape: customers, stakeholders and dependencies. You can [download the canvases as PDFs](https://github.com/operationalX/organisational_methods/tree/main/Group%20Plan) from the Operational Excellence Co-Operative. They are licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 

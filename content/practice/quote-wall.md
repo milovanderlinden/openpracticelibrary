@@ -40,71 +40,42 @@ A Quote Wall is a simple place to collect the hilarious, inspiring, smart and si
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/quote-wall-say.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Hear it</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/quote-wall-say.webp" label="Hear it"> %}
 Someone says something memorable.
-
-</div>
-<div class="practice-stage">
-<img src="/images/quote-wall-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write it down</p>
-
+{% </stage> %}
+{% <stage img="/images/quote-wall-write.webp" label="Write it down"> %}
 The quote, and who said it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/quote-wall-stick.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Stick it up</p>
-
+{% </stage> %}
+{% <stage img="/images/quote-wall-stick.webp" label="Stick it up"> %}
 Add it to the wall.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Make a board** with the title "The Quote Wall", near where the team works.
 2. **Listen.** When someone says something funny, inspiring or wise, write it on a sticky note, with the name of who said it.
 3. **Stick it up.** Anyone can add a quote at any time.
 4. **Keep it kind.** Quotes are there to make people smile, never to embarrass anyone. If someone would rather not see their words on the wall, take them down.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/quote-wall-banner-photo.webp" alt="Photo of a sheet of paper on a wall, with a hand-drawn banner reading Quote Wall and a few colourful sticky notes with quotes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/quote-wall-banner-photo.webp" alt="Photo of a sheet of paper on a wall, with a hand-drawn banner reading Quote Wall and a few colourful sticky notes with quotes"> %}
 ### A fresh wall
 
 A sheet of paper with a hand-drawn banner is all you need to start.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/quote-wall-full-photo.webp" alt="Photo of a Quote Wall full of sticky notes with handwritten quotes, next to a team's other boards" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/quote-wall-full-photo.webp" alt="Photo of a Quote Wall full of sticky notes with handwritten quotes, next to a team's other boards"> %}
 ### A full wall
 
 After a while, the wall fills up and becomes part of the team's space.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/quote-wall-tape-photo.webp" alt="Photo of a Quote Wall made from a whiteboard sheet framed with purple tape, with sticky notes of different colours" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/quote-wall-tape-photo.webp" alt="Photo of a Quote Wall made from a whiteboard sheet framed with purple tape, with sticky notes of different colours"> %}
 ### Another team's wall
 
 A whiteboard sheet framed with tape works just as well.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

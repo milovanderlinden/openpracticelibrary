@@ -29,18 +29,13 @@ extra:
 
 A futurespective is an exercise in which the team imagines it is already in the future, and that its goals have been reached. From that point, the team looks back: what did we do to get here, and what got in our way?
 
-<div class="practice-example practice-example--wide">
-<img src="/images/futurespective-board.webp" alt="A timeline. On the left, a person at a dot that marks today. On the right, a green flag with confetti above it marks the goal. Coloured sticky notes sit between them, and a dashed arrow leads back from the flag to today" loading="lazy">
-<div>
-
+{% <example img="/images/futurespective-board.webp" alt="A timeline. On the left, a person at a dot that marks today. On the right, a green flag with confetti above it marks the goal. Coloured sticky notes sit between them, and a dashed arrow leads back from the flag to today" wide={true}> %}
 #### Look back from the future
 
 Start by discussing the team's goals, so everyone shares the same understanding. Write the goals down where everybody can see them. Optionally, write down what the team gains by reaching them. If your team likes a party, celebrate having reached the goals: it helps people feel how much they matter.
 
 Then look back from the goal to today, and fill in what happened in between.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -53,10 +48,7 @@ Then look back from the goal to today, and fill in what happened in between.
 
 How far ahead do you look? That's up to you. For a typical agile project, look ahead:
 
-<div class="practice-example">
-<img src="/images/futurespective-horizon.webp" alt="Four white circles: a circular arrow for a sprint, a yellow folder for a project, a flag on a road for a milestone, and a lightning bolt for a pain point" loading="lazy">
-<div>
-
+{% <example img="/images/futurespective-horizon.webp" alt="Four white circles: a circular arrow for a sprint, a yellow folder for a project, a flag on a road for a milestone, and a lightning bolt for a pain point"> %}
 #### Choose the horizon
 
 - one sprint;
@@ -65,61 +57,31 @@ How far ahead do you look? That's up to you. For a typical agile project, look a
 - or to the moment a current pain has been solved.
 
 Then close your eyes, and imagine you are there.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/futurespective-setup.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Set up the board</p>
-
+{% <stages> %}
+{% <stage img="/images/futurespective-setup.webp" label="1. Set up the board"> %}
 Draw a timeline from today to the goal.
-
-</div>
-<div class="practice-stage">
-<img src="/images/futurespective-forward.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Step forward</p>
-
+{% </stage> %}
+{% <stage img="/images/futurespective-forward.webp" label="2. Step forward"> %}
 Imagine you have reached the goal.
-
-</div>
-<div class="practice-stage">
-<img src="/images/futurespective-lookback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Look back</p>
-
+{% </stage> %}
+{% <stage img="/images/futurespective-lookback.webp" label="3. Look back"> %}
 What happened on the way? What helped, and what got in the way?
-
-</div>
-<div class="practice-stage">
-<img src="/images/futurespective-gap.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Analyse the gap</p>
-
+{% </stage> %}
+{% <stage img="/images/futurespective-gap.webp" label="4. Analyse the gap"> %}
 Compare where you are today with where you want to be.
-
-</div>
-<div class="practice-stage">
-<img src="/images/futurespective-again.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Step forward again</p>
-
+{% </stage> %}
+{% <stage img="/images/futurespective-again.webp" label="5. Step forward again"> %}
 Go back to the future, with the gap in mind.
-
-</div>
-<div class="practice-stage">
-<img src="/images/futurespective-improve.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Find improvements</p>
-
+{% </stage> %}
+{% <stage img="/images/futurespective-improve.webp" label="6. Find improvements"> %}
 Look back again and write down what you did to close the gap.
-
-</div>
-<div class="practice-stage">
-<img src="/images/futurespective-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">7. Vote</p>
-
+{% </stage> %}
+{% <stage img="/images/futurespective-vote.webp" label="7. Vote"> %}
 Vote on the few improvements to start with.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Keep the actions few and smart
 

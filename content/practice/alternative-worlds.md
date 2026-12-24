@@ -55,29 +55,22 @@ Clearly articulate the issue you are tackling: what is your problem statement? A
 
 There are many variations of this activity. The approach below has worked best for the authors.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Form groups.** Separate participants into groups of 4 or 5 people.
 2. **Brainstorm inspirations.** Each group brainstorms entities that represent innovative problem solvers: companies, brands, people. Use one sticky note for each.
 3. **Find common ground.** Each group discusses its list and identifies the entities that everyone in the group knows.
 4. **Choose one.** Each group selects one innovative problem solver from their list. *Variation:* let the groups share their choices, so that no two groups use the same inspiration.
 5. **Ask the question.** Each group brainstorms answers to: *How would ______ solve our problem?* Use one sticky note for each idea.
 6. **Analyse the ideas.** Make sense of all the ideas with another visual group process, such as [affinity mapping](/practice/affinity-mapping/) or [impact/effort prioritisation](/practice/impact-effort-prioritization-matrix/).
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/alternative-worlds-inspiration.webp" alt="Six categories of inspiration, each with examples and room to write your own. Creative organisations: a space agency, a circus company, a film studio. Charities and public service: Doctors Without Borders, a national park service, a local food bank. Innovative business models: a streaming service, a ride-sharing app, a warehouse club. Individual people: a famous inventor, a best-selling author, your grandmother. Great customer experience: a luxury hotel, a coffee chain, an online shoe shop. Global reach: the Olympics, a parcel delivery company, the International Space Station" loading="lazy">
-<div>
-
+{% <example img="/images/alternative-worlds-inspiration.webp" alt="Six categories of inspiration, each with examples and room to write your own. Creative organisations: a space agency, a circus company, a film studio. Charities and public service: Doctors Without Borders, a national park service, a local food bank. Innovative business models: a streaming service, a ride-sharing app, a warehouse club. Individual people: a famous inventor, a best-selling author, your grandmother. Great customer experience: a luxury hotel, a coffee chain, an online shoe shop. Global reach: the Olympics, a parcel delivery company, the International Space Station" wide={true}> %}
 #### Stuck for inspiration?
 
 Groups sometimes find it hard to come up with inspirations in step 2. Categories help: think of creative organisations, charities, innovative business models, individual people, great customer experiences, or organisations with a global reach.
 
 The best inspiration is one that everyone in the group knows well. Your grandmother can be just as inspiring as a space agency.
-
-</div>
-</div>
+{% </example> %}
 
 ### An example
 

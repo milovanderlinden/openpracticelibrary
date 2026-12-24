@@ -45,66 +45,37 @@ A one-pager is a short document, a single page, that summarises a project, initi
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/one-pager-purpose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Purpose</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/one-pager-purpose.webp" label="Purpose"> %}
 What is it for?
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-pager-audience.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Audience</p>
-
+{% </stage> %}
+{% <stage img="/images/one-pager-audience.webp" label="Audience"> %}
 Who reads it?
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-pager-content.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Content</p>
-
+{% </stage> %}
+{% <stage img="/images/one-pager-content.webp" label="Content"> %}
 The key information.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-pager-visuals.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Visuals</p>
-
+{% </stage> %}
+{% <stage img="/images/one-pager-visuals.webp" label="Visuals"> %}
 Diagrams and charts.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-pager-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/one-pager-review.webp" label="Review"> %}
 Ask for feedback.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-pager-update.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Keep it current</p>
-
+{% </stage> %}
+{% <stage img="/images/one-pager-update.webp" label="Keep it current"> %}
 While you work.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define the purpose.** Is the one-pager meant to get buy-in for a new initiative, explain a complex feature, or report progress?
 2. **Know your audience.** Tailor the content and language to the readers, for example the technical team, executives or customers.
 3. **Write the content.** Include the key information (see the template below), tailored to your initiative.
 4. **Add visuals.** Use diagrams, charts or images to make it easier to understand, and more engaging.
 5. **Review and refine.** Ask colleagues for feedback, and revise for clarity and brevity.
 6. **Keep it up to date** while the initiative runs, so new people can understand it whenever they join.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/one-pager-template.webp" alt="A drawn page with a title bar and nine blocks in a grid, each with a symbol and a few lines: a question mark, a target, a light bulb, a group of people, a star, a warning sign, a calendar, a person and a green arrow" loading="lazy">
-<div>
-
+{% <example img="/images/one-pager-template.webp" alt="A drawn page with a title bar and nine blocks in a grid, each with a symbol and a few lines: a question mark, a target, a light bulb, a group of people, a star, a warning sign, a calendar, a person and a green arrow"> %}
 #### What to put on it
 
 From the top left:
@@ -118,20 +89,13 @@ From the top left:
 - **Timeline**, optional (calendar).
 - **Team and resources** (person).
 - **Call to action**, optional (arrow).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/one-pager-example.webp" alt="A filled-in one-pager for a platform-as-a-product workshop, with sections such as intent, what it is and is not, the bet, enabling constraints, definition of done, investment appetite, risks and assumptions, what success looks like, and the people involved" loading="lazy">
-<div>
-
+{% <example img="/images/one-pager-example.webp" alt="A filled-in one-pager for a platform-as-a-product workshop, with sections such as intent, what it is and is not, the bet, enabling constraints, definition of done, investment appetite, risks and assumptions, what success looks like, and the people involved"> %}
 #### An example
 
 A one-pager for a workshop. Next to the usual blocks, it says what the workshop *is* and *is not*, the investment appetite, and what success looks like.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

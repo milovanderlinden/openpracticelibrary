@@ -43,70 +43,32 @@ The 4Ls Retrospective answers those questions with four simple words: **liked**,
 
 ### The four Ls
 
-<div class="practice-elements">
-<div class="practice-element">
-<img src="/images/4ls-retrospective-liked.webp" alt="" loading="lazy">
-<div>
-
-#### Liked
-
-<p class="practice-element__position">What did the team like?</p>
-
+{% <elements> %}
+{% <element img="/images/4ls-retrospective-liked.webp" title="Liked" position="What did the team like?"> %}
 Intentionally broad. Guide people towards *why* they liked something, so you can make sure it happens again.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/4ls-retrospective-learned.webp" alt="" loading="lazy">
-<div>
-
-#### Learned
-
-<p class="practice-element__position">What did the team learn?</p>
-
+{% </element> %}
+{% <element img="/images/4ls-retrospective-learned.webp" title="Learned" position="What did the team learn?"> %}
 The best lessons often come from mistakes and challenges, and often go unshared. Make clear that no lesson is too small.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/4ls-retrospective-lacked.webp" alt="" loading="lazy">
-<div>
-
-#### Lacked
-
-<p class="practice-element__position">What did the team lack?</p>
-
+{% </element> %}
+{% <element img="/images/4ls-retrospective-lacked.webp" title="Lacked" position="What did the team lack?"> %}
 Everything that held the team back, from slow communication with another team to problems that need more analysis.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/4ls-retrospective-longed.webp" alt="" loading="lazy">
-<div>
-
-#### Longed for
-
-<p class="practice-element__position">What did the team long for?</p>
-
+{% </element> %}
+{% <element img="/images/4ls-retrospective-longed.webp" title="Longed for" position="What did the team long for?"> %}
 Something tangible like better equipment, or less tangible like more, or less, involvement from leadership.
-
-</div>
-</div>
-</div>
+{% </element> %}
+{% </elements> %}
 
 ### Run the session
 
 A session takes about an hour.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Introduction, 5 minutes.** Explain the four Ls, how the session works and what you want to achieve.
 2. **Collection, 15 to 20 minutes.** In a time box, everyone writes what they liked, learned, lacked and longed for in the last sprint or project phase, one thought per sticky note, in the matching quarter of the board.
 3. **Grouping, 10 minutes.** Together, group the notes into themes, such as planning, technical, leadership or communication, and summarise each theme.
 4. **Prioritisation, 10 minutes.** In a time box, everyone votes for the lessons they most want to act on, for example with [dot voting](/practice/dot-voting/).
 5. **Next steps, 10 minutes.** Assign an owner to each chosen lesson, who will recommend an improvement. Agree when you will come together to share the findings, align with the account team and leadership, and plan the improvements into the next sprint.
-
-</div>
+{% </steps> %}
 
 ### Guide each L
 
@@ -122,15 +84,13 @@ A session takes about an hour.
 
 ### Five tips
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Give people time to reflect.** Reserve 30 to 60 minutes of uninterrupted time for them to take stock of their thoughts.
 2. **Switch off devices.** Phones and laptops make it harder to reflect, so ask everyone to turn them off.
 3. **There are no wrong answers.** It's not a test. If people don't feel they can give honest feedback about what worked and what didn't, the retrospective won't uncover anything valuable.
 4. **Focus on action, not emotion.** The aim is objective feedback and reflection. After a stressful sprint, consider a short symbolic activity first to ease the tension, such as a deep breath together or a pat on the back.
 5. **Bring remote teams together.** Remote teams often feel isolated, and without a proper debrief morale can suffer. An online retrospective brings the team closer and shows what was challenging, so the next sprint runs more smoothly.
-
-</div>
+{% </steps> %}
 
 ### Running it remotely
 
@@ -142,16 +102,11 @@ This is perhaps the most important step. If you don't assign follow-up actions t
 
 Before you end the session, ask for volunteers to own the next steps. If nobody volunteers for a follow-up, assign it to the person who contributed most to that insight. Close by checking that everyone understands what is expected of them, and thank them for their time.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/Modal-Article3.webp" alt="A whiteboard divided into Loved, Loathed, Longed for and Learned, with sticky notes such as strong talent, permit drama, rain, more chargers and make a weather plan" loading="lazy">
-<div>
-
+{% <example img="/images/Modal-Article3.webp" alt="A whiteboard divided into Loved, Loathed, Longed for and Learned, with sticky notes such as strong talent, permit drama, rain, more chargers and make a weather plan" wide={true}> %}
 #### A variation: loved, loathed, longed for, learned
 
 Some teams change the words to suit them. This team, looking back on an event, used **loved** and **loathed** instead of liked and lacked. They loved the strong talent and the flexible security team, loathed the rain and the late equipment, longed for more chargers and rain protection, and learned to make a weather plan.
-
-</div>
-</div>
+{% </example> %}
 
 ## Media
 

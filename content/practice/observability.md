@@ -50,53 +50,31 @@ Systems keep getting more complex, and so the number of things that can go wrong
 
 Observability is about being able to ask any question about how the system works. So start by asking questions, and collect the data to answer them.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/observability-questions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ask</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/observability-questions.webp" label="Ask"> %}
 What do we need to know?
-
-</div>
-<div class="practice-stage">
-<img src="/images/observability-instrument.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Instrument</p>
-
+{% </stage> %}
+{% <stage img="/images/observability-instrument.webp" label="Instrument"> %}
 Make the system tell.
-
-</div>
-<div class="practice-stage">
-<img src="/images/observability-collect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Collect</p>
-
+{% </stage> %}
+{% <stage img="/images/observability-collect.webp" label="Collect"> %}
 Metrics, logs, traces.
-
-</div>
-<div class="practice-stage">
-<img src="/images/observability-correlate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Correlate</p>
-
+{% </stage> %}
+{% <stage img="/images/observability-correlate.webp" label="Correlate"> %}
 Link them together.
-
-</div>
-<div class="practice-stage">
-<img src="/images/observability-answer.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Answer</p>
-
+{% </stage> %}
+{% <stage img="/images/observability-answer.webp" label="Answer"> %}
 From effect to cause.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Ask questions.** As a team, list what you need to know about the system and its users. Include questions about failures, performance, and how the product is used.
 2. **Instrument the system.** Make the code emit the data that answers those questions. Decide what is valuable for your system; you don't need everything.
 3. **Collect the signals.** Gather the telemetry in one place, usually as metrics, logs and traces (see below).
 4. **Correlate.** Link the signals together, for example with a unique ID for every request, so you can follow one request through all of them.
 5. **Answer, and keep asking.** Use the data to go from an effect to its cause. When a new question comes up that you can't answer, go back to step 2.
-
-</div>
+{% </steps> %}
 
 ### The signals
 
@@ -107,16 +85,11 @@ Telemetry is often described as three pillars: metrics, logs and traces. They ar
 - **Logs:** an unchangeable, time-stamped, human-readable record of events over time.
 - **Traces:** the end-to-end path of a single request or transaction, as a series of related events. A trace shows the work done at each step, so you can see where time is lost, and which layer causes a bottleneck or a failure.
 
-<div class="practice-example">
-<img src="/images/observability-signals.webp" alt="Three drawn cards: a line chart with a pink spike, a list of log lines with one pink line, and trace bars with one red bar. A pink dashed line links the three, down to a person with a question mark and a pink dot" loading="lazy">
-<div>
-
+{% <example img="/images/observability-signals.webp" alt="Three drawn cards: a line chart with a pink spike, a list of log lines with one pink line, and trace bars with one red bar. A pink dashed line links the three, down to a person with a question mark and a pink dot"> %}
 #### One request, three signals
 
 A user complains, but your monitors say all is well. With a unique request ID (the pink dot), you can find that user's request in the metrics, the logs and the trace, and see what happened at that moment.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

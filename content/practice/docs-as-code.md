@@ -32,16 +32,11 @@ Docs As Code, also known as Docs Like Code, is a popular approach to delivering 
 2. The whole team is responsible for the content, not only the technical writers.
 3. A culture of adapting and improving both the content and the process over time.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/docs-as-code-flow.webp" alt="On the left, a text document on a line of commits in source control. An arrow leads to a terminal and a build gear, with a person and a magnifying glass below it for review. A second arrow leads to a published web page, read by two people" loading="lazy">
-<div>
-
+{% <example img="/images/docs-as-code-flow.webp" alt="On the left, a text document on a line of commits in source control. An arrow leads to a terminal and a build gear, with a person and a magnifying glass below it for review. A second arrow leads to a published web page, read by two people" wide={true}> %}
 #### From source to site
 
 The documentation is plain text, stored in source control next to the source code. Changes are checked as part of the regular code review. A CI/CD pipeline rebuilds the documentation and publishes it as HTML, so it's hosted and accessible in a browser, for example on GitHub Pages or Netlify.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -50,61 +45,35 @@ The documentation is plain text, stored in source control next to the source cod
 - **Writers do more valuable work.** Technical writers can spend their time on information architecture and the customer experience, rather than on chasing changes.
 - **No special tools.** There's no need for proprietary technical writing and publishing tools.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/docs-as-code-team.webp" alt="Three people: one with a laptop, one in red with a document, one with a magnifying glass. Arrows from all three lead to one shared document with a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/docs-as-code-team.webp" alt="Three people: one with a laptop, one in red with a document, one with a magnifying glass. Arrows from all three lead to one shared document with a green tick" wide={true}> %}
 #### The whole team writes
 
 Developers, testers and technical writers all contribute to the same documents, in the same repository, through the same reviews. Whoever changes the software updates the documentation in the same change.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
 Use developer tools and developer processes to create and deliver the content.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/docs-as-code-markup.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Plain text</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/docs-as-code-markup.webp" label="1 · Plain text"> %}
 Lightweight markup next to the code.
-
-</div>
-<div class="practice-stage">
-<img src="/images/docs-as-code-version.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Version control</p>
-
+{% </stage> %}
+{% <stage img="/images/docs-as-code-version.webp" label="2 · Version control"> %}
 Tickets, reviews and merges.
-
-</div>
-<div class="practice-stage">
-<img src="/images/docs-as-code-generate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Generate</p>
-
+{% </stage> %}
+{% <stage img="/images/docs-as-code-generate.webp" label="3 · Generate"> %}
 Diagrams and text from tools.
-
-</div>
-<div class="practice-stage">
-<img src="/images/docs-as-code-test.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Test</p>
-
+{% </stage> %}
+{% <stage img="/images/docs-as-code-test.webp" label="4 · Test"> %}
 Check text and specs automatically.
-
-</div>
-<div class="practice-stage">
-<img src="/images/docs-as-code-publish.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5 · Publish</p>
-
+{% </stage> %}
+{% <stage img="/images/docs-as-code-publish.webp" label="5 · Publish"> %}
 Build and deliver the site.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Write in plain text.** Use text files with embedded, lightweight markup, such as [Markdown](https://en.wikipedia.org/wiki/Markdown), [reStructuredText](https://en.wikipedia.org/wiki/ReStructuredText) or [AsciiDoc](https://en.wikipedia.org/wiki/AsciiDoc).
 2. **Use developer workflows.**
    - Version control, with tools such as [Git](https://en.wikipedia.org/wiki/Git).
@@ -118,8 +87,7 @@ Build and deliver the site.
    - Use [Vale](https://vale.sh) to check your writing against machine-readable style guides.
    - Use [Spectral](https://stoplight.io/open-source/spectral) or [Redocly](https://redocly.com/docs/cli/commands/lint/) to validate your OpenAPI specification files.
 5. **Deliver continuously.** This step is optional. Build the documentation with a static site generator, such as [Sphinx](https://www.sphinx-doc.org/) or [Hugo](https://gohugo.io/), and publish it with [continuous delivery](/practice/continuous-delivery/).
-
-</div>
+{% </steps> %}
 
 Docs As Code fits well with [Architectural Decision Records](/practice/architectural-decision-records-adr/), which are often kept as Markdown files in the same repository, and with a [Definition of Done](/practice/definition-of-done/) that includes "documentation updated".
 

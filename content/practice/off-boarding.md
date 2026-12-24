@@ -45,64 +45,37 @@ With [Everything as Code](/practice/everything-as-code/), all infrastructure and
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/offboarding-code.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Code</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/offboarding-code.webp" label="Code"> %}
 Everything in code.
-
-</div>
-<div class="practice-stage">
-<img src="/images/offboarding-deploy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Deploy</p>
-
+{% </stage> %}
+{% <stage img="/images/offboarding-deploy.webp" label="Deploy"> %}
 From code only.
-
-</div>
-<div class="practice-stage">
-<img src="/images/offboarding-destroy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Destroy</p>
-
+{% </stage> %}
+{% <stage img="/images/offboarding-destroy.webp" label="Destroy"> %}
 Or move away.
-
-</div>
-<div class="practice-stage">
-<img src="/images/offboarding-recreate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Re-create</p>
-
+{% </stage> %}
+{% <stage img="/images/offboarding-recreate.webp" label="Re-create"> %}
 And fix what fails.
-
-</div>
-<div class="practice-stage">
-<img src="/images/offboarding-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/offboarding-repeat.webp" label="Repeat"> %}
 On a cadence.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Put everything in code.** Infrastructure, configuration and deployment, following [Everything as Code](/practice/everything-as-code/).
 2. **Deploy from code.** Deploy the application to an environment using only what is in your repository.
 3. **Destroy, or move.** Tear down the environment completely, or pick a different environment to deploy to.
 4. **Re-create it.** Deploy again from code. Note everything that fails or needs a manual step, and fix it in code.
 5. **Repeat on a cadence.** Do it every one to three weeks, and rotate who does it, so everyone in the team practises it.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/offboarding-rounds.webp" alt="Four drawn cards in a row on a timeline, each with the same set of six coloured blocks. Below the blocks, the first card has four bugs, the second two, the third one, and the fourth a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/offboarding-rounds.webp" alt="Four drawn cards in a row on a timeline, each with the same set of six coloured blocks. Below the blocks, the first card has four bugs, the second two, the third one, and the fourth a green tick"> %}
 #### Each round finds fewer bugs
 
 Keep repeating until there is nothing left to catch. It gets easier every time.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="qGCt-fc8GNE" title="Container promotion on Red Hat OpenShift Container Platform in a hybrid cloud" /> }}
 

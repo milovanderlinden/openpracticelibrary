@@ -39,16 +39,11 @@ The trigger can be any measurable metric:
 
 Autoscaling works for active backends, and for temporary workloads such as batch jobs.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/autoscaling-group-size.webp" alt="An autoscaling group of five instance slots. Three are running, two are empty. The minimum is two instances that always run; the desired capacity is three, what the load needs now; the two empty slots are for scaling out as needed, up to the maximum of five" loading="lazy">
-<div>
-
+{% <example img="/images/autoscaling-group-size.webp" alt="An autoscaling group of five instance slots. Three are running, two are empty. The minimum is two instances that always run; the desired capacity is three, what the load needs now; the two empty slots are for scaling out as needed, up to the maximum of five" wide={true}> %}
 #### Minimum, desired, maximum
 
 An autoscaling group runs a number of identical instances of your application. A *minimum* always runs, so the application stays available. The *desired* number is what the current load needs, and it moves up and down with the metric. The *maximum* is the upper limit, which protects you from runaway costs.
-
-</div>
-</div>
+{% </example> %}
 
 Load balancing is closely linked to autoscaling: new instances must be added to the load balancer as they start, and removed before they stop.
 
@@ -60,31 +55,24 @@ Load balancing is closely linked to autoscaling: new instances must be added to 
 - **Better uptime and availability.** Together with health checks, autoscaling replaces instances that crash, for example in certain corner cases.
 - **It enables other practices.** Autoscaling applications must be stateless, or able to synchronise all instances automatically. That makes rolling upgrades and easy rollbacks possible too.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/autoscaling-self-healing.webp" alt="Self-healing with health checks in three steps: the health check of one of three instances fails; the failed instance is removed; a new instance replaces it" loading="lazy">
-<div>
-
+{% <example img="/images/autoscaling-self-healing.webp" alt="Self-healing with health checks in three steps: the health check of one of three instances fails; the failed instance is removed; a new instance replaces it" wide={true}> %}
 #### Self-healing
 
 Autoscaling also works as automatic recovery. When an instance fails its health check, the autoscaler removes the non-operational instance and replaces it with a new, working one, without anyone being paged at night.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
 Autoscaling is an implementation of the dynamic scaling feature of cloud computing. More and more cloud service providers and platforms offer it, because demand for cloud capabilities is unpredictable. Examples are [AWS Auto Scaling](https://aws.amazon.com/autoscaling/) and the pod autoscaler in Kubernetes and [OpenShift](https://docs.openshift.com/container-platform/3.10/dev_guide/pod_autoscaling.html).
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Make the application ready.** Instances must be stateless, or able to synchronise automatically, so any instance can handle any request and can be stopped at any time.
 2. **Add health checks.** Let the platform check that each instance is alive and ready to receive traffic.
 3. **Choose the metric and the target.** For example: keep the average CPU use around 70%, or keep fewer than 100 messages waiting per worker.
 4. **Set the limits.** Decide the minimum number of instances for availability, and the maximum to control costs.
 5. **Test it.** Put the application under load and watch it scale out, and back in. Check how long a new instance takes to become ready.
 6. **Keep watching.** Monitor the scaling events and the costs, and tune the metric, the target and the limits.
-
-</div>
+{% </steps> %}
 
 ## Media
 

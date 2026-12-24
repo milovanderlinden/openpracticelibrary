@@ -55,43 +55,23 @@ You can use the framework in two ways:
 - **On your own:** if you already have a message to share and like to work alone, go straight into the framework and let its structure guide you.
 - **As a team:** if you work better brainstorming with others, fill in the template together as the discussion flows. This is also a great way to agree as a team on what you will communicate.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/storytelling-framework-build.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Build</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/storytelling-framework-build.webp" label="Build"> %}
 Your story
-
-</div>
-<div class="practice-stage">
-<img src="/images/storytelling-framework-design.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Design</p>
-
+{% </stage> %}
+{% <stage img="/images/storytelling-framework-design.webp" label="Design"> %}
 Your telling
-
-</div>
-<div class="practice-stage">
-<img src="/images/storytelling-framework-emotions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Emotions</p>
-
+{% </stage> %}
+{% <stage img="/images/storytelling-framework-emotions.webp" label="Emotions"> %}
 Your audience's journey
-
-</div>
-<div class="practice-stage">
-<img src="/images/storytelling-framework-tangible.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Tangible</p>
-
+{% </stage> %}
+{% <stage img="/images/storytelling-framework-tangible.webp" label="Tangible"> %}
 Your images
-
-</div>
-<div class="practice-stage">
-<img src="/images/storytelling-framework-format.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Format</p>
-
+{% </stage> %}
+{% <stage img="/images/storytelling-framework-format.webp" label="Format"> %}
 Your medium
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Step 1: Build your story
 
@@ -104,31 +84,21 @@ Gather your content by answering six questions:
 - **Obstacles:** what challenges do you face?
 - **Stories:** what experience, professional or personal, can you share to support your message?
 
-<div class="practice-example">
-<img src="/images/storytelling-framework-build-wall-photo.webp" alt="Photo of a grey wall divided into six areas by blue tape, each with a yellow sticky note as a heading: idea or message, objective, target audience, data, obstacles and supporting stories" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/storytelling-framework-build-wall-photo.webp" alt="Photo of a grey wall divided into six areas by blue tape, each with a yellow sticky note as a heading: idea or message, objective, target audience, data, obstacles and supporting stories"> %}
 ### On the wall
 
 Divide a wall into six areas, one for each question, and fill them with sticky notes. A [digital template](/images/storytelling-framework-build-template.webp) with the same six boxes works for remote teams.
-
-</div>
-</div>
+{% </example> %}
 
 ### Step 2: Design your telling
 
 Structure your content in up to six sections. We recommend: **opening**, **key message**, **change or impact**, **story**, **data** and **closing**. Take extra care with the opening and the closing: those are the parts people remember. Each section becomes one or more slides in a presentation, for example, or a part of an email or blog post. Then add your answers from step 1 to the right sections.
 
-<div class="practice-example">
-<img src="/images/storytelling-framework-telling-wall-photo.webp" alt="Photo of a dark wall with blue tape columns, each topped with an orange or yellow sticky note as a section heading" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/storytelling-framework-telling-wall-photo.webp" alt="Photo of a dark wall with blue tape columns, each topped with an orange or yellow sticky note as a section heading"> %}
 ### Six sections
 
 Lay the sections out as columns from left to right, in the order you'll tell them.
-
-</div>
-</div>
+{% </example> %}
 
 ### Step 3: Reflect the emotions
 
@@ -136,31 +106,21 @@ Put yourself in your audience's shoes, and predict which emotion each section wi
 
 Then adjust the tone of each section to its emotion. Remember: only if your audience feels something will they care, and only if they care will they remember.
 
-<div class="practice-example">
-<img src="/images/storytelling-framework-journey.webp" alt="A drawn row of six columns, each with a sticky note at the top and a small picture at the bottom; a red line connects a face in each column, rising and falling from curious to surprised, down to sad and neutral, and up to happy" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/storytelling-framework-journey.webp" alt="A drawn row of six columns, each with a sticky note at the top and a small picture at the bottom; a red line connects a face in each column, rising and falling from curious to surprised, down to sad and neutral, and up to happy"> %}
 ### The emotional journey
 
 A good story has ups and downs. Plot the emotion of each section, and look for a journey that varies, with a strong, positive ending.
-
-</div>
-</div>
+{% </example> %}
 
 ### Step 4: Make it tangible
 
 If you plan to use images, choose them now and map them to each section. This makes your story more visual, and guides the design of your slides or video. Will you use illustrations or photographs? Simple icons, or black-and-white landscapes? Decide on a consistent look that suits your format.
 
-<div class="practice-example">
-<img src="/images/storytelling-framework-telling-full-wall-photo.webp" alt="Photo of the same dark wall with blue tape, now a grid with section headings along the top, sticky notes in each column, and rows for emotions and images" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/storytelling-framework-telling-full-wall-photo.webp" alt="Photo of the same dark wall with blue tape, now a grid with section headings along the top, sticky notes in each column, and rows for emotions and images"> %}
 ### The full picture
 
 With sections, emotions and images in place, your whole story fits on one wall. There is also a [digital template](/images/storytelling-framework-telling-template.webp) with rows for the sections, emotions and images.
-
-</div>
-</div>
+{% </example> %}
 
 ### Step 5: Choose the format
 

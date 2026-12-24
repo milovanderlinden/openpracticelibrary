@@ -38,16 +38,11 @@ Independent Service Heuristics (ISH) is a set of questions that helps teams deci
 
 The heuristics are openly available, under a CC BY-SA licence, in the [Independent Service Heuristics repository](https://github.com/TeamTopologies/Independent-Service-Heuristics) on GitHub.
 
-<div class="practice-example">
-<img src="/images/independent-service-heuristics-ish-saas.webp" alt="A package and a stack of coins inside a light blue cloud, with four people below and a green tick beside it" loading="lazy">
-<div>
-
+{% <example img="/images/independent-service-heuristics-ish-saas.webp" alt="A package and a stack of coins inside a light blue cloud, with four people below and a green tick beside it"> %}
 #### Could it be a cloud service?
 
 The core question is: *"Could this thing be run as a cloud-hosted (SaaS) service or product?"* If a part of your business could stand on its own as a service, with its own customers and its own revenue, it is probably a good boundary for a team and its software.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -58,36 +53,20 @@ The core question is: *"Could this thing be run as a cloud-hosted (SaaS) service
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/independent-service-heuristics-ish-candidates.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Find candidates</p>
-
+{% <stages> %}
+{% <stage img="/images/independent-service-heuristics-ish-candidates.webp" label="1. Find candidates"> %}
 What could be independent?
-
-</div>
-<div class="practice-stage">
-<img src="/images/independent-service-heuristics-ish-cluster.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Cluster</p>
-
+{% </stage> %}
+{% <stage img="/images/independent-service-heuristics-ish-cluster.webp" label="2. Cluster"> %}
 Remove duplicates, group.
-
-</div>
-<div class="practice-stage">
-<img src="/images/independent-service-heuristics-ish-questions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Ask the questions</p>
-
+{% </stage> %}
+{% <stage img="/images/independent-service-heuristics-ish-questions.webp" label="3. Ask the questions"> %}
 Ten heuristics per candidate.
-
-</div>
-<div class="practice-stage">
-<img src="/images/independent-service-heuristics-ish-count.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Count</p>
-
+{% </stage> %}
+{% <stage img="/images/independent-service-heuristics-ish-count.webp" label="4. Count"> %}
 Yes, maybe or no.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### 1. Find candidates
 
@@ -101,8 +80,7 @@ Remove duplicates and group similar ideas.
 
 For each candidate, go through the ten heuristics.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Sense check:** could it make any logical sense to offer this thing "as a service"? Is it independent enough? Would consumers understand or value it? Would it simplify execution?
 2. **Brand:** could you imagine this thing branded as a public cloud service (like *AvocadoOnline.com* 🥑)? Would it be a viable business or "micro-business"? Would it be a compelling offering? Could a marketing campaign be convincing?
 3. **Revenue and customers:** could it be managed as a viable cloud service in terms of revenue and customers? Would there be a paid offering, with recurring revenue from subscriptions? Is there a clearly defined customer base or segment?
@@ -113,23 +91,17 @@ For each candidate, go through the ten heuristics.
 8. **Dependencies:** could the team act independently of other teams most of the time? Is it logically independent of other things? Could the team "self-serve" its dependencies from a platform, without being blocked?
 9. **Impact and value:** would the scope give a team an impactful and engaging challenge? Is it big enough to make an impact, and engaging for talented people? Would customers and the organisation clearly recognise its value?
 10. **Product decisions:** could the team "own" its product roadmap and direction? Does it provide distinct value in a well-defined area? Can the team set its own roadmap based on what it learns is best for the product and its users, rather than the requirements and priorities of other teams?
-
-</div>
+{% </steps> %}
 
 ### 4. Count the answers
 
-<div class="practice-example">
-<img src="/images/independent-service-heuristics-ish-answers.webp" alt="A table with four purple sticky notes for candidate streams in the first column and ten columns of green, yellow and red notes. The first and last rows are mostly green; the middle rows have more yellow" loading="lazy">
-<div>
-
+{% <example img="/images/independent-service-heuristics-ish-answers.webp" alt="A table with four purple sticky notes for candidate streams in the first column and ten columns of green, yellow and red notes. The first and last rows are mostly green; the middle rows have more yellow"> %}
 #### Yes, maybe or no
 
 Record the answer to each question for each candidate: yes (green), maybe (yellow) or no (red).
 
 The more yes and maybe answers a candidate gets, the more likely it is a good candidate for a separate stream of change.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="q8hwkDyL6Zs" title="Independent Service Heuristics - Matthew Skelton & Nick Tune - DDD Europe 2022" /> }}
 

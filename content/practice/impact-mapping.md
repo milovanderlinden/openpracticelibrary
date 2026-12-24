@@ -46,19 +46,14 @@ extra:
 
 Impact Mapping is an engaging, graphical technique for strategic planning. Gojko Adzic introduced it in 2012. It builds a mind map that answers four questions: why, who, how and what.
 
-<div class="practice-example">
-<img src="/images/impact-mapping-map.webp" alt="A drawn impact map. A red target on the left branches to three people. Each person branches to one or two green arrows, and each arrow branches to one or more orange packages" loading="lazy">
-<div>
-
+{% <example img="/images/impact-mapping-map.webp" alt="A drawn impact map. A red target on the left branches to three people. Each person branches to one or two green arrows, and each arrow branches to one or more orange packages"> %}
 #### Four levels
 
 - **Goal: why?** Why are we doing this? (the target)
 - **Actors: who?** Who can help us reach the goal, or get in the way? (the people)
 - **Impacts: how?** How should the actors' behaviour change? (the arrows)
 - **Deliverables: what?** What can we build or do to support those impacts? (the packages)
-
-</div>
-</div>
+{% </example> %}
 
 At the end of an Impact Mapping session, you have:
 
@@ -79,43 +74,23 @@ At the end of an Impact Mapping session, you have:
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/impact-mapping-goal.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Goal</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/impact-mapping-goal.webp" label="1. Goal"> %}
 Why are we doing this?
-
-</div>
-<div class="practice-stage">
-<img src="/images/impact-mapping-actors.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Actors</p>
-
+{% </stage> %}
+{% <stage img="/images/impact-mapping-actors.webp" label="2. Actors"> %}
 Who can help or obstruct us?
-
-</div>
-<div class="practice-stage">
-<img src="/images/impact-mapping-impacts.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Impacts</p>
-
+{% </stage> %}
+{% <stage img="/images/impact-mapping-impacts.webp" label="3. Impacts"> %}
 How should their behaviour change?
-
-</div>
-<div class="practice-stage">
-<img src="/images/impact-mapping-deliverables.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Deliverables</p>
-
+{% </stage> %}
+{% <stage img="/images/impact-mapping-deliverables.webp" label="4. Deliverables"> %}
 What can we do to support that?
-
-</div>
-<div class="practice-stage">
-<img src="/images/impact-mapping-prioritise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Prioritise</p>
-
+{% </stage> %}
+{% <stage img="/images/impact-mapping-prioritise.webp" label="5. Prioritise"> %}
 Find the shortest path.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
@@ -129,27 +104,17 @@ The short variation takes about 4 hours, not counting breaks. Split it into sess
 
 Work from left to right: agree on the goal, then list the actors, the impacts for each actor and the deliverables for each impact.
 
-<div class="practice-example">
-<img src="/images/impact-mapping-shortest-path.webp" alt="The same impact map, with one path highlighted in green: from the target to the first person, to one impact and to one package. All other branches are faded" loading="lazy">
-<div>
-
+{% <example img="/images/impact-mapping-shortest-path.webp" alt="The same impact map, with one path highlighted in green: from the target to the first person, to one impact and to one package. All other branches are faded"> %}
 #### Find the shortest path
 
 Don't implement the whole map. Prioritise the impacts and deliverables, and look for the shortest way to your goal (the green path). The rest of the map shows the options you can come back to.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/impact-mapping-questions.webp" alt="A photo of a hand-drawn flipchart titled Impact Mapping, credited to Adzic. It shows a map from why to who to how to what, with the questions: why do we do this, who can help or obstruct us, how will their behaviour change, and what will the product do to support the desired impacts. A speech bubble says: don't implement the whole map, find the shortest way to your objective" loading="lazy">
-<div>
-
+{% <example img="/images/impact-mapping-questions.webp" alt="A photo of a hand-drawn flipchart titled Impact Mapping, credited to Adzic. It shows a map from why to who to how to what, with the questions: why do we do this, who can help or obstruct us, how will their behaviour change, and what will the product do to support the desired impacts. A speech bubble says: don't implement the whole map, find the shortest way to your objective"> %}
 #### The questions on a flipchart
 
 A flipchart with the four questions helps participants during the session.
-
-</div>
-</div>
+{% </example> %}
 
 ### Materials
 

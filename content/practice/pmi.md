@@ -44,51 +44,32 @@ You can also use it at the end of the day as a team check-in during fast-paced, 
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/pmi-retro-reflect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Reflect</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/pmi-retro-reflect.webp" label="Reflect"> %}
 Think about the work.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pmi-retro-sort.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plus, minus, interesting</p>
-
+{% </stage> %}
+{% <stage img="/images/pmi-retro-sort.webp" label="Plus, minus, interesting"> %}
 Note each point under one of the three.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pmi-retro-compare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Compare</p>
-
+{% </stage> %}
+{% <stage img="/images/pmi-retro-compare.webp" label="Compare"> %}
 See how others saw the same thing.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose the format.** A whole-group discussion, pairs or threes, or a solo reflection in writing.
 2. **Set up three areas:** plus, minus and interesting.
 3. **Reflect.** Ask everyone to think about the work and jot down the plus points, the minus points and the interesting points, one per sticky note.
 4. **Share and place** the notes in the three areas.
 5. **Focus on the interesting points,** rather than dwelling on the positives and negatives. What made them interesting? What can you learn or try?
 6. **Compare perspectives.** Look for the same event in different columns, and talk about why.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/pmi-retro-peace-board.webp" alt="A drawn peace symbol used as a board: green sticky notes fill the upper left, next to a green plus sign; pink notes fill the upper right, next to a red minus sign; yellow notes fill the two lower wedges, and a dashed line leads from them to a yellow magnifying glass" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/pmi-retro-peace-board.webp" alt="A drawn peace symbol used as a board: green sticky notes fill the upper left, next to a green plus sign; pink notes fill the upper right, next to a red minus sign; yellow notes fill the two lower wedges, and a dashed line leads from them to a yellow magnifying glass"> %}
 ### A peace retro
 
 To make the board more playful, draw the three areas as the parts of a big peace symbol: what went well in the upper left, what went wrong in the upper right, and what was interesting at the bottom. Online whiteboards have ready-made templates for this.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

@@ -38,10 +38,7 @@ The Experiment Canvas, created by Chris Stone, is a practice and an artefact tha
 
 If the team doesn't yet have a firm grasp of the problem, start with a practice such as the [Abstraction Ladder](/practice/abstraction-ladder/) to explore and map out the problem space first.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/experiment-canvas-canvas.webp" alt="The Experiment Canvas redrawn without words: a grid of three by three boxes with yellow sticky notes, around a box in the middle with a flask and a space for the experiment's name. Top row: the scientists (people with a flask), the problem (an exclamation mark) and the outcome (a clipboard with ticks). Middle row: the hypothesis (four coloured bars) and the results (a tick and a cross). Bottom row: the people (a group), the litmus test (test strips) and the trials (a calendar)" loading="lazy">
-<div>
-
+{% <example img="/images/experiment-canvas-canvas.webp" alt="The Experiment Canvas redrawn without words: a grid of three by three boxes with yellow sticky notes, around a box in the middle with a flask and a space for the experiment's name. Top row: the scientists (people with a flask), the problem (an exclamation mark) and the outcome (a clipboard with ticks). Middle row: the hypothesis (four coloured bars) and the results (a tick and a cross). Bottom row: the people (a group), the litmus test (test strips) and the trials (a calendar)" wide={true}> %}
 #### The canvas
 
 The canvas has eight sections around the name of the experiment in the middle:
@@ -49,9 +46,7 @@ The canvas has eight sections around the name of the experiment in the middle:
 - **Top:** the scientists, the problem and the outcome.
 - **Middle:** the hypothesis and the results.
 - **Bottom:** the people, the litmus test and the trials.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -63,67 +58,34 @@ By the end, everyone on the team knows clearly what will be done. That improves 
 
 Prepare a blank Experiment Canvas on a wall or in your online whiteboard, for example with the [Miro template](https://miro.com/templates/the-experiment-canvas/). With the team, go through the sections one by one and fill them in, one idea per sticky note. This is a good order, but you don't have to follow it:
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-problem.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. The problem</p>
-
+{% <stages> %}
+{% <stage img="/images/experiment-canvas-s-problem.webp" label="1. The problem"> %}
 What problem are we solving, and why experiment with something new?
-
-</div>
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-people.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. The people</p>
-
+{% </stage> %}
+{% <stage img="/images/experiment-canvas-s-people.webp" label="2. The people"> %}
 Who is affected, and who do we need to involve?
-
-</div>
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-outcome.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. The outcome</p>
-
+{% </stage> %}
+{% <stage img="/images/experiment-canvas-s-outcome.webp" label="3. The outcome"> %}
 What do we hope to achieve?
-
-</div>
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-hypothesis.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. The hypothesis</p>
-
+{% </stage> %}
+{% <stage img="/images/experiment-canvas-s-hypothesis.webp" label="4. The hypothesis"> %}
 If, by, will, because.
-
-</div>
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-results.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. The results</p>
-
+{% </stage> %}
+{% <stage img="/images/experiment-canvas-s-results.webp" label="5. The results"> %}
 How will we know the hypothesis is true, or false?
-
-</div>
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-litmus.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. The litmus test</p>
-
+{% </stage> %}
+{% <stage img="/images/experiment-canvas-s-litmus.webp" label="6. The litmus test"> %}
 Which metrics or data do we need to measure?
-
-</div>
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-trials.webp" alt="" loading="lazy">
-<p class="practice-stage__label">7. The trials</p>
-
+{% </stage> %}
+{% <stage img="/images/experiment-canvas-s-trials.webp" label="7. The trials"> %}
 When do we measure, and what are the next steps?
-
-</div>
-<div class="practice-stage">
-<img src="/images/experiment-canvas-s-scientists.webp" alt="" loading="lazy">
-<p class="practice-stage__label">8. The scientists</p>
-
+{% </stage> %}
+{% <stage img="/images/experiment-canvas-s-scientists.webp" label="8. The scientists"> %}
 Who carries out the experiment, with which roles?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **The problem.** What problem are we trying to solve? Why do we need to experiment with something new?
 
    - If the team already has a problem statement, put it here. If it has several, list them all, vote, and focus on the one with the most votes.
@@ -157,38 +119,27 @@ Who carries out the experiment, with which roles?
 
    - Another group conversation. Ask: "Now that we know what we want to do and how much time we have, who should be in the core team that drives this experiment?"
    - The scientists differ from the people in section 2: they will spend the most time running the experiment.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/experiment-canvas-hypothesis.webp" alt="Four coloured bars, one under the other: a yellow bar with a target, a blue bar with a gear, a green bar with a rising arrow, and a pink bar with a heart" loading="lazy">
-<div>
-
+{% <example img="/images/experiment-canvas-hypothesis.webp" alt="Four coloured bars, one under the other: a yellow bar with a target, a blue bar with a gear, a green bar with a rising arrow, and a pink bar with a heart"> %}
 #### If, by, will, because
 
 - **If** (target): rewrite the problem statement as if it had been solved.
 - **By** (gear): describe the solution. If the team has no clear solution yet, run a "How might we…" session to come up with ideas and vote on them.
 - **Will** (rising arrow): the main outcomes the solution will achieve if it works. Look at the outcome section.
 - **Because** (heart): why you believe the solution will achieve the outcome. It helps to start this note with "We believe…".
-
-</div>
-</div>
+{% </example> %}
 
 ### After the canvas
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare.** The owners of each next step carry out their step, to get the experiment ready.
 2. **Run the experiment.** When it is ready, start the experiment, and plan a follow-up meeting as soon as possible after the end date.
 3. **Look back.** In the follow-up, hold a team retrospective. Look at the data you collected and compare it with what you agreed under "The results".
 4. **Learn.** Ask the team what worked and what didn't.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/experiment-canvas-decide.webp" alt="Three cards. The first has a green tick above three groups of people. The second has a yellow circular arrow above a small canvas. The third has a red cross above a small canvas with a green plus" loading="lazy">
-<div>
-
+{% <example img="/images/experiment-canvas-decide.webp" alt="Three cards. The first has a green tick above three groups of people. The second has a yellow circular arrow above a small canvas. The third has a red cross above a small canvas with a green plus"> %}
 #### Decide together
 
 Review everything and decide as a team:
@@ -196,9 +147,7 @@ Review everything and decide as a team:
 - **Success:** the experiment reached its target outcomes. Move on to another experiment, or scale the solution to other teams.
 - **Partial success:** it didn't quite reach the results, but you feel it's on the right track. Ask how the experiment could be improved, update the canvas, and set a new timeframe under "The trials" for a second round.
 - **Failure:** the experiment was far from its target, and the team would rather try a different solution. Start a new canvas with the new solution and run another experiment.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

@@ -35,10 +35,7 @@ Fire Drills are a fun and safe way to practise incident management and incident 
 
 The journey to cloud native applications changes more than code and deployments. It also changes an organisation's roles and processes. A fire drill is a series of simulated incidents, set up like a quest game, that helps teams adapt and unites the whole business around building and running software in the cloud.
 
-<div class="practice-example">
-<img src="/images/fire-drills-loop.webp" alt="A flame in the middle of a dashed circle with orange arrows going clockwise through four white circles: a magnifying glass, a red exclamation mark, a speech bubble and a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/fire-drills-loop.webp" alt="A flame in the middle of a dashed circle with orange arrows going clockwise through four white circles: a magnifying glass, a red exclamation mark, a speech bubble and a green tick"> %}
 #### Detect, identify, communicate, resolve
 
 The fire drill framework is a structured set of patterns for the rulebook, the role-play and the game setup. It immerses teams in simulated incidents in realistic environments, and teaches them to:
@@ -49,9 +46,7 @@ The fire drill framework is a structured set of patterns for the rulebook, the r
 - **resolve** it.
 
 Game moderators assess the players' actions, skills and collaboration in technical and non-technical incidents, in a setting where it is professionally and psychologically safe to fail.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -63,43 +58,23 @@ Game moderators assess the players' actions, skills and collaboration in technic
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/fire-drills-replica.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Replica</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/fire-drills-replica.webp" label="Replica"> %}
 Set up a copy of production where incidents can be triggered safely.
-
-</div>
-<div class="practice-stage">
-<img src="/images/fire-drills-scenarios.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Scenarios</p>
-
+{% </stage> %}
+{% <stage img="/images/fire-drills-scenarios.webp" label="Scenarios"> %}
 The moderator prepares the incident scenarios, agreed with the council.
-
-</div>
-<div class="practice-stage">
-<img src="/images/fire-drills-schedule.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Schedule</p>
-
+{% </stage> %}
+{% <stage img="/images/fire-drills-schedule.webp" label="Schedule"> %}
 Plan the game days: about one day per player.
-
-</div>
-<div class="practice-stage">
-<img src="/images/fire-drills-game.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Game days</p>
-
+{% </stage> %}
+{% <stage img="/images/fire-drills-game.webp" label="Game days"> %}
 Trigger incidents at moments during the day, and let the team respond.
-
-</div>
-<div class="practice-stage">
-<img src="/images/fire-drills-learn.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Learn</p>
-
+{% </stage> %}
+{% <stage img="/images/fire-drills-learn.webp" label="Learn"> %}
 Discuss each incident afterwards, and share the post-mortems.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 The fire drill itself, which we call a game day, is simply the game moderator triggering incidents on a replica of production. The engineering team has to detect, identify, communicate and resolve each one. That is the basic loop of a fire drill. If the moderator knows the team well, that's really all you need to get started.
 
@@ -109,10 +84,7 @@ A fire drill can take parts of a day or whole days. The idea is that players exp
 
 ### Roles
 
-<div class="practice-example practice-example--wide">
-<img src="/images/fire-drills-roles.webp" alt="Three cards. The first shows a group of people with a green seal: the game council. The second shows one person with a die and a small flame: the game moderator. The third shows a team with a laptop: the players" loading="lazy">
-<div>
-
+{% <example img="/images/fire-drills-roles.webp" alt="Three cards. The first shows a group of people with a green seal: the game council. The second shows one person with a die and a small flame: the game moderator. The third shows a team with a laptop: the players" wide={true}> %}
 #### Game council, game moderator and players
 
 - **The game council** has a small role. It is an independent party that makes sure the scenarios match what the product owner wants.
@@ -120,20 +92,13 @@ A fire drill can take parts of a day or whole days. The idea is that players exp
 - **The players** are the engineering team that responds to the incidents.
 
 One person is enough for the council and for the moderator, but two of each is better.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/OPL-firedrills-template.webp" alt="A screenshot of the Fire Drills Moderator Template on GitHub: a project board listing scenarios grouped into managed outages, managed degradations and self-managed outages, such as a DNS outage, a corrupted database and disaster recovery" loading="lazy">
-<div>
-
+{% <example img="/images/OPL-firedrills-template.webp" alt="A screenshot of the Fire Drills Moderator Template on GitHub: a project board listing scenarios grouped into managed outages, managed degradations and self-managed outages, such as a DNS outage, a corrupted database and disaster recovery" wide={true}> %}
 #### The moderator template
 
 The [Fire Drills Moderator Template](https://github.com/orgs/Ortec-Finance/projects/17) on GitHub helps the moderator plan scenarios, grouped by the level of service you aim for: managed outages, managed degradations and self-managed outages. Start from the [fire drill template repository](https://github.com/Ortec-Finance/fire-drill-template).
-
-</div>
-</div>
+{% </example> %}
 
 Fire Drills work well with the [Wheel of Misfortune](/practice/wheel-of-misfortune/), where a team talks through a past incident, and with [Blameless Postmortems](/practice/blameless-postmortem/) to learn from each drill.
 

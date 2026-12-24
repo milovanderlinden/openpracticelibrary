@@ -52,60 +52,37 @@ Whole Product Plotting:
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/whole-product-plotting-generic.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Generic</p>
-
+{% <stages> %}
+{% <stage img="/images/whole-product-plotting-generic.webp" label="Generic"> %}
 The core of the product
-
-</div>
-<div class="practice-stage">
-<img src="/images/whole-product-plotting-expected.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Expected</p>
-
+{% </stage> %}
+{% <stage img="/images/whole-product-plotting-expected.webp" label="Expected"> %}
 The minimum customers expect
-
-</div>
-<div class="practice-stage">
-<img src="/images/whole-product-plotting-augmented.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Augmented</p>
-
+{% </stage> %}
+{% <stage img="/images/whole-product-plotting-augmented.webp" label="Augmented"> %}
 More than customers expect
-
-</div>
-<div class="practice-stage">
-<img src="/images/whole-product-plotting-potential.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Potential</p>
-
+{% </stage> %}
+{% <stage img="/images/whole-product-plotting-potential.webp" label="Potential"> %}
 What could set it apart in future
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/whole-product-plotting-whiteboard-photo.webp" alt="A photo of four concentric circles drawn on a whiteboard in black, blue, green and red, labelled from the centre outwards generic, expected, augmented and potential" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/whole-product-plotting-whiteboard-photo.webp" alt="A photo of four concentric circles drawn on a whiteboard in black, blue, green and red, labelled from the centre outwards generic, expected, augmented and potential"> %}
 ### Draw the plot
 
 Draw four circles on a whiteboard or a large sheet of paper. Label them, from the centre outwards: generic, expected, augmented and potential.
 
 Then write features on sticky notes, and place each one in the circle where it belongs.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw the circles.** Draw and label the four circles.
 2. **Start at the core.** Add the generic characteristics: what the product or service basically is.
 3. **Add the must-haves.** In the expected circle, add the minimum that customers expect.
 4. **Add what goes beyond.** In the augmented circle, add features that go beyond what customers expect.
 5. **Imagine the potential.** In the potential circle, add the features that would set the product apart and keep customers loyal in future.
 6. **Discuss and prioritise.** Talk about where each feature belongs, and use the plot to decide what to work on.
-
-</div>
+{% </steps> %}
 
 ### How it fits
 

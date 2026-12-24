@@ -57,59 +57,36 @@ Scenario Casting also gives everyone an overview of the domain, and a shared foc
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/scenario-casting-brainstorm.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Brainstorm</p>
-
+{% <stages> %}
+{% <stage img="/images/scenario-casting-brainstorm.webp" label="Brainstorm"> %}
 Example scenarios, in domain language.
-
-</div>
-<div class="practice-stage">
-<img src="/images/scenario-casting-prioritize.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prioritize</p>
-
+{% </stage> %}
+{% <stage img="/images/scenario-casting-prioritize.webp" label="Prioritize"> %}
 And agree on scope.
-
-</div>
-<div class="practice-stage">
-<img src="/images/scenario-casting-combine.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Combine</p>
-
+{% </stage> %}
+{% <stage img="/images/scenario-casting-combine.webp" label="Combine"> %}
 Into orientation scenarios.
-
-</div>
-<div class="practice-stage">
-<img src="/images/scenario-casting-tell.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Tell the story</p>
-
+{% </stage> %}
+{% <stage img="/images/scenario-casting-tell.webp" label="Tell the story"> %}
 In a modelling session.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Scenario Casting has three steps, which you repeat as needed:
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Brainstorm example scenarios** of how ideas, questions and concerns affect the domain, strictly in domain language. This gives a first [scenario backlog](https://scenario-casting.org/#artifact-scenario-backlog) that outlines the problem space.
 2. **Prioritize** the scenario backlog, and agree on the scope.
 3. **Combine** the top scenarios into coherent, overarching [orientation scenarios](https://scenario-casting.org/#artifact-orientation-scenario).
-
-</div>
+{% </steps> %}
 
 Then flesh out the orientation scenarios and tell their stories in collaborative modelling sessions, with [Domain Storytelling](/practice/domain-storytelling/) or [Event Storming](/practice/event-storming/).
 
-<div class="practice-example">
-<img src="/images/scenario-casting-orientation.webp" alt="A drawn backlog of eight sticky notes, with an arrow to the three chosen notes; an arrow leads from them to one long purple card with a dotted path of five points, and a person with a speech bubble stands beside it, telling the story" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/scenario-casting-orientation.webp" alt="A drawn backlog of eight sticky notes, with an arrow to the three chosen notes; an arrow leads from them to one long purple card with a dotted path of five points, and a person with a speech bubble stands beside it, telling the story"> %}
 ### From backlog to orientation scenario
 
 The top scenarios from the backlog become one orientation scenario: a single journey through the domain that touches all of them. That journey is what you tell and model together.
-
-</div>
-</div>
+{% </example> %}
 
 ### Keep it lightweight
 

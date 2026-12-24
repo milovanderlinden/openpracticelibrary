@@ -57,43 +57,23 @@ You can use it on any flow of activities, such as:
 
 The mapping has five stages.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/rapid-value-stream-mapping-select.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Select the stream</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/rapid-value-stream-mapping-select.webp" label="Select the stream"> %}
 The flow that matters most for your outcome.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rapid-value-stream-mapping-activities.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Lay out activities</p>
-
+{% </stage> %}
+{% <stage img="/images/rapid-value-stream-mapping-activities.webp" label="Lay out activities"> %}
 Work backward from the end.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rapid-value-stream-mapping-timing.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Add timing</p>
-
+{% </stage> %}
+{% <stage img="/images/rapid-value-stream-mapping-timing.webp" label="Add timing"> %}
 Cycle time and wait time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rapid-value-stream-mapping-data.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Add other data</p>
-
+{% </stage> %}
+{% <stage img="/images/rapid-value-stream-mapping-data.webp" label="Add other data"> %}
 Information, quality, tools, frustration.
-
-</div>
-<div class="practice-stage">
-<img src="/images/rapid-value-stream-mapping-constraint.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Highlight the constraint</p>
-
+{% </stage> %}
+{% <stage img="/images/rapid-value-stream-mapping-constraint.webp" label="Highlight the constraint"> %}
 The one thing that limits flow most.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### 1. Select the stream
 
@@ -104,10 +84,7 @@ You can't map everything. Choose the sequence of work that matters most for your
 - **Limit the scope.** If the stream is too big, such as "idea to cash", slice it. Focus on the part most likely to hold the bottleneck.
 - **Check the 5 Rs** (from Paula Thrasher). The flow should be **Recent** (it happened lately), **Real** (it creates actual business value), **Reach** (it extends all the way to customers), **Road-tested** (it is established and running), and **Representative** (it is typical for the group).
 
-<div class="practice-example">
-<img src="/images/rapid-value-stream-mapping-work-backward.webp" alt="A drawn row of six blue sticky notes with a green flag under the last one, at the end of the flow; a long arrow above points from the last note back to the first, and a grey question mark under each of the other notes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/rapid-value-stream-mapping-work-backward.webp" alt="A drawn row of six blue sticky notes with a green flag under the last one, at the end of the flow; a long arrow above points from the last note back to the first, and a grey question mark under each of the other notes"> %}
 ### 2. Lay out the activities
 
 Capture what actually happens, not what *should* happen. Write a short title for each activity on its own sticky note, and lay them out to show the whole flow, end to end.
@@ -115,23 +92,16 @@ Capture what actually happens, not what *should* happen. Write a short title for
 - **Work backward.** Start at the end, where the customer gets the value, and keep asking: "What happens just before this?" This keeps you from missing branches or only mapping the happy path.
 - **Use verbs.** Every note describes an action, such as "Review code" or "Deploy artifact".
 - **Keep it rough.** If people debate the order of steps, note it as a variation and move on.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/rapid-value-stream-mapping-timing-map.webp" alt="A drawn row of six blue sticky notes with a dark bar above each for its working time and a bar between each pair for the waiting time; one long red waiting bar is circled; a stopwatch sits at the top right and a long line below spans the whole flow" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/rapid-value-stream-mapping-timing-map.webp" alt="A drawn row of six blue sticky notes with a dark bar above each for its working time and a bar between each pair for the waiting time; one long red waiting bar is circled; a stopwatch sits at the top right and a long line below spans the whole flow"> %}
 ### 3. Add timing
 
 Timing shows the *flow*: where time is spent, compared with where value is created. Capture two key numbers for each activity: **cycle time**, from start to finish of the activity, and **wait time**, the time it waits in a queue.
 
 - **Use ranges when people get stuck.** Teams often freeze when asked for exact numbers. Ask for the best and the worst case, then press for what happens most often.
 - **Calculate the lead time.** Add everything up to show the total time, and the gap between process time and total lead time.
-
-</div>
-</div>
+{% </example> %}
 
 ### 4. Add other relevant data
 

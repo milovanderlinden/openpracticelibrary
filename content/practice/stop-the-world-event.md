@@ -53,53 +53,31 @@ Anyone in the team can call a Stop the World event. That gives everyone the powe
 
 Hold the conversation in a comfortable place where team members can talk among themselves. The team decides what else it needs. Facilitating can be difficult, because the topic is often sensitive and emotions may run high.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/stop-the-world-event-notice.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Notice</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/stop-the-world-event-notice.webp" label="Notice"> %}
 Something is off
-
-</div>
-<div class="practice-stage">
-<img src="/images/stop-the-world-event-stop.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Stop</p>
-
+{% </stage> %}
+{% <stage img="/images/stop-the-world-event-stop.webp" label="Stop"> %}
 Call it
-
-</div>
-<div class="practice-stage">
-<img src="/images/stop-the-world-event-talk.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Talk</p>
-
+{% </stage> %}
+{% <stage img="/images/stop-the-world-event-talk.webp" label="Talk"> %}
 The whole team
-
-</div>
-<div class="practice-stage">
-<img src="/images/stop-the-world-event-agree.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Agree</p>
-
+{% </stage> %}
+{% <stage img="/images/stop-the-world-event-agree.webp" label="Agree"> %}
 A compromise
-
-</div>
-<div class="practice-stage">
-<img src="/images/stop-the-world-event-act.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Act</p>
-
+{% </stage> %}
+{% <stage img="/images/stop-the-world-event-act.webp" label="Act"> %}
 Actions and owners
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Notice.** A team member sees that the engagement is going off course.
 2. **Stop the world.** They call a Stop the World event. The team pauses its current work and gets together, the whole team, as soon as possible.
 3. **Talk it through.** The person who called it explains what they see. The facilitator makes sure everyone is heard, and keeps the conversation safe and blame-free.
 4. **Agree on a compromise.** Keep talking until everyone can accept a way forward that still leads to the customer's success.
 5. **Act.** Agree on the actions or changes, give each an owner, and get back to work.
-
-</div>
+{% </steps> %}
 
 ### Tips
 

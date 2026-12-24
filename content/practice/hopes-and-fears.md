@@ -43,53 +43,28 @@ It works well at the start of something new, such as a project, a team or an eng
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/hopes-and-fears-safe.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Make it safe</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/hopes-and-fears-safe.webp" label="1. Make it safe"> %}
 Openness needs safety.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hopes-and-fears-board.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Split the board</p>
-
+{% </stage> %}
+{% <stage img="/images/hopes-and-fears-board.webp" label="2. Split the board"> %}
 Hopes on one side, fears on the other.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hopes-and-fears-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Write</p>
-
+{% </stage> %}
+{% <stage img="/images/hopes-and-fears-write.webp" label="3. Write"> %}
 One hope or fear per sticky note.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hopes-and-fears-place.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Place</p>
-
+{% </stage> %}
+{% <stage img="/images/hopes-and-fears-place.webp" label="4. Place"> %}
 Put the notes on the board.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hopes-and-fears-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Discuss</p>
-
+{% </stage> %}
+{% <stage img="/images/hopes-and-fears-discuss.webp" label="5. Discuss"> %}
 Play back and find themes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hopes-and-fears-revisit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Revisit</p>
-
+{% </stage> %}
+{% <stage img="/images/hopes-and-fears-revisit.webp" label="6. Revisit"> %}
 Keep the board and update it.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Make it safe.** The exercise works best when everyone is open and honest. Make sure the setting is psychologically safe, so people dare to share and discuss their hopes and fears.
 
 2. **Split the board.** Divide a whiteboard or an online whiteboard into two areas, one for hopes and one for fears.
@@ -101,24 +76,15 @@ Keep the board and update it.
 5. **Play back and discuss.** Read the notes out loud, discuss them, and group them into themes. See "Find the themes" below.
 
 6. **Keep it and revisit.** Keep the board visible, and come back to it regularly. See "Celebrate and address" below.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/hopes-and-fears-themes.webp" alt="The hopes and fears board with sticky notes. A white dashed line circles two hopes on the left and two fears on the right" loading="lazy">
-<div>
-
+{% <example img="/images/hopes-and-fears-themes.webp" alt="The hopes and fears board with sticky notes. A white dashed line circles two hopes on the left and two fears on the right"> %}
 #### Find the themes
 
 Read the notes out loud and discuss them. Group similar notes and look for the themes that emerge: what do many people hope for, and what do many people fear?
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/hopes-and-fears-later.webp" alt="The same board later. Three hopes have a green tick. Two fears are faded. One fear has a red exclamation mark" loading="lazy">
-<div>
-
+{% <example img="/images/hopes-and-fears-later.webp" alt="The same board later. Three hopes have a green tick. Two fears are faded. One fear has a red exclamation mark"> %}
 #### Celebrate and address
 
 Keep the board where everyone can see it. Come back to it regularly to track progress and update it:
@@ -126,9 +92,7 @@ Keep the board where everyone can see it. Come back to it regularly to track pro
 - celebrate the hopes that come true (the ticks);
 - remove the fears that have melted away (the faded notes);
 - act on fears that persist too long (the exclamation mark).
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="zjXxUginAEM" title="Design Sprint Shorts - episode 6: Hopes & Fears" /> }}
 

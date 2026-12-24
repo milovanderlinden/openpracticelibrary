@@ -44,43 +44,23 @@ Unspoken problems fester and get worse over time. Bringing them into the open he
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/elephant-in-the-room-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Prepare</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/elephant-in-the-room-prepare.webp" label="1 · Prepare"> %}
 Explain the purpose, set ground rules, and make it a safe space.
-
-</div>
-<div class="practice-stage">
-<img src="/images/elephant-in-the-room-identify.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Identify</p>
-
+{% </stage> %}
+{% <stage img="/images/elephant-in-the-room-identify.webp" label="2 · Identify"> %}
 Ask open questions, and let everyone name the elephants they see.
-
-</div>
-<div class="practice-stage">
-<img src="/images/elephant-in-the-room-prioritise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Prioritise</p>
-
+{% </stage> %}
+{% <stage img="/images/elephant-in-the-room-prioritise.webp" label="3 · Prioritise"> %}
 Choose one or two elephants, based on impact and urgency.
-
-</div>
-<div class="practice-stage">
-<img src="/images/elephant-in-the-room-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Discuss</p>
-
+{% </stage> %}
+{% <stage img="/images/elephant-in-the-room-discuss.webp" label="4 · Discuss"> %}
 Talk about the chosen elephant openly, without blame.
-
-</div>
-<div class="practice-stage">
-<img src="/images/elephant-in-the-room-act.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5 · Act</p>
-
+{% </stage> %}
+{% <stage img="/images/elephant-in-the-room-act.webp" label="5 · Act"> %}
 Agree on actions, owners and dates, and follow up.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare and frame the session
 
@@ -103,10 +83,7 @@ If the group identifies several elephants, prioritise them by impact and urgency
 
 ### Discuss the elephant
 
-<div class="practice-example">
-<img src="/images/elephantintheroom.webp" alt="A drawing of an elephant's head in the middle of four questions: What is the problem we've been avoiding? What are the consequences? How do you feel about the situation? Why do you think we've been avoiding talking about the situation?" loading="lazy">
-<div>
-
+{% <example img="/images/elephantintheroom.webp" alt="A drawing of an elephant's head in the middle of four questions: What is the problem we've been avoiding? What are the consequences? How do you feel about the situation? Why do you think we've been avoiding talking about the situation?"> %}
 #### Four questions
 
 A canvas with four questions gives the conversation a structure:
@@ -117,9 +94,7 @@ A canvas with four questions gives the conversation a structure:
 4. Why do you think we've been avoiding talking about it?
 
 <p class="practice-credit">Illustration by Olivia Glindevi, The Visual Agile Coach.</p>
-
-</div>
-</div>
+{% </example> %}
 
 Encourage participants to share their perspectives and experiences, and focus on understanding the root causes. As a facilitator:
 

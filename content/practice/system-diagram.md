@@ -55,92 +55,54 @@ A system diagram has six parts:
 
 Use a large whiteboard and markers, or any collaborative diagramming tool. The facilitator's job is moderately difficult; for participants it's easy.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/system-diagram-boundary.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Boundary</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/system-diagram-boundary.webp" label="Boundary"> %}
 A large box
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-diagram-purpose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Purpose</p>
-
+{% </stage> %}
+{% <stage img="/images/system-diagram-purpose.webp" label="Purpose"> %}
 One sentence
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-diagram-in.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Inputs</p>
-
+{% </stage> %}
+{% <stage img="/images/system-diagram-in.webp" label="Inputs"> %}
 What comes in
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Gather the team** around a blank whiteboard.
 2. **Draw the boundary.** Draw a large box in the middle: this is the system boundary.
 3. **Define the purpose.** Together, describe the system's main purpose in one short sentence, and write it above the box. If you can't do it in one sentence, the system may be too complex to describe in one diagram; split it into several systems and diagrams.
 4. **Add the inputs.** Draw what the system receives from external actors.
+{% </steps> %}
 
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/system-diagram-out.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Outputs</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/system-diagram-out.webp" label="Outputs"> %}
 What goes out
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-diagram-sub.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Subsystems</p>
-
+{% </stage> %}
+{% <stage img="/images/system-diagram-sub.webp" label="Subsystems"> %}
 What happens inside
-
-</div>
-<div class="practice-stage">
-<img src="/images/system-diagram-loop.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Feedback loops</p>
-
+{% </stage> %}
+{% <stage img="/images/system-diagram-loop.webp" label="Feedback loops"> %}
 How it improves
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 4">
-
+{% <steps start={4}> %}
 5. **Add the outputs.** Draw what the system provides to external actors.
 6. **Add the subsystems.** Draw the parts inside the boundary. They usually process the inputs, but may do other work too.
 7. **Add the feedback loops.** Draw how the system monitors and continuously improves itself.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/system-diagram-ticket-machine-example.webp" alt="A system diagram for a train ticket machine: the purpose, to sell train tickets to travellers, above a box with a video display, coin processor, ticket printer and keyboard; inputs on the left are coins, paper notes, electricity, rolls of ticket paper and train schedule data; outputs on the right are tickets, receipts and information on train schedules; underneath, a feedback loop for ticket paper and ink monitoring" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/system-diagram-ticket-machine-example.webp" alt="A system diagram for a train ticket machine: the purpose, to sell train tickets to travellers, above a box with a video display, coin processor, ticket printer and keyboard; inputs on the left are coins, paper notes, electricity, rolls of ticket paper and train schedule data; outputs on the right are tickets, receipts and information on train schedules; underneath, a feedback loop for ticket paper and ink monitoring"> %}
 ### Example: a ticket machine
 
 Its purpose is to sell train tickets to travellers. Coins, notes, electricity, ticket paper and schedule data go in; tickets, receipts and schedule information come out. Inside are a display, a coin processor, a printer and a keyboard. A feedback loop monitors the paper and ink.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/system-diagram-vr-example.webp" alt="A system diagram for an interactive virtual world: the purpose, to deliver an immersive experience of an interactive world, above a box with a computer, a graphics engine and scenario logic, and an audio and visual headset; inputs include a keyboard, mouse, joypad, motion sensors, a camera feed, voice, a treadmill and networked peer data; outputs are 3D images, audio cues, network data and tactile feedback; a feedback loop for user interaction runs underneath" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/system-diagram-vr-example.webp" alt="A system diagram for an interactive virtual world: the purpose, to deliver an immersive experience of an interactive world, above a box with a computer, a graphics engine and scenario logic, and an audio and visual headset; inputs include a keyboard, mouse, joypad, motion sensors, a camera feed, voice, a treadmill and networked peer data; outputs are 3D images, audio cues, network data and tactile feedback; a feedback loop for user interaction runs underneath"> %}
 ### Example: a virtual world
 
 A larger system, with many inputs from controllers, sensors and other players, and outputs to the senses. The feedback loop is the user's own interaction.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

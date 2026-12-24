@@ -65,116 +65,65 @@ Participants learn how to:
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/the-flow-engineering-game-example-stream.webp" alt="An example stream of five blue stages, plan, design, build, test and deploy, with the days each stage takes above them, the wait times between them below, and a pink hotspot marker under the longest wait of 22 days" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-flow-engineering-game-example-stream.webp" alt="An example stream of five blue stages, plan, design, build, test and deploy, with the days each stage takes above them, the wait times between them below, and a pink hotspot marker under the longest wait of 22 days"> %}
 ### An example stream
 
 A simple scaffold of five stages is enough to start: plan, design, build, test and deploy. Each stage gets an activity time, and each gap between stages a wait time. In this example, the 22-day wait between plan and design is the hotspot.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/the-flow-engineering-game-stream.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Lay out</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/the-flow-engineering-game-stream.webp" label="Lay out"> %}
 An example stream
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-flow-engineering-game-dice.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Roll</p>
-
+{% </stage> %}
+{% <stage img="/images/the-flow-engineering-game-dice.webp" label="Roll"> %}
 Random times
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-flow-engineering-game-measure.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Measure</p>
-
+{% </stage> %}
+{% <stage img="/images/the-flow-engineering-game-measure.webp" label="Measure"> %}
 Lead time and waiting
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-flow-engineering-game-hotspot.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Hotspot</p>
-
+{% </stage> %}
+{% <stage img="/images/the-flow-engineering-game-hotspot.webp" label="Hotspot"> %}
 Pick a focus
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-flow-engineering-game-causes.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Causes</p>
-
+{% </stage> %}
+{% <stage img="/images/the-flow-engineering-game-causes.webp" label="Causes"> %}
 Three possible causes
-
-</div>
-<div class="practice-stage">
-<img src="/images/the-flow-engineering-game-actions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Act</p>
-
+{% </stage> %}
+{% <stage img="/images/the-flow-engineering-game-actions.webp" label="Act"> %}
 Forecast the gain
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Lay out the stream.** Put an example stream on the table or the board as a starting point, and add stages where needed.
 2. **Generate the times.** Roll dice, or use a random number generator or an AI assistant, to create activity and wait times for each stage, in a unit that fits your context. Add up the activity and wait times to get the lead time, and calculate the percentage of time spent waiting.
 3. **Find the hotspot.** Review the data and pick one hotspot to focus on. Wait time is the main focus, but any outlier can be a candidate.
 4. **Find the causes.** Identify three possible causes of the hotspot. Consider influences upstream, from earlier activities, and from outside, from other groups.
 5. **Plan actions.** Identify three to five actions that address these causes, and place them next to, or overlapping, each other.
 6. **Forecast and reflect.** Forecast how much the actions would improve the total lead time, and reflect on it together. Do the improvements need big engineering changes, or are they mostly about the process?
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/the-flow-engineering-game-board-template.webp" alt="A digital board for the game, with instructions at the top, a row of blue stages from plan to rollout with times above and wait times below, pink sticky notes with possible causes, green sticky notes with actions and outcomes, and blue tiles for the hotspot percentage, wait time and lead time" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-flow-engineering-game-board-template.webp" alt="A digital board for the game, with instructions at the top, a row of blue stages from plan to rollout with times above and wait times below, pink sticky notes with possible causes, green sticky notes with actions and outcomes, and blue tiles for the hotspot percentage, wait time and lead time"> %}
 ### A digital board
 
 The game works just as well online. This board has room for the stream, the causes of the hotspot, the actions, and the resulting hotspot percentage, wait time and lead time.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/the-flow-engineering-game-circles-photo.webp" alt="A table with a row of large orange paper circles for the stages, each with a smaller yellow circle below it holding a handwritten number, and markers lying around" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-flow-engineering-game-circles-photo.webp" alt="A table with a row of large orange paper circles for the stages, each with a smaller yellow circle below it holding a handwritten number, and markers lying around"> %}
 ### On the table
 
 Paper circles work well for a group around a table: a large one for each stage, and a smaller one below it for the time. The group can easily move them around, and write the numbers by hand.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/the-flow-engineering-game-session-photo.webp" alt="A group around a table, pointing at a row of paper circles for the stages, with handwritten names and numbers, and coffee cups and laptops around them" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-flow-engineering-game-session-photo.webp" alt="A group around a table, pointing at a row of paper circles for the stages, with handwritten names and numbers, and coffee cups and laptops around them"> %}
 ### A session in progress
 
 The real value is in the conversation. Participants point, question and move stages around while they look for the hotspot.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/the-flow-engineering-game-table-photo.webp" alt="A large sheet of paper on a table with a row of orange sticky notes for the stages, work times written above and wait times below, a few blue and orange notes for causes and actions, and a hand pointing at one of them" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/the-flow-engineering-game-table-photo.webp" alt="A large sheet of paper on a table with a row of orange sticky notes for the stages, work times written above and wait times below, a few blue and orange notes for causes and actions, and a hand pointing at one of them"> %}
 ### On paper
 
 A large sheet of paper and some sticky notes are enough: work times above the stream, wait times below it, and notes for the causes and actions.
-
-</div>
-</div>
+{% </example> %}
 
 ### Beyond the basics
 

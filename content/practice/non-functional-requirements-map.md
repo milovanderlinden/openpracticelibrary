@@ -37,16 +37,11 @@ The Non-Functional Requirements Map helps a team capture the non-functional requ
 
 The map is a wheel. Each segment is one area of non-functional requirements, and the group goes through the segments one by one. What you learned in other [discovery practices](/#discovery-loop-outcomes) can feed into it.
 
-<div class="practice-example">
-<img src="/images/non-functional-requirements-map.webp" alt="A wheel of ten coloured segments, labelled clockwise from the top: Scalability, Performance, Maintainability, Observability, Security, Reliability, Supportability, Testability, Reusability and Auditability" loading="lazy">
-<div>
-
+{% <example img="/images/non-functional-requirements-map.webp" alt="A wheel of ten coloured segments, labelled clockwise from the top: Scalability, Performance, Maintainability, Observability, Security, Reliability, Supportability, Testability, Reusability and Auditability"> %}
 #### The canvas
 
 The ten segments, clockwise from the top: scalability, performance, maintainability, observability, security, reliability, supportability, testability, reusability and auditability. Add or change segments when your system needs it.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -56,58 +51,35 @@ The ten segments, clockwise from the top: scalability, performance, maintainabil
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/non-functional-requirements-map-headings.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explain</p>
-
+{% <stages> %}
+{% <stage img="/images/non-functional-requirements-map-headings.webp" label="Explain"> %}
 Every segment.
-
-</div>
-<div class="practice-stage">
-<img src="/images/non-functional-requirements-map-capture.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Capture</p>
-
+{% </stage> %}
+{% <stage img="/images/non-functional-requirements-map-capture.webp" label="Capture"> %}
 One sticky per item.
-
-</div>
-<div class="practice-stage">
-<img src="/images/non-functional-requirements-map-playback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Play back</p>
-
+{% </stage> %}
+{% <stage img="/images/non-functional-requirements-map-playback.webp" label="Play back"> %}
 Segment by segment.
-
-</div>
-<div class="practice-stage">
-<img src="/images/non-functional-requirements-map-sort.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Decide</p>
-
+{% </stage> %}
+{% <stage img="/images/non-functional-requirements-map-sort.webp" label="Decide"> %}
 Where each sticky goes.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Explain the segments.** Make sure everyone understands each heading and what it means.
 2. **Capture.** For each segment, write the important considerations or requirements for the system, one per sticky note. With a larger group, use [1-2-4-All](/practice/1-2-4-all/) or split into smaller groups.
 3. **Play back.** For each segment, read the stickies out as a group.
 4. **Decide where each sticky goes.** During the playback, decide for each sticky which of the three places below it belongs in.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/non-functional-requirements-map-outcomes.webp" alt="The drawn wheel with sticky notes on the left, with three arrows to three cards on the right: a row of backlog items, a checklist with green ticks, and a story card with a list of criteria" loading="lazy">
-<div>
-
+{% <example img="/images/non-functional-requirements-map-outcomes.webp" alt="The drawn wheel with sticky notes on the left, with three arrows to three cards on the right: a row of backlog items, a checklist with green ticks, and a story card with a list of criteria"> %}
 #### Three places for a sticky
 
 - **The backlog** (top): the item needs work of its own, so add it to the backlog and prioritise it.
 - **The [Definition of Done](/practice/definition-of-done/)** (middle): the item applies to every backlog item.
 - **Acceptance criteria** (bottom): the item applies to specific backlog items.
-
-</div>
-</div>
+{% </example> %}
 
 ### What you need
 

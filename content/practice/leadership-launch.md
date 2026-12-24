@@ -36,16 +36,11 @@ Leadership Launch is a structured facilitation process for leadership teams. It 
 - **Set up communication channels,** to cut redundant meetings.
 - **Model the behaviour they want,** through deliberate collaboration and vulnerability.
 
-<div class="practice-example">
-<img src="/images/leadership-launch-illustration.webp" alt="A drawn orange rocket lifting off on a yellow trail of smoke, between two groups of people" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### A living document
 
 The practice combines live workshops with asynchronous activities. Together they produce a "living document" that changes as the team's needs change. Leaders who work this way model behaviour that builds trust, empowers teams and improves the organisation.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -67,75 +62,44 @@ The practice combines live workshops with asynchronous activities. Together they
 
 ### Preparation
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set up the board (async).** Prepare a digital board (for example in Miro) with sections for activities such as *Lifting our eyes* and *Decision design*. Share the pre-work, such as SCARF assessments and delegation policies, so the live sessions go faster.
 2. **Brief the team.** Explain the goals and the pre-work, for example in a recorded briefing of 15 minutes.
-
-</div>
+{% </steps> %}
 
 ### Key activities
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/leadership-launch-lift.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Lifting our eyes</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/leadership-launch-lift.webp" label="1. Lifting our eyes"> %}
 Where does your time go?
-
-</div>
-<div class="practice-stage">
-<img src="/images/leadership-launch-decide.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Decision design</p>
-
+{% </stage> %}
+{% <stage img="/images/leadership-launch-decide.webp" label="2. Decision design"> %}
 Who decides what?
-
-</div>
-<div class="practice-stage">
-<img src="/images/leadership-launch-measure.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Measures</p>
-
+{% </stage> %}
+{% <stage img="/images/leadership-launch-measure.webp" label="3. Measures"> %}
 How do we know we improve?
-
-</div>
-<div class="practice-stage">
-<img src="/images/leadership-launch-scarf.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. SCARF</p>
-
+{% </stage> %}
+{% <stage img="/images/leadership-launch-scarf.webp" label="4. SCARF"> %}
 What motivates us?
-
-</div>
-<div class="practice-stage">
-<img src="/images/leadership-launch-behave.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Behaviours</p>
-
+{% </stage> %}
+{% <stage img="/images/leadership-launch-behave.webp" label="5. Behaviours"> %}
 How do we treat each other?
-
-</div>
-<div class="practice-stage">
-<img src="/images/leadership-launch-communicate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Communication</p>
-
+{% </stage> %}
+{% <stage img="/images/leadership-launch-communicate.webp" label="6. Communication"> %}
 How and when do we talk?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Lifting our eyes (90 minutes, live).** Find the work that distracts leaders from enabling value creation. Discuss how you divide your time between setting direction, building the system, improving the system and being stuck in the weeds. Compare the ideal division with the actual one, and agree on actions to close the gap.
 2. **Decision design (async, then live).** Map decisions to four levels: *executive*, *leader*, *team* and *individual*. Define what supports them, such as frameworks and escalation policies.
 3. **Measures (live).** Agree on metrics for continuous improvement, for customers, the group and the team. Stress-test the metrics, so they can't be misused.
 4. **Collaboration and the SCARF model (live).** Rank the SCARF dimensions (Status, Certainty, Autonomy, Relatedness and Fairness) to understand what motivates each team member.
 5. **Leadership behaviours (live).** Define team norms for *vibe*, *difficulty*, *growth* and *support*.
 6. **Communication channels and scheduling (live).** Agree on tools, response times and emergency procedures. Schedule recurring events, such as strategy reviews, each with a clear owner.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/leadership-launch-lifting-our-eyes.webp" alt="Two stacked bars side by side, each in four colours with icons on the left, a compass, a gear, a wrench and weeds. The left bar, with a green tick above it, is mostly teal and blue. The right bar, with a magnifying glass above it, is mostly yellow and brown" loading="lazy">
-<div>
-
+{% <example img="/images/leadership-launch-lifting-our-eyes.webp" alt="Two stacked bars side by side, each in four colours with icons on the left, a compass, a gear, a wrench and weeds. The left bar, with a green tick above it, is mostly teal and blue. The right bar, with a magnifying glass above it, is mostly yellow and brown"> %}
 #### Lifting our eyes
 
 The four ways leaders spend their time:
@@ -146,19 +110,15 @@ The four ways leaders spend their time:
 - **Stuck in the weeds** (the weeds).
 
 The left bar shows the ideal division, the right bar the actual one.
-
-</div>
-</div>
+{% </example> %}
 
 ### After the workshops
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Document and share.** Turn the results into a living document on the team's knowledge platform.
 2. **Track actions.** Give each follow-up task an owner and a deadline.
 3. **Revisit.** Schedule quarterly reviews to update the agreements and the metrics.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

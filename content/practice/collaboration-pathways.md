@@ -36,24 +36,18 @@ Every participant, whether a person, a team, a department or an organisation, br
 
 The same idea works at two levels.
 
-<div class="practice-options">
-<div>
-<img src="/images/collaboration-pathways-team.webp" alt="A team drawn as a large circle. Five people, A to E, each have a small arrow pointing in their own direction. In the centre is the team objective, with a big orange arrow pointing out of the circle towards customer success" loading="lazy">
-
+{% <options> %}
+{% <option img="/images/collaboration-pathways-team.webp" alt="A team drawn as a large circle. Five people, A to E, each have a small arrow pointing in their own direction. In the centre is the team objective, with a big orange arrow pointing out of the circle towards customer success"> %}
 #### In a team
 
 Understanding the aspirations, goals, concerns and measurable objectives of every team member lets you build lasting relationships, and work together on joint objectives dedicated to customer success.
-
-</div>
-<div>
-<img src="/images/collaboration-pathways-ecosystem.webp" alt="An ecosystem drawn as a large circle containing three participants. Each participant has its own cycle of activities around it and its own blue arrow pointing in a different direction. A big orange arrow points out of the circle towards ecosystem success" loading="lazy">
-
+{% </option> %}
+{% <option img="/images/collaboration-pathways-ecosystem.webp" alt="An ecosystem drawn as a large circle containing three participants. Each participant has its own cycle of activities around it and its own blue arrow pointing in a different direction. A big orange arrow points out of the circle towards ecosystem success"> %}
 #### In an ecosystem
 
 When several organisations work together, each has its own cycle of strategy, plans and governance. Understanding the aspirations, goals, concerns and measurable objectives at every level lets you form lasting partnerships, and work together on joint objectives dedicated to the success of the whole ecosystem.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 - **Trust through transparency.** When everyone knows what drives the others, there are fewer hidden agendas and fewer surprises.
 - **Goals that fit together.** Individual goals become input for joint goals, instead of competing with them.
@@ -63,36 +57,20 @@ When several organisations work together, each has its own cycle of strategy, pl
 
 Once you have the people together, in a room or online, getting started is a two-step process, followed by regular revisits.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/collaboration-pathways-contract.webp" alt="" loading="lazy">
-<p class="practice-stage__label">0 · Social contract</p>
-
+{% <stages> %}
+{% <stage img="/images/collaboration-pathways-contract.webp" label="0 · Social contract"> %}
 Agree how you want to work together.
-
-</div>
-<div class="practice-stage">
-<img src="/images/collaboration-pathways-foundation.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Foundation</p>
-
+{% </stage> %}
+{% <stage img="/images/collaboration-pathways-foundation.webp" label="1 · Foundation"> %}
 Share each party's motivation, aspiration, goals and concerns.
-
-</div>
-<div class="practice-stage">
-<img src="/images/collaboration-pathways-vision.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Joint vision</p>
-
+{% </stage> %}
+{% <stage img="/images/collaboration-pathways-vision.webp" label="2 · Joint vision"> %}
 Agree on vision, outcomes and objectives.
-
-</div>
-<div class="practice-stage">
-<img src="/images/collaboration-pathways-revisit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Revisit</p>
-
+{% </stage> %}
+{% <stage img="/images/collaboration-pathways-revisit.webp" label="3 · Revisit"> %}
 Put governance in place, and iterate.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Before you start: a social contract
 
@@ -100,19 +78,13 @@ A [social contract](/practice/social-contract/) is a great starting point: agree
 
 ### Step 1: build a foundation based on trust
 
-<div class="practice-example practice-example--wide">
-<img src="/images/collaboration-pathways-step-1.webp" alt="The step 1 canvas: a grid with a column for each of Party A, B and C, and four rows. Motivation: why do I want to work together, and with this customer? Incentives drive behaviour! Aspiration: what does MY dream with this customer look like? Goals: what are MY measurable outcomes? Make them SMART. Concerns: what concerns do I have about achieving this success, towards the customer and the other parties? The Goals row is outlined, with an arrow to Joint goals" loading="lazy">
-<div>
-
+{% <example img="/images/collaboration-pathways-step-1.webp" alt="The step 1 canvas: a grid with a column for each of Party A, B and C, and four rows. Motivation: why do I want to work together, and with this customer? Incentives drive behaviour! Aspiration: what does MY dream with this customer look like? Goals: what are MY measurable outcomes? Make them SMART. Concerns: what concerns do I have about achieving this success, towards the customer and the other parties? The Goals row is outlined, with an arrow to Joint goals" wide={true}> %}
 #### Motivation, aspiration, goals and concerns
 
 Understanding the motivation, aspiration, goals and concerns of all parties lets you build relationships based on trust and transparency.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Think on your own first.** Give each person, team, department or organisation a few minutes, separately, to write down their own version of the four elements:
    - **Motivation:** why do I want to work together, and with this customer? Incentives drive behaviour!
    - **Aspiration:** what does *my* dream with this customer look like?
@@ -120,29 +92,21 @@ Understanding the motivation, aspiration, goals and concerns of all parties lets
    - **Concerns:** what concerns do I have about achieving this success, both towards the customer and towards the other parties?
 2. **Share and discuss.** Go through the elements one by one, and share each party's answers with the others.
 3. **Distil joint goals.** With what you learned, look for the goals the parties have in common. They are the input for step 2.
-
-</div>
+{% </steps> %}
 
 ### Step 2: set a joint vision and goals
 
-<div class="practice-example practice-example--wide">
-<img src="/images/collaboration-pathways-step-2.webp" alt="The step 2 canvas, for Party A, B and C together. Three rows: Vision: what is our joint vision for our customer? Desired outcomes: what does success look like for our team, the ecosystem? Measurable objectives: the goal for the team, in the context of the target customer; our SMART measurable objectives. An arrow leads from the measurable objectives to a box: agree on governance, with iterations, communication, meetings and tracking progress" loading="lazy">
-<div>
-
+{% <example img="/images/collaboration-pathways-step-2.webp" alt="The step 2 canvas, for Party A, B and C together. Three rows: Vision: what is our joint vision for our customer? Desired outcomes: what does success look like for our team, the ecosystem? Measurable objectives: the goal for the team, in the context of the target customer; our SMART measurable objectives. An arrow leads from the measurable objectives to a box: agree on governance, with iterations, communication, meetings and tracking progress" wide={true}> %}
 #### Vision, outcomes and objectives
 
 Building on the new foundation of trust and insight, the parties reach consensus at the "team level": the collaboration of all parties together.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Step back, and draw up your joint vision** for your common customer.
 2. **Describe the desired outcomes:** what does success look like for the team, or the ecosystem?
 3. **Agree on measurable objectives:** the SMART goals for the team, in the context of the target customer.
-
-</div>
+{% </steps> %}
 
 You will most likely not be able to map every goal to a joint goal. That's absolutely fine: knowing where goals differ is part of the shared understanding.
 
@@ -152,16 +116,11 @@ This isn't a one-time exercise, so put some governance in place. Agree how often
 
 The further you get, the more official things may become, up to the point where you want to discuss terms and conditions. Remember that this should not be a negotiation, but a problem-solving exercise with the outcome for the ecosystem in mind.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/collaboration-pathways-board.webp" alt="An example board in three areas. 1, Social contract: how we want to work together, including what we value, with sticky notes such as be open about incentives, assume good intent, decide together not by size, no surprises and customer first. 2, Foundation based on trust: rows for motivation, aspiration, goals and concerns, with a note for Party A and Party B in each, and an arrow from goals to common goals. 3, Set joint vision and goals: vision, desired outcomes and measurable objectives in a chain, a note saying plan to come to a plan, and multiple iterations" loading="lazy">
-<div>
-
+{% <example img="/images/collaboration-pathways-board.webp" alt="An example board in three areas. 1, Social contract: how we want to work together, including what we value, with sticky notes such as be open about incentives, assume good intent, decide together not by size, no surprises and customer first. 2, Foundation based on trust: rows for motivation, aspiration, goals and concerns, with a note for Party A and Party B in each, and an arrow from goals to common goals. 3, Set joint vision and goals: vision, desired outcomes and measurable objectives in a chain, a note saying plan to come to a plan, and multiple iterations" wide={true}> %}
 #### A board for the whole session
 
 An example of how the session could be laid out on a whiteboard or an online board such as Miro: the social contract at the top, the foundation on the left, and the joint vision and goals on the right.
-
-</div>
-</div>
+{% </example> %}
 
 ### Combine it with
 

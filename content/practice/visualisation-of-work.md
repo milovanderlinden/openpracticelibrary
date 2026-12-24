@@ -55,10 +55,7 @@ When important information is always visible, people work faster and more accura
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/visualisation-of-work-team-space-photo.webp" alt="A photo of a team space with a large screen showing a grid of build results, black boards and walls covered in coloured sticky notes, and bunting hanging from the ceiling" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/visualisation-of-work-team-space-photo.webp" alt="A photo of a team space with a large screen showing a grid of build results, black boards and walls covered in coloured sticky notes, and bunting hanging from the ceiling"> %}
 ### A team space
 
 The team space in this photo shows a build monitor on a large screen, walls of sticky notes for the backlog and the work in progress, and whiteboards for other artefacts.
@@ -68,63 +65,38 @@ You need:
 - a facilitator, such as a Scrum Master, to drive transparent ways of working
 - the whole team that delivers the work being visualised
 - interested stakeholders who use the information and give feedback on it
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/visualisation-of-work-line-of-sight.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Line of sight</p>
-
+{% <stages> %}
+{% <stage img="/images/visualisation-of-work-line-of-sight.webp" label="Line of sight"> %}
 Put it where the right people see it
-
-</div>
-<div class="practice-stage">
-<img src="/images/visualisation-of-work-colour-code.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Colour code</p>
-
+{% </stage> %}
+{% <stage img="/images/visualisation-of-work-colour-code.webp" label="Colour code"> %}
 Use the same colours across radiators
-
-</div>
-<div class="practice-stage">
-<img src="/images/visualisation-of-work-introduce.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Introduce it</p>
-
+{% </stage> %}
+{% <stage img="/images/visualisation-of-work-introduce.webp" label="Introduce it"> %}
 Show people how to use and update it
-
-</div>
-<div class="practice-stage">
-<img src="/images/visualisation-of-work-keep-current.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Keep it current</p>
-
+{% </stage> %}
+{% <stage img="/images/visualisation-of-work-keep-current.webp" label="Keep it current"> %}
 Inspect and update it all the time
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose the position.** Think about where each information radiator goes, and who will have it in their line of sight.
 2. **Agree on colours.** Use colour coding consistently across radiators, for example the same colour sticky notes for features.
 3. **Make it good.** Take enough time to make radiators of high quality that inspire people and draw their interest. Producing one usually takes 5 to 10 minutes.
 4. **Introduce it.** Show each radiator to everyone who will add to it or use it.
 5. **Keep it current.** Encourage people to inspect and update the information all the time. The facilitator keeps people using it and giving feedback.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/visualisation-of-work-walking-the-walls.webp" alt="A drawn team wall with a board of sticky notes, a monitor with a grid of green squares and one red square, a burndown chart and a row of sticky notes, with two people in front of it and a speech bubble between them" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/visualisation-of-work-walking-the-walls.webp" alt="A drawn team wall with a board of sticky notes, a monitor with a grid of green squares and one red square, a burndown chart and a row of sticky notes, with two people in front of it and a speech bubble between them"> %}
 ### Walking the walls
 
 Invite stakeholders to walk the walls with you instead of sending them a status report. Every artefact on the wall is a reason to start a conversation, and the questions people ask show you what is missing or unclear.
 
 For a remote team, use a shared online whiteboard or large shared screens for the same purpose.
-
-</div>
-</div>
+{% </example> %}
 
 ### Materials
 

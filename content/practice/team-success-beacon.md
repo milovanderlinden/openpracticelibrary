@@ -54,10 +54,7 @@ There are many ways to use the practice:
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/team-success-beacon-canvas.webp" alt="A canvas with a red, yellow and green mood target full of dots on the left; on the right a two-headed arrow above two questions answered with coloured star stickers, and below a dark bar a row of sticky notes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-success-beacon-canvas.webp" alt="A canvas with a red, yellow and green mood target full of dots on the left; on the right a two-headed arrow above two questions answered with coloured star stickers, and below a dark bar a row of sticky notes"> %}
 ### The canvas
 
 Pick a couple of practices for your canvas, on a wall or in a virtual tool. For example:
@@ -66,49 +63,29 @@ Pick a couple of practices for your canvas, on a wall or in a virtual tool. For 
 - open questions that spark conversation, or a [parking lot](/practice/parking-lot-car-park/) for open topics
 - a sticker survey, where people place a sticker on a scale from no to yes for each question
 - metrics or other information radiators, with room for the team's observations
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/team-success-beacon-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages> %}
+{% <stage img="/images/team-success-beacon-prepare.webp" label="Prepare"> %}
 Questions and metrics
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-success-beacon-silent.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Collaborate</p>
-
+{% </stage> %}
+{% <stage img="/images/team-success-beacon-silent.webp" label="Collaborate"> %}
 10 minutes in silence
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-success-beacon-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Discuss</p>
-
+{% </stage> %}
+{% <stage img="/images/team-success-beacon-discuss.webp" label="Discuss"> %}
 20 minutes together
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-success-beacon-actions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Act</p>
-
+{% </stage> %}
+{% <stage img="/images/team-success-beacon-actions.webp" label="Act"> %}
 Note actions
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare the canvas.** As a facilitator, prepare all questions and metrics in advance. Think about where the team could improve, and write prompts that guide the team to discover it.
 2. **Collaborate in silence.** Set a timer for about 10 minutes, in which team members fill in the canvas silently.
 3. **Discuss.** Take about 20 minutes for a facilitated discussion. Look at the overall team sentiment, and invite people to talk about their own. Walk through the answers to the questions and the survey together. Let the conversation flow: you never know what may come up.
 4. **Capture actions.** Note possible actions and experiments to try. When a bigger topic comes up, decide together whether to move it to the parking lot for later.
-
-</div>
+{% </steps> %}
 
 ### Tips
 

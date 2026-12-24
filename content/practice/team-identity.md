@@ -52,61 +52,32 @@ A strong team identity helps turn a group of individuals into a high-performing 
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/team-identity-ingredients.webp" alt="Six circles, each with a symbol: a team flag with a star, a shirt with the same star, a target, a heart, three team members in matching shirts, and a document with a green tick" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-identity-ingredients.webp" alt="Six circles, each with a symbol: a team flag with a star, a shirt with the same star, a target, a heart, three team members in matching shirts, and a document with a green tick"> %}
 ### Building blocks
 
 There is no single recipe. A team chooses the building blocks that fit its people and its culture, and makes them its own. The team itself should create them, so that they mean something to everyone.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/team-identity-name.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Name and logo</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/team-identity-name.webp" label="Name and logo"> %}
 Something to rally around
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-identity-rituals.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Rituals</p>
-
+{% </stage> %}
+{% <stage img="/images/team-identity-rituals.webp" label="Rituals"> %}
 Celebrate together
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-identity-swag.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Team swag</p>
-
+{% </stage> %}
+{% <stage img="/images/team-identity-swag.webp" label="Team swag"> %}
 Wear it with pride
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-identity-space.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Team space</p>
-
+{% </stage> %}
+{% <stage img="/images/team-identity-space.webp" label="Team space"> %}
 A place of your own
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-identity-mission.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Mission</p>
-
+{% </stage> %}
+{% <stage img="/images/team-identity-mission.webp" label="Mission"> %}
 A common purpose
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-identity-contract.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Social contract</p>
-
+{% </stage> %}
+{% <stage img="/images/team-identity-contract.webp" label="Social contract"> %}
 How we work together
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 - **Team name.** Choose a name together that the team recognises itself in.
 - **Team logo.** Design a logo or emblem for the team.

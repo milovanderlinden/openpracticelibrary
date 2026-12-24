@@ -33,18 +33,13 @@ extra:
 
 Human-in-the-Loop (HITL) is a design pattern in which people stay actively involved in the decisions of an automated or AI-driven system. Instead of handing full control to a machine, a person reviews, approves or corrects the system's output before it takes effect.
 
-<div class="practice-example">
-<img src="/images/human-in-the-loop-models.webp" alt="Three cards, each with a green loop and a chip. In the first, a person in an orange circle sits in the loop, with a green tick. In the second, a person stands outside the loop, with an orange eye. In the third, a person with an orange flag stands above the loop, which is inside a dashed orange frame" loading="lazy">
-<div>
-
+{% <example img="/images/human-in-the-loop-models.webp" alt="Three cards, each with a green loop and a chip. In the first, a person in an orange circle sits in the loop, with a green tick. In the second, a person stands outside the loop, with an orange eye. In the third, a person with an orange flag stands above the loop, which is inside a dashed orange frame"> %}
 #### Three levels of oversight
 
 - **Human-in-the-Loop (HITL):** a person approves or rejects every decision the system makes. Best for high-risk tasks with serious consequences, such as medical diagnoses, legal judgements or financial approvals.
 - **Human-on-the-Loop (HOTL):** the system runs on its own, but a person monitors it (the eye) and can step in when needed. Suitable for moderate-risk tasks where speed matters but oversight is still needed.
 - **Human-in-Command (HIC):** a person sets the goals, constraints and boundaries (the frame) for the system, and can override it or shut it down at any time. Fits the governance of AI systems at a strategic or organisational level.
-
-</div>
-</div>
+{% </example> %}
 
 Which model fits depends on the risk of the task, the maturity of the AI system and the consequences of a wrong decision.
 
@@ -59,55 +54,28 @@ Which model fits depends on the risk of the task, the maturity of the AI system 
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/human-in-the-loop-classify.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Classify by risk</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/human-in-the-loop-classify.webp" label="1. Classify by risk"> %}
 Sort workflows into risk tiers.
-
-</div>
-<div class="practice-stage">
-<img src="/images/human-in-the-loop-gates.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Define review gates</p>
-
+{% </stage> %}
+{% <stage img="/images/human-in-the-loop-gates.webp" label="2. Define review gates"> %}
 Where must a person decide?
-
-</div>
-<div class="practice-stage">
-<img src="/images/human-in-the-loop-roles.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Give reviewers authority</p>
-
+{% </stage> %}
+{% <stage img="/images/human-in-the-loop-roles.webp" label="3. Give reviewers authority"> %}
 And the time to use it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/human-in-the-loop-precedent.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Build on precedent</p>
-
+{% </stage> %}
+{% <stage img="/images/human-in-the-loop-precedent.webp" label="4. Build on precedent"> %}
 Record decisions to scale review.
-
-</div>
-<div class="practice-stage">
-<img src="/images/human-in-the-loop-feedback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Create feedback loops</p>
-
+{% </stage> %}
+{% <stage img="/images/human-in-the-loop-feedback.webp" label="5. Create feedback loops"> %}
 Corrections improve the system.
-
-</div>
-<div class="practice-stage">
-<img src="/images/human-in-the-loop-monitor.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Monitor and adapt</p>
-
+{% </stage> %}
+{% <stage img="/images/human-in-the-loop-monitor.webp" label="6. Monitor and adapt"> %}
 A living process.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/human-in-the-loop-risk.webp" alt="Three rows. A high red bar chart leads to a loop with a person inside it. A medium yellow bar chart leads to a loop with a person and an eye beside it. A low green bar chart leads to a loop with a magnifying glass beside it" loading="lazy">
-<div>
-
+{% <example img="/images/human-in-the-loop-risk.webp" alt="Three rows. A high red bar chart leads to a loop with a person inside it. A medium yellow bar chart leads to a loop with a person and an eye beside it. A low green bar chart leads to a loop with a magnifying glass beside it"> %}
 #### Match oversight to risk
 
 Map your AI-assisted workflows into risk tiers:
@@ -115,12 +83,9 @@ Map your AI-assisted workflows into risk tiers:
 - **High risk** (safety, finances, legal standing or individual rights): Human-in-the-Loop.
 - **Moderate risk:** Human-on-the-Loop.
 - **Low risk,** with well-understood ways of failing: the system can run on its own, with regular audits (the magnifying glass).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Classify workflows by risk.** Sort your AI-assisted workflows by how much harm an error can do, and match the level of human oversight to that risk. See "Match oversight to risk" above.
 
 2. **Define review gates.** For each workflow, decide exactly where a person must review, approve or reject the AI output before it moves on. Make these gates explicit in your process documentation and tooling, so nobody can skip them.
@@ -134,8 +99,7 @@ Map your AI-assisted workflows into risk tiers:
 5. **Create feedback loops.** Give reviewers a way to report errors and patterns to the team that maintains the AI system. Track which types of errors occur, how often, and whether they decrease. Use this data to retrain models and refine prompts. Over time, these feedback loops grow into structured [Evals](/practice/evals/): systematic evaluations that measure the quality of AI output against criteria set by people, and show whether the system really gets better.
 
 6. **Monitor and adapt.** Review your oversight model regularly. As the AI system matures and error rates change, you may be able to move some workflows from HITL to HOTL. If new kinds of failure appear, you may need to tighten oversight. The goal is a living process, not a one-time setup.
-
-</div>
+{% </steps> %}
 
 ### Anti-patterns to avoid
 

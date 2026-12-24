@@ -57,64 +57,37 @@ Showcases often happen at the end of an iteration, where they are known as a Spr
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/showcase-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/showcase-prepare.webp" label="Prepare"> %}
 Agenda, roles and timebox.
-
-</div>
-<div class="practice-stage">
-<img src="/images/showcase-demo.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Demonstrate</p>
-
+{% </stage> %}
+{% <stage img="/images/showcase-demo.webp" label="Demonstrate"> %}
 The latest increment.
-
-</div>
-<div class="practice-stage">
-<img src="/images/showcase-try.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Let them try</p>
-
+{% </stage> %}
+{% <stage img="/images/showcase-try.webp" label="Let them try"> %}
 Hands on, not scripted.
-
-</div>
-<div class="practice-stage">
-<img src="/images/showcase-feedback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Collect feedback</p>
-
+{% </stage> %}
+{% <stage img="/images/showcase-feedback.webp" label="Collect feedback"> %}
 Positive and negative.
-
-</div>
-<div class="practice-stage">
-<img src="/images/showcase-adapt.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Adapt</p>
-
+{% </stage> %}
+{% <stage img="/images/showcase-adapt.webp" label="Adapt"> %}
 Feed it into the backlog.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare.** Agree on the agenda and who demonstrates what, and timebox the presentation.
 2. **Demonstrate** the new features in the latest increment, and summarize the other work done.
 3. **Let people try it.** Where you can, don't script the showcase: let stakeholders and end users play with the product themselves. The more interactive, the more real feedback you collect.
 4. **Collect feedback.** Make it a comfortable, open space where people speak freely. Ask for negative feedback as well as positive: it's the only way to be sure you're building the right thing. Leave enough time for questions.
 5. **Adapt.** Bring the feedback to the product owner, and update the [backlog](/practice/backlog-refinement/) and priorities.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/showcase-room-photo.webp" alt="Photo of a showcase in a meeting room: a presenter stands next to a large screen while a group of people, some seated and some standing, watch and listen" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/showcase-room-photo.webp" alt="Photo of a showcase in a meeting room: a presenter stands next to a large screen while a group of people, some seated and some standing, watch and listen"> %}
 ### A showcase in the room
 
 A team presents to a room full of stakeholders. Everyone can see the screen, and there is space for people to ask questions and join the conversation.
-
-</div>
-</div>
+{% </example> %}
 
 ### Remote showcases
 

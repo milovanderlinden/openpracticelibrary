@@ -53,18 +53,13 @@ During a Design Sprint you:
 - **prototype** your solution and bring it to life;
 - **test the prototype** with people who would use it.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/design-sprint-phases.webp" alt="Five arrow-shaped panels in a row, one per phase: a map, a sketch with a marker, three options with a tick on one, a hammer, and a person with a speech bubble" loading="lazy">
-<div>
-
+{% <example img="/images/design-sprint-phases.webp" alt="Five arrow-shaped panels in a row, one per phase: a map, a sketch with a marker, three options with a tick on one, a hammer, and a person with a speech bubble" wide={true}> %}
 #### Five phases, one week
 
 The [GV Design Sprint](https://www.gv.com/sprint/) has five phases: **map** the problem and pick a target, **sketch** competing solutions, **decide** on the best one and turn it into a storyboard, build a realistic **prototype**, and **test** it with real users. The [Google Design Sprint Kit](https://designsprintkit.withgoogle.com/) uses six phases: understand, define, sketch, decide, prototype and validate.
 
 <p class="practice-credit">Based on the five phases of the GV Design Sprint</p>
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -81,79 +76,47 @@ To find out whether your value proposition holds up, also consider a [Research S
 
 There are many variations of the format by now: the [GV Design Sprint](https://www.gv.com/sprint/), the [Google Design Sprint](https://designsprintkit.withgoogle.com/introduction/overview), the [Design Sprint 2.0](https://web.archive.org/web/20191217212730/https://www.invisionapp.com/inside-design/design-sprint-2/) and the [Enterprise Design Sprint](https://web.archive.org/web/20191219075613/https://www.invisionapp.com/inside-design/enterprise-design-sprints/). Try different variations, and judge which one works in which context. Below is a sample agenda.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/design-sprint-monday.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Monday · Understand and sketch</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/design-sprint-monday.webp" label="Monday · Understand and sketch"> %}
 Map the problem and sketch ideas.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-sprint-tuesday.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Tuesday · Decide</p>
-
+{% </stage> %}
+{% <stage img="/images/design-sprint-tuesday.webp" label="Tuesday · Decide"> %}
 Vote, and make a storyboard.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-sprint-wednesday.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Wednesday · Prototype</p>
-
+{% </stage> %}
+{% <stage img="/images/design-sprint-wednesday.webp" label="Wednesday · Prototype"> %}
 Build something realistic to test.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-sprint-thursday.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Thursday · Test</p>
-
+{% </stage> %}
+{% <stage img="/images/design-sprint-thursday.webp" label="Thursday · Test"> %}
 Watch real users try it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-sprint-friday.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Friday · Showcase</p>
-
+{% </stage> %}
+{% <stage img="/images/design-sprint-friday.webp" label="Friday · Showcase"> %}
 Share the process and findings.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Monday: understand and sketch.** Introduction, [How Might We](/practice/hmw/) questions, the long-term goal and the sprint questions. Make a map of the problem, and look at existing solutions in lightning demos. Take notes, then sketch ideas, for example with [Crazy 8s](/practice/crazy-8s/), and develop them into concepts. Start recruiting users for the test.
 2. **Tuesday: decide.** Choose a solution, with a [vote](/practice/dot-voting/) and a final say for the decider. Design a storyboard of the prototype and walk through it together. Keep recruiting users.
 3. **Wednesday: prototype.** Build the prototype, prepare the user tests, and set up the interview room.
 4. **Thursday: test.** Test the prototype with end users, for example as a [usability test](/practice/usability-testing/). Analyse the results and prepare the findings.
 5. **Friday: showcase.** Demonstrate the process and the findings in a [showcase](/practice/showcase/).
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/img_20181219_140828.webp" alt="Photo: two people at a desk during a design sprint. One works on a clickable prototype of a mobile banking app on a large screen; the other watches. A second screen shows the design tool" loading="lazy">
-<div>
-
+{% <example img="/images/img_20181219_140828.webp" alt="Photo: two people at a desk during a design sprint. One works on a clickable prototype of a mobile banking app on a large screen; the other watches. A second screen shows the design tool"> %}
 #### Prototype day
 
 The prototype only has to be real enough for users to react to it. A clickable mock-up in a design tool, like this one, is often enough: no code needed.
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips for remote working
 
-<div class="practice-example practice-example--wide">
-<img src="/images/design-sprint-remote.webp" alt="A video call. On the left, a shared whiteboard with six sticky notes, each starting with a short heading; on the right, six people in their own windows" loading="lazy">
-<div>
-
+{% <example img="/images/design-sprint-remote.webp" alt="A video call. On the left, a shared whiteboard with six sticky notes, each starting with a short heading; on the right, six people in their own windows" wide={true}> %}
 #### A remote sprint
 
 A Design Sprint also works remotely, on a video call with a shared online whiteboard. Spread the sprint over shorter days, prepare the board and templates in advance, and give people time away from the screen to sketch on paper. In the drawing, the team collects How Might We notes together.
 
 <p class="practice-credit">Based on an illustration by RHo (WMF), <a href="https://commons.wikimedia.org/wiki/File:Virtual_design_sprint_at_Wikimedia_Foundation_illustration.png">Wikimedia Commons</a>, CC BY-SA 4.0</p>
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

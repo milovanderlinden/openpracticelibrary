@@ -29,88 +29,55 @@ Disagree and Commit is an approach that helps a team move from thinking to doing
 
 It doesn't hide disagreement, and it doesn't dismiss anyone's opinion. It recognises when it's time to get past your own conviction, and to work with the others instead of against them. That takes some maturity: separating your identity from your ideas, and supporting others even when you don't share their point of view.
 
-<div class="practice-example">
-<img src="/images/img_5175.webp" alt="Photo: a yellow sticky note with the word DISAGREE, torn in two: the piece with DIS lies apart from the piece with AGREE, which is underlined twice" loading="lazy">
-<div>
-
+{% <example img="/images/img_5175.webp" alt="Photo: a yellow sticky note with the word DISAGREE, torn in two: the piece with DIS lies apart from the piece with AGREE, which is underlined twice"> %}
 #### Tear off the "dis"
 
 You don't have to agree to commit. What matters is that the team can act together.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
 A common problem for teams and organisations is *analysis paralysis*: being unable to move from thinking about a problem to acting on it. Solving complex problems needs both collaboration and an experimental approach. Teams disagree and commit to lower the barrier between thinking about and designing an experiment, and committing to run it.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/disagree-and-commit-commitment.webp" alt="Two scenes. Left: one person with a megaphone talks at three grey people who lean away, and a small grey arrow goes nowhere much. Right: four people, each with their own view in a speech bubble (a tick, a cross, a question mark and a tick), stand above one big green arrow that leads to a green flag" loading="lazy">
-<div>
-
+{% <example img="/images/disagree-and-commit-commitment.webp" alt="Two scenes. Left: one person with a megaphone talks at three grey people who lean away, and a small grey arrow goes nowhere much. Right: four people, each with their own view in a speech bubble (a tick, a cross, a question mark and a tick), stand above one big green arrow that leads to a green flag" wide={true}> %}
 #### Commitment, not compliance
 
 A common misconception is that collaboration eventually needs consensus. It doesn't, and consensus can come at a high cost to the team. When a team disagrees, consensus is often reached by pressure: people try to be compelling rather than curious, ask leading questions, suppress dissent and push for agreement. The result is *compliance*, not commitment.
 
 Commitment is an intrinsic motivator. People who are committed speed up the outcome, because they care about it: they're engaged and have a purpose. That's the behaviour you see in high-performing teams. Compliance usually gets the bare minimum and little engagement.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/disagree-and-commit-choice.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Give everyone a choice</p>
-
+{% <stages> %}
+{% <stage img="/images/disagree-and-commit-choice.webp" label="1 · Give everyone a choice"> %}
 Everyone has a decision to make.
-
-</div>
-<div class="practice-stage">
-<img src="/images/disagree-and-commit-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Agree a review point</p>
-
+{% </stage> %}
+{% <stage img="/images/disagree-and-commit-review.webp" label="2 · Agree a review point"> %}
 And the evidence you'll look for.
-
-</div>
-<div class="practice-stage">
-<img src="/images/disagree-and-commit-short.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Keep it short</p>
-
+{% </stage> %}
+{% <stage img="/images/disagree-and-commit-short.webp" label="3 · Keep it short"> %}
 Break big problems into small ones.
-
-</div>
-<div class="practice-stage">
-<img src="/images/disagree-and-commit-adapt.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Review and adapt</p>
-
+{% </stage> %}
+{% <stage img="/images/disagree-and-commit-adapt.webp" label="4 · Review and adapt"> %}
 Change course on evidence.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Give everybody in the team a choice:** a decision they can make. This is where characteristics of an [open organisation](https://opensource.com/open-organization/resources/open-org-definition), such as collaboration and inclusivity, come into play.
 2. **Agree a review point for every hypothesis.** For each hypothesis from the Options part of the [Mobius loop](https://mobiusloop.com/), agree when you'll review it, which tests you'll run, and which evidence you're looking for to decide how to continue at that point. [Design of Experiments](/practice/design-of-experiments/) helps here.
 3. **Keep the periods of delivery short.** How short depends on the outcome you want, but it's worth the effort to break a big problem down into a series of smaller ones. The team sees the way forward, it can correct course more often, and any disagreement lasts only a short time.
 4. **Review, and adapt on evidence.** At the review point, inspect the results, evaluate them and adapt the approach, based on evidence rather than supposition.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/disagree-and-commit-review-points.webp" alt="Two timelines. Top: one long grey block of work with a single review point, a grey diamond, at the very end; a dotted red line of disagreement runs along the whole block. Bottom: four short blue blocks, each followed by a yellow diamond review point; the dotted red line of disagreement only runs over the first short block" loading="lazy">
-<div>
-
+{% <example img="/images/disagree-and-commit-review-points.webp" alt="Two timelines. Top: one long grey block of work with a single review point, a grey diamond, at the very end; a dotted red line of disagreement runs along the whole block. Bottom: four short blue blocks, each followed by a yellow diamond review point; the dotted red line of disagreement only runs over the first short block" wide={true}> %}
 #### Why short loops make it easier to commit
 
 One of the drivers of analysis paralysis is the fear that once the team agrees to act, nothing can change until the work is done, even when it's clear the course won't lead to the outcome. For teams that work in waterfall and focus on output, that fear is real. A culture of experimentation, and a product development approach like the Mobius loop, breaks that cycle: the team commits to action and focuses on the outcome.
 
 People who disagree with the chosen hypothesis can still commit to it, because they know it won't be long before there's a chance to inspect, evaluate and adapt. The red dotted line in the drawing, the disagreement, ends at the first review point.
-
-</div>
-</div>
+{% </example> %}
 
 Build these characteristics into your approach, and you'll no longer be afraid to disagree and commit: it will keep driving purpose, passion and commitment within the team.
 

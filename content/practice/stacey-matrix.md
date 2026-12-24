@@ -47,83 +47,50 @@ Put certainty on one axis and agreement on the other, and you get zones that eac
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/stacey-matrix-plotted.webp" alt="A drawn matrix with certainty on the horizontal axis and agreement on the vertical axis; curved bands grow out from the bottom-left corner: yellow with a checklist, green with a gear, a large blue zone with a lab flask, and a purple top-right corner with an exclamation mark; five red dots mark decisions in different zones" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/stacey-matrix-plotted.webp" alt="A drawn matrix with certainty on the horizontal axis and agreement on the vertical axis; curved bands grow out from the bottom-left corner: yellow with a checklist, green with a gear, a large blue zone with a lab flask, and a purple top-right corner with an exclamation mark; five red dots mark decisions in different zones"> %}
 ### The zones
 
 - **Simple** (yellow, close to both): rational decision-making. Use past experience, plans and best practice.
 - **Complicated** (green): close to certainty but far from agreement calls for *political* decision-making: negotiate and build coalitions. Close to agreement but far from certainty calls for *judgemental* decision-making: a shared vision guides the way, not a fixed plan.
 - **Complex** (blue): neither plans nor negotiation work well. Experiment, innovate and learn through trial and error.
 - **Chaotic** (purple, far from both): act quickly to bring back some stability before anything else.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/stacey-matrix-define.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Define</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/stacey-matrix-define.webp" label="Define"> %}
 The decision
-
-</div>
-<div class="practice-stage">
-<img src="/images/stacey-matrix-certainty.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Certainty</p>
-
+{% </stage> %}
+{% <stage img="/images/stacey-matrix-certainty.webp" label="Certainty"> %}
 How sure are we?
-
-</div>
-<div class="practice-stage">
-<img src="/images/stacey-matrix-agreement.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Agreement</p>
-
+{% </stage> %}
+{% <stage img="/images/stacey-matrix-agreement.webp" label="Agreement"> %}
 Do we agree?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define the decision.** Describe clearly the decision or change you need to make.
 2. **Assess certainty.** How sure are you about the outcome? Have you done something like this before, or is the future uncertain?
 3. **Assess agreement.** How much do the stakeholders agree? Is there a broad consensus, or do opinions differ strongly?
+{% </steps> %}
 
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/stacey-matrix-plot.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plot</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/stacey-matrix-plot.webp" label="Plot"> %}
 On the matrix
-
-</div>
-<div class="practice-stage">
-<img src="/images/stacey-matrix-approach.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Approach</p>
-
+{% </stage> %}
+{% <stage img="/images/stacey-matrix-approach.webp" label="Approach"> %}
 Choose a way
-
-</div>
-<div class="practice-stage">
-<img src="/images/stacey-matrix-monitor.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Monitor</p>
-
+{% </stage> %}
+{% <stage img="/images/stacey-matrix-monitor.webp" label="Monitor"> %}
 And adapt
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 3">
-
+{% <steps start={3}> %}
 4. **Plot it.** Place the decision on the matrix, based on your answers. Doing this together often starts a useful conversation, because people see the situation differently.
 5. **Choose an approach.** Pick the approach that fits the zone where the decision lands.
 6. **Monitor and adapt.** Carry out the approach and watch how well it works. Situations move between zones, so be ready to change your approach.
-
-</div>
+{% </steps> %}
 
 {{ <youtube id="rEJ3wkvKj6M" title="What is Stacey Matrix?" /> }}
 

@@ -72,39 +72,22 @@ You can map a service as it is today, as it could be soon (quick wins), and as i
 
 Before you start, know your primary users, and agree on the top user and business problems to solve. Focus each blueprint on **one** main process.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/service-blueprint-tape.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare the wall</p>
-
+{% <stages> %}
+{% <stage img="/images/service-blueprint-tape.webp" label="Prepare the wall"> %}
 A grid of tape for the lanes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-blueprint-theater.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Introduce it</p>
-
+{% </stage> %}
+{% <stage img="/images/service-blueprint-theater.webp" label="Introduce it"> %}
 Like a theatre play.
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-blueprint-slice.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Map step by step</p>
-
+{% </stage> %}
+{% <stage img="/images/service-blueprint-slice.webp" label="Map step by step"> %}
 One vertical slice at a time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-blueprint-poster.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Keep it visible</p>
-
+{% </stage> %}
+{% <stage img="/images/service-blueprint-poster.webp" label="Keep it visible"> %}
 And update it with research.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Book a space** with a large whiteboard or a flat wall. Ideally the blueprint can stay there for the whole project, because you will refer to it often.
 2. **Make the template.** Mark the lanes with painter's tape on a whiteboard, or use butcher paper and sticky notes on a wall: physical evidence, people, the line of interaction, front stage, the line of visibility, back stage, the line of internal interaction, and support. Leave extra height in the action lanes, especially for people, so you can add rows.
 3. **Introduce the blueprint** to the team: what it is, why it helps reach your goals, and how you will work. The theatre metaphor below helps.
@@ -116,41 +99,25 @@ And update it with research.
    - **Back stage:** think of what makes the front stage possible, such as databases or servers. Draw it like an information architecture diagram.
    - **Support:** think of help systems, chat, or third parties that help deliver the step.
 6. **Share the facilitation.** Let people take turns leading a step, so everyone works through at least one. If the group is less keen, one facilitator can lead the whole blueprint.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/service-blueprint-theater-sketch-photo.webp" alt="Photo of a hand-drawn sketch of a theatre: actors with props on the stage, the audience in front, a curtain marked as the line of visibility, work going on backstage, and support such as popcorn and tickets at the bottom" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/service-blueprint-theater-sketch-photo.webp" alt="Photo of a hand-drawn sketch of a theatre: actors with props on the stage, the audience in front, a curtain marked as the line of visibility, work going on backstage, and support such as popcorn and tickets at the bottom"> %}
 ### The theatre metaphor
 
 A blueprint can be hard to grasp at first. A simple story helps, told while you sketch it: on the stage, facing the audience, is the **front stage**. There, actors (the **people**) use props (the **physical evidence**) to act out scenes (the **steps**) in a play (the **process**). Behind the curtain (the **line of visibility**), a lot of work makes the play happen: the **back stage**. And partners keep the theatre running: the **support**.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/service-blueprint-anatomy.webp" alt="A drawn service blueprint with five horizontal lanes, each marked with an icon: a phone for physical evidence, a person for people, a screen for front stage, a database for back stage and a headset for support; white boxes in six columns are joined by vertical and horizontal lines, and a solid, a dashed and a dotted line separate the lower lanes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/service-blueprint-anatomy.webp" alt="A drawn service blueprint with five horizontal lanes, each marked with an icon: a phone for physical evidence, a person for people, a screen for front stage, a database for back stage and a headset for support; white boxes in six columns are joined by vertical and horizontal lines, and a solid, a dashed and a dotted line separate the lower lanes"> %}
 ### The lanes
 
 From top to bottom: physical evidence, people, front stage, back stage and support. The solid line is the line of interaction, the dashed line the line of visibility, and the dotted line the line of internal interaction. Each column is one step.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/service-blueprint-layers.webp" alt="A drawn service blueprint with an extra lane above it showing a red line that rises and falls for the user's emotions, with an exclamation mark at a low point for a pain point and a plus sign at a high point for an opportunity" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/service-blueprint-layers.webp" alt="A drawn service blueprint with an extra lane above it showing a red line that rises and falls for the user's emotions, with an exclamation mark at a low point for a pain point and a plus sign at a high point for an opportunity"> %}
 ### Extra layers
 
 An emotional journey on top shows how the user feels at each step. Marks for pain points, questions, critical moments and opportunities show where to focus.
-
-</div>
-</div>
+{% </example> %}
 
 ### Facilitation tips
 

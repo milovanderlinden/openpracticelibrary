@@ -51,46 +51,25 @@ Because it starts from what people already know, the team can begin designing an
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/proto-persona-list.webp" alt="" loading="lazy">
-<p class="practice-stage__label">List users</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/proto-persona-list.webp" label="List users"> %}
 One sticky note per user group.
-
-</div>
-<div class="practice-stage">
-<img src="/images/proto-persona-focus.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Focus</p>
-
+{% </stage> %}
+{% <stage img="/images/proto-persona-focus.webp" label="Focus"> %}
 Choose who to focus on.
-
-</div>
-<div class="practice-stage">
-<img src="/images/proto-persona-name.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Name</p>
-
+{% </stage> %}
+{% <stage img="/images/proto-persona-name.webp" label="Name"> %}
 Give them a name and a face.
-
-</div>
-<div class="practice-stage">
-<img src="/images/proto-persona-describe.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Describe</p>
-
+{% </stage> %}
+{% <stage img="/images/proto-persona-describe.webp" label="Describe"> %}
 Attributes, goals and obstacles.
-
-</div>
-<div class="practice-stage">
-<img src="/images/proto-persona-update.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Update</p>
-
+{% </stage> %}
+{% <stage img="/images/proto-persona-update.webp" label="Update"> %}
 Check it against research.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Work as a team.** Creating the proto-persona together builds a shared understanding of the users' needs, and helps everyone buy into it.
 2. **List the users.** Discuss the groups of users you have found, for example through user journey mapping, [Event Storming](/practice/event-storming/), talking to the customer support team, or other user research. Write each one on a sticky note.
 3. **Choose your focus.** Decide as a team which users you will focus on.
@@ -98,30 +77,19 @@ Check it against research.
 5. **Describe them.** Use a template or sticky notes to list each user's attributes, goals and obstacles, next to the user they describe.
 6. **Agree on the persona.** Put each user on the wall with their description. Discuss each one and their circumstances, and agree together whose problems you will try to solve.
 7. **Keep it up to date.** As you learn from research and tests, update the proto-persona.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/proto-persona-canvas.webp" alt="A drawn persona canvas split into four parts: a smiling face in the top left; blue sticky notes for attributes in the top right; pink notes for obstacles next to a brick wall in the bottom left; green notes for goals next to a flag in the bottom right" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/proto-persona-canvas.webp" alt="A drawn persona canvas split into four parts: a smiling face in the top left; blue sticky notes for attributes in the top right; pink notes for obstacles next to a brick wall in the bottom left; green notes for goals next to a flag in the bottom right"> %}
 ### A simple canvas
 
 A large sheet split into four parts works well: a drawing and name of the persona, their attributes (such as role, age or background), their goals, and the obstacles in their way.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/proto-persona-sarah-photo.webp" alt="Photo of a hand-drawn persona called Sarah on a large sheet, with sticky notes for her goals and for two other user groups: operators and customer service" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/proto-persona-sarah-photo.webp" alt="Photo of a hand-drawn persona called Sarah on a large sheet, with sticky notes for her goals and for two other user groups: operators and customer service"> %}
 ### On the wall
 
 A team's proto-persona, drawn by hand. The sticky notes around Sarah hold her goals, and a question about the other personas the team found, such as operators and customer service.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="rG-_N38Ho2Y" title="UX Personas vs Proto-Personas?" /> }}
 

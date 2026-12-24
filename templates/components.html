@@ -166,3 +166,101 @@
 {{ body }}
 </div>
 {% endcomponent value_grid %}
+
+{#- In practice content: the page's header image (extra.icon, extra.jumbotronAlt) with Markdown beside it.
+    {% <panel page> %} (or {% <panel page wide={true}> %} for a wider picture)
+    #### Heading
+    Text.
+    {% </panel> %} -#}
+{% component panel(page, wide=false) %}<div class="practice-example{% if wide %} practice-example--wide{% endif %}">
+<img src="{{ page.extra.icon }}" alt="{{ page.extra.jumbotronAlt }}" loading="lazy">
+<div>
+
+{{ body }}
+
+</div>
+</div>{% endcomponent panel %}
+
+{#- In practice content: a drawing of its own with Markdown beside it.
+    {% <example img="/images/x.webp" alt="…"> %} … {% </example> %}, wide={true} for a wider picture. -#}
+{% component example(img, alt, wide=false) %}<div class="practice-example{% if wide %} practice-example--wide{% endif %}">
+<img src="{{ img }}" alt="{{ alt }}" loading="lazy">
+<div>
+
+{{ body | safe }}
+
+</div>
+</div>{% endcomponent example %}
+
+{#- In practice content: a row of stages, count={3} or count={5} for those layouts.
+    {% <stages count={5}> %}
+    {% <stage img="/images/x.webp" label="Plan"> %}
+    One line.
+    {% </stage> %}
+    {% </stages> %}
+    A stage with only a label: {{ <stage img="/images/x.webp" label="Plan" /> }} -#}
+{% component stages(count=0) %}<div class="practice-stages{% if count == 3 %} practice-stages--three{% elif count == 5 %} practice-stages--five{% endif %}">
+{{ body | safe }}
+</div>{% endcomponent stages %}
+
+{% component stage(img, label, alt="") %}<div class="practice-stage">
+<img src="{{ img }}" alt="{{ alt }}" loading="lazy">
+<p class="practice-stage__label">{{ label }}</p>
+{% if body is defined and body %}
+{{ body | safe }}
+
+{% endif %}</div>{% endcomponent stage %}
+
+{#- In practice content: a numbered list drawn as steps with circles, grow={true} for the GROW letters,
+    start={3} when the list goes on from step 3. -#}
+{% component steps(grow=false, start=0) %}<div class="practice-steps{% if grow %} practice-steps--grow{% endif %}"{% if start %} style="--step-start: {{ start }}"{% endif %}>
+
+{{ body | safe }}
+
+</div>{% endcomponent steps %}
+
+{#- In practice content: the parts of a canvas or model, each with its drawing, name and place.
+    {% <elements> %}
+    {% <element img="/images/x.webp" title="Liked" position="What did the team like?"> %}
+    Text.
+    {% </element> %}
+    {% </elements> %}, centre={true} for the element in the middle. -#}
+{% component elements() %}<div class="practice-elements">
+{{ body | safe }}
+</div>{% endcomponent elements %}
+
+{% component element(img, title, position, alt="", centre=false) %}<div class="practice-element{% if centre %} practice-element--centre{% endif %}">
+<img src="{{ img }}" alt="{{ alt }}" loading="lazy">
+<div>
+
+#### {{ title }}
+
+<p class="practice-element__position">{{ position }}</p>
+
+{{ body | safe }}
+
+</div>
+</div>{% endcomponent element %}
+
+{#- In practice content: options or variations side by side, count={3} for three columns; an option may have a drawing.
+    {% <options> %}
+    {% <option> %}
+    #### An option
+    Text.
+    {% </option> %}
+    {% </options> %} -#}
+{% component options(count=0) %}<div class="practice-options{% if count == 3 %} practice-options--three{% endif %}">
+{{ body | safe }}
+</div>{% endcomponent options %}
+
+{% component option(img="", alt="") %}<div>
+{% if img %}<img src="{{ img }}" alt="{{ alt }}" loading="lazy">
+{% endif %}
+{{ body | safe }}
+
+</div>{% endcomponent option %}
+
+{#- In practice content: a grid of photos, each an <img> line. -#}
+{% component gallery() %}<div class="practice-gallery">
+{{ body | safe }}
+</div>{% endcomponent gallery %}

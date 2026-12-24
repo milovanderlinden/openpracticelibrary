@@ -53,43 +53,23 @@ P2P was developed by Henri Lipmanowicz and Keith McCandless, inspired by Dee Hoc
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/purpose-to-practice-purpose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Purpose</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/purpose-to-practice-purpose.webp" label="Purpose"> %}
 Why is the work important to you and to the wider community?
-
-</div>
-<div class="practice-stage">
-<img src="/images/purpose-to-practice-principles.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Principles</p>
-
+{% </stage> %}
+{% <stage img="/images/purpose-to-practice-principles.webp" label="Principles"> %}
 What rules must we follow to achieve our purpose?
-
-</div>
-<div class="practice-stage">
-<img src="/images/purpose-to-practice-participants.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Participants</p>
-
+{% </stage> %}
+{% <stage img="/images/purpose-to-practice-participants.webp" label="Participants"> %}
 Who can contribute and must be included?
-
-</div>
-<div class="practice-stage">
-<img src="/images/purpose-to-practice-structure.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Structure</p>
-
+{% </stage> %}
+{% <stage img="/images/purpose-to-practice-structure.webp" label="Structure"> %}
 How do we organize and share control?
-
-</div>
-<div class="practice-stage">
-<img src="/images/purpose-to-practice-practices.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Practices</p>
-
+{% </stage> %}
+{% <stage img="/images/purpose-to-practice-practices.webp" label="Practices"> %}
 What will we do and offer, and how?
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
@@ -97,21 +77,15 @@ What will we do and offer, and how?
 - **Set up the room** with small tables and chairs for groups of four, and a large wall with poster paper to record the result for each element.
 - **Hand out worksheets:** one per element for each participant, five in all.
 
-<div class="practice-example">
-<img src="/images/purpose-to-practice-1-2-4-all.webp" alt="Drawn people in four rounds, joined by arrows: one person alone with a sticky note, then a pair, then a group of four, then the whole group; each round has its own sticky notes" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/purpose-to-practice-1-2-4-all.webp" alt="Drawn people in four rounds, joined by arrows: one person alone with a sticky note, then a pair, then a group of four, then the whole group; each round has its own sticky notes"> %}
 ### 1-2-4-All for every element
 
 Each element is worked out with [1-2-4-All](/practice/1-2-4-all/): first alone, then in pairs, then in fours, and finally with the whole group. Everyone gets an equal chance to contribute, and the best ideas rise to the top.
-
-</div>
-</div>
+{% </example> %}
 
 ### Run the session
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Introduce P2P,** the five elements and their questions, and hand out the blank worksheets. *5 minutes.*
 2. **Start with the purpose.** Ask: "Why is this work important to you and to the wider community?" Let everyone write their own ideas and stories, then share them in pairs. *10 minutes.*
 3. **Sift in fours.** In groups of four, compare the ideas and pick out and strengthen the best. *10 minutes.*
@@ -120,8 +94,7 @@ Each element is worked out with [1-2-4-All](/practice/1-2-4-all/): first alone, 
 6. **Look back after each element.** Ask: "Does this shed new light on what we decided before?" and revise if needed. Expect some going back and forth. *5 minutes.*
 7. **Step back and look at all five together.** Use [What, So What, Now What?](https://www.liberatingstructures.com/what-so-what-now-what) in small groups to make sense of the next steps, then prioritize them as a whole group. *15 minutes.*
 8. **Revisit regularly.** After the launch, come back to the design from time to time, and adapt it based on experience.
-
-</div>
+{% </steps> %}
 
 ### Tips
 

@@ -44,64 +44,38 @@ When a team goes through a big technical or cultural change, the learning curve 
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/team-skill-growth-matrix-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages> %}
+{% <stage img="/images/team-skill-growth-matrix-prepare.webp" label="Prepare"> %}
 Skills as columns, people as rows
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-skill-growth-matrix-assess.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Assess</p>
-
+{% </stage> %}
+{% <stage img="/images/team-skill-growth-matrix-assess.webp" label="Assess"> %}
 Everyone rates themselves
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-skill-growth-matrix-checkin.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Check in</p>
-
+{% </stage> %}
+{% <stage img="/images/team-skill-growth-matrix-checkin.webp" label="Check in"> %}
 Update halfway and adjust
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-skill-growth-matrix-celebrate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Celebrate</p>
-
+{% </stage> %}
+{% <stage img="/images/team-skill-growth-matrix-celebrate.webp" label="Celebrate"> %}
 Calculate the growth at the end
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare.** Before the session, list the technologies, frameworks and methods the team will need to adopt. Make a matrix with the skills as columns and the team members as rows.
 2. **Run the first assessment.** At the start of the engagement, introduce the matrix. Make clear that it is about growth and support, not about performance. Explain the scale (see below), and ask each team member to rate themselves and fill in their own row.
 3. **Check in halfway.** In the middle of the engagement, bring the matrix back, for example during a [retrospective](/practice/retrospectives/). Ask everyone to update their scores. Use the result to adjust your plan: if the scores for one skill stay flat, it may be time for a dedicated workshop or a subject matter expert.
 4. **Review at the end.** In the final retrospective, update the scores one last time. Calculate the growth of the team: the difference between the first and the last scores. Then celebrate it. A team that grows from an average of 2 to an average of 6 on a complex technology has achieved a lot, and seeing that gives a strong sense of closure.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/team-skill-growth-matrix-scale.webp" alt="Four drawn bars that grow from left to right: a short grey bar, a yellow bar, a taller light green bar and the tallest green bar" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-skill-growth-matrix-scale.webp" alt="Four drawn bars that grow from left to right: a short grey bar, a yellow bar, a taller light green bar and the tallest green bar"> %}
 ### The scale
 
 - **1–2, novice:** never heard of it, or read an article about it once.
 - **3–5, advanced beginner:** can do basic tasks with supervision or documentation.
 - **6–8, competent or proficient:** can work independently and solve problems.
 - **9–10, expert:** can design solutions with it and teach it to others.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/team-skill-growth-matrix-example.webp" alt="A drawn matrix with three people as rows and four skills as columns. Each cell is filled to a different height. The third person's first cell is almost full and outlined in orange, and a dashed orange arrow points from the third person to the second person, whose first cell is almost empty" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-skill-growth-matrix-example.webp" alt="A drawn matrix with three people as rows and four skills as columns. Each cell is filled to a different height. The third person's first cell is almost full and outlined in orange, and a dashed orange arrow points from the third person to the second person, whose first cell is almost empty"> %}
 ### An example
 
 A team of three looks at four skills: Git, containers, deployment pipelines and unit testing.
@@ -111,9 +85,7 @@ A team of three looks at four skills: Git, containers, deployment pipelines and 
 - Charlie scores 9, 8, 7 and 3.
 
 Charlie is a good partner for Bob on Git and containers, for example through [pair programming](/practice/pair-programming/). Alice can lead the work on unit testing, and could also pair with Charlie on it.
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips for facilitators
 

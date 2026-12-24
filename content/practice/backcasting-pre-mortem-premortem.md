@@ -53,27 +53,20 @@ When you make important product decisions, a premortem:
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/pre-mortem.webp" alt="A hand-drawn premortem template: Here lies Project Inspiration, with the original goals and the original plan on the left, the question what went wrong in the middle with dot-voted notes, and three people standing at a gravestone" loading="lazy">
-<div>
-
+{% <example img="/images/pre-mortem.webp" alt="A hand-drawn premortem template: Here lies Project Inspiration, with the original goals and the original plan on the left, the question what went wrong in the middle with dot-voted notes, and three people standing at a gravestone"> %}
 #### Here lies the project
 
 A simple template: write the original goals and the original plan on the left. The middle is for the answers to one question, *what went wrong?* The dots show the votes for the most likely reasons.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Know the plan.** Make sure everyone in the group is familiar with the project or product plan.
 2. **Imagine the failure.** Tell the group: *it is a year from now. We launched, and it failed spectacularly.* Make it vivid.
 3. **Write the reasons.** Everyone writes down, on their own, all the reasons they can think of for the failure. A few minutes in silence works well.
 4. **Share them.** Go around the group, one reason per person at a time, until all reasons are on the wall.
 5. **Choose the biggest risks.** Cluster similar reasons, and use [dot voting](/practice/dot-voting/) to find the most likely or most damaging ones.
 6. **Act on them today.** For each important risk, decide what you can do now: an early experiment, a change to the plan, or a signal to watch for.
-
-</div>
+{% </steps> %}
 
 ### Related practices
 

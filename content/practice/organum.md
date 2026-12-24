@@ -47,49 +47,28 @@ Hyperlinked wiki pages help, because they offer several paths to the same inform
 
 The Organum comes from the [Praxeme](https://en.wikipedia.org/wiki/Praxeme) method, whose Enterprise System Topology organises all information about a project, from design to delivery. The simplified [Organum](https://www.praxeme.org/thesaurus/organum/?lang=en) on this page is enough for most IT projects. Use it as inspiration when you add pages to your project's wiki.
 
-<div class="practice-example">
-<img src="/images/organum-categories.webp" alt="A mind map with a house at the centre and four branches: books, a box, a gear and a group of people" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/organum-categories.webp" alt="A mind map with a house at the centre and four branches: books, a box, a gear and a group of people"> %}
 ### The home page and four sections
 
 At the root, the project's home page gives a short summary, a who's who contact list, milestones and progress, a sketch or architecture diagram, and quick links: recent activity, frequently asked questions, route maps for different roles, and abbreviations.
 
 Below it, the knowledge is organised in four sections: the repository, the products, operations and the organisation.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/organum-repository.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Repository</p>
-
+{% <stages> %}
+{% <stage img="/images/organum-repository.webp" label="Repository"> %}
 What you bring along
-
-</div>
-<div class="practice-stage">
-<img src="/images/organum-products.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Products</p>
-
+{% </stage> %}
+{% <stage img="/images/organum-products.webp" label="Products"> %}
 The what
-
-</div>
-<div class="practice-stage">
-<img src="/images/organum-operations.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Operations</p>
-
+{% </stage> %}
+{% <stage img="/images/organum-operations.webp" label="Operations"> %}
 The how
-
-</div>
-<div class="practice-stage">
-<img src="/images/organum-organisation.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Organisation</p>
-
+{% </stage> %}
+{% <stage img="/images/organum-organisation.webp" label="Organisation"> %}
 Who, why and when
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 - **Repository.** All external source material, mostly as annotated links: the client's specifications, initial statement or contract, third-party products and libraries used, documents, test data samples, standards, regulations, methods, tips, market data, technologies and patterns. This is the knowledge you bring along before you start, from inside or outside the organisation.
 - **Products.** Everything the project produces, from the vision and strategy to links to the code: sketches, models, API design notes and links to the API specifications, coding practices, naming rules and available tools. This is the current "what": up-to-date descriptions and specifications.
@@ -98,16 +77,11 @@ Who, why and when
 
 There will be many links between the sections, and to external platforms and sources.
 
-<div class="practice-example">
-<img src="/images/organum-mind-map.webp" alt="A detailed mind map of the simplified Organum, with the project home page at the centre and four branches, Repository, Products, Operations and Organisation, each with many green leaf nodes for the kinds of information they hold, and notes explaining each branch" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/organum-mind-map.webp" alt="A detailed mind map of the simplified Organum, with the project home page at the centre and four branches, Repository, Products, Operations and Organisation, each with many green leaf nodes for the kinds of information they hold, and notes explaining each branch"> %}
 ### The full mind map
 
 The complete simplified Organum, with all the kinds of information each section holds. Use it as a checklist when you set up your project's wiki.
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 

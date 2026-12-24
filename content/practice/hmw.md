@@ -41,10 +41,7 @@ You can use HMW questions to start a brainstorm, but HMW is not a brainstorming 
 
 Procter & Gamble made the phrase popular in the 1970s, but the idea of asking open questions to explore a problem goes back as far as the Greek philosophers.
 
-<div class="practice-example">
-<img src="/images/hmw-flow.webp" alt="A card with a magnifying glass and lines of notes, an orange arrow to three sticky notes with question marks, and another orange arrow to six light bulbs" loading="lazy">
-<div>
-
+{% <example img="/images/hmw-flow.webp" alt="A card with a magnifying glass and lines of notes, an orange arrow to three sticky notes with question marks, and another orange arrow to six light bulbs"> %}
 #### From insight to ideas
 
 An insight (the magnifying glass) becomes several How Might We questions (the sticky notes). Each question opens the way to many ideas (the light bulbs).
@@ -52,9 +49,7 @@ An insight (the magnifying glass) becomes several How Might We questions (the st
 - **How:** assumes there are answers, and invites them.
 - **Might:** it's fine to suggest ideas that may or may not work.
 - **We:** we solve it together.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -64,51 +59,30 @@ An insight (the magnifying glass) becomes several How Might We questions (the st
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/hmw-challenge.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. The challenge</p>
-
+{% <stages> %}
+{% <stage img="/images/hmw-challenge.webp" label="1. The challenge"> %}
 Frame the problem.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hmw-point-of-view.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. A point of view</p>
-
+{% </stage> %}
+{% <stage img="/images/hmw-point-of-view.webp" label="2. A point of view"> %}
 Whose problem is it?
-
-</div>
-<div class="practice-stage">
-<img src="/images/hmw-questions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Many questions</p>
-
+{% </stage> %}
+{% <stage img="/images/hmw-questions.webp" label="3. Many questions"> %}
 From different angles.
-
-</div>
-<div class="practice-stage">
-<img src="/images/hmw-ideas.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Ideas</p>
-
+{% </stage> %}
+{% <stage img="/images/hmw-ideas.webp" label="4. Ideas"> %}
 Pick questions and ideate.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Frame the challenge.** The challenge, or problem statement, is critical for good results, and it can take time to get right. It should not imply a solution, and it should not be too broad ("boiling the ocean").
 
 2. **Choose a point of view.** Look at the challenge from the point of view of the key actors, such as a user or a customer. This helps you empathise with them.
 
 3. **Ask many HMW questions.** Write several "How might we…?" questions, each on its own sticky note, to dig deeper into the challenge and uncover different perspectives.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/hmw.webp" alt="A photo of a yellow sheet with a handwritten list of HMW perspectives: amplify the good, remove the bad, explore the opposite, question the assumption, go after adjectives, identify unexpected resources, create an analogy from need or context, play against the challenge, break PoV into pieces" loading="lazy">
-<div>
-
+{% <example img="/images/hmw.webp" alt="A photo of a yellow sheet with a handwritten list of HMW perspectives: amplify the good, remove the bad, explore the opposite, question the assumption, go after adjectives, identify unexpected resources, create an analogy from need or context, play against the challenge, break PoV into pieces"> %}
 #### Perspectives for HMW questions
 
 - Amplify the good.
@@ -121,15 +95,11 @@ Pick questions and ideate.
 - Play against the challenge.
 - Change the status quo.
 - Break the point of view into pieces.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 3">
-
+{% <steps start={3}> %}
 4. **Choose questions and generate ideas.** Choose the questions that open the most interesting directions, and use them to generate ideas, for example in a brainstorm.
-
-</div>
+{% </steps> %}
 
 ### Combine HMW with other practices
 

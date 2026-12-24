@@ -42,64 +42,37 @@ It is easy to fit into how a team already works. There is a natural time and pla
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/one-minute-mindfulness-invite.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Invite</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/one-minute-mindfulness-invite.webp" label="Invite"> %}
 A minute to relax.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-minute-mindfulness-sit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Sit</p>
-
+{% </stage> %}
+{% <stage img="/images/one-minute-mindfulness-sit.webp" label="Sit"> %}
 Comfortably.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-minute-mindfulness-timer.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Timer</p>
-
+{% </stage> %}
+{% <stage img="/images/one-minute-mindfulness-timer.webp" label="Timer"> %}
 One minute.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-minute-mindfulness-breathe-stage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Breathe</p>
-
+{% </stage> %}
+{% <stage img="/images/one-minute-mindfulness-breathe-stage.webp" label="Breathe"> %}
 Eyes closed.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-minute-mindfulness-carry-on.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Carry on</p>
-
+{% </stage> %}
+{% <stage img="/images/one-minute-mindfulness-carry-on.webp" label="Carry on"> %}
 With your meeting.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Invite the team** to a minute of relaxation. Joining is always optional.
 2. **Sit comfortably.** Make sure everyone is seated in a comfortable position.
 3. **Set a timer** for one minute.
 4. **Breathe.** Ask everyone to close their eyes and focus on their breath: breathe in slowly through the nose, and out slowly through the mouth. Start the timer, and enjoy the minute.
 5. **Carry on.** When the minute is over, continue with your stand-up or other meeting.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/one-minute-mindfulness-breathe.webp" alt="Two drawn people, each in soft green circles. On the left, the circles are large and two arrows point down towards the head: breathing in. On the right, the circles are smaller and orange lines come from the head: breathing out" loading="lazy">
-<div>
-
+{% <example img="/images/one-minute-mindfulness-breathe.webp" alt="Two drawn people, each in soft green circles. On the left, the circles are large and two arrows point down towards the head: breathing in. On the right, the circles are smaller and orange lines come from the head: breathing out"> %}
 #### In through the nose, out through the mouth
 
 Breathe in slowly, and out even more slowly. For the whole minute, all you do is notice your breath.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

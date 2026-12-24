@@ -60,71 +60,46 @@ Three terms are used in the game:
 - **Game master:** the person who hosts and coordinates the session.
 - **Volunteer:** the trainee on-call engineer.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/wheel-of-misfortune-spin.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Spin</p>
-
+{% <stages> %}
+{% <stage img="/images/wheel-of-misfortune-spin.webp" label="Spin"> %}
 Pick a scenario at random
-
-</div>
-<div class="practice-stage">
-<img src="/images/wheel-of-misfortune-investigate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Investigate</p>
-
+{% </stage> %}
+{% <stage img="/images/wheel-of-misfortune-investigate.webp" label="Investigate"> %}
 Explain each step you would take
-
-</div>
-<div class="practice-stage">
-<img src="/images/wheel-of-misfortune-communicate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Communicate</p>
-
+{% </stage> %}
+{% <stage img="/images/wheel-of-misfortune-communicate.webp" label="Communicate"> %}
 Keep the group in the loop
-
-</div>
-<div class="practice-stage">
-<img src="/images/wheel-of-misfortune-debrief.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Debrief</p>
-
+{% </stage> %}
+{% <stage img="/images/wheel-of-misfortune-debrief.webp" label="Debrief"> %}
 Share what everyone learned
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/wheel-of-misfortune-session.webp" alt="A drawn session: a large screen with a bar chart in which one bar is red, a volunteer at a laptop in front of it, a game master with a speech bubble on the left, and three team members on the right" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/wheel-of-misfortune-session.webp" alt="A drawn session: a large screen with a bar chart in which one bar is red, a volunteer at a laptop in front of it, a game master with a speech bubble on the left, and three team members on the right"> %}
 ### The session
 
 The volunteer sits in front of the group and works on the incident. The game master answers their questions, for example about what a dashboard shows. The rest of the team watches, suggests other ways to debug the problem, and can be called in to help with their expertise.
 
 You can use the [Wheel of Misfortune tool](https://dastergon.github.io/wheel-of-misfortune/) by Pavlos Ratis, with its [instructions](https://dastergon.github.io/wheel-of-misfortune/instructions.html). It has a wheel to spin, a list of incident actions (acknowledge, mitigate, triage, resolve) and a timer.
-
-</div>
-</div>
+{% </example> %}
 
 ### The game master
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose a volunteer.** Pick a volunteer to be the primary on-call engineer, in front of the group.
 2. **Match the difficulty.** Balance the volunteer's experience with the difficulty of the incident.
 3. **Assist.** Answer the questions that come up with each action or dashboard the volunteer looks at. Involve the rest of the team and ask them for other ways to debug the problem. Over time, team members can be made available to help with particular topics.
 4. **Debrief.** At the end, talk about what everyone learned.
-
-</div>
+{% </steps> %}
 
 ### The volunteer
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Spin the wheel.** Try to fix the simulated outage you get.
 2. **Explain your actions.** Tell the game master and the group what you would do to find the root cause and solve the incident, such as queries to run or dashboards to check.
 3. **Watch the time.** This is a simulated incident response, not routine troubleshooting. In a real incident, you might breach a service level agreement or objective, so time matters.
 4. **Involve the group.** Keep everyone in the loop, and ask questions to people with the right expertise.
-
-</div>
+{% </steps> %}
 
 Most importantly: have fun!
 

@@ -43,10 +43,7 @@ A true delivery is more than a file that happens to work. It is properly package
 
 What comes out at the end is a release that is ready to go. Whether it goes to production, and when, is a business decision; doing it is a matter of pressing a button.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/continuous-delivery-pipeline.webp" alt="A pipeline of seven cards in two rows. In blue: a commit line, a gear for the build and a flask for the unit tests. In orange: a signed package, a test server and a clipboard with ticks for the acceptance tests. In green: a release button, which a person presses to send the change to a production server" loading="lazy">
-<div>
-
+{% <example img="/images/continuous-delivery-pipeline.webp" alt="A pipeline of seven cards in two rows. In blue: a commit line, a gear for the build and a flask for the unit tests. In orange: a signed package, a test server and a clipboard with ticks for the acceptance tests. In green: a release button, which a person presses to send the change to a production server" wide={true}> %}
 #### The delivery pipeline
 
 Every change goes through the same steps, automatically:
@@ -60,9 +57,7 @@ Every change goes through the same steps, automatically:
 7. It's ready to release: a person presses the button.
 
 The blue steps are Continuous Integration; Continuous Delivery adds the orange ones. The same artifact goes on to production; it isn't built again. If any step fails, the change stops there and the team fixes it first.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -74,69 +69,43 @@ The blue steps are Continuous Integration; Continuous Delivery adds the orange o
 - **Small, boring releases.** Releasing often means each release is small, so there is less to go wrong and less to roll back.
 - **Ready for push-button deployments.** The next step is [Continuous Deployment](/practice/continuous-deployment/), where every change that passes goes to production on its own.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/continuous-delivery-vs-deployment.webp" alt="Two pipelines. Top: a commit goes through the pipeline, then a person presses a button to send it to production. Bottom: a commit goes through the pipeline, and a green gear sends it to production automatically" loading="lazy">
-<div>
-
+{% <example img="/images/continuous-delivery-vs-deployment.webp" alt="Two pipelines. Top: a commit goes through the pipeline, then a person presses a button to send it to production. Bottom: a commit goes through the pipeline, and a green gear sends it to production automatically" wide={true}> %}
 #### Delivery or deployment?
 
 The two terms are easy to mix up. With Continuous Delivery, every change *could* go live; a person decides when it does. With Continuous Deployment, every change that passes the pipeline *does* go live, without anyone pressing a button. Delivery comes first: a team can only deploy every change once it trusts its pipeline to catch the problems.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/continuous-delivery-commit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Commit</p>
-
+{% <stages> %}
+{% <stage img="/images/continuous-delivery-commit.webp" label="1 · Commit"> %}
 Every change goes into version control.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-delivery-test.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Build and test</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-delivery-test.webp" label="2 · Build and test"> %}
 The pipeline builds and tests it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-delivery-publish.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Package and sign</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-delivery-publish.webp" label="3 · Package and sign"> %}
 One signed OCI package goes to a registry.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-delivery-release.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Release</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-delivery-release.webp" label="4 · Release"> %}
 Deploy it with the press of a button.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 The practice needs automation that runs on a server, such as [Jenkins](https://jenkins.io/) or [Tekton](https://tekton.dev/), or the pipelines built into your code platform.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Start from Continuous Integration.** Every change is merged into the main branch often, built, and checked by fast automated tests.
 2. **Build once, package it properly.** Package the change as one OCI package with a unique version, add a software bill of materials and a provenance attestation, sign it, and publish it to an OCI registry. Every later step uses this same package. See [Package, sign and attest](#package-sign-and-attest) below.
 3. **Verify, then deploy it the same way everywhere.** Check the signature before every deployment, and use the same automated deployment for test, acceptance and production. Only the configuration differs between environments.
 4. **Test it like production.** Run the acceptance tests, and other checks you need, such as performance or security, automatically in an environment that resembles production.
 5. **Make releasing a button.** Deploying to production is one automated step that anyone on the team can start, at any time, and that can be undone.
 6. **Keep the pipeline green.** When a step fails, fixing it comes before new work. A broken pipeline means nothing can be released.
-
-</div>
+{% </steps> %}
 
 ### Package, sign and attest
 
-<div class="practice-example practice-example--wide">
-<img src="/images/continuous-delivery-package.webp" alt="Left: one orange package with a green seal, holding container images, a deployment document, a bill of materials with ticks, and gears for the provenance. Right: a timeline of six steps: commit, build, package, sign, verify and deploy" loading="lazy">
-<div>
-
+{% <example img="/images/continuous-delivery-package.webp" alt="Left: one orange package with a green seal, holding container images, a deployment document, a bill of materials with ticks, and gears for the provenance. Right: a timeline of six steps: commit, build, package, sign, verify and deploy" wide={true}> %}
 #### What makes a delivery trustworthy
 
 - **One OCI package.** Everything needed to run the release travels together as one [OCI artifact](https://opencontainers.org/) in a registry, addressed by a digest that never changes.
@@ -145,9 +114,7 @@ The practice needs automation that runs on a server, such as [Jenkins](https://j
 - **A signature.** The package is signed, for example with [Sigstore cosign](https://docs.sigstore.dev/cosign/signing/overview/), and the signature is recorded in a [transparency log](https://docs.sigstore.dev/logging/overview/). The deployment refuses a package whose signature doesn't check out.
 
 Together they give a full audit trail, as on the right of the drawing: who committed what, how it was built, what went into the package, who signed it, that the signature was checked, and which version was deployed where and when.
-
-</div>
-</div>
+{% </example> %}
 
 [Zarf](https://zarf.dev/) is an open-source tool that does all of this for applications on [Kubernetes](https://kubernetes.io/). It bundles the images, charts and manifests into one package, builds an [SBOM into every package](https://docs.zarf.dev/ref/sboms/), signs it, and [publishes it to an OCI registry](https://docs.zarf.dev/tutorials/6-publish-and-deploy/). Because the package holds everything it needs, the same package can also be carried into a disconnected, [air-gapped](https://en.wikipedia.org/wiki/Air_gap_(networking)) environment.
 

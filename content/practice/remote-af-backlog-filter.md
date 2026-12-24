@@ -47,28 +47,21 @@ Common signals that it's time to use the Backlog Filter:
 
 [Download the remote:af Backlog Filter](https://drive.google.com/file/d/1A22kWVWZJLJPSiYHkChny3anHJb7oeI-/view?usp=sharing). Upload it to your preferred virtual whiteboard tool, or print it for an in-person workshop.
 
-<div class="practice-example">
-<img src="/images/remoteaf-backlog-filter.webp" alt="The remote:af backlog filter canvas. Part 1, filter work: a three-by-three matrix of how much support the team needs against how well it knows how to do the work, coloured proceed, plan and probe. Part 2, action logic: what to do with the items in each colour" loading="lazy">
-<div>
-
+{% <example img="/images/remoteaf-backlog-filter.webp" alt="The remote:af backlog filter canvas. Part 1, filter work: a three-by-three matrix of how much support the team needs against how well it knows how to do the work, coloured proceed, plan and probe. Part 2, action logic: what to do with the items in each colour"> %}
 #### The canvas
 
 The canvas has two parts. In the first, the team maps its backlog items on a matrix. The second describes what to do with the items in each part of the matrix.
 
 <p class="practice-credit">All copyright in the canvas is owned by Remote Agility Framework Pty Ltd, and it is used under licence. The remote:af Backlog Filter has been made available to the public for use.</p>
-
-</div>
-</div>
+{% </example> %}
 
 ### Filter the backlog
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Explore the backlog** together with the team.
 2. **Map each item, individually and in silence.** Place every work item on the matrix according to two questions: how much involvement does it need from outside the team, and how well does the team understand how to do the work?
 3. **Explore the disagreements.** Where people placed an item differently, talk about why. If you can't reach consensus, err on the side of caution.
-
-</div>
+{% </steps> %}
 
 The two questions form the edges of the matrix. Where an item lands tells you what to do with it:
 
@@ -80,29 +73,23 @@ The two questions form the edges of the matrix. Where an item lands tells you wh
 
 ### Act on the result
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Proceed
 
 Familiar work. Sequence these items by cost of delay. They can be estimated to a reasonable degree of accuracy, but don't spend more on estimating than the estimate is worth.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Plan
 
 Work that needs expertise or help from elsewhere. Where it takes time to get that help, start early. Bring items with dependencies forward to de-risk delivery, and bring experts together to design how to tackle them.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Probe
 
 The unknowns. Bring them forward, and slice them into technical or functional experiments to learn what you need. Don't try to estimate them: timebox the experiments instead. Left for later, these items can derail an initiative.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 ## Links we love
 

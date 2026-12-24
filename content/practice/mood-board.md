@@ -34,16 +34,11 @@ extra:
 
 A mood board is a collaborative practice where the team takes time to discover and share inspiration for product solutions, features and design elements. Team members go looking for ideas of what a solution might look like, then share those ideas, and what they like about each one, with the rest of the team.
 
-<div class="practice-example">
-<img src="/images/mood-board-illustration.webp" alt="A drawn mood board with pictures, a chart, a phone screen, a yellow note and a row of colour swatches, with red voting dots on the favourites" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### One board of inspiration
 
 Pictures, screens, colours and notes on one board, with dots on the ideas the team likes most.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -54,76 +49,44 @@ Pictures, screens, colours and notes on one board, with dots on the ideas the te
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/mood-board-research.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Research</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/mood-board-research.webp" label="Research"> %}
 25–30 minutes alone.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-board-paste.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Paste</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-board-paste.webp" label="Paste"> %}
 Images and notes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-board-watch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Watch</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-board-watch.webp" label="Watch"> %}
 Get sparked by others.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-board-playback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Play back</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-board-playback.webp" label="Play back"> %}
 Capture the big ideas.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mood-board-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Vote</p>
-
+{% </stage> %}
+{% <stage img="/images/mood-board-vote.webp" label="Vote"> %}
 Narrow it down.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare a board.** Create a board in your favourite online collaboration tool where members can put screenshots of their ideas. A general whiteboard tool works, or a mood board tool such as [Milanote](https://milanote.com/product/moodboarding).
 2. **Research on your own (25–30 minutes).** After aligning on the problem to solve, or on what the solution concept might be, each team member searches the internet for ideas, products and services that inspire them.
 3. **Paste your findings.** Copy images, notes and links to the board.
 4. **Keep an eye on the board.** Watch what others add: it can spark more great ideas.
 5. **Play back.** Go through the board together, and capture any big ideas that resonate with the group.
 6. **Narrow it down.** If you want to narrow down the ideas, run a round of [Dot Voting](/practice/dot-voting/) so people can pick their favourite ideas and elements.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/mood-board-example.webp" alt="Three drawn team members, each with a small screen showing a picture, a chart or a phone design, with arrows from their screens to one shared mood board" loading="lazy">
-<div>
-
+{% <example img="/images/mood-board-example.webp" alt="Three drawn team members, each with a small screen showing a picture, a chart or a phone design, with arrows from their screens to one shared mood board"> %}
 #### Everyone adds to one board
 
 Each team member researches on their own, then adds their findings to the shared board.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/mood-board-team-example.webp" alt="A screenshot of a team's online mood board, with many screenshots, sticky notes, speech bubbles and a green note in the middle, grouped loosely around a central idea" loading="lazy">
-<div>
-
+{% <example img="/images/mood-board-team-example.webp" alt="A screenshot of a team's online mood board, with many screenshots, sticky notes, speech bubbles and a green note in the middle, grouped loosely around a central idea"> %}
 #### A team's mood board
 
 A real mood board from a team, with screenshots, notes and comments grouped around the central idea.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

@@ -35,29 +35,17 @@ We talk a lot about organisational culture, team culture, and "good" or "bad" cu
 
 In his 2004 paper "A typology of organisational cultures", Ron Westrum described three basic types of culture that most organisations fit into.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/westrums-cultural-typology-assessment-pathological.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pathological</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/westrums-cultural-typology-assessment-pathological.webp" label="Pathological"> %}
 Power-oriented: low cooperation and a culture of blame
-
-</div>
-<div class="practice-stage">
-<img src="/images/westrums-cultural-typology-assessment-bureaucratic.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Bureaucratic</p>
-
+{% </stage> %}
+{% <stage img="/images/westrums-cultural-typology-assessment-bureaucratic.webp" label="Bureaucratic"> %}
 Rule-oriented: departments guard their own territory
-
-</div>
-<div class="practice-stage">
-<img src="/images/westrums-cultural-typology-assessment-generative.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Generative</p>
-
+{% </stage> %}
+{% <stage img="/images/westrums-cultural-typology-assessment-generative.webp" label="Generative"> %}
 Performance-oriented: high cooperation and trust
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 - **Pathological (power-oriented).** Cooperation across groups is low and there is a culture of blame. People often withhold information for personal gain.
 - **Bureaucratic (rule-oriented).** The organisation is preoccupied with rules and positions. Each department guards its own responsibilities, with little concern for the mission of the organisation as a whole.
@@ -89,10 +77,7 @@ In the 2018 book Accelerate, Nicole Forsgren, Jez Humble and Gene Kim showed tha
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/westrums-cultural-typology-assessment-survey.webp" alt="A drawn survey form with six rows, each with a line of text and five answer circles coloured from red through orange, yellow and light green to green, with one circle filled in per row" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/westrums-cultural-typology-assessment-survey.webp" alt="A drawn survey form with six rows, each with a line of text and five answer circles coloured from red through orange, yellow and light green to green, with one circle filled in per row"> %}
 ### The survey
 
 Ask people how much they agree with six statements:
@@ -105,18 +90,14 @@ Ask people how much they agree with six statements:
 6. On my team, new ideas are welcomed.
 
 Use a five-point [Likert scale](https://link.springer.com/referenceworkentry/10.1007/978-0-387-78665-0_6363): strongly disagree (1), disagree (2), neither agree nor disagree (3), agree (4) and strongly agree (5). A seven-point scale gives more detail, but is harder to use and less accessible.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Run the survey.** Ask everyone in the team or organisation to answer the six statements. Keep the survey anonymous: honest answers matter most.
 2. **Calculate the score.** Average the answers. A score below 2 points to a pathological culture, 2 to 3 to a bureaucratic culture, and 4 to 5 to a generative culture.
 3. **Look at each statement.** The scores per statement show where to improve. For example, if statement 4 scores low, ask teams what makes communication and collaboration hard, use practices that improve collaboration between functions, and organise informal events where people from different teams get to know each other.
 4. **Repeat, but not too often.** Run the survey once a quarter or every six months.
-
-</div>
+{% </steps> %}
 
 ### Things to keep in mind
 

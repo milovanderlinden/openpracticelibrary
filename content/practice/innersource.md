@@ -47,50 +47,26 @@ InnerSource encourages collaboration and code reuse. It opens up organisational 
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/innersource-experiment.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Start as an experiment</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/innersource-experiment.webp" label="Start as an experiment"> %}
 Try it, then learn.
-
-</div>
-<div class="practice-stage">
-<img src="/images/innersource-standards.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Publish standards</p>
-
+{% </stage> %}
+{% <stage img="/images/innersource-standards.webp" label="Publish standards"> %}
 Agree how to contribute.
-
-</div>
-<div class="practice-stage">
-<img src="/images/innersource-async.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Communicate asynchronously</p>
-
+{% </stage> %}
+{% <stage img="/images/innersource-async.webp" label="Communicate asynchronously"> %}
 So everyone can join.
-
-</div>
-<div class="practice-stage">
-<img src="/images/innersource-access.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Open the repository</p>
-
+{% </stage> %}
+{% <stage img="/images/innersource-access.webp" label="Open the repository"> %}
 Code and issues visible to all.
-
-</div>
-<div class="practice-stage">
-<img src="/images/innersource-documentation.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Share documentation</p>
-
+{% </stage> %}
+{% <stage img="/images/innersource-documentation.webp" label="Share documentation"> %}
 Easy to find.
-
-</div>
-<div class="practice-stage">
-<img src="/images/innersource-tests.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Automate testing</p>
-
+{% </stage> %}
+{% <stage img="/images/innersource-tests.webp" label="Automate testing"> %}
 Trust every contribution.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 To get started, make it easy for people outside your team to see your source code, and share a guide on how to contribute. These InnerSource patterns help:
 
@@ -101,10 +77,7 @@ To get started, make it easy for people outside your team to see your source cod
 - [InnerSource Portal](https://patterns.innersourcecommons.org/p/innersource-portal): make projects and their documentation easy to find.
 - Automate testing, so the team can trust contributions from outside.
 
-<div class="practice-example">
-<img src="/images/innersource-community.webp" alt="Three circles inside each other. In the light blue centre, two dark blue people. In the middle ring, behind a dashed line, five people. In the outer, purple ring, also behind a dashed line, eight people" loading="lazy">
-<div>
-
+{% <example img="/images/innersource-community.webp" alt="Three circles inside each other. In the light blue centre, two dark blue people. In the middle ring, behind a dashed line, five people. In the outer, purple ring, also behind a dashed line, eight people"> %}
 #### Roles in the community
 
 - **Maintainers** (the centre) own the project and review contributions. This is a defined role; InnerSource Commons calls it the [Trusted Committer](https://patterns.innersourcecommons.org/p/trusted-committer).
@@ -112,9 +85,7 @@ To get started, make it easy for people outside your team to see your source cod
 - **Community members** (the outer ring) use the project, ask questions and report issues.
 
 The dashed lines show that the outer roles are open: anyone can join, and people can move inwards as they contribute more.
-
-</div>
-</div>
+{% </example> %}
 
 Find more patterns on [the InnerSource patterns site](https://patterns.innersourcecommons.org/).
 

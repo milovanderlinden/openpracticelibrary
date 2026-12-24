@@ -39,16 +39,11 @@ extra:
 
 Lean Inception combines Design Thinking and Lean Startup to decide on the Minimum Viable Product (MVP). It is a collaborative workshop, usually of one week, that helps a group of people — typically an agile team, a squad or a product team — understand, align on and plan the building of a lean product. Building a successful product starts with a Lean Inception.
 
-<div class="practice-example">
-<img src="/images/lean-inception-illustration.webp" alt="An orange box with a rocket, circled by a blue arrow with a light bulb at the top and a green arrow with a lab flask at the bottom" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Design Thinking meets Lean Startup
 
 Design Thinking (the light bulb) helps you understand the users and generate ideas. Lean Startup (the flask) helps you build, measure and learn. Together they lead to the MVP (the rocket): the smallest product that tests your most important hypothesis.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -60,16 +55,11 @@ Design Thinking (the light bulb) helps you understand the users and generate ide
 
 A Lean Inception is a series of activities, usually spread over a week. The agenda below is an example. Paulo Caroli's book explains each step and its benefit.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/lean-inception-agenda.webp" alt="A drawn week agenda with five columns and two rows of cards, split by a blue lunch bar. Morning: a flag and a compass, a person, a light bulb, a dotted journey with a light bulb, and a grid of coloured blocks. Afternoon: a four-part grid with a tick and a cross, a person on a dotted journey, a gear with a heart and coins, a staircase of coloured bars, and a screen with a rising chart" loading="lazy">
-<div>
-
+{% <example img="/images/lean-inception-agenda.webp" alt="A drawn week agenda with five columns and two rows of cards, split by a blue lunch bar. Morning: a flag and a compass, a person, a light bulb, a dotted journey with a light bulb, and a grid of coloured blocks. Afternoon: a four-part grid with a tick and a cross, a person on a dotted journey, a gear with a heart and coins, a staircase of coloured bars, and a screen with a rising chart" wide={true}> %}
 #### A week of Lean Inception
 
 Each column is a day, from Monday to Friday. The top row is the morning, the bottom row the afternoon.
-
-</div>
-</div>
+{% </example> %}
 
 | Day | Morning | Afternoon |
 |---|---|---|

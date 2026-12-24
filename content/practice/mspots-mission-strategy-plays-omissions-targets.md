@@ -35,10 +35,7 @@ MSPOTs stands for Mission, Strategy, Plays, Omissions and Targets. It is a goal-
 
 The targets unite everyone around the strategic vision, while functional teams keep their autonomy.
 
-<div class="practice-example">
-<img src="/images/mspots-illustration.webp" alt="Five drawn coloured bars stacked like a pyramid, each wider than the one above, with small arrows between them - a purple bar with a star, a blue bar with an arrow, a green bar with five blocks, a grey bar with three crossed-out blocks and an orange bar with four targets" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Five items, cascading down
 
 Each item informs the one below it:
@@ -48,9 +45,7 @@ Each item informs the one below it:
 3. **Plays** (blocks): four or five big annual initiatives that are part of the strategy.
 4. **Omissions** (crossed-out blocks): projects that, according to the strategy, won't be worked on.
 5. **Targets** (targets): measurable, realistic goals that hold everyone accountable.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -62,67 +57,40 @@ The limitation: MSPOTs take time to create, which can be challenging for leaders
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/mspots-mission.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Mission</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/mspots-mission.webp" label="Mission"> %}
 The big picture.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mspots-strategy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Strategy</p>
-
+{% </stage> %}
+{% <stage img="/images/mspots-strategy.webp" label="Strategy"> %}
 How to get there.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mspots-plays.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plays</p>
-
+{% </stage> %}
+{% <stage img="/images/mspots-plays.webp" label="Plays"> %}
 4–5 initiatives a year.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mspots-omissions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Omissions</p>
-
+{% </stage> %}
+{% <stage img="/images/mspots-omissions.webp" label="Omissions"> %}
 What you won't do.
-
-</div>
-<div class="practice-stage">
-<img src="/images/mspots-targets.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Targets</p>
-
+{% </stage> %}
+{% <stage img="/images/mspots-targets.webp" label="Targets"> %}
 Measurable goals.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Write the MSPOTs from the top down, each item informed by the one above it:
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Write the mission.** The company's big-picture vision, which rarely changes. If you don't have one yet, see [Mission Statements](/practice/mission-statements/).
 2. **Describe the strategy.** How the company plans to achieve the mission.
 3. **Choose the plays.** Four or five big annual initiatives that are part of the strategy.
 4. **List the omissions.** The projects that, according to the strategy, won't be worked on.
 5. **Set the targets.** Measurable and realistic targets for each play, to hold everyone accountable. You can add a stretch target next to each one.
 6. **Share it down.** Share the MSPOTs with the functional managers, so their teams can set their own goals in line with them.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/mspots-framework.webp" alt="A drawn one-page table: a purple mission bar with a star, a blue strategy bar with an arrow, four rows of plays with a column of targets and a column of stretch targets, and a row of five crossed-out omissions at the bottom" loading="lazy">
-<div>
-
+{% <example img="/images/mspots-framework.webp" alt="A drawn one-page table: a purple mission bar with a star, a blue strategy bar with an arrow, four rows of plays with a column of targets and a column of stretch targets, and a row of five crossed-out omissions at the bottom"> %}
 #### The MSPOT on one page
 
 The mission and strategy run across the top. Each play gets a row, with its target and a stretch target next to it. The omissions sit at the bottom.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

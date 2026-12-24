@@ -35,68 +35,23 @@ extra:
 
 When you watch people at work, in a shop or using your product, you see far more than you can write down. AEIOU gives that observation a structure. It is a heuristic framework from ethnographic research: five categories that tell you what to look for, and an easy-to-remember mnemonic for them.
 
-<div class="practice-elements">
-<div class="practice-element">
-<img src="/images/aeiou-activities.webp" alt="" loading="lazy">
-<div>
-
-#### A for Activities
-
-<p class="practice-element__position">What actions and behaviours are people taking to reach their goals?</p>
-
+{% <elements> %}
+{% <element img="/images/aeiou-activities.webp" title="A for Activities" position="What actions and behaviours are people taking to reach their goals?"> %}
 The things people do, step by step, and the paths they take.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/aeiou-environments.webp" alt="" loading="lazy">
-<div>
-
-#### E for Environments
-
-<p class="practice-element__position">What is the overall setting in which the activities take place?</p>
-
+{% </element> %}
+{% <element img="/images/aeiou-environments.webp" title="E for Environments" position="What is the overall setting in which the activities take place?"> %}
 The place, its atmosphere and its function, and how people behave there.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/aeiou-interactions.webp" alt="" loading="lazy">
-<div>
-
-#### I for Interactions
-
-<p class="practice-element__position">What are the basic interactions people have to reach their goals?</p>
-
+{% </element> %}
+{% <element img="/images/aeiou-interactions.webp" title="I for Interactions" position="What are the basic interactions people have to reach their goals?"> %}
 Between people, and between people and things, and the effect they have on activities and the environment.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/aeiou-objects.webp" alt="" loading="lazy">
-<div>
-
-#### O for Objects
-
-<p class="practice-element__position">What are all the details that form the environment?</p>
-
+{% </element> %}
+{% <element img="/images/aeiou-objects.webp" title="O for Objects" position="What are all the details that form the environment?"> %}
 The things and devices people use, and how they relate to people, activities and interactions.
-
-</div>
-</div>
-<div class="practice-element">
-<img src="/images/aeiou-users.webp" alt="" loading="lazy">
-<div>
-
-#### U for Users
-
-<p class="practice-element__position">Who are the people being observed?</p>
-
+{% </element> %}
+{% <element img="/images/aeiou-users.webp" title="U for Users" position="Who are the people being observed?"> %}
 Their roles, personalities, values and needs, and how they engage with others to reach their goals.
-
-</div>
-</div>
-</div>
+{% </element> %}
+{% </elements> %}
 
 For digital products and software, AEIOU helps to categorise and interpret what you observe during user research field studies and usability tests. Because your notes are sorted into categories while you write them, raw observations turn into material for analysis much faster.
 
@@ -117,53 +72,36 @@ The Design Exchange explains the framework in less than a minute:
 
 Turn the five categories into a worksheet that researchers can take into the field. It complements other ethnographic methods, such as audio, photos and video. A simple document with space for notes under each heading works, and so does a sheet with a column per category.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/aeiou-worksheet-printable.webp" alt="A printable AEIOU worksheet: fields for date, time, type of research, project and researcher, and five columns with a guiding question each" loading="lazy">
-<div>
-
+{% <example img="/images/aeiou-worksheet-printable.webp" alt="A printable AEIOU worksheet: fields for date, time, type of research, project and researcher, and five columns with a guiding question each" wide={true}> %}
 #### A column for each letter
 
 Write down what you see in the column where it fits. The guiding question at the top of each column reminds you what to look for. The fields above the columns record the context of the observation, so you can compare sessions later.
 
 <p><a class="practice-download" href="/downloads/aeiou-observation-worksheet.pdf" download>Download the worksheet for printing <span>PDF · black and white · A4 landscape</span></a></p>
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left" loading="lazy">
-<div>
-
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left"> %}
 #### Or as an empathy map
 
 The worksheet can also be more playful. An AEIOU empathy map puts the person in the middle, with the five categories around them and room for their pains and goal. It works well when you observe one person at a time.
 
 <p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Download the empathy map for printing <span>PDF · black and white · A4 landscape</span></a></p>
-
-</div>
-</div>
+{% </example> %}
 
 ### Observe and capture
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Agree on what to look for.** Share the research goals and the five categories with everyone who observes or takes notes.
 2. **Observe in context.** Watch people where the activity really happens, and write each observation in the category where it fits best.
 3. **Capture more than you see.** Note what you hear in their words (quotes, stories, keywords, contradictions) and what you sense they feel (emotions, beliefs, confusion, passion).
 4. **Bring the worksheets to analysis.** Use the sorted observations in your research analysis, for example with [affinity mapping](/practice/affinity-mapping/), to find patterns and insights.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/aeiou-example-food-stand.webp" alt="An AEIOU worksheet for a food stand at a stadium. Activities: ordering food. Environments: evening, outside, crowded, stadium lights. Interactions: cashier gives the receipt to a worker, worker prepares the food, cashier calls out the order number, food is handed over, customer pays the cashier, people talk in the queue. Objects: money. Users: customers, cashier, kitchen worker" loading="lazy">
-<div>
-
+{% <example img="/images/aeiou-example-food-stand.webp" alt="An AEIOU worksheet for a food stand at a stadium. Activities: ordering food. Environments: evening, outside, crowded, stadium lights. Interactions: cashier gives the receipt to a worker, worker prepares the food, cashier calls out the order number, food is handed over, customer pays the cashier, people talk in the queue. Objects: money. Users: customers, cashier, kitchen worker" wide={true}> %}
 #### Example: a food stand at a stadium
 
 The example from The Design Exchange video. One activity, ordering food, already produces a lot of observations. Most of them are interactions: who hands what to whom, and when. The environment explains part of the behaviour: it is evening, outside and crowded, so the cashier calls out order numbers.
-
-</div>
-</div>
+{% </example> %}
 
 ### AEIOU as a research method
 

@@ -33,16 +33,11 @@ An experience map, or journey map, is a picture of a process and of the journey 
 
 Designers use journey maps a lot, often for imagined scenarios, to predict how customers will experience something. Experience Mapping is just as valuable in agile work, when you involve the real people and teams who use an existing process.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/experience-mapping-graph.webp" alt="A graph with a horizontal middle line, a green area above it and a red area below it. A line runs through six points: it rises, drops far below the middle line and rises again. Next to each point is a face: smiling above the line, neutral near it and frowning below it" loading="lazy">
-<div>
-
+{% <example img="/images/experience-mapping-graph.webp" alt="A graph with a horizontal middle line, a green area above it and a red area below it. A line runs through six points: it rises, drops far below the middle line and rises again. Next to each point is a face: smiling above the line, neutral near it and frowning below it" wide={true}> %}
 #### The experience map
 
 The map ends in a simple graph. The steps of the process run from left to right. Positive experiences are plotted above the middle line, neutral ones on it and negative ones below it. At a glance you can see where the process works well and where it hurts.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -54,72 +49,40 @@ The map ends in a simple graph. The steps of the process run from left to right.
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/experience-mapping-s-steps.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Map the steps</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/experience-mapping-s-steps.webp" label="1. Map the steps"> %}
 Describe each key step of the process, from start to finish, from left to right.
-
-</div>
-<div class="practice-stage">
-<img src="/images/experience-mapping-s-phases.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Group into phases</p>
-
+{% </stage> %}
+{% <stage img="/images/experience-mapping-s-phases.webp" label="2. Group into phases"> %}
 Group steps that naturally belong together into phases.
-
-</div>
-<div class="practice-stage">
-<img src="/images/experience-mapping-s-feedback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Write experiences</p>
-
+{% </stage> %}
+{% <stage img="/images/experience-mapping-s-feedback.webp" label="3. Write experiences"> %}
 For each step, everyone writes down what they thought and felt.
-
-</div>
-<div class="practice-stage">
-<img src="/images/experience-mapping-s-break.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Take a break</p>
-
+{% </stage> %}
+{% <stage img="/images/experience-mapping-s-break.webp" label="4. Take a break"> %}
 Finish the whole process in writing before any discussion, then take a short break.
-
-</div>
-<div class="practice-stage">
-<img src="/images/experience-mapping-s-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Discuss and summarise</p>
-
+{% </stage> %}
+{% <stage img="/images/experience-mapping-s-discuss.webp" label="5. Discuss and summarise"> %}
 Go through the responses step by step, and summarise each step on a large sticky note.
-
-</div>
-<div class="practice-stage">
-<img src="/images/experience-mapping-s-graph.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Draw the graph</p>
-
+{% </stage> %}
+{% <stage img="/images/experience-mapping-s-graph.webp" label="6. Draw the graph"> %}
 Plot the summaries on a graph at the bottom of the wall.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/experience-mapping-steps.webp" alt="Eight yellow sticky notes in a row, joined by small arrows, with three coloured bars above them that group the notes into phases. Below them a person at the start of a long arrow" loading="lazy">
-<div>
-
+{% <example img="/images/experience-mapping-steps.webp" alt="Eight yellow sticky notes in a row, joined by small arrows, with three coloured bars above them that group the notes into phases. Below them a person at the start of a long arrow"> %}
 #### Steps and phases
 
 As in Value Slicing, start by describing each key step of the process, from start to finish, from left to right.
 
 If the process is long and complex, group steps that naturally form a phase, for example "creating a new user", as you would in Value Slicing and [Event Storming](/practice/event-storming/). Phases make the map easier to read for people who weren't there, for example during a Sprint Review or a Walk the Walls: an event where stakeholders are invited to review the team's information radiators, which also introduces stakeholders who are new to agile to the way the team works. They also let you split the feedback into several sessions during a day.
-
-</div>
-</div>
+{% </example> %}
 
 ### Collecting experiences
 
 Once the steps and phases are in place, go back to the first step. For each step, everyone writes down their experience: what they thought and felt.
 
-<div class="practice-example">
-<img src="/images/experience-mapping-formats.webp" alt="Four cards. The first has short lines for one-word answers, the second longer lines for short sentences, the third smiling, neutral and frowning faces, and the fourth rows of four dots, some filled, for a score" loading="lazy">
-<div>
-
+{% <example img="/images/experience-mapping-formats.webp" alt="Four cards. The first has short lines for one-word answers, the second longer lines for short sentences, the third smiling, neutral and frowning faces, and the fourth rows of four dots, some filled, for a score"> %}
 #### Ways to give feedback
 
 Choose a format that suits the process, the number of people, the culture and how painful the process is:
@@ -128,24 +91,17 @@ Choose a format that suits the process, the number of people, the culture and ho
 - short sentences;
 - emojis, from a small or a larger choice;
 - scores, for example from 1 to 4 or from 1 to 6, where 1 is negative. An even number of options makes people choose between more positive and more negative.
-
-</div>
-</div>
+{% </example> %}
 
 Invite the people who actually use the process, instead of guessing. Keeping your own bias out of it is essential. A development team asked how someone feels about using their solution won't necessarily give an accurate picture of how others experience it.
 
 Let everyone give feedback on the whole process before you discuss any of it. Then take a short break: people need to be fully alert for the next part, when the group goes back through the responses step by step.
 
-<div class="practice-example">
-<img src="/images/experience-mapping-safe.webp" alt="Six people in a circle around a green shield with a tick, on a light blue background" loading="lazy">
-<div>
-
+{% <example img="/images/experience-mapping-safe.webp" alt="Six people in a circle around a green shield with a tick, on a light blue background"> %}
 #### A safe space
 
 This can lead to a lot of discussion. A safe space, where people can share their experience openly and without blame or shame, is vital. It takes courage to speak out and be vulnerable in front of others. Don't underestimate the power of that.
-
-</div>
-</div>
+{% </example> %}
 
 When a step has been discussed, the facilitator summarises the feedback on a large sticky note, below everything that was shared: a word or short phrase, an emoji, a colour or a number (the average of all responses).
 

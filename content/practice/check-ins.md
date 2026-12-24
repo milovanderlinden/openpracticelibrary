@@ -45,51 +45,32 @@ It is a small thing, but it starts the collective conversation in the right way.
 
 ### How it works
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/check-ins-time.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Agree the time</p>
-
+{% <stages> %}
+{% <stage img="/images/check-ins-time.webp" label="1 · Agree the time"> %}
 For example one minute per person.
-
-</div>
-<div class="practice-stage">
-<img src="/images/check-ins-speak.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Speak in turn</p>
-
+{% </stage> %}
+{% <stage img="/images/check-ins-speak.webp" label="2 · Speak in turn"> %}
 One person speaks, everyone listens.
-
-</div>
-<div class="practice-stage">
-<img src="/images/check-ins-pass.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Pass it on</p>
-
+{% </stage> %}
+{% <stage img="/images/check-ins-pass.webp" label="3 · Pass it on"> %}
 Hand over to the next person.
-
-</div>
-<div class="practice-stage">
-<img src="/images/check-ins-heard.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Everyone heard</p>
-
+{% </stage> %}
+{% <stage img="/images/check-ins-heard.webp" label="4 · Everyone heard"> %}
 Then start the session.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Agree on the time.** Agree how long each person can speak, for example one minute, so the check-in stays short and everyone gets the same space.
 2. **Ask the question.** Put one or two check-in questions to the group (see below), and let one person start.
 3. **Speak in turn, uninterrupted.** Only the person checking in speaks. The others listen, without replying, commenting or asking questions.
 4. **Pass it on.** When they are done, the speaker passes the turn to someone else, until everyone has checked in.
-
-</div>
+{% </steps> %}
 
 ### Check-in questions
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### To start a session
 
 - How are you (really) doing?
@@ -97,10 +78,8 @@ Then start the session.
 - In three words or fewer, how do you arrive?
 - What do you hope to get out of this call, meeting or workshop?
 - A random question that isn't about work, such as: what animal energy are you bringing today?
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### With a stand-up
 
 If you pair check-ins with a [daily stand-up](/practice/daily-standup/), these questions help with sharing information, accountability and feedback loops:
@@ -110,14 +89,9 @@ If you pair check-ins with a [daily stand-up](/practice/daily-standup/), these q
 - Do you see any blockers to our progress?
 - What's something that you're grateful for in the team?
 - What's one thing you'd like help or advice with?
-
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/check-ins-clock.webp" alt="A Check-in Clock board: ten sticky notes with names and avatars in a circle, li at twelve o'clock. Six people, from li clockwise to sue, have a green check mark next to their name. Four check marks are still waiting in the centre of the circle" loading="lazy">
-<div>
-
+{% </option> %}
+{% </options> %}
+{% <example img="/images/check-ins-clock.webp" alt="A Check-in Clock board: ten sticky notes with names and avatars in a circle, li at twelve o'clock. Six people, from li clockwise to sue, have a green check mark next to their name. Four check marks are still waiting in the centre of the circle"> %}
 #### The Check-in Clock
 
 A way to keep track of who has checked in, on a whiteboard or an online board:
@@ -129,9 +103,7 @@ A way to keep track of who has checked in, on a whiteboard or an online board:
 Mix it up from time to time: start at a different position, go anticlockwise, or ask for a volunteer to start.
 
 <p class="practice-credit">Check-in Clock by <a href="/authors/kattekrab/">Donna Benjamin</a></p>
-
-</div>
-</div>
+{% </example> %}
 
 ### Tips
 

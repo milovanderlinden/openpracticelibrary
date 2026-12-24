@@ -35,16 +35,11 @@ extra:
 
 Leaders Eat Last is a leadership habit: put the needs of your team before your own. It is based on Simon Sinek's book *Leaders Eat Last: Why Some Teams Pull Together and Others Don't*.
 
-<div class="practice-example">
-<img src="/images/leaders-eat-last-illustration.webp" alt="A drawn leader in orange stands behind a steaming pot at the end of a table and serves food with a ladle to four team members holding plates" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Serving the team first
 
 The idea comes from a practice in the United States Marine Corps. When a unit is training or deployed, everyone eats together, from the most senior officer to the youngest enlisted Marine. You might expect the senior leaders to get their food first, but it is the exact opposite. The lowest ranks line up first, and the most senior Marines **serve** them.
-
-</div>
-</div>
+{% </panel> %}
 
 This selfless act shows that the leaders care about their people: if food runs short, they are the ones who go without. It also lets the leaders see and talk to everyone in the line, and assess their physical and mental wellbeing, which can suffer in extreme training or combat conditions.
 
@@ -52,16 +47,11 @@ This selfless act shows that the leaders care about their people: if food runs s
 
 This simple gesture can have a profound impact on the way a team works together.
 
-<div class="practice-example">
-<img src="/images/leaders-eat-last-umbrella.webp" alt="A large orange umbrella sheltering a group of team members from the blue rain falling around it" loading="lazy">
-<div>
-
+{% <example img="/images/leaders-eat-last-umbrella.webp" alt="A large orange umbrella sheltering a group of team members from the blue rain falling around it"> %}
 #### Seniority means responsibility
 
 Putting the team's needs first breaks down the mindset "I am senior to you, so I have more privileges". It replaces it with "my seniority comes with more responsibilities: it is my duty to take care of my teammates and ensure their success".
-
-</div>
-</div>
+{% </example> %}
 
 - **Trust.** The team members trust each other, and feel that they belong.
 - **Safety.** When the team cares for each other, nobody feels threatened from within.
@@ -72,43 +62,23 @@ Putting the team's needs first breaks down the mindset "I am senior to you, so I
 
 This simple idea is not so simple to put into practice. It takes a shift in mindset, from protecting yourself to protecting the team, also when everyone is tired and everything seems to be falling apart. Start with small things, and make them a habit.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/leaders-eat-last-early.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Be early</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/leaders-eat-last-early.webp" label="Be early"> %}
 Show up to appointments five minutes early, every time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/leaders-eat-last-drink.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Offer a drink</p>
-
+{% </stage> %}
+{% <stage img="/images/leaders-eat-last-drink.webp" label="Offer a drink"> %}
 Ask the team if they want something when you go to the shop.
-
-</div>
-<div class="practice-stage">
-<img src="/images/leaders-eat-last-help.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ask how to help</p>
-
+{% </stage> %}
+{% <stage img="/images/leaders-eat-last-help.webp" label="Ask how to help"> %}
 Ask what you can do to help or support the team.
-
-</div>
-<div class="practice-stage">
-<img src="/images/leaders-eat-last-extra-hour.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Stay the extra hour</p>
-
+{% </stage> %}
+{% <stage img="/images/leaders-eat-last-extra-hour.webp" label="Stay the extra hour"> %}
 Volunteer when extra work is needed.
-
-</div>
-<div class="practice-stage">
-<img src="/images/leaders-eat-last-credit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Give credit</p>
-
+{% </stage> %}
+{% <stage img="/images/leaders-eat-last-credit.webp" label="Give credit"> %}
 Give the team the credit for success, and take responsibility when it fails.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 {{ <youtube id="ReRcHdeUG9Y" title="Simon Sinek: Why Leaders Eat Last" /> }}
 

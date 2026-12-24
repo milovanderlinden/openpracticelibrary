@@ -36,16 +36,11 @@ extra:
 
 Esta práctica es una meditación de 10 minutos basada en la práctica budista Metta Bhavana (bondad amorosa). Puede ayudar a desarrollar una mentalidad empática hacia los miembros del equipo, calmar los pensamientos, estimular emociones positivas, reducir el nivel de estrés y aliviar la ansiedad. La forma más común tiene cinco etapas, de unos 2 minutos cada una para un principiante.
 
-<div class="practice-example">
-<img src="/images/meditation-jpg.webp" alt="Foto de una mujer meditando en su escritorio con los ojos cerrados y las manos sobre las rodillas, junto a una computadora portátil y una libreta" loading="lazy">
-<div>
-
+{% <example img="/images/meditation-jpg.webp" alt="Foto de una mujer meditando en su escritorio con los ojos cerrados y las manos sobre las rodillas, junto a una computadora portátil y una libreta"> %}
 #### Diez minutos antes de la retrospectiva
 
 Una meditación corta antes de una retrospectiva ayuda a que las personas lleguen tranquilas, receptivas y empáticas.
-
-</div>
-</div>
+{% </example> %}
 
 ## ¿Por qué?
 
@@ -55,48 +50,27 @@ Se sugiere hacer esta práctica antes del inicio de una [retrospectiva](/practic
 
 ## En la práctica
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/meditation-self.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Yo</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/meditation-self.webp" label="1. Yo"> %}
 Bondad hacia ti.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-friend.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Amigo</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-friend.webp" label="2. Amigo"> %}
 Con quien mejor te llevas.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-neutral.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Persona neutral</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-neutral.webp" label="3. Persona neutral"> %}
 Sin agrado ni desagrado.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-difficult.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Persona difícil</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-difficult.webp" label="4. Persona difícil"> %}
 Alguien con quien cuesta trabajar.
-
-</div>
-<div class="practice-stage">
-<img src="/images/meditation-everyone.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Todos</p>
-
+{% </stage> %}
+{% <stage img="/images/meditation-everyone.webp" label="5. Todos"> %}
 Todo el equipo.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Preparar
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Invitar al equipo.** Invitar al equipo a una meditación de 10 minutos para generar emociones positivas para el equipo.
 2. **Explicar las cinco etapas.** La meditación tiene cinco etapas de 2 minutos cada una: yo, amigo, persona neutral, persona difícil y todos en el equipo.
 3. **Elegir a tres personas.** Es mejor elegir a las personas de cada etapa antes de comenzar, para no distraer la mente durante la práctica. Pedir a los participantes que piensen en tres miembros del equipo, como se explica abajo.
@@ -107,26 +81,19 @@ Todo el equipo.
    - **Las sensaciones corporales** asociadas con la bondad amorosa, como apertura, calidez y relajación.
 5. **Ponerse cómodos.** Asegurarse de que todos estén sentados cómodamente.
 6. **Configurar un temporizador.** Configurar un temporizador de 2 minutos y repetirlo cinco veces. También se puede usar una aplicación de meditación con campanas programables, como Insight Timer.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/meditation-choose.webp" alt="Una persona dibujada sentada con las piernas cruzadas bajo una burbuja de pensamiento con tres compañeros: uno verde con un corazón rosa, uno gris con un punto gris y uno naranja con una nube gris" loading="lazy">
-<div>
-
+{% <example img="/images/meditation-choose.webp" alt="Una persona dibujada sentada con las piernas cruzadas bajo una burbuja de pensamiento con tres compañeros: uno verde con un corazón rosa, uno gris con un punto gris y uno naranja con una nube gris"> %}
 #### Las tres personas
 
 - **Un amigo** (verde): la persona del equipo con la que mejor se lleva. Puede ser alguien a quien considere su amigo.
 - **Una persona neutral** (gris): alguien con quien tiene algún contacto, pero por quien no tiene sentimientos particulares de agrado o desagrado. Puede ser la persona con la que menos contacto tiene en el equipo.
 - **Una persona difícil** (naranja): el miembro del equipo que menos le agrada, alguien con quien puede haber tenido un problema o desacuerdo, o con quien puede ser difícil trabajar. Desear el bien no implica aprobar todos los comportamientos de esa persona.
-
-</div>
-</div>
+{% </example> %}
 
 ### Guiar la meditación
 
-<div class="practice-steps" style="--step-start: 6">
-
+{% <steps start={6}> %}
 7. **Respirar.** Pedir a los participantes que cierren los ojos y se concentren en su respiración. Sugerir que inhalen y exhalen lentamente por la nariz.
 8. **Comenzar.** Guiar la meditación. Esto es un ejemplo:
 
@@ -138,8 +105,7 @@ Todo el equipo.
    - ***Todos.** Primero, reparte tus buenos deseos por igual entre las cuatro personas hasta ahora: tú, tu amigo, la persona neutral y la persona difícil. Luego amplía poco a poco tus buenos deseos a todos los miembros del equipo. Siente oleadas de bondad amorosa que se extienden desde tu corazón hacia el equipo: que seamos felices, que estemos bien.*
 9. **Cerrar.** *Relájate poco a poco, sal de la meditación, pon fin a la práctica y abre los ojos lentamente.*
 10. **Continuar.** Cuando terminen los 10 minutos, se puede continuar con los eventos del sprint.
-
-</div>
+{% </steps> %}
 
 ### Variaciones
 
@@ -148,16 +114,11 @@ Todo el equipo.
 
 ### Meditación a distancia
 
-<div class="practice-example">
-<img src="/images/virtual-meditation.webp" alt="Captura de una videollamada con cuatro participantes sentados en silencio frente a sus cámaras durante una meditación guiada" loading="lazy">
-<div>
-
+{% <example img="/images/virtual-meditation.webp" alt="Captura de una videollamada con cuatro participantes sentados en silencio frente a sus cámaras durante una meditación guiada"> %}
 #### También funciona a distancia
 
 Funciona bastante bien de forma remota. Todos los micrófonos deben estar silenciados, y se sugiere que los participantes estén en una habitación tranquila con la puerta cerrada.
-
-</div>
-</div>
+{% </example> %}
 
 ## Enlaces que nos encantan
 

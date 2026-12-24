@@ -32,10 +32,7 @@ The Cynefin Framework is a sense-making model, created by [Dave Snowden](https:/
 
 It sorts situations into five domains. On the right are the *ordered* domains, where cause and effect are known or can be found out. On the left are the *unordered* domains, where cause and effect are only clear in hindsight, or not at all.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/cynefin18feb2021.webp" alt="The Cynefin framework diagram of 18 February 2021. Top left, Complex: probe-sense-respond, enabling constraints, exaptive practice. Top right, Complicated: sense-analyse-respond, governing constraints, good practice. Bottom left, Chaotic: act-sense-respond, no effective constraint, novel practice. Bottom right, Clear: sense-categorise-respond, fixed constraints, best practice. In the centre, A and C for aporetic and confused. At the bottom, the line between Clear and Chaotic curls over into a cliff" loading="lazy">
-<div>
-
+{% <example img="/images/cynefin18feb2021.webp" alt="The Cynefin framework diagram of 18 February 2021. Top left, Complex: probe-sense-respond, enabling constraints, exaptive practice. Top right, Complicated: sense-analyse-respond, governing constraints, good practice. Bottom left, Chaotic: act-sense-respond, no effective constraint, novel practice. Bottom right, Clear: sense-categorise-respond, fixed constraints, best practice. In the centre, A and C for aporetic and confused. At the bottom, the line between Clear and Chaotic curls over into a cliff" wide={true}> %}
 #### The five domains
 
 - **Clear** (bottom right). Cause and effect are obvious to everyone. Sense, categorise, respond: best practices and standard operating procedures work, within fixed constraints.
@@ -47,9 +44,7 @@ It sorts situations into five domains. On the right are the *ordered* domains, w
 The two left domains are *unordered*: cause and effect are only clear in hindsight. The two right ones are *ordered*: cause and effect can be known. The line at the bottom between Clear and Chaotic curls over into a cliff: complacency in Clear can tip a situation over into Chaotic.
 
 Diagram: [Cynefin18FEB2021](https://cynefin.io/wiki/File:Cynefin18FEB2021.png) by [The Cynefin Company](https://thecynefin.co/), from the [Cynefin Wiki](https://cynefin.io/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -60,54 +55,32 @@ Diagram: [Cynefin18FEB2021](https://cynefin.io/wiki/File:Cynefin18FEB2021.png) b
 
 ## In practice
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Sense.** Observe the situation and gather information.
 2. **Categorise.** Decide which domain the situation belongs to: clear, complicated, complex, chaotic, or confusion.
 3. **Respond.** Choose the response that fits the domain (see below).
 4. **Learn.** Reflect on the outcomes and adjust your approach. Situations move between domains, so check again from time to time.
-
-</div>
+{% </steps> %}
 
 ### Respond to the domain
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/cynefin-framework-clear.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Clear</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/cynefin-framework-clear.webp" label="Clear"> %}
 *Sense, categorise, respond.* Follow best practice.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cynefin-framework-complicated.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Complicated</p>
-
+{% </stage> %}
+{% <stage img="/images/cynefin-framework-complicated.webp" label="Complicated"> %}
 *Sense, analyse, respond.* Analyse, and apply expert knowledge.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cynefin-framework-complex.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Complex</p>
-
+{% </stage> %}
+{% <stage img="/images/cynefin-framework-complex.webp" label="Complex"> %}
 *Probe, sense, respond.* Run small, safe experiments, and adapt.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cynefin-framework-chaotic.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Chaotic</p>
-
+{% </stage> %}
+{% <stage img="/images/cynefin-framework-chaotic.webp" label="Chaotic"> %}
 *Act, sense, respond.* Act to stabilise, then move to another domain.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cynefin-framework-confusion.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Confusion</p>
-
+{% </stage> %}
+{% <stage img="/images/cynefin-framework-confusion.webp" label="Confusion"> %}
 Probe to understand the situation better, then categorise it.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Watch out for
 

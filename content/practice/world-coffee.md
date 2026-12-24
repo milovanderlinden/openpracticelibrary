@@ -48,75 +48,48 @@ Choose a World Café over a traditional meeting or presentation when you want to
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/world-coffee-space.webp" alt="" loading="lazy">
-<p class="practice-stage__label">A café space</p>
-
+{% <stages> %}
+{% <stage img="/images/world-coffee-space.webp" label="A café space"> %}
 Small tables with paper tablecloths
-
-</div>
-<div class="practice-stage">
-<img src="/images/world-coffee-question.webp" alt="" loading="lazy">
-<p class="practice-stage__label">A powerful question</p>
-
+{% </stage> %}
+{% <stage img="/images/world-coffee-question.webp" label="A powerful question"> %}
 Open, relevant and thought-provoking
-
-</div>
-<div class="practice-stage">
-<img src="/images/world-coffee-rounds.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Rounds</p>
-
+{% </stage> %}
+{% <stage img="/images/world-coffee-rounds.webp" label="Rounds"> %}
 Travel to new tables, mix ideas
-
-</div>
-<div class="practice-stage">
-<img src="/images/world-coffee-harvest.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Harvest</p>
-
+{% </stage> %}
+{% <stage img="/images/world-coffee-harvest.webp" label="Harvest"> %}
 Share patterns and insights together
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Create a welcoming space.** Set up several small tables for four or five people each, so the room feels like a café. Cover the tables with paper tablecloths, and put out plenty of coloured markers for doodling and writing.
 2. **Define powerful questions.** The success of a World Café depends on the quality of its questions. Make them open, relevant to the group and thought-provoking. Use one question for all rounds, or a series of questions that build on each other.
-
-</div>
+{% </steps> %}
 
 ### Run the rounds
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Welcome everyone.** Explain the purpose of the session, how the rounds and rotations work, and the café etiquette: focus on what matters, contribute your thinking, listen to understand, and connect different perspectives.
 2. **Round 1 (20 to 30 minutes).** At each table, people discuss the first question. Encourage them to write, draw and connect ideas on the tablecloth.
 3. **Rotate.** At the end of the round, one person stays at each table as the table host. Everyone else travels to a different table.
 4. **Rounds 2 and 3 (20 to 30 minutes each).** The table host welcomes the newcomers and briefly shares the essence of the previous conversation. The travellers share key insights from their former tables. Then the group continues the conversation, building on the ideas. Repeat this for two or three rounds.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/world-coffee-rotation.webp" alt="Three drawn café tables, each with a yellow dot marking the table host who stays, and coloured dashed arrows showing the other people travelling to different tables" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/world-coffee-rotation.webp" alt="Three drawn café tables, each with a yellow dot marking the table host who stays, and coloured dashed arrows showing the other people travelling to different tables"> %}
 ### Hosts and travellers
 
 Each table keeps one host, marked here with a yellow dot. The host carries the conversation of that table from round to round. The travellers carry ideas from table to table, so that by the end, ideas from every table have met.
-
-</div>
-</div>
+{% </example> %}
 
 ### Harvest
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Harvest together (30 to 45 minutes).** After the last round, bring the whole group together. Ask people to share the patterns, themes, key insights and deeper questions that came up. Capture them on a flip chart or whiteboard, so everyone can see a visual map of the group's collective intelligence.
-
-</div>
+{% </steps> %}
 
 For a smaller group, see [Lean Coffee](/practice/lean-coffee/) or [1-2-4-All](/practice/1-2-4-all/).
 

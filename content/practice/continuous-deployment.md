@@ -35,16 +35,11 @@ With Continuous Deployment (CD), every change that passes the automated pipeline
 
 That only works when the software can be released at any moment. So the development team keeps the code and its configuration deployable at all times, and the configuration of the software and the orchestration of its deployment become part of the team's work.
 
-<div class="practice-example">
-<img src="/images/continuous-deployment-loop.webp" alt="A loop of five circles with arrows between them: code brackets for develop, a gear for build, a flask for test, a rocket for deploy and a rising line for monitor, which leads back to develop" loading="lazy">
-<div>
-
+{% <example img="/images/continuous-deployment-loop.webp" alt="A loop of five circles with arrows between them: code brackets for develop, a gear for build, a flask for test, a rocket for deploy and a rising line for monitor, which leads back to develop"> %}
 #### A loop without a hand-off
 
 Develop, build, test, deploy and monitor follow each other without waiting for a person. What the team learns from monitoring production goes straight into the next change. The loop is only as fast and as safe as its slowest and weakest step, so every step is automated.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -58,60 +53,37 @@ Develop, build, test, deploy and monitor follow each other without waiting for a
 
 Continuous Deployment needs close collaboration between everyone involved in building, deploying and running the software. Everything related to deployment is automated as far as possible.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/continuous-deployment-merge.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Merge</p>
-
+{% <stages> %}
+{% <stage img="/images/continuous-deployment-merge.webp" label="1 · Merge"> %}
 A small change is merged to the main branch.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-deployment-checks.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Check</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-deployment-checks.webp" label="2 · Check"> %}
 The pipeline runs every check.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-deployment-deploy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Deploy</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-deployment-deploy.webp" label="3 · Deploy"> %}
 It goes to production, followed by a smoke test.
-
-</div>
-<div class="practice-stage">
-<img src="/images/continuous-deployment-monitor.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Monitor</p>
-
+{% </stage> %}
+{% <stage img="/images/continuous-deployment-monitor.webp" label="4 · Monitor"> %}
 Watch it, and roll back when it misbehaves.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Get Continuous Delivery right first.** The pipeline must already produce a release you would trust to go live. If people still check each release by hand, automate those checks before you take the button away.
 2. **Keep changes small.** Merge small changes often. Each one is easy to understand, test and undo.
 3. **Hide unfinished work.** As new code goes to production right away, use [feature toggles](/practice/feature-toggles/) and [dark launches](/practice/dark-launches/) to keep work that isn't ready out of users' sight.
 4. **Deploy automatically, and smoke test.** After every deployment, run a few quick tests against production to confirm that the main functions still work.
 5. **Release gradually.** [Canary releases](/practice/canary-release/) and [Blue Green Deployments](/practice/blue-green-deployments/) limit the impact of a bad change and make it quick to switch back.
 6. **Watch and roll back.** Monitor the application and react to what you see, preferably automatically.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/continuous-deployment-monitoring.webp" alt="A monitoring screen with two graphs, response time on top and errors below. Right after a blue dashed line, the deployment, both graphs rise; at an orange dashed line, the rollback, both drop to normal again. On the right, an alert bell leads to a green rollback arrow" loading="lazy">
-<div>
-
+{% <example img="/images/continuous-deployment-monitoring.webp" alt="A monitoring screen with two graphs, response time on top and errors below. Right after a blue dashed line, the deployment, both graphs rise; at an orange dashed line, the rollback, both drop to normal again. On the right, an alert bell leads to a green rollback arrow" wide={true}> %}
 #### Watch every deployment
 
 Continuous Deployment needs good monitoring of the application. Make the monitoring visible, and mark each deployment on it, so that a change in response times or in the ratio of errors to successes is spotted as soon as a new version is rolled out. Better still, let an alert trigger the rollback.
 
 In the drawing, the blue dashed line marks a deployment. Response times (top) and errors (bottom) go up right after it, an alert fires, and the orange dashed line marks the automatic rollback to the previous version.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

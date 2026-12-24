@@ -38,10 +38,7 @@ Design The Box is a design thinking practice that does exactly what its name say
 
 It makes the team think about the big picture, and look at the product through the eyes of potential customers, before anyone starts designing it. You can start from a blank drawing of a box, or hand out real cardboard boxes and let people design the box as they go.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/design-the-box-faces.webp" alt="The faces of a product box. On the left, the front: a name, a slogan, a picture of the product and a yellow starburst. In the middle, a side with a list of features. On the right, the back with a list of benefits, each with a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/design-the-box-faces.webp" alt="The faces of a product box. On the left, the front: a name, a slogan, a picture of the product and a yellow starburst. In the middle, a side with a list of features. On the right, the back with a list of benefits, each with a green tick" wide={true}> %}
 #### What goes on the box
 
 - **The front:** a name, a slogan and a picture that sell the product at a glance. A starburst calls out what's new or special.
@@ -49,9 +46,7 @@ It makes the team think about the big picture, and look at the product through t
 - **The back:** the benefits for the customer, and why they should buy it.
 
 Like a real box on a shelf, it has only a few seconds to convince someone. That forces the team to choose what really matters.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -63,61 +58,38 @@ Like a real box on a shelf, it has only a few seconds to convince someone. That 
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/design-the-box-imagine.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Imagine</p>
-
+{% <stages> %}
+{% <stage img="/images/design-the-box-imagine.webp" label="1 · Imagine"> %}
 Picture the product on a shelf.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-the-box-design.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Design</p>
-
+{% </stage> %}
+{% <stage img="/images/design-the-box-design.webp" label="2 · Design"> %}
 Draw and write the box.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-the-box-pitch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Pitch</p>
-
+{% </stage> %}
+{% <stage img="/images/design-the-box-pitch.webp" label="3 · Pitch"> %}
 Sell your box to the others.
-
-</div>
-<div class="practice-stage">
-<img src="/images/design-the-box-harvest.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Harvest</p>
-
+{% </stage> %}
+{% <stage img="/images/design-the-box-harvest.webp" label="4 · Harvest"> %}
 Collect what the boxes share.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set the scene.** Ask the team to imagine that the product or service is finished and for sale, in a box on a shelf.
 2. **Design the box,** alone or in small groups, in about 15 to 20 minutes. Use a drawing of a blank box, or real cardboard boxes and markers. Give it a name, a slogan, a picture, the key features and the benefits.
 3. **Pitch the boxes.** Each person or group presents their box to the others, as if selling it to a customer.
 4. **Harvest.** Note the features, benefits and phrases that come back on several boxes, and the ones that surprised people. Those are the essence of the product.
 5. **Take it further** into the next practice, such as Impact Mapping or a Lean Canvas.
-
-</div>
+{% </steps> %}
 
 ### Combine it with other practices
 
-<div class="practice-example practice-example--wide">
-<img src="/images/design-the-box-combine.webp" alt="A product box with three arrows to three practices: an impact map, with a goal and branches; a lean canvas grid; and an event storming timeline of orange sticky notes" loading="lazy">
-<div>
-
+{% <example img="/images/design-the-box-combine.webp" alt="A product box with three arrows to three practices: an impact map, with a goal and branches; a lean canvas grid; and an event storming timeline of orange sticky notes" wide={true}> %}
 #### From box to next step
 
 - **[Impact Mapping](/practice/impact-mapping/).** If the team finds it hard to put the goal into words in an Impact Mapping session, the box helps it articulate the product vision and ambitions.
 - **[Lean Canvas](/practice/lean-canvas/) or a value proposition.** The features and benefits on the box are interesting input for both.
 - **[Event Storming](/practice/event-storming/).** The box is a good bridge from a vision to a more concrete description of how the product or service will work.
-
-</div>
-</div>
+{% </example> %}
 
 Related practices: the [News Headlines](/practice/news-headlines-aka-cover-story/) practice imagines the newspaper article about your success, and a [Vision Statement](/practice/vision-statement/) puts the vision into one sentence.
 

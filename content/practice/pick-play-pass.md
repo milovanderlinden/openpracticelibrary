@@ -42,64 +42,40 @@ You can use it to run other practices, such as [Priority Sliders](/practice/prio
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/pick-play-pass-backlog.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Backlog</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/pick-play-pass-backlog.webp" label="Backlog"> %}
 Unordered items.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pick-play-pass-scale.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Scale</p>
-
+{% </stage> %}
+{% <stage img="/images/pick-play-pass-scale.webp" label="Scale"> %}
 From low to high.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pick-play-pass-pick.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pick</p>
-
+{% </stage> %}
+{% <stage img="/images/pick-play-pass-pick.webp" label="Pick"> %}
 Place a new item.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pick-play-pass-play.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Play</p>
-
+{% </stage> %}
+{% <stage img="/images/pick-play-pass-play.webp" label="Play"> %}
 Move a placed item.
-
-</div>
-<div class="practice-stage">
-<img src="/images/pick-play-pass-pass.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pass</p>
-
+{% </stage> %}
+{% <stage img="/images/pick-play-pass-pass.webp" label="Pass"> %}
 Agree with the order.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Fill a backlog** with the items the group will review, in no particular order.
 2. **Draw a scale** big enough to hold all items. One axis works best, for example from low to high, but a two-axis grid is also fine.
-
-</div>
+{% </steps> %}
 
 ### Play
 
-<div class="practice-steps" style="--step-start: 2">
-
+{% <steps start={2}> %}
 3. **The first player picks** an item from the backlog, places it on the scale, and briefly explains why it goes there.
 4. **The next player picks or plays.** They either *pick* a new item and place it, or *play* an item already on the scale by moving it, again with a short explanation.
 5. **Keep going round** until all items are on the scale. When there are more items than players, start again with the first player.
 6. **Now players can also pass.** Once all items are placed, each player can pick, play, or *pass* if they don't want to move anything.
 7. **The game ends when everyone passes** in the same round: the group agrees with the order.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

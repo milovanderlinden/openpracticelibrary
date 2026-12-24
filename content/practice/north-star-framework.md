@@ -66,10 +66,7 @@ If your metric doesn't meet all seven, you risk spending time, effort and money 
 
 ## In practice
 
-<div class="practice-example practice-example--wide">
-<img src="/images/north-star-framework-canvas.webp" alt="A drawn canvas read from left to right: a bracket of sticky notes for the work, a column of four small bar charts for the inputs, a big yellow star for the North Star Metric, and a card with a rising line and a heart for business results and customer value. Along the bottom, an arrow runs from green to blue" loading="lazy">
-<div>
-
+{% <example img="/images/north-star-framework-canvas.webp" alt="A drawn canvas read from left to right: a bracket of sticky notes for the work, a column of four small bar charts for the inputs, a big yellow star for the North Star Metric, and a card with a rising line and a heart for business results and customer value. Along the bottom, an arrow runs from green to blue" wide={true}> %}
 #### The canvas
 
 Read it from left to right:
@@ -80,52 +77,32 @@ Read it from left to right:
 - **Business results and customer value** (the rising line and the heart): what the North Star leads to in the mid to long term.
 
 The arrow at the bottom runs from **leading** to **lagging** indicators: the further right, the later you see the effect.
-
-</div>
-</div>
+{% </example> %}
 
 For teams new to the framework, finding a North Star is often a journey through four topics:
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/north-star-framework-strategy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Strategy</p>
-
+{% <stages> %}
+{% <stage img="/images/north-star-framework-strategy.webp" label="Strategy"> %}
 And key success metrics.
-
-</div>
-<div class="practice-stage">
-<img src="/images/north-star-framework-journey.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Customer journey</p>
-
+{% </stage> %}
+{% <stage img="/images/north-star-framework-journey.webp" label="Customer journey"> %}
 Moments of value.
-
-</div>
-<div class="practice-stage">
-<img src="/images/north-star-framework-metrics.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Metrics</p>
-
+{% </stage> %}
+{% <stage img="/images/north-star-framework-metrics.webp" label="Metrics"> %}
 Find the leading one.
-
-</div>
-<div class="practice-stage">
-<img src="/images/north-star-framework-link.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Link</p>
-
+{% </stage> %}
+{% <stage img="/images/north-star-framework-link.webp" label="Link"> %}
 Work to the North Star.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Understand the strategy.** Agree on the strategy and the key metrics of success.
 2. **Understand the customer journey.** Find the key moments where value is created for the customer, and where the customer realizes it.
 3. **Analyse the metrics.** Look at the data, including conversion metrics, to find the leading indicators for those key moments. One of them becomes your North Star Metric; others become inputs.
 4. **Build the framework.** Link the metric and its inputs to all initiatives, major features in the backlog, [OKRs](/practice/objectives-key-results-okrs/), and so on.
 5. **Keep evaluating.** Check regularly whether the North Star still meets the seven points. Keep looking at the whole sociotechnical system, not only at the number.
-
-</div>
+{% </steps> %}
 
 ### Who you need
 

@@ -41,16 +41,11 @@ extra:
 
 In this practice, a group creates an **Open Leader Persona** together: a picture of what an open leader thinks, the challenges they face, how they behave, and their strengths. The goal is a shared understanding of what it means to live the five characteristics of open leadership:
 
-<div class="practice-example practice-example--wide">
-<img src="/images/open-leader-persona-characteristics.webp" alt="Five drawn round icons in a row: a window, a heart, a group of people, two overlapping circles, and a circular arrow" loading="lazy">
-<div>
-
+{% <example img="/images/open-leader-persona-characteristics.webp" alt="Five drawn round icons in a row: a window, a heart, a group of people, two overlapping circles, and a circular arrow" wide={true}> %}
 #### Five characteristics
 
 From left to right: **transparency** (the window), **inclusivity** (the heart), **community** (the group), **collaboration** (the overlapping circles) and **adaptability** (the circular arrow).
-
-</div>
-</div>
+{% </example> %}
 
 By reflecting on each characteristic while building the persona, participants get a clear picture of what these traits look like in practice. That helps them apply the principles in their own leadership, and build a culture of inclusivity, collaboration and continuous improvement in their organization.
 
@@ -65,10 +60,7 @@ By reflecting on each characteristic while building the persona, participants ge
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/open-leader-persona-canvas.webp" alt="A drawn persona canvas: a portrait in a dashed frame at the top left, a green section with a light bulb at the top right, and three bands below marked with a mountain with a flag, a speech bubble and a star, each with sticky notes" loading="lazy">
-<div>
-
+{% <example img="/images/open-leader-persona-canvas.webp" alt="A drawn persona canvas: a portrait in a dashed frame at the top left, a green section with a light bulb at the top right, and three bands below marked with a mountain with a flag, a speech bubble and a star, each with sticky notes"> %}
 #### The canvas
 
 A portrait of the open leader, with four sections:
@@ -77,57 +69,30 @@ A portrait of the open leader, with four sections:
 - **Challenges** (the mountain, pink)
 - **Behaviours** (the speech bubble, blue)
 - **Strengths** (the star, yellow)
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/open-leader-persona-set-up.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set up</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/open-leader-persona-set-up.webp" label="Set up"> %}
 The canvas.
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-leader-persona-five.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Introduce</p>
-
+{% </stage> %}
+{% <stage img="/images/open-leader-persona-five.webp" label="Introduce"> %}
 The five characteristics.
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-leader-persona-mindset.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Mindset</p>
-
+{% </stage> %}
+{% <stage img="/images/open-leader-persona-mindset.webp" label="Mindset"> %}
 How do they think?
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-leader-persona-challenges.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Challenges</p>
-
+{% </stage> %}
+{% <stage img="/images/open-leader-persona-challenges.webp" label="Challenges"> %}
 What do they face?
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-leader-persona-behaviours.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Behaviours</p>
-
+{% </stage> %}
+{% <stage img="/images/open-leader-persona-behaviours.webp" label="Behaviours"> %}
 What do they do?
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-leader-persona-strengths.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Strengths</p>
-
+{% </stage> %}
+{% <stage img="/images/open-leader-persona-strengths.webp" label="Strengths"> %}
 What are they good at?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set up the canvas.** On a flip chart or digital whiteboard, draw the persona with a portrait and four sections: mindset, challenges, behaviours and strengths.
 2. **Introduce the five characteristics.** Explain transparency, inclusivity, community, collaboration and adaptability, and why a collaborative, transparent and inclusive way of leading matters.
 3. **Build the persona together.** Explain that the group will capture, together, an open leader's mindset, the challenges they may face, their behaviours and their strengths.
@@ -137,8 +102,7 @@ What are they good at?
 7. **Strengths.** List the strengths of an open leader, such as adaptability, resilience, vision and building strong relationships. Ask people to recognize these strengths in themselves and in leaders they admire.
 8. **Review.** Look at the whole persona together, and refine it where needed.
 9. **Close.** Thank everyone, and encourage them to apply what they learned in their own roles.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

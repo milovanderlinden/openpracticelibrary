@@ -42,36 +42,20 @@ A postmortem can be seen as the evolution of a Root Cause Analysis (RCA), which 
 
 A successful blameless postmortem is built on two foundations: **information** about the incident, and **psychological safety** for all participants, so they can speak up openly.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/blameless-postmortem-gather.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Gather</p>
-
+{% <stages> %}
+{% <stage img="/images/blameless-postmortem-gather.webp" label="1 · Gather"> %}
 Secure the facts: tickets, reports, and every action taken, with its outcome and a timestamp.
-
-</div>
-<div class="practice-stage">
-<img src="/images/blameless-postmortem-safety.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Set the stage</p>
-
+{% </stage> %}
+{% <stage img="/images/blameless-postmortem-safety.webp" label="2 · Set the stage"> %}
 Agree that the goal is learning, not blame. Everyone acted with the best intentions.
-
-</div>
-<div class="practice-stage">
-<img src="/images/blameless-postmortem-timeline.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Walk the timeline</p>
-
+{% </stage> %}
+{% <stage img="/images/blameless-postmortem-timeline.webp" label="3 · Walk the timeline"> %}
 Go through the incident step by step, and discuss each action.
-
-</div>
-<div class="practice-stage">
-<img src="/images/blameless-postmortem-act.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Act and share</p>
-
+{% </stage> %}
+{% <stage img="/images/blameless-postmortem-act.webp" label="4 · Act and share"> %}
 Raise action points, write a short summary, and follow up.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Gather the information
 
@@ -95,16 +79,11 @@ Be mindful of each action's context, and of the information available at the mom
 - *Was the outcome positive or negative?*
 - *What could we do differently, knowing the outcome?*
 
-<div class="practice-example practice-example--wide">
-<img src="/images/blameless-postmortem-five-whys.webp" alt="Five whys for an incident in which the web shop was down for 40 minutes. Why? The database ran out of disk space. Why? Old log files were never cleaned up. Why? The clean-up job had been switched off during a migration. Why? Nobody noticed, because the job had no monitoring. Why? Our checklist for migrations does not include background jobs. Action: add background jobs and their monitoring to the migration checklist" loading="lazy">
-<div>
-
+{% <example img="/images/blameless-postmortem-five-whys.webp" alt="Five whys for an incident in which the web shop was down for 40 minutes. Why? The database ran out of disk space. Why? Old log files were never cleaned up. Why? The clean-up job had been switched off during a migration. Why? Nobody noticed, because the job had no monitoring. Why? Our checklist for migrations does not include background jobs. Action: add background jobs and their monitoring to the migration checklist" wide={true}> %}
 #### Dig deeper with five whys
 
 To get from what happened to why it could happen, ask [why](/practice/five-whys-5-whys/) several times in a row. Notice where this example ends: not at a person who forgot something, but at a process the organisation can improve.
-
-</div>
-</div>
+{% </example> %}
 
 ### Act and share
 

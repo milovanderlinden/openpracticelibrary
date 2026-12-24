@@ -35,16 +35,11 @@ Outcome Mapping is a collaborative, visual practice that aligns a group around a
 
 The result is the **Outcome Map**. It connects one desired outcome to the actions needed to reach it, while taking the obstacles into account. You build the map from left to right: **outcome, benefits, obstacles, next steps**. That way, every action either contributes to the outcome, or deals with a specific obstacle.
 
-<div class="practice-example">
-<img src="/images/outcome-mapping-example.webp" alt="An outcome map of sticky notes in four columns with arrows between them: Outcome (deliver 2x faster, maintain quality), Benefits (faster feedback, faster response, faster pivots, customer satisfaction, better data), Obstacles (context switching, technical debt, maintenance and operations obligations, lack of visibility) and Next Steps (value stream mapping, a survey, stakeholder interviews, cross-team pairing)" loading="lazy">
-<div>
-
+{% <example img="/images/outcome-mapping-example.webp" alt="An outcome map of sticky notes in four columns with arrows between them: Outcome (deliver 2x faster, maintain quality), Benefits (faster feedback, faster response, faster pivots, customer satisfaction, better data), Obstacles (context switching, technical debt, maintenance and operations obligations, lack of visibility) and Next Steps (value stream mapping, a survey, stakeholder interviews, cross-team pairing)"> %}
 #### An outcome map
 
 The team wants to deliver twice as fast while keeping quality. The benefits explain why that matters, the obstacles show what is in the way, and the next steps say where to start.
-
-</div>
-</div>
+{% </example> %}
 
 When a clear target already exists, the map helps people understand it from different perspectives, and deal with obstacles. It can win over people who were handed a mandate, or who don't see the benefits. When things are less clear, start with **Outcome Discovery**: collect ideas, questions, pains, goals and context before you agree on a target.
 
@@ -60,68 +55,41 @@ A facilitated session typically takes two hours, every three to six months: to r
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/outcome-mapping-discover.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Discover</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/outcome-mapping-discover.webp" label="Discover"> %}
 Get it all out.
-
-</div>
-<div class="practice-stage">
-<img src="/images/outcome-mapping-target.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Target outcome</p>
-
+{% </stage> %}
+{% <stage img="/images/outcome-mapping-target.webp" label="Target outcome"> %}
 One clear goal.
-
-</div>
-<div class="practice-stage">
-<img src="/images/outcome-mapping-benefits.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Benefits</p>
-
+{% </stage> %}
+{% <stage img="/images/outcome-mapping-benefits.webp" label="Benefits"> %}
 Why it's valuable.
-
-</div>
-<div class="practice-stage">
-<img src="/images/outcome-mapping-obstacles.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Obstacles</p>
-
+{% </stage> %}
+{% <stage img="/images/outcome-mapping-obstacles.webp" label="Obstacles"> %}
 What's in the way.
-
-</div>
-<div class="practice-stage">
-<img src="/images/outcome-mapping-next-steps.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Next steps</p>
-
+{% </stage> %}
+{% <stage img="/images/outcome-mapping-next-steps.webp" label="Next steps"> %}
 Where to start.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Outcome Discovery.** Surface the goals, pains and initiatives on everyone's mind. Eight people have eight understandings of the problems and solutions, until they are made visible.
 2. **Define the target outcome.** Converge from many possible goals to one clear target outcome.
 3. **Define the benefits.** Why does this matter? Connect the target to real value.
 4. **Define the obstacles.** Bring fears and "elephants in the room" into the open early.
 5. **Define the next steps.** Make sure the session leads to action, and avoid "workshop amnesia".
-
-</div>
+{% </steps> %}
 
 ### 1. Outcome Discovery
 
 This is a divergent step. Fill in sticky notes of five types: **goals, pains, questions, ideas and context**. Then group them by theme with [Affinity Mapping](/practice/affinity-mapping/).
 
-<div class="practice-example">
-<img src="/images/outcome-mapping-discovery.webp" alt="On the left, five drawn columns of sticky notes, each with its own colour: green, pink, yellow, blue and purple. An arrow leads to the right, where notes of mixed colours are grouped in four dashed circles" loading="lazy">
-<div>
-
+{% <example img="/images/outcome-mapping-discovery.webp" alt="On the left, five drawn columns of sticky notes, each with its own colour: green, pink, yellow, blue and purple. An arrow leads to the right, where notes of mixed colours are grouped in four dashed circles"> %}
 #### From five kinds of notes to themes
 
 Each colour is one type of note (left). Grouped by theme (right), they show where the group's concerns come together.
-
-</div>
-</div>
+{% </example> %}
 
 - **Silent brainstorming:** give everyone five minutes of silence to write notes. Use prompts like "What is painful right now?" or "What opportunity are we missing?"
 - **One idea per note:** be strict about it, so the notes can be grouped later.

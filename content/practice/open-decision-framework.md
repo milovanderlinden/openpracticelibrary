@@ -42,18 +42,13 @@ extra:
 
 Open decision making is a way to reach actionable agreements together, with the people involved. It is transparent, inclusive and customer-centric.
 
-<div class="practice-example">
-<img src="/images/open-decision-framework-open-decision.webp" alt="Three drawn circles side by side: a window with a question mark, a light bulb and a tick inside; a group of people with two speech bubbles; and a person with a heart" loading="lazy">
-<div>
-
+{% <example img="/images/open-decision-framework-open-decision.webp" alt="Three drawn circles side by side: a window with a question mark, a light bulb and a tick inside; a group of people with two speech bubbles; and a person with a heart"> %}
 #### What makes a decision open
 
 - **Transparent** (the window): explain who is making the decision, what problem you are trying to solve, the requirements and constraints, and the process you will follow.
 - **Inclusive** (the group): engage others for feedback, and work with them throughout the process. Look for diverse perspectives, including potential critics.
 - **Customer-centric** (the heart): think of people as customers, with competing needs and priorities. When a decision will help some and disappoint others, manage relationships and expectations while still getting things done.
-
-</div>
-</div>
+{% </example> %}
 
 The Open Decision Framework shows how to put five open source principles into practice when you make a decision or lead a project. It offers practical steps to help teams work together, find and involve stakeholders, manage competing needs, and explain trade-offs and business requirements.
 
@@ -79,45 +74,27 @@ Red Hat created the framework, drawing on the open culture described in *The Ope
 
 The framework has four phases:
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/open-decision-framework-ideation.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ideation</p>
-
+{% <stages> %}
+{% <stage img="/images/open-decision-framework-ideation.webp" label="Ideation"> %}
 Lead with the problem.
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-decision-framework-research.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plan and research</p>
-
+{% </stage> %}
+{% <stage img="/images/open-decision-framework-research.webp" label="Plan and research"> %}
 Engage people.
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-decision-framework-design.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Design and test</p>
-
+{% </stage> %}
+{% <stage img="/images/open-decision-framework-design.webp" label="Design and test"> %}
 Work in the open.
-
-</div>
-<div class="practice-stage">
-<img src="/images/open-decision-framework-launch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Launch</p>
-
+{% </stage> %}
+{% <stage img="/images/open-decision-framework-launch.webp" label="Launch"> %}
 Explain, and keep learning.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Ideation.** Be transparent about the problem you want to solve or decide on. Publish a problem statement, and openly list possible approaches, and the constraints that can't be changed. Ask who else might have solved a similar problem, and who is likely to disagree.
 2. **Plan and research.** Actively engage customers and collaborators. Ask for feedback, and say what kind of feedback you want. Be open about the timeframe, the scope, the research you did, and how you will respond to criticism.
 3. **Design, develop and test.** Investigate the options that came out of the feedback. Show what you changed based on the feedback, and explain why other feedback was not used. Find ambassadors who help promote the options.
 4. **Launch.** Share how the decision was made, especially how you used the feedback. Be ready to keep updating the decision as new feedback comes in, and evaluate how open the process was.
-
-</div>
+{% </steps> %}
 
 ### Get started
 

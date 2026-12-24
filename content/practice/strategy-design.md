@@ -48,47 +48,26 @@ Strategy Design helps an organisation build an adaptive strategy. It turns chaos
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/strategy-design-beliefs.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Beliefs</p>
-
+{% <stages> %}
+{% <stage img="/images/strategy-design-beliefs.webp" label="Beliefs"> %}
 What we stand for
-
-</div>
-<div class="practice-stage">
-<img src="/images/strategy-design-ecosystem.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ecosystem</p>
-
+{% </stage> %}
+{% <stage img="/images/strategy-design-ecosystem.webp" label="Ecosystem"> %}
 The corporate forest
-
-</div>
-<div class="practice-stage">
-<img src="/images/strategy-design-position.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Position</p>
-
+{% </stage> %}
+{% <stage img="/images/strategy-design-position.webp" label="Position"> %}
 Where we play
-
-</div>
-<div class="practice-stage">
-<img src="/images/strategy-design-cadence.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Cadence</p>
-
+{% </stage> %}
+{% <stage img="/images/strategy-design-cadence.webp" label="Cadence"> %}
 Our strategic rhythm
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/strategy-design-canvas.webp" alt="The Strategy Design canvas on a dark background: an area titled articulate beliefs with boxes for aims, expeditions and objectives; a cadence column with rows for every five years, annually, quarterly and monthly; and a large empty area titled ecosystem map" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/strategy-design-canvas.webp" alt="The Strategy Design canvas on a dark background: an area titled articulate beliefs with boxes for aims, expeditions and objectives; a cadence column with rows for every five years, annually, quarterly and monthly; and a large empty area titled ecosystem map"> %}
 ### The canvas
 
 The canvas has room for your beliefs (aims, expeditions and objectives), your cadence and your ecosystem map. You can [download it and the guide](https://github.com/operationalX/organisational_methods/tree/main/Strategy%20Design).
-
-</div>
-</div>
+{% </example> %}
 
 ### 1. Articulate your beliefs
 
@@ -104,10 +83,7 @@ Start by asking what your organisation stands for:
 
 Understand the competitive landscape, and spot strategic opportunities. Prepare by collecting competitor analyses, market research, customer journey maps and industry trend reports. Then map your current ecosystem as a forest, describe the landscape and who is where, and look at how things move and where new opportunities appear.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/strategy-design-forest.webp" alt="A drawn forest: a large oak, a tall redwood, a red maple, a small tree with pink blossoms, a smaller oak with a vine climbing it, ferns, mushrooms and wildflowers, bees, birds and a small fire, under a sun and rain clouds, on a wide band of soil" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/strategy-design-forest.webp" alt="A drawn forest: a large oak, a tall redwood, a red maple, a small tree with pink blossoms, a smaller oak with a vine climbing it, ferns, mushrooms and wildflowers, bees, birds and a small fire, under a sun and rain clouds, on a wide band of soil" wide={true}> %}
 ### The corporate forest
 
 Use the forest as a metaphor, and extend it as you need:
@@ -116,9 +92,7 @@ Use the forest as a metaphor, and extend it as you need:
 - **Relationships:** *bees* are loyal customers who spread the word; *birds* are big customers who can carry you to new markets; *mushrooms* are investors, who feed on dead companies and help new growth.
 - **Disruptors:** *kudzu* is a disruptor that changes everything; *fire* is an economic crash or other major disruption; the *strangler fig* is a platform business that starts small and ends up dominating.
 - **Resources:** *sunlight* is revenue: customer attention and market share; *rain* is market awareness; *soil* is talent, capital and strategic assets.
-
-</div>
-</div>
+{% </example> %}
 
 Then form a hypothesis about your position. Where are you in the forest: an oak, a fern? What leverage do you have? What resources do you need?
 
@@ -145,10 +119,7 @@ Decide where in the landscape you will play, and which capabilities you need to 
 
 ### 4. Set the cadence
 
-<div class="practice-example">
-<img src="/images/strategy-design-cadence-rings.webp" alt="Four drawn nested circular arrows around a red centre: a large dark blue ring, a green ring, an orange ring and a small red ring" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/strategy-design-cadence-rings.webp" alt="Four drawn nested circular arrows around a red centre: a large dark blue ring, a green ring, an orange ring and a small red ring"> %}
 ### Four rhythms
 
 Design, carry out and adapt the strategy in four nested cycles:
@@ -157,9 +128,7 @@ Design, carry out and adapt the strategy in four nested cycles:
 - **Every year, strategy design:** review and adjust the expeditions, keeping the direction consistent while adapting. Tie this to annual budgets, performance reviews and the board calendar.
 - **Every quarter, planning:** set measurable [objectives and key results](/practice/objectives-key-results-okrs/), and review feedback and market changes.
 - **Every month, measurement:** track progress, forecast how likely you are to succeed, and intervene where needed.
-
-</div>
-</div>
+{% </example> %}
 
 Finally, adjust the cycle times to what your organisation can handle, measure with the systems you already have, and fit the governance into your existing management processes.
 

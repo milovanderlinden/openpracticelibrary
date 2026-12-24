@@ -45,58 +45,35 @@ Use it when a team forms or is restructured, when a new project or transformatio
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/team-empowerment-agreement-zones.webp" alt="Three coloured zones: in the first a group of team members with a green tick, in the second a leader and a group of team members with speech bubbles, and in the third a rising bar chart with an upward arrow" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/team-empowerment-agreement-zones.webp" alt="Three coloured zones: in the first a group of team members with a green tick, in the second a leader and a group of team members with speech bubbles, and in the third a rising bar chart with an upward arrow"> %}
 ### Three questions
 
 - **Decide independently:** which decisions can the team make without approval? For example: prioritising the daily work, choosing technical tools within the security guidelines, or adjusting sprint commitments.
 - **Check-in points:** which decisions do we discuss or confirm together? For example: major resource allocation, customer-facing policy changes, or going over the budget.
 - **Success measures:** how will we know that the empowerment is working? For example: faster delivery, higher team morale, or reaching key objectives.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/team-empowerment-agreement-context.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set the context</p>
-
+{% <stages> %}
+{% <stage img="/images/team-empowerment-agreement-context.webp" label="Set the context"> %}
 Empower, not control
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-empowerment-agreement-cocreate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Co-create</p>
-
+{% </stage> %}
+{% <stage img="/images/team-empowerment-agreement-cocreate.webp" label="Co-create"> %}
 Answer the three questions
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-empowerment-agreement-capture.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Capture</p>
-
+{% </stage> %}
+{% <stage img="/images/team-empowerment-agreement-capture.webp" label="Capture"> %}
 Keep it light
-
-</div>
-<div class="practice-stage">
-<img src="/images/team-empowerment-agreement-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Review</p>
-
+{% </stage> %}
+{% <stage img="/images/team-empowerment-agreement-review.webp" label="Review"> %}
 Adapt as trust grows
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set the context.** Explain that the aim is a clear, shared understanding of empowerment, not to restrict or control. For example: "Today we define how we work together on decisions, so you have the clarity and freedom to act without hesitation, while we keep trust and alignment."
 2. **Co-create the agreement.** Facilitate a conversation with the team about the three questions: what the team decides on its own, where the check-in points are, and how success is measured.
 3. **Capture it.** Write the agreements in a simple document or visual that everyone can access. Keep it to one or two pages; a table works well.
 4. **Review and adapt.** Plan regular reviews, for example every quarter. What works well? Where do we need more clarity? Where can we give more autonomy? Adjust the agreement as trust grows and the team matures.
-
-</div>
+{% </steps> %}
 
 ### Tips
 

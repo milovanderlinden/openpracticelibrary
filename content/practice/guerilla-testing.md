@@ -50,53 +50,28 @@ Guerrilla testing is a low-cost, lean way to get feedback from users anyway. In 
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/guerilla-testing-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Prepare</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/guerilla-testing-prepare.webp" label="1. Prepare"> %}
 Goals, scenarios and a prototype.
-
-</div>
-<div class="practice-stage">
-<img src="/images/guerilla-testing-location.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Choose a place</p>
-
+{% </stage> %}
+{% <stage img="/images/guerilla-testing-location.webp" label="2. Choose a place"> %}
 Where your users are.
-
-</div>
-<div class="practice-stage">
-<img src="/images/guerilla-testing-approach.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Approach people</p>
-
+{% </stage> %}
+{% <stage img="/images/guerilla-testing-approach.webp" label="3. Approach people"> %}
 Introduce yourself and ask permission.
-
-</div>
-<div class="practice-stage">
-<img src="/images/guerilla-testing-observe.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Observe</p>
-
+{% </stage> %}
+{% <stage img="/images/guerilla-testing-observe.webp" label="4. Observe"> %}
 Let them think out loud.
-
-</div>
-<div class="practice-stage">
-<img src="/images/guerilla-testing-capture.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Capture</p>
-
+{% </stage> %}
+{% <stage img="/images/guerilla-testing-capture.webp" label="5. Capture"> %}
 Score each task and share.
-
-</div>
-<div class="practice-stage">
-<img src="/images/guerilla-testing-thank.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6. Thank</p>
-
+{% </stage> %}
+{% <stage img="/images/guerilla-testing-thank.webp" label="6. Thank"> %}
 And offer a small reward.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare.**
 
    - **Agree on what you want to learn.** As a team, list the tasks you want to test.
@@ -122,13 +97,9 @@ And offer a small reward.
 5. **Capture and share the insights.** Write down what you saw for each task, score it, and share the results. See "Score each task" below.
 
 6. **Thank the participants.** Thank people for their time and, if it fits, give them a small reward, such as a coffee.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/guerilla-testing-think-aloud.webp" alt="A participant holding a phone, with a thought bubble showing a light bulb and a question mark. Next to them, an observer with a yellow notepad and a pen, and a camera" loading="lazy">
-<div>
-
+{% <example img="/images/guerilla-testing-think-aloud.webp" alt="A participant holding a phone, with a thought bubble showing a light bulb and a question mark. Next to them, an observer with a yellow notepad and a pen, and a camera"> %}
 #### Think out loud
 
 Ask the participant to say what they are thinking, what they are trying to do and what they expect to happen: *"Just say whatever goes through your mind."* This shows you the reasoning behind their actions.
@@ -137,14 +108,9 @@ Watch what they do and how they respond. If they get stuck, don't give the answe
 
 - *"What happened? Can you tell us what you are thinking?"*
 - *"What do you think should happen next?"*
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/guerilla-testing-results.webp" alt="A grid with three columns, one per task. Each column has five rows with a green tick, a yellow exclamation mark or a red cross, and lines of notes" loading="lazy">
-<div>
-
+{% <example img="/images/guerilla-testing-results.webp" alt="A grid with three columns, one per task. Each column has five rows with a green tick, a yellow exclamation mark or a red cross, and lines of notes"> %}
 #### Score each task
 
 For each participant and each task, write down what you saw and give a score:
@@ -154,9 +120,7 @@ For each participant and each task, write down what you saw and give a score:
 3. not completed (red).
 
 The grid shows at a glance which tasks need work. Share it, with your notes, with the team and the stakeholders. An [Empathy Map](/practice/empathy-mapping/) helps to capture what participants said, did, thought and felt.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="0YL0xoSmyZI" title="Guerilla Testing with Usability Cafe" /> }}
 

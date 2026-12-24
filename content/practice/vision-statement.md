@@ -47,29 +47,17 @@ When the vision is achieved, you define a new one. Each vision you realise shoul
 
 You can create a vision statement in a client meeting, through a series of interviews, as a facilitated practice on its own, or as part of a larger workshop. Either way, the statement must answer three questions.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/vision-statement-niche.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Niche</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/vision-statement-niche.webp" label="Niche"> %}
 Where do we compete, and what sets us apart?
-
-</div>
-<div class="practice-stage">
-<img src="/images/vision-statement-stretch-goal.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Stretch goal</p>
-
+{% </stage> %}
+{% <stage img="/images/vision-statement-stretch-goal.webp" label="Stretch goal"> %}
 How do we know we got there?
-
-</div>
-<div class="practice-stage">
-<img src="/images/vision-statement-time-horizon.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Time horizon</p>
-
+{% </stage> %}
+{% <stage img="/images/vision-statement-time-horizon.webp" label="Time horizon"> %}
 When do we need to get there?
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Through interviews
 
@@ -81,21 +69,16 @@ Combine the answers into a single sentence that covers all three parts, and revi
 
 The workshop works best with a small group of executives or leaders.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Answer the questions in silence (40 minutes).** Ask the questions one at a time and give everyone time to write down their answers. Post all answers where everyone can see them. Spend 15 minutes on where you want to compete and what sets you apart, 15 minutes on how you will know the vision is realised and how you measure success, and 10 minutes on when you need to realise it.
 2. **Read (10 minutes).** Give everyone time to read each other's answers in silence.
 3. **Write your own statement (15 minutes).** Each person writes their own vision statement, based on everything that was shared. Remind everyone that it must cover all three parts and fit in one sentence.
 4. **Share (30 minutes).** Go around the group and have everyone read their statement. Note the phrases that inspire or stir emotion.
 5. **Iterate (20 to 40 minutes).** Keep reviewing and improving until the group agrees on one statement.
 6. **Test (10 minutes).** Check the final statement against the litmus test.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/vision-statement-litmus-test.webp" alt="A drawn T-shirt with a mountain and a red flag printed on it, and next to it three icons, each with a green check mark: a flag, two people and a heart" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/vision-statement-litmus-test.webp" alt="A drawn T-shirt with a mountain and a red flag printed on it, and next to it three icons, each with a green check mark: a flag, two people and a heart"> %}
 ### The litmus test
 
 Ask these questions about the final statement:
@@ -104,9 +87,7 @@ Ask these questions about the final statement:
 - Can people in the organisation see how they contribute to it?
 - Does it stir emotion?
 - Would you wear it on a T-shirt?
-
-</div>
-</div>
+{% </example> %}
 
 ### Examples
 

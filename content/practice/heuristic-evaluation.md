@@ -34,10 +34,7 @@ extra:
 
 Heuristic evaluation is a way to review a design against a short list of basic usability principles, the heuristics. Jakob Nielsen and Rolf Molich introduced the method in 1990, and Nielsen published his [ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) in 1994. They are still just as relevant today.
 
-<div class="practice-example">
-<img src="/images/heuristic-evaluation-heuristics.webp" alt="Ten cards in two rows, each with an icon: a traffic light, a globe, an undo arrow, four identical squares, a shield with a tick, a signpost, two dots joined by a lightning bolt, a single dot in a frame, a lifebuoy and a book with a question mark" loading="lazy">
-<div>
-
+{% <example img="/images/heuristic-evaluation-heuristics.webp" alt="Ten cards in two rows, each with an icon: a traffic light, a globe, an undo arrow, four identical squares, a shield with a tick, a signpost, two dots joined by a lightning bolt, a single dot in a frame, a lifebuoy and a book with a question mark"> %}
 #### Nielsen's ten heuristics
 
 1. Visibility of system status (the traffic light).
@@ -50,9 +47,7 @@ Heuristic evaluation is a way to review a design against a short list of basic u
 8. Aesthetic and minimalist design (the single dot).
 9. Help users recognise, diagnose and recover from errors (the lifebuoy).
 10. Help and documentation (the book).
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -62,39 +57,22 @@ Heuristic evaluation is a way to review a design against a short list of basic u
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/heuristic-evaluation-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Prepare</p>
-
+{% <stages> %}
+{% <stage img="/images/heuristic-evaluation-prepare.webp" label="1. Prepare"> %}
 Choose the heuristics and the evaluators, and brief them.
-
-</div>
-<div class="practice-stage">
-<img src="/images/heuristic-evaluation-explore.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Explore</p>
-
+{% </stage> %}
+{% <stage img="/images/heuristic-evaluation-explore.webp" label="2. Explore"> %}
 Get a feel for the product.
-
-</div>
-<div class="practice-stage">
-<img src="/images/heuristic-evaluation-evaluate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Evaluate</p>
-
+{% </stage> %}
+{% <stage img="/images/heuristic-evaluation-evaluate.webp" label="3. Evaluate"> %}
 Apply the heuristics and record problems.
-
-</div>
-<div class="practice-stage">
-<img src="/images/heuristic-evaluation-debrief.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Debrief</p>
-
+{% </stage> %}
+{% <stage img="/images/heuristic-evaluation-debrief.webp" label="4. Debrief"> %}
 Combine findings and suggest solutions.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Prepare.** Choose the heuristics and the evaluators, and brief them.
 
    - **Choose your heuristics.** Start from Nielsen and Molich's ten heuristics or Ben Shneiderman's eight golden rules of interface design. Combine them with other relevant design guidelines and with market research.
@@ -108,8 +86,7 @@ Combine findings and suggest solutions.
    Record every problem. The evaluators can write the problems down themselves, or you can record them while they work. Ask them to be as detailed and specific as possible, and to name the heuristic that each problem breaks.
 
 4. **Debrief.** Bring the evaluators together to combine their findings into one complete list of problems. Encourage them to suggest solutions, based on the heuristics. Then prioritise the problems with the team, for example by how severe they are and how often users will meet them.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

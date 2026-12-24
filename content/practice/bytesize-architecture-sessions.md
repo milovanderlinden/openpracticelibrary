@@ -35,19 +35,16 @@ You can model your systems with different tools. A good place to start is the [C
 
 ## Why?
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Signs that you need it
 
 - **Codebase knowledge.** Planning large work requires a solid understanding of the current systems. Teams can end up with silos of knowledge, and not see the big picture.
 - **Technical debt.** The system has grown and accidental complexity has not been addressed. Solving the debt while still shipping features requires some planning.
 - **Evolving teams.** It is difficult to keep knowledge cohesive in a team that has changed over time.
 - **All of the above,** likely compounded with process problems.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### What teams gain
 
 These improvements have been consistently observed after a series of sessions with different teams. The teams:
@@ -59,26 +56,20 @@ These improvements have been consistently observed after a series of sessions wi
 - see the value of a shared mental model;
 - have better tools to model potential solutions;
 - learn to actively listen.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 Bytesize Sessions are especially valuable for new team members and those with less experience, and in teams that don't do [pair programming](/practice/pair-programming/) or have deep silos. The sessions "open up the world". It is hard to overstate how important it is to have an accurate mental model.
 
 ## In practice
 
-<div class="practice-example practice-example--wide">
-<img src="/images/bytesize-infographic.webp" alt="Infographic: What is the Bytesize Architecture Session format? A team workshop format to help teams build a congruent system view and a ubiquitous language, in order to communicate and share knowledge efficiently. A 45 to 90 minute session with four parts. 1, Session goal: the team agrees on the system, or slice of system, to model. 2, Alone together: each person quietly and separately models the system, then they take turns sharing how the system works while everyone actively listens. 3, Consensus: after hearing each person's story, the team moves towards consensus to create the one diagram to rule them all. 4, Summary: review learnings and designate someone to create a clean architectural diagram. Repeat the session after a week or two to embed continuous learning" loading="lazy">
-<div>
-
+{% <example img="/images/bytesize-infographic.webp" alt="Infographic: What is the Bytesize Architecture Session format? A team workshop format to help teams build a congruent system view and a ubiquitous language, in order to communicate and share knowledge efficiently. A 45 to 90 minute session with four parts. 1, Session goal: the team agrees on the system, or slice of system, to model. 2, Alone together: each person quietly and separately models the system, then they take turns sharing how the system works while everyone actively listens. 3, Consensus: after hearing each person's story, the team moves towards consensus to create the one diagram to rule them all. 4, Summary: review learnings and designate someone to create a clean architectural diagram. Repeat the session after a week or two to embed continuous learning" wide={true}> %}
 #### The format at a glance
 
 Before the first session, prepare the people. Then each session has the same four parts. Repeat it after a week or two, to embed continuous learning.
 
 <p class="practice-credit">Infographic by Andrea Magnorsky, <a href="https://www.roundcrisis.com/">roundcrisis.com</a></p>
-
-</div>
-</div>
+{% </example> %}
 
 ### Before the session: prepare the people
 
@@ -92,36 +83,20 @@ The recommended modelling tool to start with is [C4](https://c4model.com/). If t
 
 The key to a good session is that everyone knows what to do, so nobody feels lost. At the start, explain the overall format. Then, for each part, explain the specifics.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/bytesize-architecture-sessions-goal.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Goal · about 5 min</p>
-
+{% <stages> %}
+{% <stage img="/images/bytesize-architecture-sessions-goal.webp" label="1 · Goal · about 5 min"> %}
 Agree on the system, or the slice of it, to model.
-
-</div>
-<div class="practice-stage">
-<img src="/images/bytesize-architecture-sessions-alone-together.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Alone Together · 10 min</p>
-
+{% </stage> %}
+{% <stage img="/images/bytesize-architecture-sessions-alone-together.webp" label="2 · Alone Together · 10 min"> %}
 Everyone models it quietly, then explains their model.
-
-</div>
-<div class="practice-stage">
-<img src="/images/bytesize-architecture-sessions-consensus.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Consensus · 20 to 30 min</p>
-
+{% </stage> %}
+{% <stage img="/images/bytesize-architecture-sessions-consensus.webp" label="3 · Consensus · 20 to 30 min"> %}
 Together, create one diagram from scratch.
-
-</div>
-<div class="practice-stage">
-<img src="/images/bytesize-architecture-sessions-summary.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Summary · a few min</p>
-
+{% </stage> %}
+{% <stage img="/images/bytesize-architecture-sessions-summary.webp" label="4 · Summary · a few min"> %}
 A mini retro: what did we learn, what's next?
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 #### Goal
 
@@ -152,16 +127,11 @@ The work stops when the timer goes off. If the model isn't finished, continue in
 
 The last few minutes are a mini retrospective about what just happened: review what was achieved and what needs to be done next. Set a timer for one minute, and have everyone write what they learned, and any other feedback, on sticky notes. Designate someone to turn the diagram into a clean architecture diagram.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/bytesize-architecture-sessions-timeline.webp" alt="A 60-minute session on a timeline: intro 5 minutes, goal 5 minutes, alone together 10 minutes, consensus 30 minutes, summary 5 minutes and 5 minutes to spare" loading="lazy">
-<div>
-
+{% <example img="/images/bytesize-architecture-sessions-timeline.webp" alt="A 60-minute session on a timeline: intro 5 minutes, goal 5 minutes, alone together 10 minutes, consensus 30 minutes, summary 5 minutes and 5 minutes to spare" wide={true}> %}
 #### Planning an hour
 
 An example of how a 60-minute session could be divided. Consensus gets the most time, and a few minutes to spare keep the timers strict without rushing the summary.
-
-</div>
-</div>
+{% </example> %}
 
 ### Do it again!
 

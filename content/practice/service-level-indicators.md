@@ -43,66 +43,37 @@ Service Level Indicators (SLIs) are meaningful measurements of your service, fro
 
 Run a session with the product owner, the business owner and the team to decide which measurements to use as SLIs.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/service-level-indicators-journey.webp" alt="" loading="lazy">
-<p class="practice-stage__label">User journeys</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/service-level-indicators-journey.webp" label="User journeys"> %}
 What does "good" mean to users?
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-level-indicators-components.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Components</p>
-
+{% </stage> %}
+{% <stage img="/images/service-level-indicators-components.webp" label="Components"> %}
 Which parts does each journey use?
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-level-indicators-define.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Define SLIs</p>
-
+{% </stage> %}
+{% <stage img="/images/service-level-indicators-define.webp" label="Define SLIs"> %}
 Measured over time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-level-indicators-data.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Data points</p>
-
+{% </stage> %}
+{% <stage img="/images/service-level-indicators-data.webp" label="Data points"> %}
 As close to the user as possible.
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-level-indicators-baseline.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Baseline</p>
-
+{% </stage> %}
+{% <stage img="/images/service-level-indicators-baseline.webp" label="Baseline"> %}
 Start measuring early.
-
-</div>
-<div class="practice-stage">
-<img src="/images/service-level-indicators-iterate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Observe and iterate</p>
-
+{% </stage> %}
+{% <stage img="/images/service-level-indicators-iterate.webp" label="Observe and iterate"> %}
 Compare with user happiness.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define what "good" means to your users.** Start with the critical user journeys. Ask: "How do users interact with the service?" and "What do they hope to achieve with it?"
 2. **Map the system components.** For each journey, define the system boundaries and the interactions between systems. Which parts of your infrastructure does the journey touch? These are the components that offer capabilities to users.
 3. **Define SLIs for each component.** Choose one or more SLIs per component, and find where you can measure them. They must reflect what users see as "good". Measure over a period, such as an hourly window, rather than at one moment, so you can compare past, current and future performance: for example, "errors per day" or "average latency per hour".
 4. **Choose the data points.** Decide how, where and with which telemetry or metrics you will measure, and plan the implementation. Measure as close to the user as you can, so the data reflects their experience.
 5. **Create a baseline.** Start measuring as soon as possible, even if it's tempting to fix a few things first so the numbers look "better". A baseline lets you make informed decisions and see progress.
 6. **Observe and iterate.** Watch your SLIs for a while, for example one or two weeks. Check how they relate to how happy users are, and refine them.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/service-level-indicators-example.webp" alt="A drawn user journey: a person, then three screens joined by arrows: a login screen with a lock, a page with a form, and a page with a green button; below, two charts: one with a green line above a dashed threshold for successful requests, and one with a blue line below a threshold with one spike, next to a stopwatch, for response time" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/service-level-indicators-example.webp" alt="A drawn user journey: a person, then three screens joined by arrows: a login screen with a lock, a page with a form, and a page with a green button; below, two charts: one with a green line above a dashed threshold for successful requests, and one with a blue line below a threshold with one spike, next to a stopwatch, for response time" wide={true}> %}
 ### An example: a platform team
 
 A platform team chose their first SLIs. They listed the most important things their users want to do:
@@ -124,9 +95,7 @@ The team defined two SLIs:
 - the share of requests that the portal answers within 5 seconds.
 
 They measured as close to the user as possible, and built a dashboard that shows the quality of their service.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

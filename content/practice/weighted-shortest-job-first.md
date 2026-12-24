@@ -54,60 +54,37 @@ When you run the exercise with the whole team, you get a more rounded view of th
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/weighted-shortest-job-first-value.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Business value</p>
-
+{% <stages> %}
+{% <stage img="/images/weighted-shortest-job-first-value.webp" label="Business value"> %}
 How much is it worth to users and the business?
-
-</div>
-<div class="practice-stage">
-<img src="/images/weighted-shortest-job-first-time.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Time criticality</p>
-
+{% </stage> %}
+{% <stage img="/images/weighted-shortest-job-first-time.webp" label="Time criticality"> %}
 Does the value drop if it is late?
-
-</div>
-<div class="practice-stage">
-<img src="/images/weighted-shortest-job-first-risk.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Risk reduction</p>
-
+{% </stage> %}
+{% <stage img="/images/weighted-shortest-job-first-risk.webp" label="Risk reduction"> %}
 Does it reduce risk or open up opportunities?
-
-</div>
-<div class="practice-stage">
-<img src="/images/weighted-shortest-job-first-size.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Job size</p>
-
+{% </stage> %}
+{% <stage img="/images/weighted-shortest-job-first-size.webp" label="Job size"> %}
 How big is the job?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/weighted-shortest-job-first-example.webp" alt="Three drawn house repairs in rows: a leaking roof with three coins and one hourglass, a double-glazed window with two coins and two hourglasses, and a brick wall with one coin and three hourglasses" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/weighted-shortest-job-first-example.webp" alt="Three drawn house repairs in rows: a leaking roof with three coins and one hourglass, a double-glazed window with two coins and two hourglasses, and a brick wall with one coin and three hourglasses"> %}
 ### Which would you fix first?
 
 Imagine three repairs to a house. Fixing the leaking roof brings three times the benefit and takes one unit of time. Double glazing the windows brings twice the benefit and takes two units of time. Insulating a wall brings one unit of benefit and takes three units of time.
 
 The roof scores 3, the windows 1 and the wall one third. Fix the roof first.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Score the business value.** Find the item on your list with the lowest value and give it a 1. Then take the next item, decide whether it is equally or more valuable, and score it relative to the first. Use the Fibonacci sequence (1, 2, 3, 5, 8, 13 and so on): the bigger the number, the bigger the uncertainty.
 2. **Score the time criticality.** Score all items in the same way.
 3. **Score the risk reduction or opportunity enablement.** Score all items in the same way again.
 4. **Add up the cost of delay.** For each item, add the three scores together.
 5. **Size the jobs.** With the team that will do the work, give the smallest job a 1 and size the other items relative to it.
 6. **Calculate the WSJF.** Divide the cost of delay by the job size. The higher the score, the higher the priority.
-
-</div>
+{% </steps> %}
 
 Don't spend too long debating the exact score of each item. Sticking to the Fibonacci sequence helps.
 

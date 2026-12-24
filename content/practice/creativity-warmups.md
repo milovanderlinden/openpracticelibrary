@@ -46,82 +46,49 @@ In a warmup, nobody counts points. You borrow the *kind* of exercise, not the te
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/creativity-warmups-pick.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Pick</p>
-
+{% <stages> %}
+{% <stage img="/images/creativity-warmups-pick.webp" label="1 · Pick"> %}
 Choose one or a few warmups.
-
-</div>
-<div class="practice-stage">
-<img src="/images/creativity-warmups-explain.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Explain</p>
-
+{% </stage> %}
+{% <stage img="/images/creativity-warmups-explain.webp" label="2 · Explain"> %}
 Wild and unique ideas are the most valuable.
-
-</div>
-<div class="practice-stage">
-<img src="/images/creativity-warmups-work.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Work</p>
-
+{% </stage> %}
+{% <stage img="/images/creativity-warmups-work.webp" label="3 · Work"> %}
 Five minutes, in silence.
-
-</div>
-<div class="practice-stage">
-<img src="/images/creativity-warmups-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Share</p>
-
+{% </stage> %}
+{% <stage img="/images/creativity-warmups-share.webp" label="4 · Share"> %}
 Share, vote, and award a trophy.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Pick one or a few warmups** from the ones below, and hand out a printed sheet for each to everyone. If you're running remotely, prepare the templates on your digital whiteboard, such as Miro or Mural.
 2. **Explain the warmup.** Say that it's about stretching creative thinking, so big, wild and unique ideas are the most valuable. The aim is to come up with ideas that nobody else will think of. That pushes people past the obvious answers. (See where this is going? 😉)
 3. **Put five minutes on the clock** for each warmup, and let everyone work silently on their own. Have extra sheets ready for people who run out of room. Don't hand out points for ideas: this is only a warmup for the brain.
 4. **Close.** When the time is up, move straight on to your ideation session, or first let people share their ideas with the group. You can even run a quick [dot voting](/practice/dot-voting/) round for everyone's favourite idea, and award the winner a creative trophy 🏆💡
-
-</div>
+{% </steps> %}
 
 Now that your team is warmed up, go straight into an ideation session, such as [Crazy 8s](/practice/crazy-8s/) or [Silent Brainstorming](/practice/silent-brainstorming-brainwriting/), and see what creative ideas emerge.
 
 ### Three warmups to try
 
-<div class="practice-example practice-example--wide">
-<img src="/images/creativity-warmups-circles.webp" alt="On the left, a sheet with nine empty circles. On the right, in a grey band, the first ideas everyone has: a sun, a clock and a face. Below, further ideas: a planet, glasses, a pizza, a ladybug, a magnifier and a wheel" loading="lazy">
-<div>
-
+{% <example img="/images/creativity-warmups-circles.webp" alt="On the left, a sheet with nine empty circles. On the right, in a grey band, the first ideas everyone has: a sun, a clock and a face. Below, further ideas: a planet, glasses, a pizza, a ladybug, a magnifier and a wheel" wide={true}> %}
 #### Circles
 
 Hand out a sheet full of empty circles. In five minutes, turn as many circles as you can into something different, and give each a name. You can also combine circles into one picture. The sun, the clock and the face come first for everyone; the interesting ideas come after. In the drawing, they're in the grey band; a planet, glasses, a pizza, a ladybug, a magnifier and a wheel come later.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/creativity-warmups-unfinished.webp" alt="Three simple figures, each with an arrow to a finished picture: an arch becomes an umbrella in the rain; a small spiral becomes the shell of a snail; a zigzag becomes a mountain with a flag on top" loading="lazy">
-<div>
-
+{% <example img="/images/creativity-warmups-unfinished.webp" alt="Three simple figures, each with an arrow to a finished picture: an arch becomes an umbrella in the rain; a small spiral becomes the shell of a snail; a zigzag becomes a mountain with a flag on top" wide={true}> %}
 #### Unfinished pictures
 
 Hand out a sheet of frames, each with a simple, unfinished figure: an arc, a spiral, a zigzag. Finish each figure into a picture that nobody else would draw, and give it a title. The titles count as much as the drawings: a surprising title makes an ordinary picture creative. In the drawing, an arc becomes an umbrella in the rain (*Caught in the rain*), a spiral becomes a snail (*The slow commute*), and a zigzag becomes a mountain with a flag (*First to the top*).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/creativity-warmups-uses.webp" alt="A paper clip in the middle, surrounded by six sticky notes with uses for it: a bookmark, pressing a reset button, a zip pull, a phone stand, a cable tidy, and a hook for a Christmas bauble" loading="lazy">
-<div>
-
+{% <example img="/images/creativity-warmups-uses.webp" alt="A paper clip in the middle, surrounded by six sticky notes with uses for it: a bookmark, pressing a reset button, a zip pull, a phone stand, a cable tidy, and a hook for a Christmas bauble" wide={true}> %}
 #### Unusual uses
 
 Name an everyday object, such as a paper clip, a brick or a cardboard box. In five minutes, write down as many uses for it as you can, one per sticky note. This one needs no drawing at all, and works well remotely. For a paper clip: a bookmark, a reset button pusher, a zip pull, a tiny phone stand, a cable tidy, a hook for a Christmas bauble.
-
-</div>
-</div>
+{% </example> %}
 
 You'll find more examples in the [sample Torrance practice questions](https://www.testingmom.com/tests/torrance-test/sample-torrance-practice-questions/).
 

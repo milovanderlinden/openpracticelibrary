@@ -56,10 +56,7 @@ Al final de una tormenta de eventos tienes:
   - un inventario inicial de [agregados](https://martinfowler.com/bliki/DDD_Aggregate.html): grupos de objetos que van juntos y cambian juntos.
 - Un modelo físico en la pared, que después puedes pasar a un formato digital.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/event-storming-key.webp" alt="Ocho notas adhesivas, cada una con un símbolo blanco: una nota naranja con un rayo, una azul con un signo de exclamación, una amarilla pequeña con una persona, una amarilla ancha con una caja, una morada con un engranaje, una verde con una pantalla, una rosa ancha con un enchufe y una magenta girada sobre una esquina con un signo de interrogación" loading="lazy">
-<div>
-
+{% <example img="/images/event-storming-key.webp" alt="Ocho notas adhesivas, cada una con un símbolo blanco: una nota naranja con un rayo, una azul con un signo de exclamación, una amarilla pequeña con una persona, una amarilla ancha con una caja, una morada con un engranaje, una verde con una pantalla, una rosa ancha con un enchufe y una magenta girada sobre una esquina con un signo de interrogación" wide={true}> %}
 #### Los colores
 
 Cada tipo de nota adhesiva tiene su propio color:
@@ -72,20 +69,13 @@ Cada tipo de nota adhesiva tiene su propio color:
 - **Modelos de lectura** (verde): la información que alguien necesita para tomar una decisión.
 - **Sistemas externos** (rosa grande): servicios fuera de tu propio sistema, como un proveedor de pagos.
 - **Puntos calientes** (magenta, girado sobre una esquina): preguntas, problemas, suposiciones y desacuerdos.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/eventstorm-key.webp" alt="Una foto de cuatro carteles hechos a mano en una pared que explican la leyenda de una tormenta de eventos: preguntas, comandos, actores, eventos, sistemas externos y modelos de lectura, cada uno con notas adhesivas de su color" loading="lazy">
-<div>
-
+{% <example img="/images/eventstorm-key.webp" alt="Una foto de cuatro carteles hechos a mano en una pared que explican la leyenda de una tormenta de eventos: preguntas, comandos, actores, eventos, sistemas externos y modelos de lectura, cada uno con notas adhesivas de su color"> %}
 #### Pon la leyenda en la pared
 
 Cuelga una leyenda junto a la pared, como estos carteles hechos a mano, para que todos vean qué significa cada color mientras trabajan.
-
-</div>
-</div>
+{% </example> %}
 
 ## ¿Por qué?
 
@@ -99,70 +89,40 @@ Cuelga una leyenda junto a la pared, como estos carteles hechos a mano, para que
 
 ## En la práctica
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/event-storming-explore.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explorar</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/event-storming-explore.webp" label="Explorar"> %}
 Cada quien escribe los eventos que conoce en notas naranjas y los pone en la pared.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-timeline.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Línea de tiempo</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-timeline.webp" label="Línea de tiempo"> %}
 Ordena los eventos y quita los duplicados. Empieza con el caso ideal.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-hotspots.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Puntos calientes</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-hotspots.webp" label="Puntos calientes"> %}
 Marca las preguntas, los problemas y los desacuerdos.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-commands.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Comandos y actores</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-commands.webp" label="Comandos y actores"> %}
 Agrega quién hace qué para provocar cada evento, y los datos que necesita.
-
-</div>
-<div class="practice-stage">
-<img src="/images/event-storming-aggregates.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Agregados</p>
-
+{% </stage> %}
+{% <stage img="/images/event-storming-aggregates.webp" label="Agregados"> %}
 Agrupa lo que va junto y dibuja los límites.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Describe el proceso de negocio.** El equipo del negocio describe el proceso desde la perspectiva de los usuarios. La mejor manera de empezar es con el "caso ideal", en el que el usuario logra su objetivo.
 2. **Nombra los datos.** El equipo del negocio también identifica qué datos se requieren para lograr ese caso.
 3. **Suma a ingeniería.** Una vez definido el proceso, el equipo de ingeniería se une y agrega detalles en forma de eventos, datos e interfaces de usuario. Así se crea una comprensión compartida de lo que se requiere.
 4. **Encuentra los servicios.** El arquitecto agrupa los objetos comunes para definir los microservicios que hay que desarrollar.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/eventstorm.webp" alt="Una foto de una pared negra larga, cubierta de punta a punta con cientos de notas adhesivas naranjas, amarillas, azules, rosas y blancas en filas, con líneas de gis entre los grupos. Un hombre está de pie en el extremo derecho de la pared" loading="lazy">
-<div>
-
+{% <example img="/images/eventstorm.webp" alt="Una foto de una pared negra larga, cubierta de punta a punta con cientos de notas adhesivas naranjas, amarillas, azules, rosas y blancas en filas, con líneas de gis entre los grupos. Un hombre está de pie en el extremo derecho de la pared" wide={true}> %}
 #### Una tormenta de eventos real
 
 Una tormenta de eventos terminada puede cubrir una pared entera. Los eventos naranjas van en línea de izquierda a derecha, con los comandos, los actores, los datos y los puntos calientes alrededor, y líneas de gis alrededor de los grupos que van juntos.
-
-</div>
-</div>
+{% </example> %}
 
 ### Materiales requeridos
 
-<div class="practice-example">
-<img src="/images/event-storming-materials.webp" alt="Un rollo de papel que se desenrolla, dos notas adhesivas anchas en naranja y azul, cuatro notas cuadradas pequeñas en amarillo, morado, verde y magenta, y tres marcadores" loading="lazy">
-<div>
-
+{% <example img="/images/event-storming-materials.webp" alt="Un rollo de papel que se desenrolla, dos notas adhesivas anchas en naranja y azul, cuatro notas cuadradas pequeñas en amarillo, morado, verde y magenta, y tres marcadores"> %}
 #### Materiales
 
 - Un rollo de papel para dibujar. Sin el papel, las notas adhesivas suelen caerse de la pared.
@@ -170,16 +130,11 @@ Una tormenta de eventos terminada puede cubrir una pared entera. Los eventos nar
 - Notas adhesivas pequeñas de 4 colores distintos.
 - Marcadores permanentes.
 - Marcadores para pizarrón o lápices de carbón, para agregar líneas, flechas y notas.
-
-</div>
-</div>
+{% </example> %}
 
 ### Sesiones remotas
 
-<div class="practice-example">
-<img src="/images/event-storming-remote.webp" alt="Una computadora portátil que muestra un pizarrón virtual con notas adhesivas naranjas, azules, amarillas y verdes, y dos pequeños recuadros de video de participantes" loading="lazy">
-<div>
-
+{% <example img="/images/event-storming-remote.webp" alt="Una computadora portátil que muestra un pizarrón virtual con notas adhesivas naranjas, azules, amarillas y verdes, y dos pequeños recuadros de video de participantes"> %}
 #### Sugerencias para las sesiones remotas
 
 - Deben asistir personas de todas las áreas de experiencia, pero limita el número total de participantes: si asiste demasiada gente a una sesión remota, la comunicación se vuelve difícil.
@@ -193,9 +148,7 @@ Una tormenta de eventos terminada puede cubrir una pared entera. Los eventos nar
 - Idealmente, todos pueden trabajar en el pizarrón virtual. Si la técnica es nueva para los participantes, los facilitadores pueden mover las notas al principio.
 - Repasa la tormenta de eventos con regularidad, quizá más que en persona, para que todos la comprendan y tengan la oportunidad de contribuir.
 - Para tormentas de eventos grandes, divide a los participantes en grupos que trabajen en partes distintas. Reúnanse como grupo completo con regularidad para ponerse al tanto, y turnen las áreas entre los grupos.
-
-</div>
-</div>
+{% </example> %}
 
 ## Enlaces que nos encantan
 

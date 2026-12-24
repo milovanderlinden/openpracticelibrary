@@ -72,65 +72,38 @@ A Social Contract is a living document. The team comes back to it often, and cha
 
 Run a Social Contract when a team forms, or when people join or leave. You need wall space or a large sheet of poster paper, sticky notes in several colours and markers. A remote team can use a shared whiteboard.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/social-contract-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/social-contract-write.webp" label="Write"> %}
 Alone
-
-</div>
-<div class="practice-stage">
-<img src="/images/social-contract-group.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Group</p>
-
+{% </stage> %}
+{% <stage img="/images/social-contract-group.webp" label="Group"> %}
 Together
-
-</div>
-<div class="practice-stage">
-<img src="/images/social-contract-sign.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Sign</p>
-
+{% </stage> %}
+{% <stage img="/images/social-contract-sign.webp" label="Sign"> %}
 Everyone
-
-</div>
-<div class="practice-stage">
-<img src="/images/social-contract-display.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Display</p>
-
+{% </stage> %}
+{% <stage img="/images/social-contract-display.webp" label="Display"> %}
 In sight
-
-</div>
-<div class="practice-stage">
-<img src="/images/social-contract-revisit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Revisit</p>
-
+{% </stage> %}
+{% <stage img="/images/social-contract-revisit.webp" label="Revisit"> %}
 Often
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Write on your own.** Each person writes down what they expect when working together, one idea per sticky note. Think about how the really great teams you've worked with behaved, and how the terrible ones did.
 2. **Group and discuss.** Put the notes on the wall, group similar ones, and talk them through until the team agrees.
 3. **Sign it.** Once the team agrees, everyone signs the contract.
 4. **Display it.** Hang the contract where everyone, including people from outside the team, can see it.
 5. **Name the team.** Many teams also choose a team name at this point. Naming things is hard; see [Team Identity](/practice/team-identity/).
 6. **Revisit it.** Come back to the contract often, for example in a [retrospective](/practice/retrospectives/). When it changes, everyone initials the change to show they agree.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/social-contract-flipchart-photo.webp" alt="Photo of a flip chart titled Social Contract with six sticky notes, about mobbing to learn and pairing to build, core hours from ten to three, a weekly curry buffet, having the craic, no black magic, and celebrating success, surrounded by the team's signatures" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/social-contract-flipchart-photo.webp" alt="Photo of a flip chart titled Social Contract with six sticky notes, about mobbing to learn and pairing to build, core hours from ten to three, a weekly curry buffet, having the craic, no black magic, and celebrating success, surrounded by the team's signatures"> %}
 ### A real Social Contract
 
 This team agreed to mob to learn and pair to build, set core hours from 10:00 to 15:00, and planned a weekly curry buffet. They also agreed to have fun, to celebrate success, and to avoid "black magic", so that everyone understands how things work. Every team member signed it.
-
-</div>
-</div>
+{% </example> %}
 
 ### Questions to ask
 
@@ -153,19 +126,14 @@ A Social Contract should never encourage blame or command and control. These are
 - Deploying as rarely as possible, because every deployment is a chance to be blamed.
 - Keeping what you learn to yourself, so you look like the only expert.
 
-<div class="practice-example">
-<img src="/images/social-contract-remote.webp" alt="A drawn video call: a large screen showing a shared contract with sticky notes and signatures in the middle, and four video tiles of people on each side" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/social-contract-remote.webp" alt="A drawn video call: a large screen showing a shared contract with sticky notes and signatures in the middle, and four video tiles of people on each side"> %}
 ### Remote teams
 
 - Start from a ready-made contract for remote meetings, and let people add to it and change it.
 - Each person "signs" with a sticky note with their name and location.
 - Add agreements for working remotely, such as muting on entry or keeping video on.
 - Agree on response times, writing style and tone, and any exceptions for individual teams.
-
-</div>
-</div>
+{% </example> %}
 
 A remote contract might include: one conversation at a time; assume positive intent; don't delete or move other people's contributions; stay focused on our goal and work iteratively; respect breaks; avoid distractions like email and chat; and update the contract when needed.
 

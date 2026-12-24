@@ -42,57 +42,34 @@ Especially at the start, people may feel a little embarrassed or overwhelmed. Th
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/one-word-story-line-up.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Line up</p>
-
+{% <stages> %}
+{% <stage img="/images/one-word-story-line-up.webp" label="Line up"> %}
 Clear order.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-word-story-topic.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Topic</p>
-
+{% </stage> %}
+{% <stage img="/images/one-word-story-topic.webp" label="Topic"> %}
 From the facilitator.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-word-story-one-word.webp" alt="" loading="lazy">
-<p class="practice-stage__label">One word</p>
-
+{% </stage> %}
+{% <stage img="/images/one-word-story-one-word.webp" label="One word"> %}
 Each, in turn.
-
-</div>
-<div class="practice-stage">
-<img src="/images/one-word-story-grows.webp" alt="" loading="lazy">
-<p class="practice-stage__label">The story grows</p>
-
+{% </stage> %}
+{% <stage img="/images/one-word-story-grows.webp" label="The story grows"> %}
 Round and round.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Line up.** Stand in a line or a circle, so it's clear who goes first, second, third, and so on. Two people are enough.
 2. **Give a topic.** The facilitator gives a topic, for example "tell a story about your craziest adventure" or "tell a story about your biggest failure".
 3. **Add one word each.** The first person says one word, the second adds a word that fits, then the third, and so on.
 4. **Keep going round** until the story comes to an end, or the time is up.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/one-word-story-surprise.webp" alt="Five drawn people; four have speech bubbles with a moon, a tree, a house and a question mark. The fifth person, the facilitator, has an orange speech bubble with a small dragon, and a dashed arrow from it points to the question mark" loading="lazy">
-<div>
-
+{% <example img="/images/one-word-story-surprise.webp" alt="Five drawn people; four have speech bubbles with a moon, a tree, a house and a question mark. The fifth person, the facilitator, has an orange speech bubble with a small dragon, and a dashed arrow from it points to the question mark"> %}
 #### Variations
 
 - **Throw in a surprise.** As the facilitator, throw in a completely absurd word now and then, and the team has to make it fit.
 - **Ban a letter.** For an advanced group, forbid words with a certain letter in them.
-
-</div>
-</div>
+{% </example> %}
 
 {{ <youtube id="5qZKnPmqD84" title="One Word Story" /> }}
 

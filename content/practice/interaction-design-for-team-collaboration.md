@@ -47,43 +47,23 @@ Use it when you launch new teams or groups, when conflicts or delays from depend
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/interaction-design-for-team-collaboration-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/interaction-design-for-team-collaboration-prepare.webp" label="Prepare"> %}
 Context and participants.
-
-</div>
-<div class="practice-stage">
-<img src="/images/interaction-design-for-team-collaboration-purpose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Purpose</p>
-
+{% </stage> %}
+{% <stage img="/images/interaction-design-for-team-collaboration-purpose.webp" label="1. Purpose"> %}
 30 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/interaction-design-for-team-collaboration-reflect-stage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Reflect</p>
-
+{% </stage> %}
+{% <stage img="/images/interaction-design-for-team-collaboration-reflect-stage.webp" label="2. Reflect"> %}
 30 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/interaction-design-for-team-collaboration-design.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Design</p>
-
+{% </stage> %}
+{% <stage img="/images/interaction-design-for-team-collaboration-design.webp" label="3. Design"> %}
 30 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/interaction-design-for-team-collaboration-follow-up.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Follow up</p>
-
+{% </stage> %}
+{% <stage img="/images/interaction-design-for-team-collaboration-follow-up.webp" label="Follow up"> %}
 Track, record, revisit.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
@@ -101,25 +81,17 @@ Write a purpose statement: *"We interact when [trigger] to [action] so that [ben
 
 Start with Norm Kerth's [Retrospective Prime Directive](https://retrospectivewiki.org/index.php?title=The_Prime_Directive): assume everyone did the best they could, given what they knew at the time.
 
-<div class="practice-example">
-<img src="/images/interaction-design-for-team-collaboration-reflect.webp" alt="Three cards: a green tick with three green sticky notes, a red cross with four pink notes, and a yellow warning triangle with two yellow notes" loading="lazy">
-<div>
-
+{% <example img="/images/interaction-design-for-team-collaboration-reflect.webp" alt="Three cards: a green tick with three green sticky notes, a red cross with four pink notes, and a yellow warning triangle with two yellow notes"> %}
 #### Works, doesn't work, future risks
 
 - **What works** (the tick), such as clear escalation paths.
 - **What doesn't work** (the cross), such as delayed approvals.
 - **Future risks** (the warning sign): what could go wrong if nothing changes.
-
-</div>
-</div>
+{% </example> %}
 
 #### 3. Design the team interfaces (30 minutes)
 
-<div class="practice-example">
-<img src="/images/interaction-design-for-team-collaboration-interfaces.webp" alt="Three cards. The first shows a grey arrow crossed out in red, above a gear. The second shows two tangled lines above one straight green arrow. The third shows a gauge, partly green" loading="lazy">
-<div>
-
+{% <example img="/images/interaction-design-for-team-collaboration-interfaces.webp" alt="Three cards. The first shows a grey arrow crossed out in red, above a gear. The second shows two tangled lines above one straight green arrow. The third shows a gauge, partly green"> %}
 #### Eliminate, simplify, optimise
 
 Brainstorm ways to improve the interactions:
@@ -129,32 +101,23 @@ Brainstorm ways to improve the interactions:
 - **Optimise** (the gauge): align meeting rhythms, and limit work in progress.
 
 Vote on the top three actions, for example with [Dot voting](/practice/dot-voting/), and give each an owner.
-
-</div>
-</div>
+{% </example> %}
 
 ### Follow up
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Track the actions.** Put them on a visible board, such as a Kanban board, and start with quick wins.
 2. **Update the knowledge base.** Turn the agreements into onboarding documents or team wiki pages.
 3. **Plan reflections.** Revisit the agreements every quarter, or after major changes in the teams.
-
-</div>
+{% </steps> %}
 
 The outcome: teams with clear workflows aligned with customers, and measurably less friction between teams.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/OPL-RemoteAF-InterTeamAgreement.webp" alt="A grey canvas titled inter-team agreement, with sections for the collective purpose, the interaction reflection (works well, doesn't work well, future challenges) and how we interact (eliminated interactions, streamlined interactions, communication reduction, productivity improvements)" loading="lazy">
-<div>
-
+{% <example img="/images/OPL-RemoteAF-InterTeamAgreement.webp" alt="A grey canvas titled inter-team agreement, with sections for the collective purpose, the interaction reflection (works well, doesn't work well, future challenges) and how we interact (eliminated interactions, streamlined interactions, communication reduction, productivity improvements)" wide={true}> %}
 #### The canvas
 
 You can [download the canvas as a PDF](https://github.com/operationalX/organisational_methods/tree/main/Inter-Team%20Agreement) from the Operational Excellence Co-Operative. It is licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

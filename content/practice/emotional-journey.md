@@ -40,19 +40,14 @@ The Emotional Journey is a research practice to **identify and visualise how use
 
 You can show the user's emotions with dots, emoji, pictures, colours, curves or other shapes that represent how they feel at each moment of the journey. The Emotional Journey is usually an add-on to a User Journey Map or a [Service Blueprint](/practice/service-blueprint/).
 
-<div class="practice-example practice-example--wide">
-<img src="/images/emotional-journey-cinema.webp" alt="A row of four pink action cards: a lock for logging in, a film strip for choosing a movie, a payment card for buying tickets, and a phone with a barcode for downloading the tickets. Below, a light blue band with a happy face at the top and a sad face at the bottom. A grey curve with sticky notes and small faces goes up and down through the four actions" loading="lazy">
-<div>
-
+{% <example img="/images/emotional-journey-cinema.webp" alt="A row of four pink action cards: a lock for logging in, a film strip for choosing a movie, a payment card for buying tickets, and a phone with a barcode for downloading the tickets. Below, a light blue band with a happy face at the top and a sad face at the bottom. A grey curve with sticky notes and small faces goes up and down through the four actions" wide={true}> %}
 #### Example: buying cinema tickets in an app
 
 1. **Log in.** "Happy to plan to go to the cinema."
 2. **Decide which movie to watch.** "There are a lot of options, but I would like to see customised recommendations." Then lower: "I would like to see others' opinions."
 3. **Buy the tickets** and fill in the name, card details and seat. A high point: "I really like the moment I choose the seats; it makes me feel like I'm already there." Then the lowest point: "It takes a lot of time."
 4. **Download the tickets.** "I hope I don't run out of battery when I have to show the ticket."
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -74,66 +69,37 @@ You can show the user's emotions with dots, emoji, pictures, colours, curves or 
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/emotional-journey-define.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Define the experience</p>
-
+{% <stages> %}
+{% <stage img="/images/emotional-journey-define.webp" label="1 · Define the experience"> %}
 What will you map?
-
-</div>
-<div class="practice-stage">
-<img src="/images/emotional-journey-research.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Collect information</p>
-
+{% </stage> %}
+{% <stage img="/images/emotional-journey-research.webp" label="2 · Collect information"> %}
 Research and assumptions.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emotional-journey-personas.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · One per persona</p>
-
+{% </stage> %}
+{% <stage img="/images/emotional-journey-personas.webp" label="3 · One per persona"> %}
 Journeys may differ.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emotional-journey-actions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Map the actions</p>
-
+{% </stage> %}
+{% <stage img="/images/emotional-journey-actions.webp" label="4 · Map the actions"> %}
 In chronological order.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emotional-journey-curve.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5 · Draw the curve</p>
-
+{% </stage> %}
+{% <stage img="/images/emotional-journey-curve.webp" label="5 · Draw the curve"> %}
 Up is happy, down is sad.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emotional-journey-analyse.webp" alt="" loading="lazy">
-<p class="practice-stage__label">6 · Analyse</p>
-
+{% </stage> %}
+{% <stage img="/images/emotional-journey-analyse.webp" label="6 · Analyse"> %}
 Improve at the peaks and lows.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define the experience you want to map.** [User Story Mapping](/practice/user-story-mapping/) and the [Impact and Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/) can help you choose the experience to address.
 2. **Collect information from research and assumptions.** Build a [Proto-Persona](/practice/proto-persona/) or an [Empathy Map](/practice/empathy-mapping/), or both, to see the insights from the user's perspective: blockers, opportunities, needs, expectations.
 3. **Make one emotional journey per persona.** If you found more than one persona, build a journey for each, because their journey and experience may differ.
 4. **Map the user's actions in chronological order.** It doesn't have to be the entire journey; you can focus on one part of it.
 5. **Draw how the user feels**, as a line or curve: up is happy, down is sad. Add comments on what the user feels or thinks at each action, for a better understanding. You can add more than one comment per action.
 6. **Analyse the map**, and improve where it's needed, based on the peaks and lows.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/emotional-journey-map.webp" alt="A full user journey map. On the left, a persona face with two cards for the scenario and the goal. Five rows: touchpoints with four screens, actions with the lock, film strip, card and phone icons, the emotional journey with a curve of small faces, pain points with two red crosses, and opportunities with three light bulbs" loading="lazy">
-<div>
-
+{% <example img="/images/emotional-journey-map.webp" alt="A full user journey map. On the left, a persona face with two cards for the scenario and the goal. Five rows: touchpoints with four screens, actions with the lock, film strip, card and phone icons, the emotional journey with a curve of small faces, pain points with two red crosses, and opportunities with three light bulbs" wide={true}> %}
 #### Inside a User Journey Map
 
 The emotional journey sits in the middle of the map, between the actions and the pain points. In the cinema example:
@@ -142,9 +108,7 @@ The emotional journey sits in the middle of the map, between the actions and the
 - **Phases:** login, selection and purchase.
 - **Pain points:** doubts about which movie to watch; buying the ticket takes a lot of time.
 - **Opportunities:** recommendations based on the movie or on friends' tastes; saving details and time and seat preferences for future purchases; another way to identify the user, so they don't need to show a ticket.
-
-</div>
-</div>
+{% </example> %}
 
 ### Notes and observations
 
@@ -155,16 +119,11 @@ The emotional journey sits in the middle of the map, between the actions and the
 - Use it as a metric to compare the as-is journey with the to-be or ideal journey.
 - Use it as a low-fidelity experience prototype to test with users.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/emotional-journey-blueprint.webp" alt="A light blue band with dashed lines, a happy face at the top and a sad face at the bottom. Three coloured lines with circles at four moments cross each other: pink for the customer, orange for the frontstage and purple for the backstage. Two speech bubbles in orange and purple hold comments" loading="lazy">
-<div>
-
+{% <example img="/images/emotional-journey-blueprint.webp" alt="A light blue band with dashed lines, a happy face at the top and a sad face at the bottom. Three coloured lines with circles at four moments cross each other: pink for the customer, orange for the frontstage and purple for the backstage. Two speech bubbles in orange and purple hold comments" wide={true}> %}
 #### Several actors in a Service Blueprint
 
 Make one Emotional Journey per user. In a [Service Blueprint](/practice/service-blueprint/), where several actors are involved, you can show the journeys of all of them in the same space. Use clearly different colours for each actor, for example the customer, the frontstage staff and the backstage staff.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

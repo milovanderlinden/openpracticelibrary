@@ -52,76 +52,44 @@ The idea is to get just enough knowledge and shared understanding of the busines
 
 For example, a team built a learning platform this way, one sprint at a time.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Find the components.** The team used [Event Storming](/practice/event-storming/) to find the components of the platform: notification, search, payments, topics, courses and more.
 2. **Sprint 1: build just the first features.** The team built only the front end and the single sign-on service. The front end registers a new user with the sign-on service, and after a successful registration the user returns to the landing page.
 3. **Sprint 2: add what the next features need.** The team added two new services, each with its own database: one for courses and one for course topics. The front end now gets the catalogue of all courses for the landing page, and the topics while a new user is onboarding. After registration, the user now returns to the onboarding page.
 4. **Keep iterating.** In every next sprint, add and refine only the components that the next features need.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/emerging-architecture-sprints.webp" alt="On the left, a column of pink and yellow sticky notes for the components found during Event Storming. In the middle, Sprint 1: two pink components, a sign-on service and a front end, with arrows going both ways between them. On the right, Sprint 2: the same two components, plus two new services, each with a database, that the front end calls" loading="lazy">
-<div>
-
+{% <example img="/images/emerging-architecture-sprints.webp" alt="On the left, a column of pink and yellow sticky notes for the components found during Event Storming. In the middle, Sprint 1: two pink components, a sign-on service and a front end, with arrows going both ways between them. On the right, Sprint 2: the same two components, plus two new services, each with a database, that the front end calls" wide={true}> %}
 #### Two sprints of a learning platform
 
 On the left, the components found with Event Storming. In Sprint 1, only the front end and the sign-on service exist. In Sprint 2, the front end also calls the new course and topic services, each with its own database.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/emerging-architecture-just-enough.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Just enough</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/emerging-architecture-just-enough.webp" label="Just enough"> %}
 Enough to deliver the next features.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emerging-architecture-together.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Design together</p>
-
+{% </stage> %}
+{% <stage img="/images/emerging-architecture-together.webp" label="Design together"> %}
 Everyone contributes in parallel.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emerging-architecture-automate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Automate the toil</p>
-
+{% </stage> %}
+{% <stage img="/images/emerging-architecture-automate.webp" label="Automate the toil"> %}
 People are the most valuable asset.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emerging-architecture-data.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Data matters</p>
-
+{% </stage> %}
+{% <stage img="/images/emerging-architecture-data.webp" label="Data matters"> %}
 Use it, and don't lose it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/emerging-architecture-iterate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Iterate</p>
-
+{% </stage> %}
+{% <stage img="/images/emerging-architecture-iterate.webp" label="Iterate"> %}
 Refine in every sprint.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/emerging-architecture-groupthink.webp" alt="Five people stand in front of a whiteboard covered in linked sticky notes in four colours, all contributing to the same design" loading="lazy">
-<div>
-
+{% <example img="/images/emerging-architecture-groupthink.webp" alt="Five people stand in front of a whiteboard covered in linked sticky notes in four colours, all contributing to the same design" wide={true}> %}
 #### Technical design group-think
 
 When technical leaders set a direction, instead of describing what to do, the team can find the information it needs to get started, and collaborate to iterate.
 
 One way to get there is parallel thinking: everyone contributes their ideas together and at the same time, instead of following the way of thinking of the most senior person in the room. The emphasis is on what *can be*, not on what *is*. It's not about who is right or wrong; it helps everyone design a way forward.
-
-</div>
-</div>
+{% </example> %}
 
 ### People are your most valuable asset
 

@@ -87,59 +87,44 @@ Chosen option: "MADR 2.1.2", because
 
 Look at the available templates, and choose one that fits your team. You can also adapt a template to a format that works for your team and organisation.
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### MADR
 
 [Markdown Architectural Decision Records](https://adr.github.io/madr/): a lean template in Markdown, with sections for the context, considered options, the outcome, and the pros and cons of each option.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Michael Nygard's template
 
 The first incarnation of the term "ADR": title, status, context, decision and consequences. Short and simple.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Y-statements
 
 [Sustainable Architectural Decisions](https://www.infoq.com/articles/sustainable-architectural-design-decisions) captures a decision in one structured sentence: *in the context of …, facing …, we decided for … and neglected …, to achieve …, accepting that …*
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### More templates
 
 The [architecture decision record collection](https://github.com/joelparkerhenderson/architecture_decision_record) lists many other templates and examples.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 ### Keep a decision log
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Store the records with the code.** For example in a `docs/decisions` folder in the repository, so they are versioned and reviewed like everything else.
 2. **One decision per file.** Number the files, so the order of decisions stays clear: `0001-use-markdown-adrs.md`, `0002-…`.
 3. **Write it when you decide.** The context is fresh, and the people who know it are still around.
 4. **Review it together.** Propose a new record in a pull request, and accept it once the team agrees.
 5. **Don't rewrite history.** When a decision changes, write a new record that supersedes the old one, and link the two.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/architectural-decision-records-lifecycle.webp" alt="The life of a decision record: proposed, written down and open for review; then accepted, agreed and in force, the text no longer changes; then either deprecated, no longer relevant, or superseded, replaced by a newer decision such as ADR-0007" loading="lazy">
-<div>
-
+{% <example img="/images/architectural-decision-records-lifecycle.webp" alt="The life of a decision record: proposed, written down and open for review; then accepted, agreed and in force, the text no longer changes; then either deprecated, no longer relevant, or superseded, replaced by a newer decision such as ADR-0007" wide={true}> %}
 #### The life of a decision record
 
 A record starts as *proposed*, and becomes *accepted* when the team agrees. After that, its text doesn't change. When the decision no longer applies, it is marked *deprecated*. When a new decision replaces it, it is marked *superseded*, with a link to the new record. Together, the records tell the full story of how the architecture evolved.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

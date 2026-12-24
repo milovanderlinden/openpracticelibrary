@@ -51,68 +51,38 @@ When several teams work together, confusion grows fast: who does what, who decid
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/group-launch-facilitation-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/group-launch-facilitation-prepare.webp" label="Prepare"> %}
 Gather documents and invite participants.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-launch-facilitation-context.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Context</p>
-
+{% </stage> %}
+{% <stage img="/images/group-launch-facilitation-context.webp" label="1. Context"> %}
 Relationships, motives, purpose.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-launch-facilitation-work.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Work</p>
-
+{% </stage> %}
+{% <stage img="/images/group-launch-facilitation-work.webp" label="2. Work"> %}
 Workflow, measures, decisions.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-launch-facilitation-agreements.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Agreements</p>
-
+{% </stage> %}
+{% <stage img="/images/group-launch-facilitation-agreements.webp" label="3. Agreements"> %}
 Values, structure, improvement.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-launch-facilitation-meetings.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Meetings</p>
-
+{% </stage> %}
+{% <stage img="/images/group-launch-facilitation-meetings.webp" label="4. Meetings"> %}
 Fewer, better events.
-
-</div>
-<div class="practice-stage">
-<img src="/images/group-launch-facilitation-follow-up.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Follow up</p>
-
+{% </stage> %}
+{% <stage img="/images/group-launch-facilitation-follow-up.webp" label="Follow up"> %}
 Track actions and revisit.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
 Collect what already exists: stakeholder maps, strategy documents, value stream maps, RAID logs (risks, assumptions, issues and dependencies) and current metrics. Invite the group's leaders and key team members: few enough to work efficiently, enough for a range of views.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/OPL-RemoteAF-GroupLaunch.webp" alt="Four grey canvases titled group launch: context, work, agreement and meetings. Context has boxes for relationships, motives, dependency, edge and purpose. Work has workflow, measures and decision design. Agreement has values and behavior, team structure and group development. Meetings has channels of communication per year, quarter, month, two weeks and week" loading="lazy">
-<div>
-
+{% <example img="/images/OPL-RemoteAF-GroupLaunch.webp" alt="Four grey canvases titled group launch: context, work, agreement and meetings. Context has boxes for relationships, motives, dependency, edge and purpose. Work has workflow, measures and decision design. Agreement has values and behavior, team structure and group development. Meetings has channels of communication per year, quarter, month, two weeks and week" wide={true}> %}
 #### The four canvases
 
 Each session fills in one canvas. You can [download the canvases as PDFs](https://github.com/operationalX/organisational_methods/tree/main/Group%20Launch) from the Operational Excellence Co-Operative. They are licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define the group's context.**
 
    - Map the relationships: internal and external customers and stakeholders.
@@ -122,13 +92,9 @@ Each session fills in one canvas. You can [download the canvases as PDFs](https:
 
    **Outcome:** a shared understanding of the group's role in the wider organisation.
 
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/group-launch-facilitation-workflow.webp" alt="Three lanes of cards flowing to the right. A blue lane with a calendar holds four yellow cards. An orange lane with a lightning bolt holds two pink cards. A dark orange lane with a rocket holds a single card near the end" loading="lazy">
-<div>
-
+{% <example img="/images/group-launch-facilitation-workflow.webp" alt="Three lanes of cards flowing to the right. A blue lane with a calendar holds four yellow cards. An orange lane with a lightning bolt holds two pink cards. A dark orange lane with a rocket holds a single card near the end"> %}
 #### Three kinds of work
 
 Sort the work into three categories:
@@ -138,12 +104,9 @@ Sort the work into three categories:
 - **Expedite** work (the rocket) that must jump the queue.
 
 Map the stages for each category, and test them with real examples from the past.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 1">
-
+{% <steps start={1}> %}
 2. **Design the group's work.** Then define how you measure success, such as customer satisfaction or flow efficiency. Agree who decides what: the executive, the leader, the team or the individual, and what support or context each needs.
 
    **Outcome:** one workflow for the group, with measurable goals.
@@ -163,8 +126,7 @@ Map the stages for each category, and test them with real examples from the past
    - Give each event an owner and a rhythm: weekly, every two weeks, monthly, quarterly or yearly. Decide what can move to asynchronous channels.
 
    **Outcome:** a lean cadence of meetings that still keeps everyone aligned.
-
-</div>
+{% </steps> %}
 
 ### Follow up
 

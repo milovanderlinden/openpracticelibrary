@@ -33,18 +33,13 @@ extra:
 
 The Kanban Picture is a single picture that explains how to start working with the Kanban Method. It shows a simple "work dynamic" on one board: the columns of a workflow, the limits on work in progress, the meetings, and the metrics. Teams that are new to Kanban can use it to explain the method, and as a starting point for their own board.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/kanban-picture-english.webp" alt="The Kanban Picture 2.1 by Andre Suman: a dark board with the columns Backlog, To Dev, Dev, To Test, Test, Done and Demo, and WIP limits of 4, 4, 2 and 2. Emojis mark the elements: a rat, dog, elephant and camel for the functional item, a bride and a ring for commitment, a leopard on fire for class of service, a microphone for the daily Kanban meeting, a parcel for throughput, a television for the demo, alarm clocks for lead time start and stop, and a one-way arrow. Below the board: retrospectives every 2 to 3 weeks, explicit process policies, CFD and SDM" loading="lazy">
-<div>
-
+{% <example img="/images/kanban-picture-english.webp" alt="The Kanban Picture 2.1 by Andre Suman: a dark board with the columns Backlog, To Dev, Dev, To Test, Test, Done and Demo, and WIP limits of 4, 4, 2 and 2. Emojis mark the elements: a rat, dog, elephant and camel for the functional item, a bride and a ring for commitment, a leopard on fire for class of service, a microphone for the daily Kanban meeting, a parcel for throughput, a television for the demo, alarm clocks for lead time start and stop, and a one-way arrow. Below the board: retrospectives every 2 to 3 weeks, explicit process policies, CFD and SDM" wide={true}> %}
 #### The Kanban Picture
 
 The Kanban Picture (version 2.1, in English) by Andre Suman. Each element on the board is explained below. There is more background on the author's [Kanban Picture page](https://andresuman.com/kanban-picture/), and the picture is also available in Portuguese, Spanish, German and French.
 
 *Kanban Picture © Andre Suman. Free to use with credit, image must not be modified.*
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -56,92 +51,44 @@ The Kanban Picture (version 2.1, in English) by Andre Suman. Each element on the
 
 The picture combines these elements. Explain them to the team, and agree together which ones you start with.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/kanban-picture-functional-item.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Functional item</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/kanban-picture-functional-item.webp" label="Functional item"> %}
 Each card delivers value. Avoid items that are much too small or much too large.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-replenishment.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Replenishment</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-replenishment.webp" label="Replenishment"> %}
 Understand the demand, and pull new work in.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-commitment.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Commitment</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-commitment.webp" label="Commitment"> %}
 The point where an option becomes work the team has agreed to deliver.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-class-of-service.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Class of service</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-class-of-service.webp" label="Class of service"> %}
 How an item is treated, based on its cost of delay.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-kanban-meeting.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Kanban meeting</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-kanban-meeting.webp" label="Kanban meeting"> %}
 A daily walk over the board, from right to left.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-wip-limit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">WIP limit</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-wip-limit.webp" label="WIP limit"> %}
 A maximum number of items per column.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-one-way.webp" alt="" loading="lazy">
-<p class="practice-stage__label">One way</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-one-way.webp" label="One way"> %}
 Cards only move forward.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-lead-time.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Lead time</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-lead-time.webp" label="Lead time"> %}
 The clock starts at commitment and stops at delivery.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-throughput.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Throughput</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-throughput.webp" label="Throughput"> %}
 The number of items delivered in a period.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-demo.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Demo</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-demo.webp" label="Demo"> %}
 Show the done work to the stakeholders.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-retrospective.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Retrospective</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-retrospective.webp" label="Retrospective"> %}
 Look back at regular intervals, and improve.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kanban-picture-explicit-policies.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explicit policies</p>
-
+{% </stage> %}
+{% <stage img="/images/kanban-picture-explicit-policies.webp" label="Explicit policies"> %}
 The rules for how you work, visible to everyone.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 The drawings use the same emojis as the Kanban Picture, from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google (Apache License 2.0).
 
@@ -166,10 +113,7 @@ The drawings use the same emojis as the Kanban Picture, from [Noto Emoji](https:
 - **Explicit policies.** Policies are the rules for how you work. Develop them together, and post them where everyone can see them. Examples are pull criteria, WIP limits and the day of the week to deploy.
 - **Service Delivery Manager (SDM).** A suggested role to manage the flow. The SDM handles blockers, collects the metrics and helps the team improve the flow.
 
-<div class="practice-example">
-<img src="/images/kanban-picture-metrics.webp" alt="A cumulative flow diagram with green, blue and yellow bands rising from left to right, a white line across the bands, an orange stopwatch and a brown parcel" loading="lazy">
-<div>
-
+{% <example img="/images/kanban-picture-metrics.webp" alt="A cumulative flow diagram with green, blue and yellow bands rising from left to right, a white line across the bands, an orange stopwatch and a brown parcel"> %}
 #### Metrics
 
 - **Throughput** (the parcel): the number of items delivered in a period, usually a week.
@@ -177,9 +121,7 @@ The drawings use the same emojis as the Kanban Picture, from [Noto Emoji](https:
 - **Cumulative flow diagram (CFD)**: shows the demand, the work in progress, the approximate average lead time (the white line) and the delivery rate.
 
 To collect these metrics, you only need the start and end date of each item. Then count how many items there are in each column on each day.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

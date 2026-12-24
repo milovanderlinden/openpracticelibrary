@@ -39,16 +39,11 @@ A Definition of Ready is a short list of criteria that a work item must meet bef
 
 It answers one question: do we know enough about this item to start? An item that meets the definition has a clear goal, acceptance criteria, and is small enough to finish. An item that doesn't goes back for [refinement](/practice/backlog-refinement/) first.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/definition-of-ready-flow.webp" alt="A board with three columns of sticky notes: backlog, in progress and done. Between the first two columns stands a clipboard with a blue arrow below it, the Definition of Ready; between the last two a clipboard with an orange arrow, the Definition of Done" loading="lazy">
-<div>
-
+{% <example img="/images/definition-of-ready-flow.webp" alt="A board with three columns of sticky notes: backlog, in progress and done. Between the first two columns stands a clipboard with a blue arrow below it, the Definition of Ready; between the last two a clipboard with an orange arrow, the Definition of Done" wide={true}> %}
 #### Ready at the start, done at the end
 
 The Definition of Ready guards the start of the work: what an item needs before the team picks it up. Its counterpart, the [Definition of Done](/practice/definition-of-done/), guards the end: what an item needs before the team calls it finished. In the drawing, the blue arrow marks the Definition of Ready and the orange arrow the Definition of Done.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -59,10 +54,7 @@ The Definition of Ready guards the start of the work: what an item needs before 
 
 ## In practice
 
-<div class="practice-example practice-example--wide">
-<img src="/images/definition-of-ready-invest.webp" alt="Six cards, one for each letter of INVEST: a chain link for independent, a speech bubble for negotiable, a gem for valuable, a calculator for estimable, a small square next to a big dashed one for small, and a flask for testable" loading="lazy">
-<div>
-
+{% <example img="/images/definition-of-ready-invest.webp" alt="Six cards, one for each letter of INVEST: a chain link for independent, a speech bubble for negotiable, a gem for valuable, a calculator for estimable, a small square next to a big dashed one for small, and a flask for testable" wide={true}> %}
 #### An example: INVEST
 
 Every team writes its own Definition of Ready, but it helps to see what other teams use. A team at AXA PPP Healthcare used this one:
@@ -81,51 +73,31 @@ Every team writes its own Definition of Ready, but it helps to see what other te
 Bill Wake introduced the INVEST criteria in [INVEST in Good Stories, and SMART Tasks](https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/).
 
 <p class="practice-credit">INVEST by Bill Wake; drawing based on a sketchnote by Jordann Gross</p>
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/definition-of-ready-brainstorm.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Brainstorm</p>
-
+{% <stages> %}
+{% <stage img="/images/definition-of-ready-brainstorm.webp" label="1 · Brainstorm"> %}
 What do we need to know before we start?
-
-</div>
-<div class="practice-stage">
-<img src="/images/definition-of-ready-agree.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Agree</p>
-
+{% </stage> %}
+{% <stage img="/images/definition-of-ready-agree.webp" label="2 · Agree"> %}
 Check that everyone can commit to it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/definition-of-ready-refine.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Use it</p>
-
+{% </stage> %}
+{% <stage img="/images/definition-of-ready-refine.webp" label="3 · Use it"> %}
 Check items against it in refinement.
-
-</div>
-<div class="practice-stage">
-<img src="/images/definition-of-ready-revisit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Revisit</p>
-
+{% </stage> %}
+{% <stage img="/images/definition-of-ready-revisit.webp" label="4 · Revisit"> %}
 Improve it as the team learns.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Bring the team and the Product Owner together** for about fifteen minutes.
 2. **Ask: what do we need to know about an item before we start on it?** Everyone writes ideas on sticky notes: a clear goal, acceptance criteria, known dependencies, a rough estimate, designs or data that are available.
 3. **Group and discuss** the notes, and remove duplicates. INVEST is a good starting point.
 4. **Agree** on a short list that everyone can commit to. Check with roman voting (everyone shows a thumb up, sideways or down at the same time), [confidence voting](/practice/confidence-voting/), or a sticky note with each person's name.
 5. **Use it** in [backlog refinement](/practice/backlog-refinement/) and planning: an item that doesn't meet the definition isn't pulled in yet.
 6. **Revisit it** regularly, for example in a [retrospective](/practice/retrospectives/).
-
-</div>
+{% </steps> %}
 
 ### Tips
 

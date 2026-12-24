@@ -47,39 +47,22 @@ Run it when a team forms, or when it sets off in a new direction. Afterwards, th
 
 You need the whole cross-functional team, a pen and a sheet of paper for each person, and one extra sheet.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/raison-detre-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write alone</p>
-
+{% <stages> %}
+{% <stage img="/images/raison-detre-write.webp" label="Write alone"> %}
 Why does this team exist?
-
-</div>
-<div class="practice-stage">
-<img src="/images/raison-detre-read.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Read aloud</p>
-
+{% </stage> %}
+{% <stage img="/images/raison-detre-read.webp" label="Read aloud"> %}
 No discussion yet.
-
-</div>
-<div class="practice-stage">
-<img src="/images/raison-detre-again.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Write again</p>
-
+{% </stage> %}
+{% <stage img="/images/raison-detre-again.webp" label="Write again"> %}
 On the back of the sheet.
-
-</div>
-<div class="practice-stage">
-<img src="/images/raison-detre-unite.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Unite</p>
-
+{% </stage> %}
+{% <stage img="/images/raison-detre-unite.webp" label="Unite"> %}
 One statement for the team.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Ask the question.** "What is the purpose of this team? Why were we brought together? What is our reason for being?"
 2. **Write alone.** Give everyone three minutes to write a paragraph in answer. Don't use sticky notes or a shared board: each person should answer without seeing the others' answers.
 3. **Read aloud.** Each person reads their answer to the team. No debate or discussion yet. In new cross-functional teams, people often lean towards their own discipline here, rather than what the team as a whole delivers.
@@ -87,18 +70,13 @@ One statement for the team.
 5. **Write again.** Give three more minutes. Everyone turns their sheet over and writes a new paragraph.
 6. **Craft one statement.** Gather around a table with the extra sheet, and write a single, shared statement of the team's reason for being.
 7. **Make it visible.** Turn the statement into a poster for the team's space (see below).
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/raison-detre-poster.webp" alt="A drawn poster with a yellow star at the top, hanging on a wall, with a group of people on each side" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/raison-detre-poster.webp" alt="A drawn poster with a yellow star at the top, hanging on a wall, with a group of people on each side"> %}
 ### Hang it up
 
 Copy the final manifesto onto a poster or a large sheet of paper, and hang it in a central spot in the team's space, as a daily reminder.
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

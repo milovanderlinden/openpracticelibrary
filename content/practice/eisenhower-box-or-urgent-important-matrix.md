@@ -34,19 +34,14 @@ The Eisenhower Box, or Urgent-Important Matrix, is a simple but powerful tool fo
 
 The matrix is a square of four quadrants. One axis is *urgency*: urgent or not urgent. The other is *importance*: important or not important. Every task goes into one quadrant, and each quadrant comes with its own action.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/eisenhower-box-or-urgent-important-matrix-illustration.webp" alt="A square of four coloured quadrants. Top left, a flame. Top right, a calendar. Bottom left, one person handing over to another. Bottom right, a bin" loading="lazy">
-<div>
-
+{% <panel page wide={true}> %}
 #### Four quadrants, four actions
 
 - **Top left, urgent and important: do.** Crises, problems and projects with a deadline that need attention now.
 - **Top right, important but not urgent: schedule.** Long-term goals, strategic planning, building relationships and professional development. This is the quadrant for proactive, high-impact work.
 - **Bottom left, urgent but not important: delegate.** Interruptions, some meetings, and tasks that need attention but don't contribute much to your goals.
 - **Bottom right, neither urgent nor important: delete.** Distractions, trivial tasks and activities that waste time.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -60,39 +55,22 @@ The matrix is a square of four quadrants. One axis is *urgency*: urgent or not u
 
 The matrix works for an individual in 10 to 25 minutes, and for a team session in 30 to 45 minutes.
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/eisenhower-box-or-urgent-important-matrix-list.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · List your tasks</p>
-
+{% <stages> %}
+{% <stage img="/images/eisenhower-box-or-urgent-important-matrix-list.webp" label="1 · List your tasks"> %}
 A brain dump, in any order.
-
-</div>
-<div class="practice-stage">
-<img src="/images/eisenhower-box-or-urgent-important-matrix-draw.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Draw the matrix</p>
-
+{% </stage> %}
+{% <stage img="/images/eisenhower-box-or-urgent-important-matrix-draw.webp" label="2 · Draw the matrix"> %}
 Four equal quadrants.
-
-</div>
-<div class="practice-stage">
-<img src="/images/eisenhower-box-or-urgent-important-matrix-ask.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Ask two questions</p>
-
+{% </stage> %}
+{% <stage img="/images/eisenhower-box-or-urgent-important-matrix-ask.webp" label="3 · Ask two questions"> %}
 Is it urgent? Is it important?
-
-</div>
-<div class="practice-stage">
-<img src="/images/eisenhower-box-or-urgent-important-matrix-act.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Act</p>
-
+{% </stage> %}
+{% <stage img="/images/eisenhower-box-or-urgent-important-matrix-act.webp" label="4 · Act"> %}
 Do, schedule, delegate, delete.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **List your tasks.** Start with a brain dump of everything you need to do, at work and at home. Don't worry about the order yet.
 2. **Draw the matrix.** Draw a large square divided into four equal quadrants. Label the columns *Urgent* and *Not urgent*, and the rows *Important* and *Not important*.
 3. **Place each task.** Ask two questions for every task:
@@ -103,13 +81,9 @@ Do, schedule, delegate, delete.
    - **Important, not urgent:** schedule them. Block out time in your calendar to work on them.
    - **Urgent, not important:** delegate them. If you can't, automate them or keep the time you spend on them to a minimum.
    - **Neither:** delete them from your list. Learn to say no.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/eisenhower-box-or-urgent-important-matrix-example.webp" alt="On the left, four yellow sticky notes with a bug, a map, an envelope and a phone. An arrow leads to the matrix, where the bug is in the top left quadrant with the flame, the map in the top right with the calendar, the envelope in the bottom left with the handover, and the phone in the bottom right with the bin" loading="lazy">
-<div>
-
+{% <example img="/images/eisenhower-box-or-urgent-important-matrix-example.webp" alt="On the left, four yellow sticky notes with a bug, a map, an envelope and a phone. An arrow leads to the matrix, where the bug is in the top left quadrant with the flame, the map in the top right with the calendar, the envelope in the bottom left with the handover, and the phone in the bottom right with the bin" wide={true}> %}
 #### A brief example
 
 Imagine a project manager with this to-do list:
@@ -118,9 +92,7 @@ Imagine a project manager with this to-do list:
 - Plan the project roadmap for next quarter: **schedule**.
 - Answer routine emails about project status: **delegate or automate**.
 - Browse social media for industry news: **delete**.
-
-</div>
-</div>
+{% </example> %}
 
 For other ways to prioritise as a team, see the [Impact and Effort Prioritization Matrix](/practice/impact-effort-prioritization-matrix/), the [MoSCoW Method](/practice/moscow-method/) and the [How-Now-Wow Prioritization Matrix](/practice/how-now-wow-prioritization-matrix/).
 

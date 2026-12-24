@@ -39,36 +39,20 @@ Keeping everyone in an organisation up to date is hard. Nobody wants to spend ho
 
 ### The weekly rhythm
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/15-5-reports-notes.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Take notes · during the week</p>
-
+{% <stages> %}
+{% <stage img="/images/15-5-reports-notes.webp" label="1 · Take notes · during the week"> %}
 Jot down achievements, worries and ideas as they happen.
-
-</div>
-<div class="practice-stage">
-<img src="/images/15-5-reports-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Write · 15 minutes</p>
-
+{% </stage> %}
+{% <stage img="/images/15-5-reports-write.webp" label="2 · Write · 15 minutes"> %}
 Turn the notes into answers to the questions. With notes, this is quick.
-
-</div>
-<div class="practice-stage">
-<img src="/images/15-5-reports-read.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Read · 5 minutes</p>
-
+{% </stage> %}
+{% <stage img="/images/15-5-reports-read.webp" label="3 · Read · 5 minutes"> %}
 The team lead reads each report, ideally before the weekend.
-
-</div>
-<div class="practice-stage">
-<img src="/images/15-5-reports-respond.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Respond · every time</p>
-
+{% </stage> %}
+{% <stage img="/images/15-5-reports-respond.webp" label="4 · Respond · every time"> %}
 Reply to every report, even if it is just a quick thank you.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 Choose the day and frequency that work for your team. Asking for the reports by Friday morning, for example, gives you time to read them before the weekend. Suggest that people don't wait until that day to start: if they take notes during the week, writing the report is easy, because they already know what to say.
 
@@ -80,55 +64,43 @@ Always respond. Writing a report and never hearing back is demotivating, and peo
 
 Use around three or four questions that everyone answers, although "nothing to report" is a fine answer, and add a few optional ones for extra context and ideas. The questions below are a good starting point. You will probably want to adapt them, and keep changing them as you and your team evolve.
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### What are your main achievements this week? What are you most proud of or satisfied with?
 
 The report starts with success. Encourage people to include achievements outside work too.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Is there anything worrying or concerning you, in or outside of work?
 
 A really important question. You can address these concerns in your one-to-ones, and if several people raise the same one, you can deal with it before it becomes too big.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### How are you feeling, and what is the morale of the team around you?
 
 It may take weeks or months before people answer this honestly and feel safe doing so, but it is one of the best ways to keep a pulse on the team's culture and morale.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Is there anything I could do better, differently or more of that would help you?
 
 As a leader, ask for feedback constantly and consistently. You won't get much every week, but asking regularly makes room for it. React positively to any feedback you get, and act on it.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 #### Optional questions
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Where are you facing challenges or blockers?
 
 Your chance to improve productivity and process. A big part of a leader's role is making sure the team can work without anything getting in its way.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### What would you change about the work environment, the team or the organisation?
 
 Some great ideas come out of this question, especially if you ask it often. Try to act on the suggestions you receive.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 ## Links we love
 

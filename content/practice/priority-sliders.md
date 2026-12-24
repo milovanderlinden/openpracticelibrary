@@ -53,69 +53,41 @@ The result is a shared picture of where to focus upcoming activities, and a prin
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/priority-sliders-choose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Choose</p>
-
+{% <stages> %}
+{% <stage img="/images/priority-sliders-choose.webp" label="Choose"> %}
 Pick the topics.
-
-</div>
-<div class="practice-stage">
-<img src="/images/priority-sliders-explain.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explain</p>
-
+{% </stage> %}
+{% <stage img="/images/priority-sliders-explain.webp" label="Explain"> %}
 Introduce each slider.
-
-</div>
-<div class="practice-stage">
-<img src="/images/priority-sliders-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Place alone</p>
-
+{% </stage> %}
+{% <stage img="/images/priority-sliders-vote.webp" label="Place alone"> %}
 Write your positions in private.
-
-</div>
-<div class="practice-stage">
-<img src="/images/priority-sliders-agree.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Agree</p>
-
+{% </stage> %}
+{% <stage img="/images/priority-sliders-agree.webp" label="Agree"> %}
 Discuss and settle each slider.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Choose the topics.** Pick a small, fixed set of topics to compare. Examples are functional completeness, test completeness, product-market fit, user experience, performance, stability, security and learning.
 2. **Introduce the sliders.** Draw a line for each topic and explain what each one means, so everyone reads them the same way.
 3. **Place them alone.** Give everyone about five minutes to write down, on separate sticky notes, where they would put each slider. Don't share yet: working alone keeps bias to a minimum. When time is up, everyone puts their notes on the sliders.
 4. **Agree as a team.** Go through the sliders one by one and discuss how aligned the notes are. Work towards one agreed position and mark it with a sticky note in a different colour. Allow about 20 minutes.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/priority-sliders-whiteboard-photo.webp" alt="Photo of a whiteboard with eight hand-drawn sliders, each labelled with a topic such as user experience, security or test completeness, and an orange sticky note on each line marking its agreed position" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/priority-sliders-whiteboard-photo.webp" alt="Photo of a whiteboard with eight hand-drawn sliders, each labelled with a topic such as user experience, security or test completeness, and an orange sticky note on each line marking its agreed position"> %}
 ### On the whiteboard
 
 A real set of sliders after the discussion: one line per topic, and one sticky note on each line for the agreed position.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/priority-sliders-decision.webp" alt="Drawn sliders with the top-ranked one circled; a line leads from it to two option cards, one marked with a green tick and the other with a red cross" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/priority-sliders-decision.webp" alt="Drawn sliders with the top-ranked one circled; a line leads from it to two option cards, one marked with a green tick and the other with a red cross"> %}
 ### Use the sliders to decide
 
 Once agreed, the sliders work as a decision principle. To choose between options, such as two features or two ways to build something, compare them on the highest-ranked topic first. The option that scores better there wins. If they score the same, move on to the next topic.
 
 This gives the team an objective way to choose, so they can make many decisions on their own.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

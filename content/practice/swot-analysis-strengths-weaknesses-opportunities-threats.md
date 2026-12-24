@@ -44,10 +44,7 @@ Strengths and weaknesses are *internal*: they are about your organisation. Oppor
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/swot-analysis-axes.webp" alt="A drawn two-by-two grid: a green tile with an up arrow and a red tile with a down arrow next to a small house, for internal factors; a light blue tile with a star and a dark blue tile with a storm cloud next to a globe, for external factors; under the green and blue column a green line and a thumbs up, under the red and dark blue column a red line and a thumbs down" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/swot-analysis-axes.webp" alt="A drawn two-by-two grid: a green tile with an up arrow and a red tile with a down arrow next to a small house, for internal factors; a light blue tile with a star and a dark blue tile with a storm cloud next to a globe, for external factors; under the green and blue column a green line and a thumbs up, under the red and dark blue column a red line and a thumbs down"> %}
 ### Four quadrants
 
 The top row is internal, the bottom row external. The left column helps you reach your objective, the right column harms it:
@@ -56,50 +53,27 @@ The top row is internal, the bottom row external. The left column helps you reac
 - **Weaknesses** (internal, harmful)
 - **Opportunities** (external, helpful)
 - **Threats** (external, harmful)
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/swot-analysis-objective.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Objective</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/swot-analysis-objective.webp" label="Objective"> %}
 A clear question
-
-</div>
-<div class="practice-stage">
-<img src="/images/swot-analysis-research.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Research</p>
-
+{% </stage> %}
+{% <stage img="/images/swot-analysis-research.webp" label="Research"> %}
 Many perspectives
-
-</div>
-<div class="practice-stage">
-<img src="/images/swot-analysis-list.webp" alt="" loading="lazy">
-<p class="practice-stage__label">List</p>
-
+{% </stage> %}
+{% <stage img="/images/swot-analysis-list.webp" label="List"> %}
 All four quadrants
-
-</div>
-<div class="practice-stage">
-<img src="/images/swot-analysis-prioritise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prioritise</p>
-
+{% </stage> %}
+{% <stage img="/images/swot-analysis-prioritise.webp" label="Prioritise"> %}
 What matters most
-
-</div>
-<div class="practice-stage">
-<img src="/images/swot-analysis-strategy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Strategy</p>
-
+{% </stage> %}
+{% <stage img="/images/swot-analysis-strategy.webp" label="Strategy"> %}
 Combine and act
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set the objective.** Start with a question in mind, such as whether to launch a new product or service, or change a process.
 2. **Do your research.** Learn about your organisation, industry and market. Talk to staff, partners and clients to get a range of views, and research the market and your competitors.
 3. **List the strengths.** What gives you an advantage? Think of your people, finances, location, costs and competitiveness. Don't judge yet: all ideas are welcome, and you prioritise later.
@@ -108,13 +82,9 @@ Combine and act
 6. **List the threats.** Which external factors could cause problems? For example, rising unemployment, more competition, higher interest rates or uncertain global markets.
 7. **Prioritise.** Put the four lists side by side, and decide which issues matter most and which can wait.
 8. **Build a strategy.** Combine the quadrants to find strategies that reach your objective (see below).
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/swot-analysis-tows.webp" alt="Four small drawn copies of the two-by-two grid, each with only two tiles in colour joined by a line: strengths with opportunities, weaknesses with opportunities, strengths with threats, and weaknesses with threats" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/swot-analysis-tows.webp" alt="Four small drawn copies of the two-by-two grid, each with only two tiles in colour joined by a line: strengths with opportunities, weaknesses with opportunities, strengths with threats, and weaknesses with threats"> %}
 ### From SWOT to strategy
 
 Ask four questions, one for each pair of quadrants. This is the idea behind the TOWS matrix.
@@ -123,9 +93,7 @@ Ask four questions, one for each pair of quadrants. This is the idea behind the 
 - **Weaknesses and opportunities:** how can these opportunities help us overcome our weaknesses?
 - **Strengths and threats:** how can our strengths protect us against these threats?
 - **Weaknesses and threats:** how do we limit the weaknesses that make us vulnerable to these threats?
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

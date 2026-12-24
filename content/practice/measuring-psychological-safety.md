@@ -33,19 +33,14 @@ extra:
 
 Psychological safety is the most important factor in high-performing teams. This practice helps you measure how much psychological safety a team has, and which aspects of it are strongest and weakest. That shows you where to improve.
 
-<div class="practice-example">
-<img src="/images/measuring-psychological-safety-illustration.webp" alt="A drawn gauge running from red to green with the needle in the green, above a row of five people in different colours" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### A barometer for the team
 
 Measuring regularly gives you a barometer for the psychological health of the team. The measuring itself also raises psychological safety, because it invites an explicit conversation about safety and culture.
 
 - **New teams:** in the early stages (for example Tuckman's "forming" or "storming" stages), measure as often as every 1–2 weeks.
 - **Mature teams:** every 2–3 months may be more appropriate.
-
-</div>
-</div>
+{% </panel> %}
 
 **Be very, very careful and intentional with this practice.** If it is done poorly, not followed up, timed badly, or used to reward, compare or punish team members or managers, it will be destructive rather than constructive.
 
@@ -55,53 +50,32 @@ Before you set out to build a high-performing team through psychological safety,
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/measuring-psychological-safety-ask.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Ask</p>
-
+{% <stages> %}
+{% <stage img="/images/measuring-psychological-safety-ask.webp" label="Ask"> %}
 Ten statements.
-
-</div>
-<div class="practice-stage">
-<img src="/images/measuring-psychological-safety-anonymous.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Anonymous</p>
-
+{% </stage> %}
+{% <stage img="/images/measuring-psychological-safety-anonymous.webp" label="Anonymous"> %}
 If people want to.
-
-</div>
-<div class="practice-stage">
-<img src="/images/measuring-psychological-safety-analyse.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Analyse</p>
-
+{% </stage> %}
+{% <stage img="/images/measuring-psychological-safety-analyse.webp" label="Analyse"> %}
 Lowest scores, widest spread.
-
-</div>
-<div class="practice-stage">
-<img src="/images/measuring-psychological-safety-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Act and repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/measuring-psychological-safety-repeat.webp" label="Act and repeat"> %}
 Then measure again.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Run the survey
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Create a survey.** Use Google Forms, Microsoft Forms, Typeform, SurveyMonkey or whichever tool suits you best, and add the ten statements below.
 2. **Use a five-point scale.** Ask the team to score how much they agree with each statement: 1 strongly disagree, 2 disagree, 3 neither agree nor disagree, 4 agree, 5 strongly agree.
 3. **Mind the language.** Be aware of team members' native languages. Translating the statements may give you the truest responses.
 4. **Allow anonymity.** Make sure responses *can* be anonymous, though they don't *need* to be. This helps team members feel confident being honest.
 5. **Invite comments.** End the survey with an open question, such as "Please add any comments you would like to share to elaborate on or explain your responses. This will help identify ways to improve as a team."
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/measuring-psychological-safety-survey.webp" alt="A drawn survey form with ten rows, each with a grey line for the statement and five circles from red to green, one of which is filled in" loading="lazy">
-<div>
-
+{% <example img="/images/measuring-psychological-safety-survey.webp" alt="A drawn survey form with ten rows, each with a grey line for the statement and five circles from red to green, one of which is filled in"> %}
 #### The ten statements
 
 1. On this team, I understand what is expected of me.
@@ -114,30 +88,21 @@ Then measure again.
 8. It is easy for me to ask other members of this team for help.
 9. Nobody on this team would deliberately act in a way that undermines my efforts.
 10. My unique skills and talents are valued and utilised in my work as part of this team.
-
-</div>
-</div>
+{% </example> %}
 
 ### Read the results
 
-<div class="practice-steps" style="--step-start: 5">
-
+{% <steps start={5}> %}
 6. **Find the lowest scores.** From the results, identify the statements with the lowest average scores.
 7. **Look for high variance.** Note the statements with a wide spread of answers. This shows the team disagrees about that aspect of psychological safety.
 8. **Act and measure again.** Use the context below to steer behaviours and actions that increase psychological safety, through open leadership and modern practices. Then repeat the survey.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/measuring-psychological-safety-results.webp" alt="A drawn bar chart with ten bars, one per statement, each with a whisker showing the spread. Two low bars are orange; one of them has a very long whisker in red, marked with a red exclamation mark" loading="lazy">
-<div>
-
+{% <example img="/images/measuring-psychological-safety-results.webp" alt="A drawn bar chart with ten bars, one per statement, each with a whisker showing the spread. Two low bars are orange; one of them has a very long whisker in red, marked with a red exclamation mark"> %}
 #### Low scores and wide spreads
 
 The orange bars are the statements with the lowest averages. A long whisker shows a wide spread: the team disagrees about that statement. Both are good places to start the conversation.
-
-</div>
-</div>
+{% </example> %}
 
 ### Why these statements?
 

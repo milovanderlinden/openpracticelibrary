@@ -53,57 +53,34 @@ User Story Mapping is an evolution of the traditional agile backlog, made popula
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/user-story-mapping-slices.webp" alt="A story map: an arrow along the top, a row of magenta activity cards, columns of blue stories below, and three dashed slice lines in green, yellow and grey. The stories above the green line are highlighted as the first slice" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/user-story-mapping-slices.webp" alt="A story map: an arrow along the top, a row of magenta activity cards, columns of blue stories below, and three dashed slice lines in green, yellow and grey. The stories above the green line are highlighted as the first slice"> %}
 ### The map and the slices
 
 The backbone along the top holds the user's activities, from left to right in the order they happen. Below each activity, the stories that support it are stacked from most to least important. Horizontal lines slice the map into releases: each slice cuts across all the activities, so every release delivers a thin, working version of the whole journey.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/user-story-mapping-backbone.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Backbone</p>
-
+{% <stages> %}
+{% <stage img="/images/user-story-mapping-backbone.webp" label="Backbone"> %}
 The user's activities
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-story-mapping-stories.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Stories</p>
-
+{% </stage> %}
+{% <stage img="/images/user-story-mapping-stories.webp" label="Stories"> %}
 Stack by importance
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-story-mapping-slice.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Slice</p>
-
+{% </stage> %}
+{% <stage img="/images/user-story-mapping-slice.webp" label="Slice"> %}
 Draw the release lines
-
-</div>
-<div class="practice-stage">
-<img src="/images/user-story-mapping-plan.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Plan</p>
-
+{% </stage> %}
+{% <stage img="/images/user-story-mapping-plan.webp" label="Plan"> %}
 Detail the first slice
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Build the backbone.** Map the user's journey as a row of activities, from left to right, on wide sticky notes. An [Event Storming](/practice/event-storming/) session or an impact map is a good source.
 2. **Add the stories.** Under each activity, add the stories or features that support it, on small sticky notes. Stack them vertically, with the most important at the top.
 3. **Slice the value.** Draw horizontal lines across the map to form about three releases. Move stories up or down until each slice delivers value on its own, across the whole journey. Stories below the last line are out of scope for now.
 4. **Size the slices.** Check with the team whether each slice fits in its planning window, and adjust.
 5. **Detail the first slice.** Add enough detail to the stories in the first slice for the team to start the work.
-
-</div>
+{% </steps> %}
 
 ### What you need
 

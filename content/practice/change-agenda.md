@@ -46,68 +46,41 @@ A change agenda describes the gap in three columns:
 
 The goal is to identify and define the strategic shifts that show the change gap the organization needs to address for its strategy or engagement. You can create a change agenda from a client meeting, a series of interviews, as a standalone facilitated practice, or as part of a workshop.
 
-<div class="practice-example">
-<img src="/images/change-agenda-template-printable.webp" alt="A printable change agenda template: a line for the vision, goal or destination, and eight rows with three columns, From, Change dimension and To" loading="lazy">
-<div>
-
+{% <example img="/images/change-agenda-template-printable.webp" alt="A printable change agenda template: a line for the vision, goal or destination, and eight rows with three columns, From, Change dimension and To"> %}
 #### A template with three columns
 
 A template with three columns helps to make sure you capture all the components of each entry, in an interview as well as in a workshop.
 
 <p><a class="practice-download" href="/downloads/change-agenda-template.pdf" download>Download the template for printing <span>PDF · black and white · A4 landscape</span></a></p>
-
-</div>
-</div>
+{% </example> %}
 
 ### In a workshop
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/change-agenda-destination.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Start from the destination</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/change-agenda-destination.webp" label="1 · Start from the destination"> %}
 The vision, goal or strategic destination.
-
-</div>
-<div class="practice-stage">
-<img src="/images/change-agenda-dimensions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Find the dimensions</p>
-
+{% </stage> %}
+{% <stage img="/images/change-agenda-dimensions.webp" label="2 · Find the dimensions"> %}
 Where does execution need to shift?
-
-</div>
-<div class="practice-stage">
-<img src="/images/change-agenda-from.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Describe today</p>
-
+{% </stage> %}
+{% <stage img="/images/change-agenda-from.webp" label="3 · Describe today"> %}
 The current state of each dimension.
-
-</div>
-<div class="practice-stage">
-<img src="/images/change-agenda-to.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Describe tomorrow</p>
-
+{% </stage> %}
+{% <stage img="/images/change-agenda-to.webp" label="4 · Describe tomorrow"> %}
 The future state of each dimension.
-
-</div>
-<div class="practice-stage">
-<img src="/images/change-agenda-validate.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5 · Validate</p>
-
+{% </stage> %}
+{% <stage img="/images/change-agenda-validate.webp" label="5 · Validate"> %}
 Does it lead to the destination?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Start from the destination.** The facilitator starts with a vision statement, engagement goal or strategic destination.
 2. **Generate the change dimensions.** The participants come up with the dimensions where change is needed. [Affinity mapping](/practice/affinity-mapping/) can be used to reduce the number of change dimensions.
 3. **Describe the current state.** For each change dimension, the participants describe the current situation.
 4. **Describe the future state.** Once the current state is complete, the participants define the future state. For both states, use descriptive, colourful language, so readers can picture the states and see the gap between them.
 5. **Validate.** Check the completed change agenda against the original vision statement, engagement goal or strategic destination.
-
-</div>
+{% </steps> %}
 
 **Facilitation tips**
 
@@ -130,16 +103,11 @@ Whenever you hear one of the components of an entry, write it down, and ask foll
 
 ### An example
 
-<div class="practice-example practice-example--wide">
-<img src="/images/change-agenda-example-retailer.webp" alt="A change agenda with thirteen rows, along an arrow from Past to Future. For example: Online Shopper Experience, from clunky, slow, deficient capabilities, to streamlined, fast, robust feature set. Data, from old or erroneous, improperly linked, multiple systems with similar data, to single version of truth, common definitions and linkages, prompt updates. Culture, from individual contributors, lack of ownership, to one team, accountable, dedicated to the success of the IT projects. Knowledge Transfer, from hoarding, general, unproductive, to sharing, detailed, invaluable" loading="lazy">
-<div>
-
+{% <example img="/images/change-agenda-example-retailer.webp" alt="A change agenda with thirteen rows, along an arrow from Past to Future. For example: Online Shopper Experience, from clunky, slow, deficient capabilities, to streamlined, fast, robust feature set. Data, from old or erroneous, improperly linked, multiple systems with similar data, to single version of truth, common definitions and linkages, prompt updates. Culture, from individual contributors, lack of ownership, to one team, accountable, dedicated to the success of the IT projects. Knowledge Transfer, from hoarding, general, unproductive, to sharing, detailed, invaluable" wide={true}> %}
 #### Moving Order History to the cloud
 
 A completed change agenda for a retailer that was migrating an Order History application from an on-premise facility to a cloud provider. Thirteen change dimensions, from the online shopper experience and infrastructure cost to culture and knowledge transfer, each with a vivid description of today and tomorrow.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

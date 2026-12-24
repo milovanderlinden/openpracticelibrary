@@ -53,16 +53,11 @@ Iteration Planning, called Sprint Planning in Scrum, is a meeting at the start o
 - The team builds a shared understanding of the product owner's acceptance criteria (or conditions of satisfaction) for the features it will take on. The product owner represents the stakeholders here.
 - The team breaks the features down into tasks, covering everything needed to meet the product owner's conditions and the team's Definition of Done.
 
-<div class="practice-example">
-<img src="/images/iteration-planning-flow.webp" alt="A stack of coloured backlog items, an orange arrow to a card with a flag and three stories, each followed by grey tasks. Another arrow leads to a green loop around a calendar, and then to a dark blue package. Below the card, four people" loading="lazy">
-<div>
-
+{% <example img="/images/iteration-planning-flow.webp" alt="A stack of coloured backlog items, an orange arrow to a card with a flag and three stories, each followed by grey tasks. Another arrow leads to a green loop around a calendar, and then to a dark blue package. Below the card, four people"> %}
 #### From backlog to increment
 
 The team takes the top items from the prioritised product backlog (the stack), sets a goal (the flag) and breaks each story into tasks. This is the iteration backlog. During the iteration (the loop), the team delivers a new increment of the product (the package).
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -77,69 +72,42 @@ An iteration usually lasts 1 to 4 weeks. At the start of each iteration, the tea
 
 The product owner comes to the meeting with a prioritised product backlog. The team discusses each feature with the product owner and estimates the effort together. Then the team forecasts how much of the product backlog it can complete. Those items become the iteration backlog.
 
-<div class="practice-example">
-<img src="/images/iteration-planning-inputs.webp" alt="Four cards: a stack of coloured backlog items, a calendar with some days marked red, a green bar chart, and a speech bubble with a green circular arrow" loading="lazy">
-<div>
-
+{% <example img="/images/iteration-planning-inputs.webp" alt="Four cards: a stack of coloured backlog items, a calendar with some days marked red, a green bar chart, and a speech bubble with a green circular arrow"> %}
 #### Inputs
 
 - **Prioritised, well-defined user stories** from the product owner (the stack).
 - **Capacity** (the calendar): who is available? Are there holidays or big meetings in this period?
 - **Velocity** (the bar chart): how much has the team delivered recently?
 - **Feedback, retrospective actions and training** (the speech bubble): what else could add value?
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/iteration-planning-review.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Review</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/iteration-planning-review.webp" label="1. Review"> %}
 Read the stories.
-
-</div>
-<div class="practice-stage">
-<img src="/images/iteration-planning-questions.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Ask</p>
-
+{% </stage> %}
+{% <stage img="/images/iteration-planning-questions.webp" label="2. Ask"> %}
 5 minutes each.
-
-</div>
-<div class="practice-stage">
-<img src="/images/iteration-planning-pick.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Pick</p>
-
+{% </stage> %}
+{% <stage img="/images/iteration-planning-pick.webp" label="3. Pick"> %}
 Choose a story to own.
-
-</div>
-<div class="practice-stage">
-<img src="/images/iteration-planning-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Share</p>
-
+{% </stage> %}
+{% <stage img="/images/iteration-planning-share.webp" label="4. Share"> %}
 5 minutes each.
-
-</div>
-<div class="practice-stage">
-<img src="/images/iteration-planning-gaps.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Call out gaps</p>
-
+{% </stage> %}
+{% <stage img="/images/iteration-planning-gaps.webp" label="5. Call out gaps"> %}
 Concerns and risks.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Agenda
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Review.** Everyone reviews the prioritised user stories on their own.
 2. **Ask.** Each person has 5 minutes for last-minute questions.
 3. **Pick.** Each person chooses a story to own, and may work on it with others.
 4. **Share.** Each person has 5 minutes to share the stories they will complete in the next iteration, and how they relate to the priorities.
 5. **Call out gaps.** The group points out gaps and concerns.
-
-</div>
+{% </steps> %}
 
 ### Outputs
 

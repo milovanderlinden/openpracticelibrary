@@ -32,19 +32,14 @@ extra:
 
 Is – Is not – Does – Does not is a structured way to understand and define a problem, product, concept or situation. It breaks a complex or vague subject into four clear parts.
 
-<div class="practice-example">
-<img src="/images/is-is-not-does-does-not-quadrants.webp" alt="A board divided into four quadrants. Top left a green tick with green sticky notes, top right a gear with a green tick and yellow notes, bottom left a red cross with pink notes, bottom right a gear with a red cross and pale yellow notes" loading="lazy">
-<div>
-
+{% <example img="/images/is-is-not-does-does-not-quadrants.webp" alt="A board divided into four quadrants. Top left a green tick with green sticky notes, top right a gear with a green tick and yellow notes, bottom left a red cross with pink notes, bottom right a gear with a red cross and pale yellow notes"> %}
 #### Four quadrants
 
 - **Is** (the tick): what the subject really is: its characteristics, attributes and qualities. This is the foundation.
 - **Is not** (the cross): what it is not. This sets it apart from similar things, and prevents confusion and scope creep.
 - **Does** (the gear with a tick): what it does: its actions, functions, behaviours and roles.
 - **Does not** (the gear with a cross): what it doesn't do: its limitations. This sets realistic expectations and can point to areas for improvement or innovation.
-
-</div>
-</div>
+{% </example> %}
 
 The practice is part of Paulo Caroli's [Lean Inception](/practice/lean-inception/), but it is a versatile tool that you can use in many other situations.
 
@@ -54,97 +49,62 @@ The practice is part of Paulo Caroli's [Lean Inception](/practice/lean-inception
 - **Better problem solving.** Breaking down what a problem is and isn't, and what it does and doesn't do, helps find the root cause, so you don't overlook important aspects and your solutions are targeted.
 - **Better communication and collaboration.** The four quadrants give the team a common language. This aligns people's understanding and reduces misunderstandings, especially in complex projects and in teams with different areas of expertise.
 
-<div class="practice-example">
-<img src="/images/is-is-not-does-does-not-boundary.webp" alt="A green circle with six green sticky notes inside it, and pink sticky notes scattered outside it" loading="lazy">
-<div>
-
+{% <example img="/images/is-is-not-does-does-not-boundary.webp" alt="A green circle with six green sticky notes inside it, and pink sticky notes scattered outside it"> %}
 #### Draw the boundary
 
 The *is* and *does* notes are inside the boundary (green). The *is not* and *does not* notes stay outside (pink). As the quote on Paulo Caroli's template says, it is sometimes easier to describe something by saying what it is not, or what it does not do.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/is-is-not-does-does-not-prepare.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prepare</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/is-is-not-does-does-not-prepare.webp" label="Prepare"> %}
 Objective and participants.
-
-</div>
-<div class="practice-stage">
-<img src="/images/is-is-not-does-does-not-is.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Is</p>
-
+{% </stage> %}
+{% <stage img="/images/is-is-not-does-does-not-is.webp" label="1. Is"> %}
 What is it?
-
-</div>
-<div class="practice-stage">
-<img src="/images/is-is-not-does-does-not-is-not.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Is not</p>
-
+{% </stage> %}
+{% <stage img="/images/is-is-not-does-does-not-is-not.webp" label="2. Is not"> %}
 What is it not?
-
-</div>
-<div class="practice-stage">
-<img src="/images/is-is-not-does-does-not-does.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Does</p>
-
+{% </stage> %}
+{% <stage img="/images/is-is-not-does-does-not-does.webp" label="3. Does"> %}
 What does it do?
-
-</div>
-<div class="practice-stage">
-<img src="/images/is-is-not-does-does-not-does-not.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Does not</p>
-
+{% </stage> %}
+{% <stage img="/images/is-is-not-does-does-not-does-not.webp" label="4. Does not"> %}
 What does it not do?
-
-</div>
-<div class="practice-stage">
-<img src="/images/is-is-not-does-does-not-synthesise.webp" alt="" loading="lazy">
-<p class="practice-stage__label">After the session</p>
-
+{% </stage> %}
+{% <stage img="/images/is-is-not-does-does-not-synthesise.webp" label="After the session"> %}
 Synthesise and share.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Prepare
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Define the objective.** What are you trying to analyse or solve? Explain this clearly to the team.
 2. **Choose participants.** Invite people with different perspectives or expertise on the subject.
 3. **Plan the session.** Pick a time that suits everyone, in a room or online space that invites open discussion. Draw the four quadrants on a whiteboard or an online board.
-
-</div>
+{% </steps> %}
 
 ### Run the session
 
 Start by explaining the method and why it matters. Set ground rules: be open, respect different opinions, and don't judge.
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Is.** Ask: *"What is [the subject]?"* Let people describe what they believe it definitely is. Make sure everyone is heard, and record all valid points where everyone can see them.
 2. **Is not.** Ask: *"What is [the subject] not?"* This sets boundaries and clears up misconceptions. Keep the answers about what it explicitly is not, without overlapping with *is*.
 3. **Does.** Ask: *"What does [the subject] do?"* This brings out its functions, actions and roles. Prompt the team until everything it does is covered.
 4. **Does not.** Ask: *"What does [the subject] not do?"* This shows its limitations, and misconceptions about what it can do. Encourage people to be realistic.
-
-</div>
+{% </steps> %}
 
 ### After the session
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Synthesise.** Combine all points into one clear document.
 2. **Review and refine.** Go over the document with the team.
 3. **Share.** Send the final version with the team and the stakeholders.
 4. **Plan actions.** Decide the next steps, depending on the purpose of the session.
-
-</div>
+{% </steps> %}
 
 ### Facilitation tips
 

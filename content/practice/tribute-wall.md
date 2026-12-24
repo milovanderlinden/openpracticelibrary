@@ -43,56 +43,33 @@ The Tribute Wall empowers the team, because it shows them the impact of their wo
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/tribute-wall-photo.webp" alt="A white wall with large orange sticky notes spelling Tribute Wall across the top, a yellow note with a star at each end, and dozens of pink, yellow, green and orange sticky notes with handwritten feedback quotes below" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/tribute-wall-photo.webp" alt="A white wall with large orange sticky notes spelling Tribute Wall across the top, a yellow note with a star at each end, and dozens of pink, yellow, green and orange sticky notes with handwritten feedback quotes below"> %}
 ### A real Tribute Wall
 
 Big letters on sticky notes across the top, and quotes from users and stakeholders below, collected over weeks.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/tribute-wall-setup.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set up</p>
-
+{% <stages> %}
+{% <stage img="/images/tribute-wall-setup.webp" label="Set up"> %}
 Claim a wall
-
-</div>
-<div class="practice-stage">
-<img src="/images/tribute-wall-collect.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Collect</p>
-
+{% </stage> %}
+{% <stage img="/images/tribute-wall-collect.webp" label="Collect"> %}
 From emails and memory
-
-</div>
-<div class="practice-stage">
-<img src="/images/tribute-wall-add.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Add</p>
-
+{% </stage> %}
+{% <stage img="/images/tribute-wall-add.webp" label="Add"> %}
 Everyone contributes
-
-</div>
-<div class="practice-stage">
-<img src="/images/tribute-wall-visitors.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Invite</p>
-
+{% </stage> %}
+{% <stage img="/images/tribute-wall-visitors.webp" label="Invite"> %}
 Visitors add their own
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set up the wall.** Write "Tribute Wall" in big letters on an empty piece of wall or a board.
 2. **Collect feedback.** Write feedback quotes on sticky notes, from emails, conversations or memory.
 3. **Add to the wall.** Every team member can add feedback to the wall. Keep adding quotes as they come in.
 4. **Invite visitors.** Ask users and stakeholders who visit the team to add their own feedback.
-
-</div>
+{% </steps> %}
 
 All feedback that is about the product, the way of working or the team, and not about one specific person, belongs on the Tribute Wall.
 

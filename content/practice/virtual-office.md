@@ -47,41 +47,22 @@ The Virtual Office builds team spirit, and at the same time shows you both the p
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/virtual-office-picture.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Pick a picture</p>
-
+{% <stages> %}
+{% <stage img="/images/virtual-office-picture.webp" label="Pick a picture"> %}
 One that ties back to a story
-
-</div>
-<div class="practice-stage">
-<img src="/images/virtual-office-areas-stage.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Add areas</p>
-
+{% </stage> %}
+{% <stage img="/images/virtual-office-areas-stage.webp" label="Add areas"> %}
 Places where people can stand
-
-</div>
-<div class="practice-stage">
-<img src="/images/virtual-office-place.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Place yourself</p>
-
+{% </stage> %}
+{% <stage img="/images/virtual-office-place.webp" label="Place yourself"> %}
 Introduce yourself and explain why
-
-</div>
-<div class="practice-stage">
-<img src="/images/virtual-office-return.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Come back</p>
-
+{% </stage> %}
+{% <stage img="/images/virtual-office-return.webp" label="Come back"> %}
 When the team or its dynamics change
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/virtual-office-areas.webp" alt="A drawn sailing ship on the sea with dashed red circles marking areas: the crow's nest, the sail, the steering wheel, two parts of the hull and a spot in the water" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/virtual-office-areas.webp" alt="A drawn sailing ship on the sea with dashed red circles marking areas: the crow's nest, the sail, the steering wheel, two parts of the hull and a spot in the water"> %}
 ### Prepare the Virtual Office
 
 Find a picture for the office that ties back to a story. Is there a project name you can relate to, such as a myth or a planet? In which business does the team work, such as chemicals or transport? Is the team based in a city or country with a well-known landmark? A ship, a submarine, a harbour or a castle all work well.
@@ -89,14 +70,9 @@ Find a picture for the office that ties back to a story. Is there a project name
 Then mark areas in the picture where people can place themselves. Be creative. It can help to think of the roles people will have in the team, but don't be surprised if people choose differently than you expected: that is a good thing. It can also help to think of opposites, such as high and low, inside and outside, calm and busy, or technical and non-technical.
 
 Avoid functional areas such as security, marketing, storage or network. They stop people from thinking about the value they bring, and you lose valuable insight into dynamics and feelings.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/virtual-office-team.webp" alt="The same drawn sailing ship with coloured sticky notes placed in the marked areas: two in the crow's nest, one on the sail, one by the steering wheel, several on the hull and one in the water" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/virtual-office-team.webp" alt="The same drawn sailing ship with coloured sticky notes placed in the marked areas: two in the crow's nest, one on the sail, one by the steering wheel, several on the hull and one in the water"> %}
 ### Run the Virtual Office
 
 Bring the team to the Virtual Office at the very start of your first meeting. That way, you combine the introduction round, the ice breaker and gathering expectations in one exercise.
@@ -104,18 +80,14 @@ Bring the team to the Virtual Office at the very start of your first meeting. Th
 Take turns. Each person puts their name on a sticky note, introduces themselves, for example their area of work and why they are here, and then places the note in the area where they see themselves most. Ask them to explain why.
 
 Watch for surprises, such as someone who places themselves outside the ship.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Pick a picture.** Choose a picture that ties back to a story the team recognises, and put it on a shared online whiteboard.
 2. **Add areas.** Mark areas in the picture where people can place themselves. Avoid functional areas.
 3. **Introduce and place.** One by one, each person adds a sticky note with their name, introduces themselves, places the note and explains their choice.
 4. **Reflect.** Talk about what the team sees: groups, gaps and surprises.
 5. **Come back.** Return to the Virtual Office when someone joins or leaves the team, to mark a special moment in the project, when the office needs redecorating, or to check whether people still see themselves in the same place.
-
-</div>
+{% </steps> %}
 
 Other ways to start a new team well are [Ice Breakers](/practice/ice-breakers/), [Check-ins](/practice/check-ins/) and a [Social Contract](/practice/social-contract/).

@@ -45,85 +45,52 @@ Download and print the Essence alpha state cards (see the link below), or put th
 
 **Please note:** the cards are covered by a copyright notice, not by a Creative Commons licence. You are welcome to print and use them, but please keep and respect the copyright notice.
 
-<div class="practice-example">
-<img src="/images/chase-the-state-kit-printable.webp" alt="A printable page with eight cards, separated by dashed cutting lines: row markers for Stakeholders, Opportunity, Requirements, Software System, Team, Way of Working and Work, each with a short description and its number of states, and a table divider card with Achieved on the left and Not yet achieved on the right" loading="lazy">
-<div>
-
+{% <example img="/images/chase-the-state-kit-printable.webp" alt="A printable page with eight cards, separated by dashed cutting lines: row markers for Stakeholders, Opportunity, Requirements, Software System, Team, Way of Working and Work, each with a short description and its number of states, and a table divider card with Achieved on the left and Not yet achieved on the right"> %}
 #### Print the companion kit
 
 The kit goes with the Essence state cards, and doesn't replace them. It holds Progress Poker cards (print one page per player), a row marker for each alpha, a table divider, a facilitator sheet, and a results sheet to capture the states, risks and actions. Cut the cards along the dashed lines.
 
 <p><a class="practice-download" href="/downloads/chase-the-state-kit.pdf" download>Download the companion kit <span>PDF · 4 pages · A4 landscape</span></a></p>
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/six_cards_-_high_res.webp" alt="Photo of six Essence state cards fanned out: Opportunity Identified, Work Under Control, Requirements Addressed, Stakeholders Involved, Software System Demonstrable and Team Performing, each with a short checklist" loading="lazy">
-<div>
-
+{% <example img="/images/six_cards_-_high_res.webp" alt="Photo of six Essence state cards fanned out: Opportunity Identified, Work Under Control, Requirements Addressed, Stakeholders Involved, Software System Demonstrable and Team Performing, each with a short checklist"> %}
 #### The state cards
 
 Each card names its alpha at the top, the state in the middle, and a checklist below. The number at the bottom shows where the state sits in the sequence, such as 4 / 6.
 
 <p class="practice-credit">Cards Copyright © Ivar Jacobson International</p>
-
-</div>
-</div>
+{% </example> %}
 
 ### Playing the game
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/chase-the-state-lay-out.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Lay out</p>
-
+{% <stages> %}
+{% <stage img="/images/chase-the-state-lay-out.webp" label="1 · Lay out"> %}
 One row per alpha, first state on the left.
-
-</div>
-<div class="practice-stage">
-<img src="/images/chase-the-state-checklist.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Walk the checklist</p>
-
+{% </stage> %}
+{% <stage img="/images/chase-the-state-checklist.webp" label="2 · Walk the checklist"> %}
 Has the team achieved this state?
-
-</div>
-<div class="practice-stage">
-<img src="/images/chase-the-state-move.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Move it left</p>
-
+{% </stage> %}
+{% <stage img="/images/chase-the-state-move.webp" label="3 · Move it left"> %}
 Achieved states move to the left.
-
-</div>
-<div class="practice-stage">
-<img src="/images/chase-the-state-poker.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Progress Poker</p>
-
+{% </stage> %}
+{% <stage img="/images/chase-the-state-poker.webp" label="4 · Progress Poker"> %}
 Not clear? Vote on the state.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Lay out the cards.** Put the state cards of each alpha in a row on the table, with the first state on the left and the final state on the right.
 2. **Walk the checklist.** Start with the first state card of the first alpha. Read its checklist out loud, and ask the players whether the team has achieved that state.
 3. **Move achieved states to the left.** If the team has achieved the state, move the card to the left, and go on with the next state. Stop when you reach a state the team hasn't achieved yet, or when you run out of states.
 4. **Use Progress Poker when it isn't clear.** If the players don't agree on which state an alpha is in, play a quick round of Progress Poker: everyone picks the state they think the alpha is in, all reveal at the same time, and the highest and lowest explain their choice before you vote again.
 5. **Repeat for every alpha.** Start with Stakeholders, then Opportunity, Requirements, Software System, Team, Way of Working and finally Work.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/chase-the-state-example.webp" alt="An example result. Seven rows of state cards. Stakeholders: Recognized, Represented and Involved achieved; In Agreement, Satisfied for Deployment and Satisfied in Use not yet. Opportunity: Identified and Solution Needed achieved. Requirements: Conceived and Bounded achieved. Software System: only Architecture Selected achieved. Team: Seeded and Formed achieved. Way of Working: Principles Established and Foundation Established achieved. Work: Initiated and Prepared achieved" loading="lazy">
-<div>
-
+{% <example img="/images/chase-the-state-example.webp" alt="An example result. Seven rows of state cards. Stakeholders: Recognized, Represented and Involved achieved; In Agreement, Satisfied for Deployment and Satisfied in Use not yet. Opportunity: Identified and Solution Needed achieved. Requirements: Conceived and Bounded achieved. Software System: only Architecture Selected achieved. Team: Seeded and Formed achieved. Way of Working: Principles Established and Foundation Established achieved. Work: Initiated and Prepared achieved" wide={true}> %}
 #### Reading the result
 
 An example of how the table could look after the game. The cards on the left show how far each alpha has come, and the gap shows the next state to reach. Here the software system lags behind the other alphas: only its architecture has been selected. That is the first place to look for risks and actions.
-
-</div>
-</div>
+{% </example> %}
 
 ### What to look for
 

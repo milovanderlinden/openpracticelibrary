@@ -79,15 +79,13 @@ Have your [Definition of Ready](/practice/definition-of-ready/) and [Definition 
 
 ### Run the session
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Introduce the item.** Someone who knows it well explains what is needed, for whom and why. Keep it short, so that most of the time is left for the conversation.
 2. **Ask questions.** The team explores what is unclear, what is missing and what could get in the way. Questions that nobody can answer yet are noted, along with who will find out.
 3. **Agree on the conditions of satisfaction.** Write down in plain words what must be true when the work is finished. If the list becomes very long, the item is probably too big and can be split.
 4. **Decide on the priority.** Compare the item with the others and move it to the right place in the backlog.
 5. **Check whether it is ready.** If the team could start on it tomorrow, move on to the next item. If not, agree on what is still needed and come back to it later.
-
-</div>
+{% </steps> %}
 
 ### How often, and for how long?
 
@@ -103,22 +101,18 @@ It doesn't always have to be a team meeting either. Two or three people can refi
 
 Backlog refinement is perhaps one of the hardest practices to do remotely. When preparation is lacking, people lose interest quickly, and on a screen that is easy to miss. These two approaches help to keep everyone involved:
 
-<div class="practice-options">
-<div>
-
+{% <options> %}
+{% <option> %}
 #### Keep it short and varied
 
 Organise several small sessions instead of one long one, because a long session becomes tedious and people lose focus. Take turns leading, too. People take a more active part, and the work doesn't always fall to the same person.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Make it visible and interactive
 
 Share the backlog in an online tool, so that everyone looks at the same items and can edit them together. Keep the definitions of ready and done on display, and use the interactive features of your tools to get everybody involved.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 Would you like to practise first? [Weekend Escape](https://www.tastycupcakes.org/2015/05/weekend-escape/) is a game that helps you and your team get better at refining a backlog remotely.
 

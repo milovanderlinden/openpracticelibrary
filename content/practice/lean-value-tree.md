@@ -44,16 +44,11 @@ extra:
 
 The Lean Value Tree (LVT) is a tool to share a company's vision and strategy, and to drive them through all levels and teams of the organisation. It links the vision at the top to the work at the bottom, so everyone can see how their initiative contributes.
 
-<div class="practice-example">
-<img src="/images/lean-value-tree-illustration.webp" alt="A drawn tree of coloured boxes. At the top a pink box with a mountain and a flag, below it three teal boxes with targets, then two orange boxes with dice, and at the bottom three grey boxes with lab flasks" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### From vision to initiatives
 
 The tree works from the top down: the **vision** (the mountain) breaks down into **strategic goals** (the targets), the goals into **bets** (the dice), and the bets into **initiatives** (the flasks). Achievement then grows from the bottom up.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -65,71 +60,43 @@ The tree works from the top down: the **vision** (the mountain) breaks down into
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/lean-value-tree-vision.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Vision</p>
-
+{% <stages> %}
+{% <stage img="/images/lean-value-tree-vision.webp" label="Vision"> %}
 Where are we going as an organisation?
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-value-tree-goals.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Strategic goals</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-value-tree-goals.webp" label="Strategic goals"> %}
 What must we achieve to get there?
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-value-tree-bets.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Bets</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-value-tree-bets.webp" label="Bets"> %}
 Which strategies do we bet on?
-
-</div>
-<div class="practice-stage">
-<img src="/images/lean-value-tree-initiatives.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Initiatives</p>
-
+{% </stage> %}
+{% <stage img="/images/lean-value-tree-initiatives.webp" label="Initiatives"> %}
 How do we test each bet?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Start with the vision.** Write down the company's vision: its ambitious mission and destination.
 2. **Set the strategic goals.** Goals are strategic and ambitious, and must fit the company vision. Focus on high-level outcomes, not on tactical goals, specific solutions or outputs.
 3. **Place your bets.** Break each goal down into a set of strategic bets. A bet is a value hypothesis: something the organisation believes can help achieve the goal it belongs to. The word "bet" is chosen on purpose. It shifts the mindset towards a world that is volatile, uncertain, complex and ambiguous ([VUCA](https://en.wikipedia.org/wiki/Volatility,_uncertainty,_complexity_and_ambiguity)), where not every bet pays off. If a bet doesn't work, take it out of the tree, so no more time is spent on something that doesn't serve the vision.
 4. **Define the initiatives.** Initiatives describe what you will do to test the value hypothesis of a bet. They usually take the form of one or more smaller hypotheses, with clear measures of success, so you can quickly decide whether a hypothesis holds.
 5. **Name who is accountable.** Define who is accountable and responsible for the goals, bets and initiatives at every level. This creates diverse teams, motivated to succeed.
 6. **Keep it visible and review it.** Make the tree visible throughout the organisation, and have the Lean Portfolio steering committee review it regularly. Remove, add or correct initiatives, bets and goals as you learn.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/lean-value-tree-tree.webp" alt="A larger version of the tree: a pink vision box at the top, three teal goal boxes, two orange bet boxes under the middle goal, and three grey initiative boxes under the bets" loading="lazy">
-<div>
-
+{% <example img="/images/lean-value-tree-tree.webp" alt="A larger version of the tree: a pink vision box at the top, three teal goal boxes, two orange bet boxes under the middle goal, and three grey initiative boxes under the bets"> %}
 #### Initiatives are not projects
 
 A project has a fixed deadline; an initiative doesn't. Test initiatives through a product backlog, with hypotheses that keep evolving and priorities that keep changing, until the value hypothesis of the initiative is proven or disproven.
-
-</div>
-</div>
+{% </example> %}
 
 ### Strategic work and business as usual
 
-<div class="practice-example">
-<img src="/images/lean-value-tree-bau.webp" alt="A ring that is mostly light grey, with a small pink slice and a grey gear in the middle. Next to it a pink mountain with a flag above a grey gear" loading="lazy">
-<div>
-
+{% <example img="/images/lean-value-tree-bau.webp" alt="A ring that is mostly light grey, with a small pink slice and a grey gear in the middle. Next to it a pink mountain with a flag above a grey gear"> %}
 #### Strategic or BAU?
 
 Business-as-usual (BAU) work, the grey part of the ring, usually fills 80 to 90% of the lean portfolio. Strategic initiatives, the pink slice, are only a small part. Should the tree include both?
-
-</div>
-</div>
+{% </example> %}
 
 The LVT focuses on strategic initiatives, but every organisation faces the question whether to include BAU work as well.
 

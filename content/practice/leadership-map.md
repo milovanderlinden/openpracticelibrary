@@ -32,19 +32,14 @@ extra:
 
 The Leadership Map is a facilitation framework that helps leadership teams find their way through organisational change. It is based on Ken Wilber's Integral Theory, and looks at leadership in four connected quadrants. The practice combines live and asynchronous activities to explore how leaders can guide their teams, their systems, their collaboration and their own development, also in remote and hybrid settings.
 
-<div class="practice-example">
-<img src="/images/leadership-map-illustration.webp" alt="Four coloured quadrants around a compass, with a person in a circle, a group of people, two people side by side and two gears" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Four quadrants
 
 - **Leading ourselves** (the person in the circle): self-awareness and sustainable leadership habits.
 - **Leading our teams** (the group): vision, clarity and care for the team's success.
 - **Leading together** (the two people): trust and decision-making within the leadership team.
 - **Leading our systems** (the gears): aligning processes and skills, for example to work well remotely.
-
-</div>
-</div>
+{% </panel> %}
 
 Teams use assessment data, a canvas and structured dialogue to find their challenges, and turn them into a prioritised improvement backlog.
 
@@ -59,29 +54,17 @@ Teams use assessment data, a canvas and structured dialogue to find their challe
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/leadership-map-gather.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Gather insights</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/leadership-map-gather.webp" label="1. Gather insights"> %}
 Assessments, surveys, data and interviews.
-
-</div>
-<div class="practice-stage">
-<img src="/images/leadership-map-explore.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Explore the quadrants</p>
-
+{% </stage> %}
+{% <stage img="/images/leadership-map-explore.webp" label="2. Explore the quadrants"> %}
 A live session of at least 90 minutes.
-
-</div>
-<div class="practice-stage">
-<img src="/images/leadership-map-improve.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Launch improvements</p>
-
+{% </stage> %}
+{% <stage img="/images/leadership-map-improve.webp" label="3. Launch improvements"> %}
 A prioritised backlog, reviewed every 3–6 months.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### 1. Gather insights
 
@@ -96,28 +79,21 @@ Facilitate a live session of at least 90 minutes, and go through the quadrants o
 - **Leading together:** how do you share decisions, work as one team, and combine work and private life?
 - **Leading ourselves:** do your actions match your values? Which habits do you want to build? How do you take care of yourself?
 
-<div class="practice-example">
-<img src="/images/OPL-RemoteAF-LeadershipMap.webp" alt="The Remote AF Leadership Map canvas, with four quadrants, ourselves, our teams, in collaboration and our systems, each with three columns, care, clarity and competence" loading="lazy">
-<div>
-
+{% <example img="/images/OPL-RemoteAF-LeadershipMap.webp" alt="The Remote AF Leadership Map canvas, with four quadrants, ourselves, our teams, in collaboration and our systems, each with three columns, care, clarity and competence"> %}
 #### The canvas
 
 The Leadership Map canvas from the Remote Agility Framework (CC BY 4.0). Each quadrant has three columns: **care**, **clarity** and **competence**.
-
-</div>
-</div>
+{% </example> %}
 
 Use facilitation techniques such as [affinity mapping](/practice/affinity-mapping/) and timeboxing to keep focus. Respect the team's boundaries, and acknowledge that discomfort is natural. The facilitator owns the process; the leaders own the content and the outcomes.
 
 ### 3. Launch the improvement system
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draft the backlog (async).** Combine the insights into themes, and draft specific actions.
 2. **Prioritise (live).** Use, for example, an [impact and effort matrix](/practice/impact-effort-prioritization-matrix/), and publish the improvement backlog.
 3. **Execute.** Work through cross-functional teams. Capture baseline metrics, and reassess the progress every 3–6 months, so the improvement lasts and is not a one-time conversation.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

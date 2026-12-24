@@ -49,10 +49,7 @@ The group is encouraged to picture, and draw, even their wildest ideas. The prac
 - **From features to outcomes:** the story gradually moves the focus from features to the benefits for users.
 - **A stepping stone:** the most important use cases, features and benefits are good input for a value proposition, a [Lean Canvas](/practice/lean-canvas/), or a more concrete design, for example through [Event Storming](/practice/event-storming/).
 
-<div class="practice-example practice-example--wide">
-<img src="/images/news-headlines-template.webp" alt="A drawn template on a large sheet: top left a magazine cover with a star, in the middle a head with a lightning bolt, top right a speech bubble; at the bottom an open magazine with a headline, three picture frames, and two sidebar cards" loading="lazy">
-<div>
-
+{% <example img="/images/news-headlines-template.webp" alt="A drawn template on a large sheet: top left a magazine cover with a star, in the middle a head with a lightning bolt, top right a speech bubble; at the bottom an open magazine with a headline, three picture frames, and two sidebar cards" wide={true}> %}
 #### The template
 
 Each group gets a large sheet with six areas:
@@ -63,60 +60,36 @@ Each group gets a large sheet with six areas:
 - **Headlines** (the open magazine): convey the substance of the cover story.
 - **Images** (the picture frames): illustrate the content.
 - **Sidebars** (the cards at bottom right): reveal interesting facets of the story.
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/news-headlines-explain.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Explain</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/news-headlines-explain.webp" label="Explain"> %}
 The template and the goal.
-
-</div>
-<div class="practice-stage">
-<img src="/images/news-headlines-groups.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Form groups</p>
-
+{% </stage> %}
+{% <stage img="/images/news-headlines-groups.webp" label="Form groups"> %}
 Four to six people each.
-
-</div>
-<div class="practice-stage">
-<img src="/images/news-headlines-imagine.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Imagine</p>
-
+{% </stage> %}
+{% <stage img="/images/news-headlines-imagine.webp" label="Imagine"> %}
 Quietly, then together.
-
-</div>
-<div class="practice-stage">
-<img src="/images/news-headlines-present.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Present</p>
-
+{% </stage> %}
+{% <stage img="/images/news-headlines-present.webp" label="Present"> %}
 Five to ten minutes each.
-
-</div>
-<div class="practice-stage">
-<img src="/images/news-headlines-themes.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Find themes</p>
-
+{% </stage> %}
+{% <stage img="/images/news-headlines-themes.webp" label="Find themes"> %}
 What do the stories share?
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Explain the goal and the template.** Tell the group what the exercise is for, and explain each area of the template.
 2. **Form groups.** Split into groups of four to six, each with markers and a template. The group can choose one person to write, or everyone can write and draw.
 3. **Imagine the future.** Ask everyone to imagine the best-case scenario for their organization, and then take it one step further. First, everyone spends five quiet minutes imagining their own story. Then the group agrees on one story.
 4. **Write the story of the year.** Give the groups 30 to 45 minutes to fill in their template.
 5. **Present.** Bring the groups back together and ask for volunteers to present first. Each group has five to ten minutes to share their story and what supports it.
 6. **Find common themes.** Note the themes the stories share, and where people agree. Ask for observations, insights and concerns about this future.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

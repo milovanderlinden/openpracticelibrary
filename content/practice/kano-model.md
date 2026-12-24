@@ -35,16 +35,11 @@ extra:
 
 The Kano model is based on the work of Professor Noriaki Kano on product development and customer satisfaction. It helps you decide how much to work on each feature, and how far to improve it, by sorting features into types: features that meet basic needs, features that meet performance needs, and features that delight.
 
-<div class="practice-example">
-<img src="/images/kano-model-illustration.webp" alt="A drawn Kano chart with a happy face at the top and a sad face at the bottom of the vertical axis, and three curves, a green one rising steeply at the right, a straight blue diagonal, and a dark one that rises to just below the horizontal axis" loading="lazy">
-<div>
-
+{% <panel page> %}
 #### Satisfaction against implementation
 
 The horizontal axis shows how well a feature is implemented, from not at all (left) to fully (right). The vertical axis shows customer satisfaction, from dissatisfied (the sad face) to satisfied (the happy face). Each type of feature follows its own curve.
-
-</div>
-</div>
+{% </panel> %}
 
 ## Why?
 
@@ -58,43 +53,23 @@ The horizontal axis shows how well a feature is implemented, from not at all (le
 
 Professor Kano classifies customer preferences in five categories.
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/kano-model-must.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Must-be</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/kano-model-must.webp" label="Must-be"> %}
 Expected. Missing means disappointment.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kano-model-performance.webp" alt="" loading="lazy">
-<p class="practice-stage__label">One-dimensional</p>
-
+{% </stage> %}
+{% <stage img="/images/kano-model-performance.webp" label="One-dimensional"> %}
 Better means more satisfied.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kano-model-attractive.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Attractive</p>
-
+{% </stage> %}
+{% <stage img="/images/kano-model-attractive.webp" label="Attractive"> %}
 Delights, but isn't missed.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kano-model-indifferent.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Indifferent</p>
-
+{% </stage> %}
+{% <stage img="/images/kano-model-indifferent.webp" label="Indifferent"> %}
 Makes no difference.
-
-</div>
-<div class="practice-stage">
-<img src="/images/kano-model-reverse.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Reverse</p>
-
+{% </stage> %}
+{% <stage img="/images/kano-model-reverse.webp" label="Reverse"> %}
 Some customers dislike it.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 1. **Must-be** (also called musts, basic needs or dissatisfiers): features that customers take for granted. When they are done well, customers are neutral. When they are missing or done poorly, customers are very disappointed.
 2. **One-dimensional** (also called wants, performance needs or satisfiers): features that lead to satisfaction when present, and to dissatisfaction when absent. The better they are, the happier the customer.
@@ -104,21 +79,13 @@ Some customers dislike it.
 
 Plot the features on a Kano chart, and discuss in the team which category each feature belongs to.
 
-<div class="practice-example">
-<img src="/images/kano-model-whiteboard.webp" alt="The original hand-drawn Kano chart on a whiteboard, with the axes Satisfied, Dissatisfied, Not implemented and Fully implemented, and the curves Musts/Basic, Wants/Performance, Exciters/Delighters and Reverse" loading="lazy">
-<div>
-
+{% <example img="/images/kano-model-whiteboard.webp" alt="The original hand-drawn Kano chart on a whiteboard, with the axes Satisfied, Dissatisfied, Not implemented and Fully implemented, and the curves Musts/Basic, Wants/Performance, Exciters/Delighters and Reverse"> %}
 #### Drawn on a whiteboard
 
 A Kano chart drawn by hand, with four curves: musts or basic needs (black), wants or performance (blue), exciters or delighters (green), and reverse (red).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/kano-model-what-to-build.webp" alt="A drawn release box holding four dark squares with ticks, three blue squares and one dashed empty square, and a large yellow star" loading="lazy">
-<div>
-
+{% <example img="/images/kano-model-what-to-build.webp" alt="A drawn release box holding four dark squares with ticks, three blue squares and one dashed empty square, and a large yellow star"> %}
 #### Decide what to build
 
 Make sure your product has a good mix of the categories:
@@ -126,9 +93,7 @@ Make sure your product has a good mix of the categories:
 - **Include all must-be needs** (the dark squares with ticks). They are mandatory.
 - **Include enough one-dimensional and attractive features** (the blue squares), and optimise them just enough. It's fine if customers ask for more: if they still find value in the product, you can improve these features in the next iterations.
 - **Consider a delighter** (the star) in a very competitive market, to make your product stand out. If your basic and performance features already set you apart, skip the delighters, get the product out as soon as possible, and add them in a later release.
-
-</div>
-</div>
+{% </example> %}
 
 ## Links we love
 

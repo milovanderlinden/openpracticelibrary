@@ -45,86 +45,53 @@ As we work, we run into pain points that, if solved, would improve the way we wo
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/spaghetti-wall-setup.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Set up</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/spaghetti-wall-setup.webp" label="Set up"> %}
 A permanent space
-
-</div>
-<div class="practice-stage">
-<img src="/images/spaghetti-wall-add.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Add</p>
-
+{% </stage> %}
+{% <stage img="/images/spaghetti-wall-add.webp" label="Add"> %}
 One idea per note
-
-</div>
-<div class="practice-stage">
-<img src="/images/spaghetti-wall-build.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Build on it</p>
-
+{% </stage> %}
+{% <stage img="/images/spaghetti-wall-build.webp" label="Build on it"> %}
 Questions and ideas
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set up the wall.** Pick a large wall, a rolling whiteboard or, for remote teams, a board in a digital whiteboard tool. This practice never ends, so choose a space the wall can keep for good; people should always know where to find it.
 2. **Tell people about it.** Explain what the Spaghetti Wall is and where to find it, and invite colleagues to add problems and ideas, one per sticky note.
-
-</div>
+{% </steps> %}
 
 ### If you have an idea
 
-<div class="practice-steps" style="--step-start: 2">
-
+{% <steps start={2}> %}
 3. **Put it on the wall.** As you work, look out for problems and ideas others might want to work on. Add yours in a free spot, away from existing notes, and ask people who could add value to share their thoughts.
 4. **Frame the problem.** Early on, agree on a clear problem statement and who has that problem. Then write a solution statement that clearly solves it.
 5. **Narrow it down.** When an idea gets traction, use [dot voting](/practice/dot-voting/) to pick the solution with the most potential, and add specifics.
 6. **Take it further.** When the idea is strong enough to prototype, make a [Lean Canvas](/practice/lean-canvas/) or a short pitch and take it to leadership for feedback. If it's hard to move forward, try a more structured practice such as a [Decision Jam](/practice/decision-jam/).
+{% </steps> %}
 
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/spaghetti-wall-vote.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Vote</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/spaghetti-wall-vote.webp" label="Vote"> %}
 Converge
-
-</div>
-<div class="practice-stage">
-<img src="/images/spaghetti-wall-grow.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Grow</p>
-
+{% </stage> %}
+{% <stage img="/images/spaghetti-wall-grow.webp" label="Grow"> %}
 Prototype it
-
-</div>
-<div class="practice-stage">
-<img src="/images/spaghetti-wall-prune.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Prune</p>
-
+{% </stage> %}
+{% <stage img="/images/spaghetti-wall-prune.webp" label="Prune"> %}
 Clear stale notes
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### If you want to help solve problems
 
 Visit the wall when you have time and read the problems and ideas. If one interests you, add notes next to it with your questions and ideas. Suggest practices that can move it forward, such as dot voting to converge, or [Crazy 8's](/practice/crazy-8s/) to sketch possible solutions. Keep coming back to keep the idea moving.
 
-<div class="practice-example">
-<img src="/images/spaghetti-wall-areas.webp" alt="A drawn wall in two parts: on the left, sticky notes joined by wavy lines like spaghetti; on the right, a separate grey area marked with a red flag that holds a few notes of its own; a person with a light bulb stands below each part" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/spaghetti-wall-areas.webp" alt="A drawn wall in two parts: on the left, sticky notes joined by wavy lines like spaghetti; on the right, a separate grey area marked with a red flag that holds a few notes of its own; a person with a light bulb stands below each part"> %}
 ### A space for leadership challenges
 
 If leadership has a list of priority problems, give them their own area on the wall. Add one problem at a time, let the team diverge and converge on ideas until they agree on a solution to try, and take it back to leadership for feedback and possible implementation.
-
-</div>
-</div>
+{% </example> %}
 
 ### Keeping the wall alive
 

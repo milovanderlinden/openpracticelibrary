@@ -52,81 +52,48 @@ A/B testing has limits, though. The two versions should not differ much, so a bi
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/split-testing-variants.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Variants</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/split-testing-variants.webp" label="Variants"> %}
 One difference
-
-</div>
-<div class="practice-stage">
-<img src="/images/split-testing-split.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Split</p>
-
+{% </stage> %}
+{% <stage img="/images/split-testing-split.webp" label="Split"> %}
 Random users
-
-</div>
-<div class="practice-stage">
-<img src="/images/split-testing-run.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Run</p>
-
+{% </stage> %}
+{% <stage img="/images/split-testing-run.webp" label="Run"> %}
 At the same time
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Pick a target outcome.** Decide which behaviour you want to change, and which metric shows it, such as sign-ups or purchases.
 2. **Create two versions.** Start from the current version and change exactly one thing, such as the colour, shape or text of a button.
 3. **Split the traffic.** Randomly send each user to version A or version B. Make sure you compare like with like, for example new users with new users and returning users with returning users (cohorts).
 4. **Run both at the same time.** Always run the versions simultaneously, because many factors change over time and could skew the results.
+{% </steps> %}
 
-</div>
-
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/split-testing-measure.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Measure</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/split-testing-measure.webp" label="Measure"> %}
 Compare the data
-
-</div>
-<div class="practice-stage">
-<img src="/images/split-testing-choose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Choose</p>
-
+{% </stage> %}
+{% <stage img="/images/split-testing-choose.webp" label="Choose"> %}
 Keep the winner
-
-</div>
-<div class="practice-stage">
-<img src="/images/split-testing-repeat.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Repeat</p>
-
+{% </stage> %}
+{% <stage img="/images/split-testing-repeat.webp" label="Repeat"> %}
 Test the next idea
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps" style="--step-start: 4">
-
+{% <steps start={4}> %}
 5. **Compare the results.** Look at the metric for each version. If there is no significant difference, run the test longer or try a different pair.
 6. **Keep the winner.** Roll out the better version to everyone.
 7. **Test again.** Use the winner as the starting point for the next test.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/split-testing-one-change.webp" alt="A drawn pair of identical web pages, one with a green square button and one with a blue rounded button; the buttons are circled in red, with an equals sign and a cross between the pages, and a mouse pointer on the blue button" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/split-testing-one-change.webp" alt="A drawn pair of identical web pages, one with a green square button and one with a blue rounded button; the buttons are circled in red, with an equals sign and a cross between the pages, and a mouse pointer on the blue button"> %}
 ### Change one thing
 
 Two versions of a page are the same in every way except one, here the button. When the results differ, you know what caused it. If you change several things at once, you can't tell which change made the difference.
-
-</div>
-</div>
+{% </example> %}
 
 To release versions to some users and not others, you can use the same techniques as for [Canary Releases](/practice/canary-release/) and [Blue/Green Deployments](/practice/blue-green-deployments/).
 

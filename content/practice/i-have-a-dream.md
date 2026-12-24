@@ -42,67 +42,43 @@ Use this practice when the team members already know each other: they know each 
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/i-have-a-dream-explain.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Explain</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/i-have-a-dream-explain.webp" label="1. Explain"> %}
 Why we do this.
-
-</div>
-<div class="practice-stage">
-<img src="/images/i-have-a-dream-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Write</p>
-
+{% </stage> %}
+{% <stage img="/images/i-have-a-dream-write.webp" label="2. Write"> %}
 A dream, and a step towards it.
-
-</div>
-<div class="practice-stage">
-<img src="/images/i-have-a-dream-share.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Share</p>
-
+{% </stage> %}
+{% <stage img="/images/i-have-a-dream-share.webp" label="3. Share"> %}
 Everyone explains their dream.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Explain.** Tell the team that the practice is a way to get to know each other more deeply.
 
 2. **Write.** Every team member writes two sticky notes: a dream, and what they have done to achieve it. See "Two things on sticky notes" below.
 
 3. **Share.** When everyone has finished, each team member explains their dream and what they have done for it.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/i-have-a-dream-notes.webp" alt="Two green sticky notes. On the first, a large yellow star. On the second, a dark blue staircase with a green flag at the top" loading="lazy">
-<div>
-
+{% <example img="/images/i-have-a-dream-notes.webp" alt="Two green sticky notes. On the first, a large yellow star. On the second, a dark blue staircase with a green flag at the top"> %}
 #### Two things on sticky notes
 
 Ask every team member to write two things:
 
 1. **"I have a dream that…"** with one of their biggest dreams in life (the star);
 2. **"I have done this to achieve this dream…"** with something they have already done to get closer to it (the steps).
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/i-have-a-dream-open-innovation-labs-wide.webp" alt="A photo of two green sticky notes on a dark table. One says I have a dream in large letters. The other says: I have a dream that technologists look at ethics and morals as the basis for everything that's done" loading="lazy">
-<div>
-
+{% <example img="/images/i-have-a-dream-open-innovation-labs-wide.webp" alt="A photo of two green sticky notes on a dark table. One says I have a dream in large letters. The other says: I have a dream that technologists look at ethics and morals as the basis for everything that's done"> %}
 #### Some dreams people shared
 
 - *"I have a dream that technologists look at ethics and morals as the basis for everything that is done."*
 - *"I have a dream that all children can participate in sports and arts."*
 - *"I have a dream that my children live in a world that will not be destroyed by climate change."*
 - *"I have a dream that my work becomes a permanent machine for improving the world and its people."*
-
-</div>
-</div>
+{% </example> %}
 
 ### Where the practice comes from
 

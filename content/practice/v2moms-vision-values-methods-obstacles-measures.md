@@ -44,66 +44,39 @@ Because a V2MOM fits on one page, it is easy to share across the organisation. T
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/v2moms-vision.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Vision</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/v2moms-vision.webp" label="Vision"> %}
 What you want to achieve
-
-</div>
-<div class="practice-stage">
-<img src="/images/v2moms-values.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Values</p>
-
+{% </stage> %}
+{% <stage img="/images/v2moms-values.webp" label="Values"> %}
 The principles that guide you
-
-</div>
-<div class="practice-stage">
-<img src="/images/v2moms-methods.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Methods</p>
-
+{% </stage> %}
+{% <stage img="/images/v2moms-methods.webp" label="Methods"> %}
 The actions, in priority order
-
-</div>
-<div class="practice-stage">
-<img src="/images/v2moms-obstacles.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Obstacles</p>
-
+{% </stage> %}
+{% <stage img="/images/v2moms-obstacles.webp" label="Obstacles"> %}
 What stands in the way
-
-</div>
-<div class="practice-stage">
-<img src="/images/v2moms-measures.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Measures</p>
-
+{% </stage> %}
+{% <stage img="/images/v2moms-measures.webp" label="Measures"> %}
 How you know you got there
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Vision.** Describe in a sentence or two what you want to do or achieve. Keep it big-picture and inspiring.
 2. **Values.** List the principles and beliefs that help you pursue the vision. They guide decisions when choices are hard.
 3. **Methods.** List the actions and steps needed to get the job done, in priority order. Keep the list short.
 4. **Obstacles.** Name the challenges you need to overcome. Be honest: an obstacle you name is one you can plan for.
 5. **Measures.** Add measurable results that show progress toward the vision, ideally one or more for each method.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example">
-<img src="/images/v2moms-cascade.webp" alt="A drawn plan at the top, connected by lines to three smaller plans below it, each with the same five rows of icons" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/v2moms-cascade.webp" alt="A drawn plan at the top, connected by lines to three smaller plans below it, each with the same five rows of icons"> %}
 ### From company to teams
 
 The leadership team writes the V2MOM for the company first. Functional leaders then write V2MOMs for their own teams, so that each team's vision and methods support the company's.
 
 Share the V2MOMs openly, so everyone can see how their work connects to the rest. Review them regularly, for example every quarter, and update the measures and obstacles as you learn.
-
-</div>
-</div>
+{% </example> %}
 
 To decide on the one metric that shows whether you deliver value, combine a V2MOM with the [North Star Framework](/practice/north-star-framework/).
 

@@ -40,10 +40,7 @@ Contract-First Development is about making your intent clear to your own team me
 
 The contract is written in a standard format. For synchronous interactions, such as HTTP and REST endpoints, that is usually [OpenAPI](https://www.openapis.org/). For asynchronous interactions, such as events and messages, it is [AsyncAPI](https://www.asyncapi.com/).
 
-<div class="practice-example practice-example--wide">
-<img src="/images/contract-first-development-outputs.webp" alt="A contract document with a green tick in the middle. Arrows lead from it to six cards: a server stub, client code, a mock server, a flask for contract tests, a document for the documentation, and a clipboard with ticks for the definition of done" loading="lazy">
-<div>
-
+{% <example img="/images/contract-first-development-outputs.webp" alt="A contract document with a green tick in the middle. Arrows lead from it to six cards: a server stub, client code, a mock server, a flask for contract tests, a document for the documentation, and a clipboard with ticks for the definition of done" wide={true}> %}
 #### One contract, many uses
 
 Because the contract is machine-readable, tools can do a lot of work with it:
@@ -53,24 +50,17 @@ Because the contract is machine-readable, tools can do a lot of work with it:
 - **Contract tests** in the pipeline, which validate requests and responses.
 - **Documentation** that is always current, because it is generated from the contract.
 - **A clear definition of done:** the work is finished when it meets the contract.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
 So that everyone can be productive in parallel, *and* the resulting applications are sure to work together.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/contract-first-development-parallel.webp" alt="Two timelines. Top, without a contract: a blue bar for the service, then a grey wait and an orange bar for the UI, ending in a red exclamation mark. Bottom, contract first: after a small contract, a blue service bar and an orange UI bar run at the same time, both ending with a green tick" loading="lazy">
-<div>
-
+{% <example img="/images/contract-first-development-parallel.webp" alt="Two timelines. Top, without a contract: a blue bar for the service, then a grey wait and an orange bar for the UI, ending in a red exclamation mark. Bottom, contract first: after a small contract, a blue service bar and an orange UI bar run at the same time, both ending with a green tick" wide={true}> %}
 #### Build in parallel
 
 Without a contract, the UI developers wait for a working service to code against, and the two sides only find out whether they fit at the end. With a contract, UI and service developers start at the same time: the UI is built against a mock generated from the contract, and both sides test against the same contract.
-
-</div>
-</div>
+{% </example> %}
 
 - **No waiting.** Teams that depend on each other can work at the same time.
 - **Fewer surprises at integration.** Both sides built to the same contract, so they fit.
@@ -79,39 +69,22 @@ Without a contract, the UI developers wait for a working service to code against
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/contract-first-development-agree.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Agree</p>
-
+{% <stages> %}
+{% <stage img="/images/contract-first-development-agree.webp" label="1 · Agree"> %}
 Providers and consumers agree what the interface does.
-
-</div>
-<div class="practice-stage">
-<img src="/images/contract-first-development-write.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Write</p>
-
+{% </stage> %}
+{% <stage img="/images/contract-first-development-write.webp" label="2 · Write"> %}
 Write it down as an OpenAPI or AsyncAPI file.
-
-</div>
-<div class="practice-stage">
-<img src="/images/contract-first-development-mock.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Mock and generate</p>
-
+{% </stage> %}
+{% <stage img="/images/contract-first-development-mock.webp" label="3 · Mock and generate"> %}
 Generate a mock, stubs and documentation.
-
-</div>
-<div class="practice-stage">
-<img src="/images/contract-first-development-build.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Build</p>
-
+{% </stage> %}
+{% <stage img="/images/contract-first-development-build.webp" label="4 · Build"> %}
 Both sides build in parallel and test against it.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Bring providers and consumers together.** Get the people who will build the interface and the people who will use it in one room, or one call. Start from what the consumer needs to do, not from the data the provider happens to have.
 2. **Write the contract.** Describe the endpoints or channels, the messages, the data types and the errors in an OpenAPI or AsyncAPI file. Keep it in version control, next to the code.
 3. **Review it like code.** Changes to the contract go through a merge request that both sides review.
@@ -119,21 +92,15 @@ Both sides build in parallel and test against it.
 5. **Build in parallel.** Consumers build against the mock; the provider builds the real service.
 6. **Test against the contract.** Check in the [continuous integration](/practice/continuous-integration/) pipeline that the service still matches the contract, so the two can't drift apart.
 7. **Change the contract first.** When the interface needs to change, update and agree the contract before the code. Version it, and avoid breaking changes for consumers who are already using it.
-
-</div>
+{% </steps> %}
 
 ### Synchronous: OpenAPI
 
-<div class="practice-example practice-example--wide">
-<img src="/images/contract-first-development-openapi.webp" alt="On the left, a dark code file with coloured lines, the OpenAPI contract. An arrow leads to the documentation generated from it: four operations, each with a coloured method badge" loading="lazy">
-<div>
-
+{% <example img="/images/contract-first-development-openapi.webp" alt="On the left, a dark code file with coloured lines, the OpenAPI contract. An arrow leads to the documentation generated from it: four operations, each with a coloured method badge" wide={true}> %}
 #### From contract to documentation
 
 An OpenAPI file describes every path, the operations on it, and what they accept and return. Tools turn the same file into readable documentation, a mock to develop against, and client and server code.
-
-</div>
-</div>
+{% </example> %}
 
 Part of a contract for one operation, with the data type it returns:
 
@@ -184,18 +151,13 @@ npx @openapitools/openapi-generator-cli generate -i openapi.yaml -g typescript-f
 
 ### Asynchronous: AsyncAPI
 
-<div class="practice-example practice-example--wide">
-<img src="/images/contract-first-development-asyncapi.webp" alt="An order service, a package, publishes to a channel, a dark blue pill. Below the channel, a card with the message payload. Three subscribers receive from the channel: invoicing, a document; the warehouse, a box; and notifications, a bell" loading="lazy">
-<div>
-
+{% <example img="/images/contract-first-development-asyncapi.webp" alt="An order service, a package, publishes to a channel, a dark blue pill. Below the channel, a card with the message payload. Three subscribers receive from the channel: invoicing, a document; the warehouse, a box; and notifications, a bell" wide={true}> %}
 #### Events have contracts too
 
 In [event-driven architectures](https://en.wikipedia.org/wiki/Event-driven_architecture) and messaging systems, the producer often doesn't know who listens. An AsyncAPI contract describes the channels, the operations on them and the messages they carry, so every consumer knows what to expect, and the producer knows what it must keep stable.
 
 In the drawing, an order service publishes to the channel `orders/created`, and invoicing, the warehouse and notifications subscribe to it. The contract below describes that channel and its message: an order ID and a total.
-
-</div>
-</div>
+{% </example> %}
 
 ```yaml
 asyncapi: 3.0.0

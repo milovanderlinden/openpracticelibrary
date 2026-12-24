@@ -43,47 +43,29 @@ One of them, let's call it **green**, is operational: it takes the load from the
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/blue-green-deployments-deploy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Deploy to blue</p>
-
+{% <stages> %}
+{% <stage img="/images/blue-green-deployments-deploy.webp" label="1 · Deploy to blue"> %}
 Green serves the users. Install the new version on blue, without the rush of downtime.
-
-</div>
-<div class="practice-stage">
-<img src="/images/blue-green-deployments-test.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Test blue</p>
-
+{% </stage> %}
+{% <stage img="/images/blue-green-deployments-test.webp" label="2 · Test blue"> %}
 Run smoke tests and checks on blue, while green keeps serving the users.
-
-</div>
-<div class="practice-stage">
-<img src="/images/blue-green-deployments-switch.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Switch</p>
-
+{% </stage> %}
+{% <stage img="/images/blue-green-deployments-switch.webp" label="3 · Switch"> %}
 Point the router to blue. The users now get the new version.
-
-</div>
-<div class="practice-stage">
-<img src="/images/blue-green-deployments-rollback.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Roll back if needed</p>
-
+{% </stage> %}
+{% <stage img="/images/blue-green-deployments-rollback.webp" label="4 · Roll back if needed"> %}
 If something goes wrong, point the router back to green, instantly.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Step by step
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Deploy the new version to blue.** The team can perform all tasks for the upgrade on the blue environment, without the rush of downtime. Green keeps serving the users.
 2. **Test blue.** Make sure blue passes all kinds of smoke tests and checks before any user sees it.
 3. **Switch the router.** Redirect the reverse proxy, load balancer or router to point to blue.
 4. **Watch, and keep green ready.** If things go wrong, switch back to the stable green environment instantly. If everything works fine, the now outdated green environment serves as the blue one for the next release.
-
-</div>
+{% </steps> %}
 
 ### Things to consider
 

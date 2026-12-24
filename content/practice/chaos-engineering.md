@@ -36,71 +36,41 @@ Tests, for example in [test-driven development](/practice/test-driven-developmen
 
 ### The experiment cycle
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/chaos-engineering-hypothesis.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Hypothesis</p>
-
+{% <stages> %}
+{% <stage img="/images/chaos-engineering-hypothesis.webp" label="1 · Hypothesis"> %}
 Define the steady state, and predict that it will hold.
-
-</div>
-<div class="practice-stage">
-<img src="/images/chaos-engineering-testing.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Testing</p>
-
+{% </stage> %}
+{% <stage img="/images/chaos-engineering-testing.webp" label="2 · Testing"> %}
 Introduce a real-world disruption.
-
-</div>
-<div class="practice-stage">
-<img src="/images/chaos-engineering-blast-radius.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Blast radius</p>
-
+{% </stage> %}
+{% <stage img="/images/chaos-engineering-blast-radius.webp" label="3 · Blast radius"> %}
 Keep the impact small, and be ready to stop.
-
-</div>
-<div class="practice-stage">
-<img src="/images/chaos-engineering-insights.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Insights</p>
-
+{% </stage> %}
+{% <stage img="/images/chaos-engineering-insights.webp" label="4 · Insights"> %}
 Learn, improve the system, and run it again.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Form a hypothesis.** Describe the steady state of the system in measurable terms, such as response times or orders per minute. Predict that it will stay the same when a specific failure happens.
 2. **Test it.** Introduce the failure, as close to a real-world event as you can, and watch the steady state.
 3. **Limit the blast radius.** Start small: one instance, a small share of the traffic, or a test environment first. Know how to stop the experiment and undo the disruption straight away.
 4. **Turn it into insights.** If the steady state held, your confidence grows, and you can widen the experiment. If it didn't, you found a weakness before your users did: improve the application, and run the experiment again.
-
-</div>
+{% </steps> %}
 
 ### Kinds of disruption
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/chaos-engineering-shutdown.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Server shutdown</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/chaos-engineering-shutdown.webp" label="Server shutdown"> %}
 Shut down a service, a server or a whole data centre.
-
-</div>
-<div class="practice-stage">
-<img src="/images/chaos-engineering-latency.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Latency injection</p>
-
+{% </stage> %}
+{% <stage img="/images/chaos-engineering-latency.webp" label="Latency injection"> %}
 Simulate degradation or outages in a network.
-
-</div>
-<div class="practice-stage">
-<img src="/images/chaos-engineering-exhaustion.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Resource exhaustion</p>
-
+{% </stage> %}
+{% <stage img="/images/chaos-engineering-exhaustion.webp" label="Resource exhaustion"> %}
 Burn up a CPU, or fill up a disk.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Tools
 

@@ -31,18 +31,13 @@ Comparing Concept Maps is a short whole-team activity that uncovers differences 
 
 A concept map shows the key ideas that make up someone's mental model, and, crucially, the relationships between those ideas as well. The boxes tell you *what* someone thinks the system is made of; the labelled arrows tell you *how* they think it works.
 
-<div class="practice-example practice-example--wide">
-<img src="/images/comparing-concept-maps-library.webp" alt="A concept map of a public library, with five concepts: Building/Branch, Books/Materials, Story Time, Staff/Librarians and Patrons. The building is filled with books. Story time is a program at the building. Staff purchase books, help patrons find books, and assess fines from patrons. Patrons check out books, ask staff questions, and take kids to story time" loading="lazy">
-<div>
-
+{% <example img="/images/comparing-concept-maps-library.webp" alt="A concept map of a public library, with five concepts: Building/Branch, Books/Materials, Story Time, Staff/Librarians and Patrons. The building is filled with books. Story time is a program at the building. Staff purchase books, help patrons find books, and assess fines from patrons. Patrons check out books, ask staff questions, and take kids to story time" wide={true}> %}
 #### A concept map of a public library
 
 Five concepts, connected by eight labelled relationships. Every arrow can be read as a short sentence: "staff purchase books", "patrons take kids to story time". Notice that some concepts are connected in both directions: patrons ask staff questions, and staff assess fines from patrons.
 
 <p class="practice-credit">Based on a concept map by Amy Hodge</p>
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -53,42 +48,25 @@ Five concepts, connected by eight labelled relationships. Every arrow can be rea
 
 ## In practice
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/comparing-concept-maps-draw.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Draw alone</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/comparing-concept-maps-draw.webp" label="1 · Draw alone"> %}
 Five minutes, without looking at each other's work.
-
-</div>
-<div class="practice-stage">
-<img src="/images/comparing-concept-maps-reveal.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Reveal</p>
-
+{% </stage> %}
+{% <stage img="/images/comparing-concept-maps-reveal.webp" label="2 · Reveal"> %}
 Everyone shows their map at the same time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/comparing-concept-maps-discuss.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Discuss</p>
-
+{% </stage> %}
+{% <stage img="/images/comparing-concept-maps-discuss.webp" label="3 · Discuss"> %}
 Talk about the differences.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Draw alone.** Each team member spends five minutes drawing a small concept map of what the team is working on. They do this separately, without looking at each other's work.
 2. **Reveal.** On the count of 3-2-1, everyone reveals their concept map to the others.
 3. **Discuss the differences.** The meeting moderator leads a discussion of the differences between the maps. The moderator may also draw a map of their own. Depending on the size of the team, and how similar or different the maps are, this takes 10 to 30 minutes.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/comparing-concept-maps-compare.webp" alt="Two concept maps of the same web shop. The developer's map: the customer fills the cart, the cart calls the payment service, which writes to the orders database, which sends email to the customer. Marketing's map: a campaign gives discount codes and reaches customers; customers fill the cart, and discount codes apply to the cart. A list of differences: 1, the payment service is missing from Marketing's map; 2, campaigns and discount codes are missing from the developer's map; 3, who emails the customer? Only the developer's map has an answer" loading="lazy">
-<div>
-
+{% <example img="/images/comparing-concept-maps-compare.webp" alt="Two concept maps of the same web shop. The developer's map: the customer fills the cart, the cart calls the payment service, which writes to the orders database, which sends email to the customer. Marketing's map: a campaign gives discount codes and reaches customers; customers fill the cart, and discount codes apply to the cart. A list of differences: 1, the payment service is missing from Marketing's map; 2, campaigns and discount codes are missing from the developer's map; 3, who emails the customer? Only the developer's map has an answer" wide={true}> %}
 #### What to look for
 
 An example of two maps of the same web shop, drawn by a developer and by someone from marketing. Both are right, from where they stand, but each misses something the other finds important. When you compare maps, look for:
@@ -96,9 +74,7 @@ An example of two maps of the same web shop, drawn by a developer and by someone
 - **concepts** that appear in one map, but not in another;
 - **relationships** that are missing, or that point the other way;
 - **the same word** used for different things, or different words for the same thing.
-
-</div>
-</div>
+{% </example> %}
 
 ### When to use it
 

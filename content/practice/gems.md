@@ -29,10 +29,7 @@ extra:
 
 GEMs (**G**oal, **E**xperiments, **M**easures), created by Kathy Keating, are a way to set and measure objectives. They are an alternative to [OKRs](/practice/objectives-key-results-okrs/) (Objectives and Key Results) and to SMART goals (specific, measurable, achievable, relevant and time-bound).
 
-<div class="practice-example practice-example--wide">
-<img src="/images/gems-scorecard.webp" alt="A drawn scorecard. A blue block with a flag for the goal. Next to it a magenta block with three measures, each with a gauge: the first has a green tick, the other two a question mark. Below, four green rows with a flask for the experiments, marked with a tick, a red cross, a tick and a question mark" loading="lazy">
-<div>
-
+{% <example img="/images/gems-scorecard.webp" alt="A drawn scorecard. A blue block with a flag for the goal. Next to it a magenta block with three measures, each with a gauge: the first has a green tick, the other two a question mark. Below, four green rows with a flask for the experiments, marked with a tick, a red cross, a tick and a question mark" wide={true}> %}
 #### Goal, experiments, measures
 
 - **Goal:** what you want to achieve, and why.
@@ -40,9 +37,7 @@ GEMs (**G**oal, **E**xperiments, **M**easures), created by Kathy Keating, are a 
 - **Measures:** how you will know you are getting there.
 
 A scorecard keeps track: which measures have been met, and which experiments worked, failed or are still running.
-
-</div>
-</div>
+{% </example> %}
 
 ## Why?
 
@@ -54,10 +49,7 @@ Setting objectives can kill a team's drive. People prefer different models, but 
 - **Psychological safety.** GEMs hold teams to account while accepting that nobody can predict the future. Moving towards the target matters more than "hit or miss".
 - **Easy to translate.** If others use OKRs or SMART goals, you can rephrase GEMs into either, so you don't have to fight the system in place.
 
-<div class="practice-example">
-<img src="/images/gems-okr.webp" alt="Two cards. On the left, a blue block with a flag, a green block with a flask and a magenta block with a gauge. Arrows lead from the blue block to a blue circle with a flag, and from the magenta block to a magenta circle with a gauge. The green block has a dashed line to a red cross" loading="lazy">
-<div>
-
+{% <example img="/images/gems-okr.webp" alt="Two cards. On the left, a blue block with a flag, a green block with a flask and a magenta block with a gauge. Arrows lead from the blue block to a blue circle with a flag, and from the magenta block to a magenta circle with a gauge. The green block has a dashed line to a red cross"> %}
 #### From GEMs to OKRs or SMART goals
 
 If your organisation uses OKRs:
@@ -68,52 +60,29 @@ If your organisation uses OKRs:
 The experiments have no place in an OKR: they stay with the team.
 
 If your organisation uses SMART goals, combine the goal and the measures into one statement. For example: *increase the number of active users on our platform, by creating an easy referral scheme that brings in an average of one referred customer per current user every quarter, and by reaching an NPS above 25 within 60 days of onboarding.*
-
-</div>
-</div>
+{% </example> %}
 
 ## In practice
 
-<div class="practice-stages practice-stages--five">
-<div class="practice-stage">
-<img src="/images/gems-goal.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1. Set a goal</p>
-
+{% <stages count={5}> %}
+{% <stage img="/images/gems-goal.webp" label="1. Set a goal"> %}
 A goal that the team or person can influence.
-
-</div>
-<div class="practice-stage">
-<img src="/images/gems-experiments.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2. Think of experiments</p>
-
+{% </stage> %}
+{% <stage img="/images/gems-experiments.webp" label="2. Think of experiments"> %}
 What could you try to get closer to the goal?
-
-</div>
-<div class="practice-stage">
-<img src="/images/gems-sort.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3. Sort them</p>
-
+{% </stage> %}
+{% <stage img="/images/gems-sort.webp" label="3. Sort them"> %}
 By impact, effort and confidence.
-
-</div>
-<div class="practice-stage">
-<img src="/images/gems-measures.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4. Define measures</p>
-
+{% </stage> %}
+{% <stage img="/images/gems-measures.webp" label="4. Define measures"> %}
 How will you know it worked?
-
-</div>
-<div class="practice-stage">
-<img src="/images/gems-score.webp" alt="" loading="lazy">
-<p class="practice-stage__label">5. Keep score</p>
-
+{% </stage> %}
+{% <stage img="/images/gems-score.webp" label="5. Keep score"> %}
 Update the scorecard every week or sprint.
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Set a goal.** The goal must be relevant, and something the individual or team can influence. Make sure everyone understands why you want to reach it. Dream big: imagine the future. What do you want to see, hear, feel and do? The goal doesn't need measures yet. For example:
 
    - increase the number of active users per month;
@@ -135,8 +104,7 @@ Update the scorecard every week or sprint.
    - **Measures:** an average of two new referred users per quarter; sign-up time 30% shorter on average; 3 more transactions per user per month on average after introducing reward points; NPS 5 points higher for existing customers within 3 weeks of the changes recommended by the user research.
 
 5. **Keep score.** Update the scorecard every week, at the end of each sprint, or after another short, logical period. Kathy Keating's original blog post has a template for tracking.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

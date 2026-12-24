@@ -18,29 +18,17 @@ The skills and strategies of a cricket team are more than sporting tactics. They
 
 We grouped thirteen strategies into three themes:
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/cricket-strategies-team.webp" alt="" loading="lazy">
-<p class="practice-stage__label">The team</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/cricket-strategies-team.webp" label="The team"> %}
 Roles, communication and teamwork.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cricket-strategies-plan.webp" alt="" loading="lazy">
-<p class="practice-stage__label">The game plan</p>
-
+{% </stage> %}
+{% <stage img="/images/cricket-strategies-plan.webp" label="The game plan"> %}
 Goals, strategy, risk and time.
-
-</div>
-<div class="practice-stage">
-<img src="/images/cricket-strategies-improve.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Getting better</p>
-
+{% </stage> %}
+{% <stage img="/images/cricket-strategies-improve.webp" label="Getting better"> %}
 Practice, data and learning.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ## The team
 

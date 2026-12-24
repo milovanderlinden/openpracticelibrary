@@ -59,83 +59,47 @@ Test automation lets teams replace slow, manual test cycles in software developm
 
 ## In practice
 
-<div class="practice-example">
-<img src="/images/test-automation-pyramid.webp" alt="A test pyramid with three layers: an eye at the narrow top, a cloud in the middle and a gear at the wide base. On the left, a two-headed arrow runs from connected nodes at the top to separate boxes at the bottom; on the right, from a timer at the top to a lightning bolt at the bottom" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/test-automation-pyramid.webp" alt="A test pyramid with three layers: an eye at the narrow top, a cloud in the middle and a gear at the wide base. On the left, a two-headed arrow runs from connected nodes at the top to separate boxes at the bottom; on the right, from a timer at the top to a lightning bolt at the bottom"> %}
 ### The test pyramid
 
 Write many small, fast unit tests at the base, fewer service tests in the middle, and only a few user interface tests at the top. Tests higher in the pyramid cover more integration, but are slower and more fragile. Tests lower in the pyramid are isolated and fast. The higher you go, the more you may still test by hand; the lower you go, the more you automate.
+{% </example> %}
 
-</div>
-</div>
-
-<div class="practice-example">
-<img src="/images/test-automation-value.webp" alt="A balance scale: on one side a pile of many small grey balls, on the other side three large gold stars, which weigh more" loading="lazy">
-<div class="practice-example__body">
-
+{% <example img="/images/test-automation-value.webp" alt="A balance scale: on one side a pile of many small grey balls, on the other side three large gold stars, which weigh more"> %}
 ### Value over numbers
 
 The number of tests says little. Ten tests that check a really important piece of functionality are worth more than a thousand tests that check very little. Measure what your tests protect, not how many there are.
-
-</div>
-</div>
+{% </example> %}
 
 ### What to automate
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/test-automation-static.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Static analysis</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/test-automation-static.webp" label="Static analysis"> %}
 Find problems in the code
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-automation-lint.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Linting</p>
-
+{% </stage> %}
+{% <stage img="/images/test-automation-lint.webp" label="Linting"> %}
 Consistent style
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-automation-unit.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Unit tests</p>
-
+{% </stage> %}
+{% <stage img="/images/test-automation-unit.webp" label="Unit tests"> %}
 Small and fast
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-automation-e2e.webp" alt="" loading="lazy">
-<p class="practice-stage__label">End-to-end</p>
-
+{% </stage> %}
+{% <stage img="/images/test-automation-e2e.webp" label="End-to-end"> %}
 The whole flow
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-automation-policy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Policy checks</p>
-
+{% </stage> %}
+{% <stage img="/images/test-automation-policy.webp" label="Policy checks"> %}
 Configuration rules
-
-</div>
-<div class="practice-stage">
-<img src="/images/test-automation-security.webp" alt="" loading="lazy">
-<p class="practice-stage__label">Security</p>
-
+{% </stage> %}
+{% <stage img="/images/test-automation-security.webp" label="Security"> %}
 Dependencies and vulnerabilities
+{% </stage> %}
+{% </stages> %}
 
-</div>
-</div>
-
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Add the tests to the pipeline.** Automated tests are steps in the [continuous integration](/practice/continuous-integration/) and [continuous delivery](/practice/continuous-delivery/) pipeline, like the other main steps of the software delivery life cycle.
 2. **Run fast tests first.** Run quick tests right after the application is built, or when code is pushed or merged in source control. End-to-end and security tests usually run once the software is deployed to a non-production environment.
 3. **Run tests in parallel.** Many tests can run at the same time, which shortens the total time a test run takes.
 4. **Publish the results.** Publish and visualise the test reports, so everyone can quickly see the state of quality and the results of every step in the life cycle. Code quality and security scanning tools often provide dashboards for this.
-
-</div>
+{% </steps> %}
 
 ## Links we love
 

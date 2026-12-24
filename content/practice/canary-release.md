@@ -43,84 +43,55 @@ A Canary Release brings that early warning to software. It is a form of [Continu
 
 ## In practice
 
-<div class="practice-stages">
-<div class="practice-stage">
-<img src="/images/canary-release-deploy.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Deploy next to the old version</p>
-
+{% <stages> %}
+{% <stage img="/images/canary-release-deploy.webp" label="1 · Deploy next to the old version"> %}
 The new version runs, but no users see it yet.
-
-</div>
-<div class="practice-stage">
-<img src="/images/canary-release-expose.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Send a few users</p>
-
+{% </stage> %}
+{% <stage img="/images/canary-release-expose.webp" label="2 · Send a few users"> %}
 A small share of real users gets the new version.
-
-</div>
-<div class="practice-stage">
-<img src="/images/canary-release-monitor.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Watch and compare</p>
-
+{% </stage> %}
+{% <stage img="/images/canary-release-monitor.webp" label="3 · Watch and compare"> %}
 Errors, response times and resources, next to the old version.
-
-</div>
-<div class="practice-stage">
-<img src="/images/canary-release-grow.webp" alt="" loading="lazy">
-<p class="practice-stage__label">4 · Grow, or roll back</p>
-
+{% </stage> %}
+{% <stage img="/images/canary-release-grow.webp" label="4 · Grow, or roll back"> %}
 More users at each step, until everyone is on it.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 ### Step by step
 
-<div class="practice-steps">
-
+{% <steps> %}
 1. **Deploy the new version next to the old one.** Both versions run in production. The router, load balancer or a [feature toggle](/practice/feature-toggles/) decides which users get which version.
 2. **Expose a small group of users.** Start with a small percentage, or with a group you choose, such as your own staff or one region.
 3. **Monitor and compare.** Watch the error rates, response times and resource use of the new version, and compare them with the old one. Agree beforehand what counts as a problem.
 4. **Increase step by step, or roll back.** If everything looks good, move more users to the new version, and check again. If something goes wrong, move the users back to the old version right away.
+{% </steps> %}
 
-</div>
-
-<div class="practice-example practice-example--wide">
-<img src="/images/canary-release-rollout.webp" alt="A rollout plan in five steps: 1 percent, staff and test accounts, for an hour; 5 percent, one region, for a day; 25 percent, more regions, for a day; 50 percent, half of all users, for a day; then 100 percent, everyone. Between every step there is a check. If a check fails, everyone moves back to version 1.0" loading="lazy">
-<div>
-
+{% <example img="/images/canary-release-rollout.webp" alt="A rollout plan in five steps: 1 percent, staff and test accounts, for an hour; 5 percent, one region, for a day; 25 percent, more regions, for a day; 50 percent, half of all users, for a day; then 100 percent, everyone. Between every step there is a check. If a check fails, everyone moves back to version 1.0" wide={true}> %}
 #### A rollout plan
 
 An example of how a team could plan the steps of a Canary Release. Between every step, the team checks the monitoring against limits it agreed on beforehand. When a check fails, everyone moves back to the old version, and the team investigates before trying again.
-
-</div>
-</div>
+{% </example> %}
 
 ### How it relates to other practices
 
-<div class="practice-options practice-options--three">
-<div>
-
+{% <options count={3}> %}
+{% <option> %}
 #### A/B Testing
 
 Like a Canary Release, [A/B Testing](/practice/split-testing-a-b-testing/) exposes only part of the users to something new. But A/B Testing usually compares small tweaks of an existing feature, to improve business outcomes. A Canary Release can be a completely new version, and is about technical performance.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Dark Launches
 
 A [Dark Launch](/practice/dark-launches/) also exposes part of the users to a new feature. It focuses on how users react to and use the feature. A Canary Release focuses on the technical performance of the changed product, or of a feature that can be isolated in the architecture.
-
-</div>
-<div>
-
+{% </option> %}
+{% <option> %}
 #### Blue Green Deployments
 
 [Blue Green Deployments](/practice/blue-green-deployments/) switch all users to the new version at once, with an instant way back. A Canary Release moves users over gradually.
-
-</div>
-</div>
+{% </option> %}
+{% </options> %}
 
 [Feature Toggles](/practice/feature-toggles/) are an enabling practice: they make it possible to implement Canary Releases in existing products.
 

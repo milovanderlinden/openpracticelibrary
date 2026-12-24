@@ -49,25 +49,17 @@ The game demonstrates that, even in the simplest group scenarios, outcomes impro
 - **Swag:** one piece per participant, plus spares. This is the higher-value prize, such as t-shirts, phone chargers or pens.
 - **Cards:** two cards per participant, one that says "Candy" and one that says "Swag".
 
-<div class="practice-example">
-<img src="/images/candy-or-swag-cards-printable.webp" alt="A printable page with four cards, separated by dashed cutting lines: two Candy cards with a wrapped sweet, and two Swag cards with a t-shirt" loading="lazy">
-<div>
-
+{% <example img="/images/candy-or-swag-cards-printable.webp" alt="A printable page with four cards, separated by dashed cutting lines: two Candy cards with a wrapped sweet, and two Swag cards with a t-shirt"> %}
 #### Print the cards
 
 Each page holds the cards for two participants: cut along the dashed lines. The second page is a facilitator sheet with the rules and the three phases.
 
 <p><a class="practice-download" href="/downloads/candy-or-swag-cards.pdf" download>Download the cards and facilitator sheet <span>PDF · 2 pages · A4 landscape</span></a></p>
-
-</div>
-</div>
+{% </example> %}
 
 ### The rules
 
-<div class="practice-example practice-example--wide">
-<img src="/images/candy-or-swag-rules.webp" alt="The three scenarios. If everyone chooses Candy, everyone gets candy: everyone wins a little. If only one person chooses Swag, that person gets swag and everyone else gets candy: everyone wins a little, one wins a lot. If more than one person chooses Swag, nobody gets anything: everyone loses" loading="lazy">
-<div>
-
+{% <example img="/images/candy-or-swag-rules.webp" alt="The three scenarios. If everyone chooses Candy, everyone gets candy: everyone wins a little. If only one person chooses Swag, that person gets swag and everyone else gets candy: everyone wins a little, one wins a lot. If more than one person chooses Swag, nobody gets anything: everyone loses" wide={true}> %}
 #### Who gets what
 
 - **Everyone chooses Candy:** everyone gets candy, no one gets swag. Everyone wins a little.
@@ -75,37 +67,23 @@ Each page holds the cards for two participants: cut along the dashed lines. The 
 - **More than one chooses Swag:** no one gets candy, and no one gets swag. Everyone loses.
 
 For larger groups, you may want to allow more than one Swag chooser per round.
-
-</div>
-</div>
+{% </example> %}
 
 ### Three phases
 
 The game runs through three phases, each with several rounds. Each phase illustrates an open organization principle.
 
-<div class="practice-stages practice-stages--three">
-<div class="practice-stage">
-<img src="/images/candy-or-swag-control.webp" alt="" loading="lazy">
-<p class="practice-stage__label">1 · Control</p>
-
+{% <stages count={3}> %}
+{% <stage img="/images/candy-or-swag-control.webp" label="1 · Control"> %}
 No talking. Everyone shows their card only to the facilitator.
-
-</div>
-<div class="practice-stage">
-<img src="/images/candy-or-swag-collaboration.webp" alt="" loading="lazy">
-<p class="practice-stage__label">2 · Collaboration</p>
-
+{% </stage> %}
+{% <stage img="/images/candy-or-swag-collaboration.webp" label="2 · Collaboration"> %}
 One minute to talk before choosing. Cards stay hidden.
-
-</div>
-<div class="practice-stage">
-<img src="/images/candy-or-swag-transparency.webp" alt="" loading="lazy">
-<p class="practice-stage__label">3 · Transparency</p>
-
+{% </stage> %}
+{% <stage img="/images/candy-or-swag-transparency.webp" label="3 · Transparency"> %}
 One minute to talk, then all cards go face up at once.
-
-</div>
-</div>
+{% </stage> %}
+{% </stages> %}
 
 #### Phase 1: Control
 
