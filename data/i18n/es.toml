@@ -91,3 +91,46 @@ not_found_messages = [
   "¡Todavía intentamos entender este flujo de usuario!",
   "¡Parece que olvidamos el \"QUÉ\" aquí!",
 ]
+
+# Dates: the default language uses strftime; another language an ICU pattern with its locale
+date_format = "d 'de' MMMM 'de' y"
+
+nav_main = "Navegación principal"
+nav_mobile = "Navegación móvil"
+nav_toggle_menu = "Abrir o cerrar el menú"
+language_switch = "Idioma"
+language_switch_label = "Leer en otro idioma"
+
+practice_details = "Detalles de la práctica"
+search_people = "personas"
+
+blog_published = "Publicado el"
+blog_latest_post = "Última entrada"
+blog_more_posts = "Más entradas"
+
+video_watch_youtube = "Ver en YouTube"
+video_watch_vimeo = "Ver en Vimeo"
+video_unavailable = "Este vídeo ya no está disponible en YouTube."
+
+learn_hero_title = "Deja atrás las palabras de moda y entrega valor real de negocio, rápido."
+learn_hero_text = "La Open Practice Library es una biblioteca de código abierto, impulsada por la comunidad, con buenas prácticas y herramientas."
+learn_explore = "Explora la biblioteca"
+learn_how_it_works = "Cómo funciona"
+learn_lead = "Entregar valor real de negocio puede significar muchas cosas para muchos tipos de personas. Y la Open Practice Library puede ayudar a todas ellas."
+learn_model_heading = "Nuestro modelo de proceso"
+learn_model_text = "Todas las prácticas de esta biblioteca se pueden situar en el {mobius_loop}: una forma de seguir descubriendo, decidiendo y entregando, sobre una base sólida."
+learn_practices = "prácticas"
+
+tag_culture = "cultura"
+tag_delivery = "entrega"
+tag_discovery = "descubrimiento"
+tag_foundation = "fundamentos"
+tag_ideate = "idear"
+tag_insight = "comprensión"
+tag_insights = "aprendizajes"
+tag_learn = "aprender"
+tag_measure = "medir"
+tag_methods = "métodos"
+tag_options = "opciones"
+tag_validate = "validar"
+tag_value = "valor"

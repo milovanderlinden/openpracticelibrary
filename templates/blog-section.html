@@ -16,7 +16,7 @@
   {% set featured = true %}
   {% include "partials/blog-card.html" %}
   {% if posts | length > 1 %}
-  <h2 class="mb-6 mt-12 text-2xl font-bold text-secondary dark:text-neutral-100">More posts</h2>
+  <h2 class="mb-6 mt-12 text-2xl font-bold text-secondary dark:text-neutral-100">{{ i18n.blog_more_posts }}</h2>
   <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
   {% endif %}
   {% else %}

@@ -19,13 +19,13 @@
       <h2 class="not-found__heading">{{ i18n.not_found_next }}</h2>
       <div class="mt-5 flex flex-wrap gap-3">
         <button type="button" class="btn-primary" data-go-back>{{ i18n.not_found_go_back }}</button>
-        <a href="{{ <localize_path path="/" /> }}" class="btn-primary border border-primary bg-white text-primary">{{ i18n.not_found_go_home }}</a>
+        <a href="{{ <localize_path path="/" lang={current_lang} /> }}" class="btn-primary border border-primary bg-white text-primary">{{ i18n.not_found_go_home }}</a>
       </div>
       <ul class="not-found__links">
-        <li><a href="{{ <localize_path path="/" /> }}">{{ i18n.nav_view_library }} →</a></li>
-        <li><a href="{{ <localize_path path="/learn/" /> }}">{{ i18n.nav_learn_more }} →</a></li>
-        <li><a href="{{ <localize_path path="/blog/" /> }}">{{ i18n.nav_blog }} →</a></li>
-        <li><a href="{{ <localize_path path="/page/contribution-guide/" /> }}">{{ i18n.nav_contributing }} →</a></li>
+        <li><a href="{{ <localize_path path="/" lang={current_lang} /> }}">{{ i18n.nav_view_library }} →</a></li>
+        <li><a href="{{ <localize_path path="/learn/" lang={current_lang} /> }}">{{ i18n.nav_learn_more }} →</a></li>
+        <li><a href="{{ <localize_path path="/blog/" lang={current_lang} /> }}">{{ i18n.nav_blog }} →</a></li>
+        <li><a href="{{ <localize_path path="/page/contribution-guide/" lang={current_lang} /> }}">{{ i18n.nav_contributing }} →</a></li>
       </ul>
     </div>
   </div>

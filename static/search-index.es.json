@@ -1,0 +1,32 @@
+{
+  "practices": [
+    {
+      "title": "Tormenta de eventos",
+      "subtitle": "Un método rápido e interactivo de descubrir los procesos de negocio.",
+      "slug": "event-storming",
+      "path": "/es/practice/event-storming/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/event-storming-illustration.webp",
+      "people": "5+",
+      "time": "4 horas o más",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Meditación",
+      "subtitle": "Generar emociones positivas para el equipo y ayudar a desarrollar una mentalidad empática hacia los miembros del equipo.",
+      "slug": "meditation-to-generate-positive-emotions-for-the-team",
+      "path": "/es/practice/meditation-to-generate-positive-emotions-for-the-team/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/meditation-illustration.webp",
+      "people": "2+",
+      "time": "10-15 minutos",
+      "difficulty": "easy"
+    }
+  ]
+}

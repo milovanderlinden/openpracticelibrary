@@ -1,6 +1,5 @@
 {% set page_extra = section?.extra or page?.extra %}
 {% set selected = page_extra.selected_tag | default(value="all") %}
-{% set prefix %}{{ <localize_path path="" /> }}{% endset %}
 {% set current_lang = lang or section?.lang or config.default_language %}
 {% set content_key = "mobius" %}
 {% if selected == "foundation" %}{% set content_key = "foundation" %}{% endif %}
@@ -23,20 +22,20 @@
     <div class="mobius-section__layout">
       <div class="mobius-loop w-full max-w-[15rem] sm:max-w-[17rem] md:max-w-[19rem]">
         <div class="mobius-loop__top">
-          <a href="{{ prefix }}/tags/discovery/" class="mobius-loop__segment--discovery relative cursor-pointer {% if selected == 'discovery' or selected == 'all' %}text-mobiusDiscover{% else %}mobius-loop__link--inactive{% endif %}">
+          <a href="{{ <tag_path tag="discovery" lang={current_lang} /> }}" class="mobius-loop__segment--discovery relative cursor-pointer {% if selected == 'discovery' or selected == 'all' %}text-mobiusDiscover{% else %}mobius-loop__link--inactive{% endif %}">
             <span class="absolute left-[60%] top-1/2 -translate-x-1/2 -translate-y-1/2 text-[0.65rem] leading-none sm:text-xs">{{ i18n.mobius_discover }}</span>
             {% include "partials/mobius-svg/discovery.html" %}
           </a>
-          <a href="{{ prefix }}/tags/options/" class="mobius-loop__segment--options relative cursor-pointer {% if selected == 'options' or selected == 'all' %}text-mobiusDecide{% else %}mobius-loop__link--inactive{% endif %}">
+          <a href="{{ <tag_path tag="options" lang={current_lang} /> }}" class="mobius-loop__segment--options relative cursor-pointer {% if selected == 'options' or selected == 'all' %}text-mobiusDecide{% else %}mobius-loop__link--inactive{% endif %}">
             <span class="absolute bottom-[10%] left-1/2 -translate-x-1/2 text-[0.65rem] leading-none sm:text-xs">{{ i18n.mobius_decide }}</span>
             {% include "partials/mobius-svg/options.html" %}
           </a>
-          <a href="{{ prefix }}/tags/delivery/" class="mobius-loop__segment--delivery relative cursor-pointer {% if selected == 'delivery' or selected == 'all' %}text-mobiusDeliver{% else %}mobius-loop__link--inactive{% endif %}">
+          <a href="{{ <tag_path tag="delivery" lang={current_lang} /> }}" class="mobius-loop__segment--delivery relative cursor-pointer {% if selected == 'delivery' or selected == 'all' %}text-mobiusDeliver{% else %}mobius-loop__link--inactive{% endif %}">
             <span class="absolute left-[40%] top-1/2 -translate-x-1/2 -translate-y-1/2 text-[0.65rem] leading-none sm:text-xs">{{ i18n.mobius_deliver }}</span>
             {% include "partials/mobius-svg/delivery.html" %}
           </a>
         </div>
-        <a href="{{ prefix }}/tags/foundation/" class="mobius-loop__segment--foundation relative mx-auto block max-w-[95%] cursor-pointer text-center {% if selected == 'foundation' or selected == 'all' %}text-mobiusFoundation{% else %}mobius-loop__link--inactive{% endif %}">
+        <a href="{{ <tag_path tag="foundation" lang={current_lang} /> }}" class="mobius-loop__segment--foundation relative mx-auto block max-w-[95%] cursor-pointer text-center {% if selected == 'foundation' or selected == 'all' %}text-mobiusFoundation{% else %}mobius-loop__link--inactive{% endif %}">
           {% include "partials/mobius-svg/foundation.html" %}
           <span class="text-[0.65rem] leading-none sm:text-xs">{{ i18n.mobius_foundation }}</span>
         </a>

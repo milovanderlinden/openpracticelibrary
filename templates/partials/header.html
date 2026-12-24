@@ -1,20 +1,27 @@
 {% set here = current_path | default(value="") %}
+{#- the path without the language prefix, to mark the current menu item -#}
+{% if current_lang != config.default_language %}{% set here = here | replace(from="/" ~ current_lang ~ "/", to="/") %}{% endif %}
+{#- the menu shows a page only in the languages it is translated into (i18n/available.toml) -#}
+{% set menu = ["/learn/", "/about/", "/blog/", "/page/contribution-guide/"] %}
+{% if current_lang != config.default_language %}{% set available = load_data(path="i18n/available.toml") %}{% set menu = available[current_lang] | default(value=[]) %}{% endif %}
+{% set community = "/about/" in menu or "/blog/" in menu or "/page/contribution-guide/" in menu %}
 <header class="site-header" data-testid="drawer">
   <div class="site-header__inner">
-    <a href="{{ <localize_path path="/" /> }}" class="site-header__logo shrink-0">
+    <a href="{{ <localize_path path="/" lang={current_lang} /> }}" class="site-header__logo shrink-0">
       <img src="{{ get_url(path='images/opl-logo.webp') | safe }}" alt="Open Practice Library" class="site-logo h-10" data-testid="site-logo">
     </a>
 
-    <nav class="site-header__nav hidden md:flex" data-testid="drawerPractices" aria-label="Main navigation">
-      <a href="{{ <localize_path path="/" /> }}" class="site-header__link"{% if here == "/" or here is starting_with(pat="/practice/") or here is starting_with(pat="/tags/") %} aria-current="page"{% endif %}>{{ i18n.nav_view_library }}</a>
-      <a href="{{ <localize_path path="/learn/" /> }}" class="site-header__link"{% if here is starting_with(pat="/learn/") %} aria-current="page"{% endif %} data-testid="SeeEverything">{{ i18n.nav_learn_more }}</a>
-      <span class="site-header__divider" aria-hidden="true"></span>
-      <a href="{{ <localize_path path="/about/" /> }}" class="site-header__link"{% if here is starting_with(pat="/about/") %} aria-current="page"{% endif %} data-testid="LearnAboutUs">{{ i18n.nav_about_us }}</a>
-      <a href="{{ <localize_path path="/blog/" /> }}" class="site-header__link"{% if here is starting_with(pat="/blog/") %} aria-current="page"{% endif %}>{{ i18n.nav_blog }}</a>
-      <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="site-header__link"{% if here is starting_with(pat="/page/contribution-guide/") %} aria-current="page"{% endif %}>{{ i18n.nav_contributing }}</a>
+    <nav class="site-header__nav hidden md:flex" data-testid="drawerPractices" aria-label="{{ i18n.nav_main }}">
+      <a href="{{ <localize_path path="/" lang={current_lang} /> }}" class="site-header__link"{% if here == "/" or here is starting_with(pat="/practice/") or here is starting_with(pat="/tags/") %} aria-current="page"{% endif %}>{{ i18n.nav_view_library }}</a>
+      {% if "/learn/" in menu %}<a href="{{ <localize_path path="/learn/" lang={current_lang} /> }}" class="site-header__link"{% if here is starting_with(pat="/learn/") %} aria-current="page"{% endif %} data-testid="SeeEverything">{{ i18n.nav_learn_more }}</a>{% endif %}
+      {% if community %}<span class="site-header__divider" aria-hidden="true"></span>{% endif %}
+      {% if "/about/" in menu %}<a href="{{ <localize_path path="/about/" lang={current_lang} /> }}" class="site-header__link"{% if here is starting_with(pat="/about/") %} aria-current="page"{% endif %} data-testid="LearnAboutUs">{{ i18n.nav_about_us }}</a>{% endif %}
+      {% if "/blog/" in menu %}<a href="{{ <localize_path path="/blog/" lang={current_lang} /> }}" class="site-header__link"{% if here is starting_with(pat="/blog/") %} aria-current="page"{% endif %}>{{ i18n.nav_blog }}</a>{% endif %}
+      {% if "/page/contribution-guide/" in menu %}<a href="{{ <localize_path path="/page/contribution-guide/" lang={current_lang} /> }}" class="site-header__link"{% if here is starting_with(pat="/page/contribution-guide/") %} aria-current="page"{% endif %}>{{ i18n.nav_contributing }}</a>{% endif %}
     </nav>
 
     <div class="site-header__actions flex items-center gap-1">
+      {% include "partials/language-switch.html" %}
       {% if config.extra.dark_mode %}{% include "partials/theme-toggle.html" %}{% endif %}
       <button
         type="button"
@@ -23,7 +30,7 @@
         data-testid="drawerActions"
         aria-expanded="false"
         aria-controls="mobile-nav"
-        aria-label="Toggle menu"
+        aria-label="{{ i18n.nav_toggle_menu }}"
       >
         <svg class="h-6 w-6 site-header__menu-icon-open" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
         <svg class="hidden h-6 w-6 site-header__menu-icon-close" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -60,15 +67,17 @@
   {% endif %}
 
   <div id="mobile-nav" class="site-header__mobile hidden md:hidden" aria-hidden="true">
-    <nav class="px-4 py-4" aria-label="Mobile navigation">
+    <nav class="px-4 py-4" aria-label="{{ i18n.nav_mobile }}">
       <p class="site-header__mobile-heading">{{ i18n.nav_practices }}</p>
-      <a href="{{ <localize_path path="/" /> }}" class="site-header__mobile-link"{% if here == "/" or here is starting_with(pat="/practice/") or here is starting_with(pat="/tags/") %} aria-current="page"{% endif %}>{{ i18n.nav_view_library }}</a>
-      <a href="{{ <localize_path path="/learn/" /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/learn/") %} aria-current="page"{% endif %}>{{ i18n.nav_learn_more }}</a>
+      <a href="{{ <localize_path path="/" lang={current_lang} /> }}" class="site-header__mobile-link"{% if here == "/" or here is starting_with(pat="/practice/") or here is starting_with(pat="/tags/") %} aria-current="page"{% endif %}>{{ i18n.nav_view_library }}</a>
+      {% if "/learn/" in menu %}<a href="{{ <localize_path path="/learn/" lang={current_lang} /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/learn/") %} aria-current="page"{% endif %}>{{ i18n.nav_learn_more }}</a>{% endif %}
+      {% if community %}
       <hr class="site-header__mobile-divider">
       <p class="site-header__mobile-heading">{{ i18n.nav_community }}</p>
-      <a href="{{ <localize_path path="/about/" /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/about/") %} aria-current="page"{% endif %}>{{ i18n.nav_about_us }}</a>
-      <a href="{{ <localize_path path="/blog/" /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/blog/") %} aria-current="page"{% endif %}>{{ i18n.nav_blog }}</a>
-      <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/page/contribution-guide/") %} aria-current="page"{% endif %}>{{ i18n.nav_contributing }}</a>
+      {% endif %}
+      {% if "/about/" in menu %}<a href="{{ <localize_path path="/about/" lang={current_lang} /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/about/") %} aria-current="page"{% endif %}>{{ i18n.nav_about_us }}</a>{% endif %}
+      {% if "/blog/" in menu %}<a href="{{ <localize_path path="/blog/" lang={current_lang} /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/blog/") %} aria-current="page"{% endif %}>{{ i18n.nav_blog }}</a>{% endif %}
+      {% if "/page/contribution-guide/" in menu %}<a href="{{ <localize_path path="/page/contribution-guide/" lang={current_lang} /> }}" class="site-header__mobile-link"{% if here is starting_with(pat="/page/contribution-guide/") %} aria-current="page"{% endif %}>{{ i18n.nav_contributing }}</a>{% endif %}
       {% if config.extra.dark_mode %}
       <div class="mt-4 flex items-center gap-2 border-t border-neutral-200 pt-4 dark:border-neutral-700 site-header__mobile-theme">
         {% include "partials/theme-toggle.html" %}

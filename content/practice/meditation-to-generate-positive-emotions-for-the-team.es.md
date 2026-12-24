@@ -7,6 +7,8 @@ updated: '2026-12-22'
 aliases:
 - /practice/meditacion/
 extra:
+  # the `updated` date of the English page this translation follows (scripts/check-translations.py)
+  translated_from: '2026-12-22'
   subtitle: Generar emociones positivas para el equipo y ayudar a desarrollar una mentalidad empática hacia los miembros del equipo.
   authors:
   - maggieperera

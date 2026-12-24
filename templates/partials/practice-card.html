@@ -30,11 +30,11 @@
   </a>
   <footer class="practice-card__footer">
     <div class="flex flex-wrap items-center gap-2">
-      <a href="{{ <tag_path tag={tag} /> }}" class="practice-card__badge practice-card__badge--{{ tag }}">{{ <fix_mobius_label tag={tag} upper={true} /> }}</a>
+      <a href="{{ <tag_path tag={tag} lang={current_lang} /> }}" class="practice-card__badge practice-card__badge--{{ tag }}">{{ <fix_mobius_label tag={tag} upper={true} lang={current_lang} /> }}</a>
       {% if practice.extra.tags %}
         {% for regular_tag in practice.extra.tags %}
           {% if regular_tag %}
-          <a href="{{ <tag_path tag={regular_tag} /> }}" class="practice-card__tag">{{ <tag_label tag={regular_tag} /> }}</a>
+          <a href="{{ <tag_path tag={regular_tag} lang={current_lang} /> }}" class="practice-card__tag">{{ <tag_label tag={regular_tag} lang={current_lang} /> }}</a>
           {% endif %}
         {% endfor %}
       {% endif %}

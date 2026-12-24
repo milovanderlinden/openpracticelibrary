@@ -15,12 +15,23 @@ function mobiusLabel(tag) {
   return document.getElementById("practice-grid")?.dataset[name] || tag;
 }
 
-function tagPath(tag) {
-  return `/tags/${encodeURIComponent(tag)}/`;
+/** The grid's data-* attributes carry the links and labels in the page's language. */
+function gridData() {
+  return document.getElementById("practice-grid")?.dataset || {};
 }
 
+function tagPath(tag) {
+  return `${gridData().tagsUrl || "/tags/"}${encodeURIComponent(tag)}/`;
+}
+
+let tagLabels;
 function tagLabel(tag) {
-  return tag.replace(/-/g, " ");
+  if (!tagLabels) {
+    tagLabels = Object.fromEntries(
+      (gridData().tagLabels || "").split(";").filter(Boolean).map((pair) => pair.split("="))
+    );
+  }
+  return tagLabels[tag.replace(/-/g, "_")] || tag.replace(/-/g, " ");
 }
 
 const MOBIUS_ICON_PATHS = {
@@ -42,10 +53,12 @@ function mobiusIconSvg(tag, className = "h-4 w-4 shrink-0") {
 
 function cardMetaHtml(practice) {
   const items = [];
-  if (practice.people) items.push(`<span>${escapeHtml(practice.people)} people</span>`);
+  if (practice.people) items.push(`<span>${escapeHtml(practice.people)} ${escapeHtml(gridData().labelPeople || "people")}</span>`);
   if (practice.time) items.push(`<span>${escapeHtml(practice.time)}</span>`);
   if (practice.difficulty) {
-    items.push(`<span class="capitalize">${escapeHtml(practice.difficulty)}</span>`);
+    const difficulty = String(practice.difficulty).toLowerCase();
+    const name = `label${difficulty.charAt(0).toUpperCase()}${difficulty.slice(1)}`;
+    items.push(`<span class="capitalize">${escapeHtml(gridData()[name] || practice.difficulty)}</span>`);
   }
   if (!items.length) return "";
   return `<p class="practice-card__meta">${items.join(" · ")}</p>`;

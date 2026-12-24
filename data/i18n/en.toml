@@ -91,3 +91,46 @@ not_found_messages = [
   "Still trying to figure out this user flow!",
   "Looks like we forgot about the \"WHAT\" here!",
 ]
+
+# Dates: the default language uses strftime; another language an ICU pattern with its locale
+date_format = "%B %-d, %Y"
+
+nav_main = "Main navigation"
+nav_mobile = "Mobile navigation"
+nav_toggle_menu = "Toggle menu"
+language_switch = "Language"
+language_switch_label = "Read this in another language"
+
+practice_details = "Practice details"
+search_people = "people"
+
+blog_published = "Published"
+blog_latest_post = "Latest post"
+blog_more_posts = "More posts"
+
+video_watch_youtube = "Watch on YouTube"
+video_watch_vimeo = "Watch on Vimeo"
+video_unavailable = "This video is no longer available on YouTube."
+
+learn_hero_title = "Move past the buzzwords to deliver real business value, quickly."
+learn_hero_text = "The Open Practice Library is an open source, community-driven library of best practices and tools."
+learn_explore = "Explore the library"
+learn_how_it_works = "How it works"
+learn_lead = "Delivering real business value can mean a lot of things to a lot of different kinds of people. And the Open Practice Library can help all of them."
+learn_model_heading = "Our process model"
+learn_model_text = "All of the practices in this library can be mapped to the {mobius_loop}: a way to keep discovering, deciding and delivering, on a strong foundation."
+learn_practices = "practices"
+
+tag_culture = "culture"
+tag_delivery = "delivery"
+tag_discovery = "discovery"
+tag_foundation = "foundation"
+tag_ideate = "ideate"
+tag_insight = "insight"
+tag_insights = "insights"
+tag_learn = "learn"
+tag_measure = "measure"
+tag_methods = "methods"
+tag_options = "options"
+tag_validate = "validate"
+tag_value = "value"

@@ -8,7 +8,7 @@
   {% set page_extra = section?.extra or page?.extra %}
   {% set selected = page_extra.selected_tag | default(value="all") %}
   {% if selected != "all" and selected | lower not in ["foundation", "discovery", "options", "delivery"] %}
-  <h2 class="mt-6 text-2xl font-semibold capitalize text-neutral-900 dark:text-neutral-100">{{ <tag_label tag={selected} /> }}</h2>
+  <h2 class="mt-6 text-2xl font-semibold capitalize text-neutral-900 dark:text-neutral-100">{{ <tag_label tag={selected} lang={current_lang} /> }}</h2>
   {% endif %}
 
   <div class="my-8">
@@ -19,7 +19,13 @@
     <div
       id="practice-grid"
       data-tag="{{ selected }}"
-      data-index-url="{{ get_url(path='search-index.json') | safe }}"
+      data-index-url="{% if current_lang == config.default_language %}{{ get_url(path='search-index.json') | safe }}{% else %}{{ get_url(path='search-index.' ~ current_lang ~ '.json') | safe }}{% endif %}"
+      data-tags-url="{% if current_lang == config.default_language %}/tags/{% else %}/{{ current_lang }}/tags/{% endif %}"
+      data-label-people="{{ i18n.search_people }}"
+      data-label-easy="{{ i18n.difficulty_easy }}"
+      data-label-moderate="{{ i18n.difficulty_moderate }}"
+      data-label-hard="{{ i18n.difficulty_hard }}"
+      data-tag-labels="{% for key, value in i18n %}{% if key is starting_with(pat='tag_') %}{{ key | replace(from='tag_', to='') }}={{ value }};{% endif %}{% endfor %}"
       data-label-foundation="{{ i18n.mobius_foundation }}"
       data-label-discovery="{{ i18n.mobius_discover }}"
       data-label-options="{{ i18n.mobius_decide }}"

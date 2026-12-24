@@ -1,5 +1,6 @@
 ---
-title: Open Practice Library
-# Only translations of single practices are in Spanish; the library itself is in English
-render: false
+title: Inicio
+template: index.html
+extra:
+  selected_tag: all
 ---

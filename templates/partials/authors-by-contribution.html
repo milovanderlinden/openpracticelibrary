@@ -55,7 +55,7 @@
     {%- set slug = parts[1] -%}
     {%- set author = load_data(path="authors/" ~ slug ~ ".json") -%}
     <li class="authors-list__item" data-name="{{ author.title | trim | lower }} {{ author.github | default(value="") | lower }}" data-practices="{{ parts[2] }}" data-posts="{{ parts[3] }}">
-      <a class="authors-list__card" href="{{ <author_path slug={slug} /> }}">
+      <a class="authors-list__card" href="{{ <author_path slug={slug} lang={current_lang} /> }}">
         <span class="authors-list__who">
           <span class="authors-list__name">{{ author.title | trim }}</span>
           {%- if author.github %}<span class="authors-list__handle">@{{ author.github }}</span>{% endif %}

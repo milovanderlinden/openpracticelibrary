@@ -1224,6 +1224,14 @@
     @apply ml-auto shrink-0 items-center md:ml-0;
   }
 
+  .site-header__languages {
+    @apply flex items-center;
+  }
+
+  .site-header__language {
+    @apply flex h-10 items-center rounded-md px-2 text-sm font-medium text-neutral-700 no-underline transition hover:bg-neutral-100 dark:text-neutral-200 dark:hover:bg-neutral-800;
+  }
+
   .site-header__theme-btn {
     @apply flex h-10 w-10 items-center justify-center rounded-md text-neutral-700 transition hover:bg-neutral-100 dark:text-neutral-200 dark:hover:bg-neutral-800;
   }

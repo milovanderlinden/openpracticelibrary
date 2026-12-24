@@ -4,37 +4,37 @@
 <section class="learn-hero" style="background-image: linear-gradient(90deg, rgba(10,30,55,0.85) 0%, rgba(10,30,55,0.6) 55%, rgba(10,30,55,0.25) 100%), url('{{ get_url(path='images/hero.webp') | safe }}');">
   <div class="content-width">
     <div class="max-w-3xl">
-      <h1 class="text-4xl font-bold leading-tight sm:text-5xl sm:leading-tight">Move past the buzzwords to deliver real business value, quickly.</h1>
-      <p class="mt-4 max-w-2xl text-lg sm:text-xl">The Open Practice Library is an open source, community-driven library of best practices and tools.</p>
+      <h1 class="text-4xl font-bold leading-tight sm:text-5xl sm:leading-tight">{{ i18n.learn_hero_title }}</h1>
+      <p class="mt-4 max-w-2xl text-lg sm:text-xl">{{ i18n.learn_hero_text }}</p>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href="{{ <localize_path path="/" /> }}" class="btn-primary bg-white text-primary">Explore the library</a>
-        <a href="#how-it-works" class="btn-primary border border-white bg-transparent text-white">How it works</a>
+        <a href="{{ <localize_path path="/" lang={current_lang} /> }}" class="btn-primary bg-white text-primary">{{ i18n.learn_explore }}</a>
+        <a href="#how-it-works" class="btn-primary border border-white bg-transparent text-white">{{ i18n.learn_how_it_works }}</a>
       </div>
     </div>
   </div>
 </section>
 
 <div class="content-width py-14">
-  <p class="learn-lead">Delivering real business value can mean a lot of things to a lot of different kinds of people. And the Open Practice Library can help all of them.</p>
+  <p class="learn-lead">{{ i18n.learn_lead }}</p>
 </div>
 
 <section id="how-it-works" class="bg-neutral-100 py-14 dark:bg-neutral-900">
   <div class="content-width">
-    <h2 class="learn-heading">Our process model</h2>
-    <p class="mt-3 max-w-3xl text-neutral-700 dark:text-neutral-300">All of the practices in this library can be mapped to the <a class="text-secondary hover:underline" href="https://mobiusloop.com/" target="_blank" rel="noopener">Mobius Loop</a>: a way to keep discovering, deciding and delivering, on a strong foundation.</p>
+    <h2 class="learn-heading">{{ i18n.learn_model_heading }}</h2>
+    <p class="mt-3 max-w-3xl text-neutral-700 dark:text-neutral-300">{{ i18n.learn_model_text | replace(from="{mobius_loop}", to='<a class="text-secondary hover:underline" href="https://mobiusloop.com/" target="_blank" rel="noopener">Mobius Loop</a>') | safe }}</p>
     <div class="learn-stages">
       {%- for tag in ["foundation", "discovery", "options", "delivery"] %}
       {%- set stage_page = get_page(path="mobius/" ~ tag ~ ".md", metadata_only=false, lang=lang, force=true) -%}
       {%- set_global n = 0 -%}
       {%- for p in practice_section.pages %}{% if p.extra.mobiusTag == tag %}{% set_global n = n + 1 %}{% endif %}{% endfor %}
-      <a class="learn-stage" href="{{ <tag_path tag={tag} /> }}">
+      <a class="learn-stage" href="{{ <tag_path tag={tag} lang={current_lang} /> }}">
         <div class="learn-stage__band {{ <mobius_gradient tag={tag} /> }}">
           {% set selected = tag %}{% include "partials/mobius-icon.html" %}
         </div>
         <div class="learn-stage__body">
           <h3 class="learn-stage__title">{{ stage_page.title }}</h3>
           <p class="learn-stage__text">{{ stage_page.content | split(pat="</h1>") | last | striptags | trim }}</p>
-          <p class="learn-stage__more">{{ n }} practices →</p>
+          <p class="learn-stage__more">{{ n }} {{ i18n.learn_practices }} →</p>
         </div>
       </a>
       {%- endfor %}
@@ -49,8 +49,8 @@
 <div class="bg-primary px-8 py-10 text-center text-white sm:px-12 lg:px-16">
   <h2 class="text-2xl font-bold">{{ i18n.about_cta_heading }}</h2>
   <div class="mt-5 flex flex-wrap justify-center gap-3">
-    <a href="{{ <localize_path path="/" /> }}" class="btn-primary bg-white text-primary">{{ i18n.nav_view_library }}</a>
-    <a href="{{ <localize_path path="/page/contribution-guide/" /> }}" class="btn-primary border border-white bg-transparent text-white">{{ i18n.nav_contributing }}</a>
+    <a href="{{ <localize_path path="/" lang={current_lang} /> }}" class="btn-primary bg-white text-primary">{{ i18n.nav_view_library }}</a>
+    <a href="{{ <localize_path path="/page/contribution-guide/" lang={current_lang} /> }}" class="btn-primary border border-white bg-transparent text-white">{{ i18n.nav_contributing }}</a>
   </div>
 </div>
 {% endblock content %}

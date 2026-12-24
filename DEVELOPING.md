@@ -83,12 +83,14 @@ Mobius loop descriptions and license text live in `content/mobius/`. UI strings 
 
 ### Translations
 
-The library is in English. A practice can have translations:
+The site is in English and Spanish (`es`). Each language has its own home page, library, tag pages and search index. A page that is not translated is left out of that language: it is not listed or built under `/es/`, and the header menu hides it. Links to it in the content go to the English page.
 
-1. Save the translation next to the practice as `<slug>.<lang>.md`, for example `content/practice/meditation-to-generate-positive-emotions-for-the-team.es.md`. Keep the same slug, so Zola links the two as `page.translations`, and set `lang:` in the front matter.
-2. The translation is served at `/<lang>/practice/<slug>/`. Both pages get a language switch in the hero and `hreflang` links. Only the English page is listed in the library and the search index.
-3. For a new language, add it to `config.toml` (`[languages.<lang>]` and `extra.language_names`), add `content/_index.<lang>.md` and `content/practice/_index.<lang>.md` (both `render: false`, as for Spanish), and add `data/i18n/<lang>.toml` with the same keys as `en.toml`.
-4. If the translation used to be a practice of its own, keep its old address working with `aliases:` in the front matter.
+1. **Translate a page** by saving it next to the English one as `<slug>.<lang>.md`, for example `content/practice/event-storming.es.md`. Keep the same slug, so Zola links the two as `page.translations`, and set `lang:` in the front matter. It is served at `/<lang>/practice/<slug>/`, and it shows up in that language's library and search.
+2. **Record the source** in `extra.translated_from`: the `updated` date of the English page you translated. `scripts/check-translations.py` (run by `scripts/build.sh`) lists translations whose English page was updated later, and translations without the date. It only reports; `--strict` makes it fail.
+3. **Interface text** is in `data/i18n/<lang>.toml`, with the same keys as `en.toml`: navigation, labels, tag names (`tag_<slug>`), video links, dates (`date_format`) and the Learn page.
+4. **Links in templates** go through the `localize_path`, `tag_path` and `author_path` components with `lang={current_lang}`. They give `/<lang>/...` when that page exists in the language, from `data/i18n/available.toml`, which `scripts/generate-search-index.py` writes at build time. The header has a language switch: it goes to the translation of the page, or to the home page of the other language.
+5. **For a new language**, add it to `config.toml` (`[languages.<lang>]` and `extra.language_names`), to the path list in `scripts/rebase-paths.py`, and add `data/i18n/<lang>.toml`. Then add `content/_index.<lang>.md`, `content/practice/_index.<lang>.md` (`render: false`), the tag pages (`content/tags/<tag>/_index.<lang>.md`) and the Mobius Loop texts (`content/mobius/*.<lang>.md`).
+6. If the translation used to be a practice of its own, keep its old address working with `aliases:` in the front matter.
 
 ### Site structure
 

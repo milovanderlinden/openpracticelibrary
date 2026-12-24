@@ -7,6 +7,8 @@ updated: '2026-12-22'
 aliases:
 - /practice/event-storming-tormenta-de-eventos/
 extra:
+  # the `updated` date of the English page this translation follows (scripts/check-translations.py)
+  translated_from: '2026-12-22'
   subtitle: Un método rápido e interactivo de descubrir los procesos de negocio.
   authors:
   - maggieperera

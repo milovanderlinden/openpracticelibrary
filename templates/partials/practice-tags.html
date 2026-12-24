@@ -2,13 +2,13 @@
 {% set on_dark = tag_on_dark | default(value=false) %}
 
 <div class="mt-4 flex flex-wrap items-center gap-2">
-  <a href="{{ <tag_path tag={mobius_tag} /> }}" class="{{ <mobius_btn_class tag={mobius_tag} selected={true} /> }}{% if on_dark %} practice-tag-mobius--on-dark{% endif %}" data-testid="{{ <fix_mobius_label tag={mobius_tag} /> }}-button">
-    {{ <mobius_icon tag={mobius_tag} class="h-4 w-4 shrink-0" /> }} {{ <fix_mobius_label tag={mobius_tag} upper={true} /> }}
+  <a href="{{ <tag_path tag={mobius_tag} lang={current_lang} /> }}" class="{{ <mobius_btn_class tag={mobius_tag} selected={true} /> }}{% if on_dark %} practice-tag-mobius--on-dark{% endif %}" data-testid="{{ <fix_mobius_label tag={mobius_tag} /> }}-button">
+    {{ <mobius_icon tag={mobius_tag} class="h-4 w-4 shrink-0" /> }} {{ <fix_mobius_label tag={mobius_tag} upper={true} lang={current_lang} /> }}
   </a>
   {% if page.extra.tags %}
     {% for regular_tag in page.extra.tags %}
       {% if regular_tag %}
-      <a href="{{ <tag_path tag={regular_tag} /> }}" class="{% if on_dark %}practice-tag--on-dark{% else %}practice-tag--light{% endif %}">{{ <tag_label tag={regular_tag} /> }}</a>
+      <a href="{{ <tag_path tag={regular_tag} lang={current_lang} /> }}" class="{% if on_dark %}practice-tag--on-dark{% else %}practice-tag--light{% endif %}">{{ <tag_label tag={regular_tag} lang={current_lang} /> }}</a>
       {% endif %}
     {% endfor %}
   {% endif %}
@@ -20,7 +20,7 @@
     {% if area_info %}
     {% for area_tag in area_info.tags %}
       {% if not area_tag in own_tags %}
-      <a href="{{ <tag_path tag={area_tag} /> }}" class="{% if on_dark %}practice-tag--on-dark{% else %}practice-tag--light{% endif %}">{{ <tag_label tag={area_tag} /> }}</a>
+      <a href="{{ <tag_path tag={area_tag} lang={current_lang} /> }}" class="{% if on_dark %}practice-tag--on-dark{% else %}practice-tag--light{% endif %}">{{ <tag_label tag={area_tag} lang={current_lang} /> }}</a>
       {% endif %}
     {% endfor %}
     {% endif %}

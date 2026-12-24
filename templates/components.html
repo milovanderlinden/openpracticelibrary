@@ -1,19 +1,37 @@
 {#- Tera components, available in every template and in markdown content without importing. -#}
+{#- Components cannot read the site config: "en" below is config.toml's default_language. -#}
 
-{% component localize_path(path) %}{{ path | safe }}{% endcomponent localize_path %}
+{#- A path in the reader's language: /es/... when that page exists in Spanish (i18n/available.toml, made by
+    scripts/generate-search-index.py), otherwise the page in the default language. -#}
+{% component localize_path(path, lang="en") %}
+{%- if lang != "en" -%}
+{%- set available = load_data(path="i18n/available.toml") -%}
+{%- if available[lang] and path in available[lang] -%}/{{ lang }}{{ path | safe }}{%- else -%}{{ path | safe }}{%- endif -%}
+{%- else -%}{{ path | safe }}{%- endif -%}
+{% endcomponent localize_path %}
 
-{% component tag_path(tag) %}{{ <localize_path path={"/tags/" ~ tag ~ "/"} /> }}{% endcomponent tag_path %}
+{% component tag_path(tag, lang="en") %}{{ <localize_path path={"/tags/" ~ tag ~ "/"} lang={lang} /> }}{% endcomponent tag_path %}
 
-{% component author_path(slug) %}{{ <localize_path path={"/authors/" ~ slug ~ "/"} /> }}{% endcomponent author_path %}
+{% component author_path(slug, lang="en") %}{{ <localize_path path={"/authors/" ~ slug ~ "/"} lang={lang} /> }}{% endcomponent author_path %}
 
 {% component contributor(slug, date, lang="en") %}
 {%- set author = load_data(path="authors/" ~ slug ~ ".json") -%}
-<li><a class="practice-contributors__name" href="{{ <author_path slug={slug} /> }}">{{ author.title }}</a>{% if date %} {{ <contributor_date date={date} lang={lang} /> }}{% endif %}</li>
+<li><a class="practice-contributors__name" href="{{ <author_path slug={slug} lang={lang} /> }}">{{ author.title }}</a>{% if date %} {{ <contributor_date date={date} lang={lang} /> }}{% endif %}</li>
 {% endcomponent contributor %}
 
-{% component contributor_date(date, lang="en") %}<time class="practice-contributors__date" datetime="{{ date | date(format="%Y-%m-%d") }}">{% if lang == "es" %}{{ date | date(format="d 'de' MMMM 'de' y", locale="es") }}{% else %}{{ date | date(format="%B %d, %Y") }}{% endif %}</time>{% endcomponent contributor_date %}
+{#- A date as text in the reader's language: i18n date_format, with the language's locale outside the default. -#}
+{% component date_text(date, lang="en") %}
+{%- set strings = load_data(path="i18n/" ~ lang ~ ".toml") -%}
+{%- if lang == "en" -%}{{ date | date(format=strings.date_format) }}{%- else -%}{{ date | date(format=strings.date_format, locale=lang) }}{%- endif -%}
+{% endcomponent date_text %}
 
-{% component tag_label(tag) %}{{ tag | replace(from="-", to=" ") }}{% endcomponent tag_label %}
+{% component contributor_date(date, lang="en") %}<time class="practice-contributors__date" datetime="{{ date | date(format="%Y-%m-%d") }}">{{ <date_text date={date} lang={lang} /> }}</time>{% endcomponent contributor_date %}
+
+{#- The name of a tag: tag_<slug> from i18n/<lang>.toml, or else the slug with spaces. -#}
+{% component tag_label(tag, lang="en") %}
+{%- set strings = load_data(path="i18n/" ~ lang ~ ".toml") -%}
+{{ strings["tag_" ~ (tag | replace(from="-", to="_"))] | default(value=tag | replace(from="-", to=" ")) }}
+{%- endcomponent tag_label %}
 
 {% component mobius_gradient(tag) %}
 {%- if tag == "foundation" -%}bg-hero-gradient-1
@@ -36,11 +54,17 @@
 {%- endif -%}
 {% endcomponent mobius_btn_class %}
 
-{% component fix_mobius_label(tag, upper=false) %}
+{#- The label of a Mobius tag ("discover" for discovery); in another language than the default the
+    translation from i18n/<lang>.toml (mobius_discover). Without lang it stays English, as for data-testid. -#}
+{% component fix_mobius_label(tag, upper=false, lang="en") %}
 {%- if tag == "discovery" -%}{%- set label = "discover" -%}
 {%- elif tag == "options" -%}{%- set label = "decide" -%}
 {%- elif tag == "delivery" -%}{%- set label = "deliver" -%}
 {%- else -%}{%- set label = tag -%}
+{%- endif -%}
+{%- if lang != "en" -%}
+{%- set strings = load_data(path="i18n/" ~ lang ~ ".toml") -%}
+{%- set label = strings["mobius_" ~ label] | default(value=label) -%}
 {%- endif -%}
 {{ label | upper if upper else label }}
 {%- endcomponent fix_mobius_label %}
@@ -65,7 +89,8 @@
 {#- A video from the local copy in /videos, or else a card that says what the video is.
     Details come from data/videos.json, see scripts/update-videos.py.
     No line breaks in the output, so a video directly under a list item stays inside that item. -#}
-{% component youtube(id, title="", list="") -%}
+{% component youtube(id, title="", list="", lang="en") -%}
+{%- set strings = load_data(path="i18n/" ~ lang ~ ".toml") -%}
 {%- set videos = load_data(path="data/videos.json") -%}
 {%- set video = videos[id] | default(value=false) -%}
 {%- set available = true -%}
@@ -84,17 +109,18 @@
 <div class="video-card"{% if local %} hidden{% endif %}><svg class="video-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9v6l5-3z"/></svg><div class="video-card__body"><span class="video-card__title">{{ name }}</span>
 {%- if available -%}
 {%- if video -%}<span class="video-card__meta">{{ video.channel }}{% if video.duration %} · {{ video.duration }}{% endif %}</span>{%- endif -%}
-<a href="https://www.youtube.com/watch?v={{ id }}{% if list %}&amp;list={{ list }}{% endif %}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+<a href="https://www.youtube.com/watch?v={{ id }}{% if list %}&amp;list={{ list }}{% endif %}" target="_blank" rel="noopener noreferrer">{{ strings.video_watch_youtube }}</a>
 {%- else -%}
-<span class="video-card__meta">This video is no longer available on YouTube.</span>
+<span class="video-card__meta">{{ strings.video_unavailable }}</span>
 {%- endif -%}
 </div></div>
 {%- endcomponent youtube %}
 
 {#- A card for a video on Vimeo, in the same style as the youtube component. -#}
-{% component vimeo(id, title="") -%}
+{% component vimeo(id, title="", lang="en") -%}
+{%- set strings = load_data(path="i18n/" ~ lang ~ ".toml") -%}
 <div class="video-card"><svg class="video-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M10 9v6l5-3z"/></svg><div class="video-card__body"><span class="video-card__title">{{ title | default(value="Video") }}</span>
-<a href="https://vimeo.com/{{ id }}" target="_blank" rel="noopener noreferrer">Watch on Vimeo</a>
+<a href="https://vimeo.com/{{ id }}" target="_blank" rel="noopener noreferrer">{{ strings.video_watch_vimeo }}</a>
 </div></div>
 {%- endcomponent vimeo %}
 

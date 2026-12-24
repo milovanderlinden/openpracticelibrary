@@ -1223,7 +1223,7 @@
     },
     {
       "title": "GitOps",
-      "subtitle": "If it\u2019s not in Git, it\u2019s not real.",
+      "subtitle": "If it’s not in Git, it’s not real.",
       "slug": "gitops",
       "path": "/practice/gitops/",
       "mobiusTag": "foundation",
@@ -1492,7 +1492,7 @@
       "difficulty": "moderate"
     },
     {
-      "title": "Is \u2013 Is not \u2013 Does \u2013 Does not",
+      "title": "Is – Is not – Does – Does not",
       "subtitle": "Provide a structured approach for clearly understanding and defining a problem, object, concept, or situation.",
       "slug": "is-is-not-does-does-not",
       "path": "/practice/is-is-not-does-does-not/",
@@ -1541,6 +1541,7 @@
       ],
       "icon": "/images/kanban-picture-illustration.webp",
       "people": "3+",
+      "time": "15 minutes",
       "difficulty": "easy"
     },
     {
@@ -2502,7 +2503,7 @@
       "difficulty": "easy"
     },
     {
-      "title": "Raison d'\u00eatre",
+      "title": "Raison d'être",
       "subtitle": "Defining the team's reason for being",
       "slug": "raison-detre",
       "path": "/practice/raison-detre/",
@@ -3263,7 +3264,7 @@
       ],
       "icon": "/images/team-skill-growth-matrix-illustration.webp",
       "people": "3+",
-      "time": "30\u201345 minutes to start, then 15\u201320 minutes per check-in",
+      "time": "30–45 minutes to start, then 15–20 minutes per check-in",
       "difficulty": "easy"
     },
     {
@@ -3433,7 +3434,7 @@
         "measure"
       ],
       "icon": "/images/the-queue-between-teams-illustration.webp",
-      "people": "3\u20136",
+      "people": "3–6",
       "time": "30 minutes",
       "difficulty": "easy"
     },

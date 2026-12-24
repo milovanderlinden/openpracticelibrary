@@ -36,7 +36,7 @@
       {% if page.extra.subtitle %}
       <p class="mt-2 text-xl">{{ page.extra.subtitle }}</p>
       {% endif %}
-      {% if page.date %}<p class="mt-4 text-sm opacity-80">Published {{ page.date | date(format="%B %d, %Y") }}</p>{% endif %}
+      {% if page.date %}<p class="mt-4 text-sm opacity-80">{{ i18n.blog_published }} {{ <date_text date={page.date} lang={current_lang} /> }}</p>{% endif %}
     </div>
   </div>
 </section>
@@ -47,7 +47,7 @@
     {% if page.extra.subtitle %}
     <p class="mt-2 text-xl">{{ page.extra.subtitle }}</p>
     {% endif %}
-    {% if page.date %}<p class="mt-4 text-sm opacity-80">Published {{ page.date | date(format="%B %d, %Y") }}</p>{% endif %}
+    {% if page.date %}<p class="mt-4 text-sm opacity-80">{{ i18n.blog_published }} {{ <date_text date={page.date} lang={current_lang} /> }}</p>{% endif %}
   </div>
 </section>
 {%- endif -%}

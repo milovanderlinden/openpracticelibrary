@@ -12,6 +12,8 @@ if python3 -c "import yaml" 2>/dev/null; then
 else
   uv run python scripts/generate-search-index.py
 fi
+# Lists translations that are older than their English page; it only reports.
+python3 scripts/check-translations.py || true
 rm -rf authors i18n practice_areas.toml
 cp -r data/authors authors
 cp -r data/i18n i18n
