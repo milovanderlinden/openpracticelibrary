@@ -77,7 +77,7 @@ Werk de eerste plak uit
 {% </stages> %}
 
 {% <steps> %}
-1. **Bouw de ruggengraat.** Breng de reis van de gebruiker in kaart als een rij activiteiten, van links naar rechts, op brede plakbriefjes. Een [Event Storming](/practice/event-storming/)-sessie (Engels) of een impact map is een goede bron.
+1. **Bouw de ruggengraat.** Breng de reis van de gebruiker in kaart als een rij activiteiten, van links naar rechts, op brede plakbriefjes. Een [Event Storming](/nl/practice/event-storming/)-sessie of een impact map is een goede bron.
 2. **Voeg de stories toe.** Zet onder elke activiteit de stories of features die haar ondersteunen, op kleine plakbriefjes. Stapel ze verticaal, met de belangrijkste bovenaan.
 3. **Snijd de waarde.** Trek horizontale lijnen over de map om ongeveer drie releases te vormen. Schuif stories omhoog of omlaag tot elke plak op zichzelf waarde levert, over de hele reis. Stories onder de laatste lijn vallen voorlopig buiten de scope.
 4. **Bepaal de omvang van de plakken.** Ga met het team na of elke plak in haar planningsperiode past, en stel bij.
@@ -98,12 +98,12 @@ Reken op ongeveer 4 uur, pauzes niet meegerekend. Verdeel het over sessies van o
 
 ## Links die we aanraden
 
-Met deze links duik je dieper in het toepassen van User Story Mapping & Value Slicing met je team, klanten of belanghebbenden. De links naar andere sites zijn in het Engels.
+Met deze links duik je dieper in het toepassen van User Story Mapping & Value Slicing met je team, klanten of belanghebbenden.
 
-- [The new user story backlog is a map](http://jpattonassociates.com/the-new-backlog/) van Jeff Patton
-- [User story mapping materials](http://jpattonassociates.com/user-story-mapping/) van Jeff Patton
-- [PI Planning](http://www.scaledagileframework.com/pi-planning/) in SAFe
-- [Site mapping](https://web.archive.org/web/20231029110251/https://methods.18f.gov/decide/site-mapping/) van 18F (gearchiveerde kopie)
-- [How to apply a design thinking process from scratch](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812), over het Double Diamond-model
+- [The new user story backlog is a map](http://jpattonassociates.com/the-new-backlog/) {{ <en /> }} van Jeff Patton
+- [User story mapping materials](http://jpattonassociates.com/user-story-mapping/) {{ <en /> }} van Jeff Patton
+- [PI Planning](http://www.scaledagileframework.com/pi-planning/) {{ <en /> }} in SAFe
+- [Site mapping](https://web.archive.org/web/20231029110251/https://methods.18f.gov/decide/site-mapping/) {{ <en /> }} van 18F (gearchiveerde kopie)
+- [How to apply a design thinking process from scratch](https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812) {{ <en /> }}, over het Double Diamond-model
 - [Backlog Refinement](/nl/practice/backlog-refinement/) in de Open Practice Library
 - [Tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for-remote-sessions/) op de blog van de Open Practice Library

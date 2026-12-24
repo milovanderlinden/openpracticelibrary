@@ -96,8 +96,8 @@ Leer en herhaal.
 
 ## Links die we aanraden
 
-Met deze links duik je dieper in het toepassen van de Minimum Viable Product (MVP) met je team, klanten of belanghebbenden. De eerste twee zijn in het Engels.
+Met deze links duik je dieper in het toepassen van de Minimum Viable Product (MVP) met je team, klanten of belanghebbenden.
 
-- [Making sense of MVP](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp) van Henrik Kniberg
-- [What is a minimum viable product?](https://www.productplan.com/glossary/minimum-viable-product/) op ProductPlan
-- [User Story Mapping](/nl/practice/user-story-mapping/) en [Impact Mapping](/practice/impact-mapping/) (Engels) in de Open Practice Library
+- [Making sense of MVP](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp) {{ <en /> }} van Henrik Kniberg
+- [What is a minimum viable product?](https://www.productplan.com/glossary/minimum-viable-product/) {{ <en /> }} op ProductPlan
+- [User Story Mapping](/nl/practice/user-story-mapping/) en [Impact Mapping](/nl/practice/impact-mapping/) in de Open Practice Library

@@ -47,7 +47,7 @@ Je kunt de workshop houden met alleen een facilitator en een UX-ontwerper, maar 
 
 ## Waarom?
 
-- **Van proces naar schermen.** Het maakt van een bedrijfsproces op hoofdlijnen, zoals een [event storm](/practice/event-storming/) (Engels), iets concreets waar ontwikkelaars mee aan de slag kunnen.
+- **Van proces naar schermen.** Het maakt van een bedrijfsproces op hoofdlijnen, zoals een [event storm](/nl/practice/event-storming/), iets concreets waar ontwikkelaars mee aan de slag kunnen.
 - **Nieuwe ideeën en gedeeld begrip.** Het levert ideeën op en bouwt gedeeld begrip op, vooral als het hele team meedoet.
 - **Een snelle start.** Het maakt net genoeg ontwerp om het team te laten beginnen.
 - **Zelfvertrouwen.** Een snelle activiteit die voldoening geeft, bouwt zelfvertrouwen en ervaring op bij teamleden die nieuw zijn in het ontwerpen van gebruikerservaringen.
@@ -95,7 +95,7 @@ Kies het beste
 
 ### Alternatief: stemmen met stickers
 
-In plaats van de ontwerpen samen te voegen in de stappen 6 tot en met 8, kun je het team met [dot voting](/practice/dot-voting/) (Engels) laten stemmen op onderdelen van elk ontwerp. Een UX-ontwerper kan de schetsen daarna gebruiken als inspiratie voor gedetailleerdere wireframes.
+In plaats van de ontwerpen samen te voegen in de stappen 6 tot en met 8, kun je het team met [dot voting](/nl/practice/dot-voting/) laten stemmen op onderdelen van elk ontwerp. Een UX-ontwerper kan de schetsen daarna gebruiken als inspiratie voor gedetailleerdere wireframes.
 
 ## Media
 
@@ -103,13 +103,13 @@ In plaats van de ontwerpen samen te voegen in de stappen 6 tot en met 8, kun je 
 
 ## Links die we aanraden
 
-Met deze links duik je dieper in het toepassen van de UI Design Workshop met je team, klanten of belanghebbenden. Ze zijn in het Engels.
+Met deze links duik je dieper in het toepassen van de UI Design Workshop met je team, klanten of belanghebbenden.
 
-- [Wireflows: A UX Deliverable for Workflows and Apps](https://www.nngroup.com/articles/wireflows/) van Nielsen Norman Group
-- [3 rapid prototyping exercises to improve your UX skills](https://uxdesign.cc/3-rapid-prototyping-exercises-to-improve-your-skills-in-ux-design-f2c8b2d690b3)
-- [Agile UX Sketching](https://gamestorming.com/1269/) op Gamestorming
-- [Schetsen uit de design sprint voor GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software/-/issues/451)
-- [Sprint week: Tuesday](https://web.archive.org/web/20230910213355/https://library.gv.com/sprint-week-tuesday-d22b30f905c3) van GV, de schetsdag van een design sprint (gearchiveerde kopie)
-- [Event Storming](/practice/event-storming/) in de Open Practice Library
-- [Crazy 8s](/practice/crazy-8s/) in de Open Practice Library
-- [Design Sprint](/practice/design-sprint/) in de Open Practice Library
+- [Wireflows: A UX Deliverable for Workflows and Apps](https://www.nngroup.com/articles/wireflows/) {{ <en /> }} van Nielsen Norman Group
+- [3 rapid prototyping exercises to improve your UX skills](https://uxdesign.cc/3-rapid-prototyping-exercises-to-improve-your-skills-in-ux-design-f2c8b2d690b3) {{ <en /> }}
+- [Agile UX Sketching](https://gamestorming.com/1269/) {{ <en /> }} op Gamestorming
+- [Schetsen uit de design sprint voor GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software/-/issues/451) {{ <en /> }}
+- [Sprint week: Tuesday](https://web.archive.org/web/20230910213355/https://library.gv.com/sprint-week-tuesday-d22b30f905c3) {{ <en /> }} van GV, de schetsdag van een design sprint (gearchiveerde kopie)
+- [Event Storming](/nl/practice/event-storming/) in de Open Practice Library
+- [Crazy 8s](/nl/practice/crazy-8s/) in de Open Practice Library
+- [Design Sprint](/nl/practice/design-sprint/) in de Open Practice Library

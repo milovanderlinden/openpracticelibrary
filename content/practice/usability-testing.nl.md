@@ -90,13 +90,13 @@ Vind de patronen
 
 ## Links die we aanraden
 
-Met deze links duik je dieper in het toepassen van Usability Testing met je team, klanten of belanghebbenden. De links naar andere sites zijn in het Engels.
+Met deze links duik je dieper in het toepassen van Usability Testing met je team, klanten of belanghebbenden.
 
-- [User Testing: Why and How](https://www.nngroup.com/videos/user-testing-jakob-nielsen/) van Jakob Nielsen
-- [Het usability-testscript van Steve Krug](https://web.archive.org/web/20200802013724/http://sensible.com/downloads-rsme.html) (gearchiveerde kopie)
-- [Rocket Surgery Made Easy](https://web.archive.org/web/20201018173218/https://www.sensible.com/rsme.html) van Steve Krug (gearchiveerde kopie)
-- [The art of guerrilla usability testing](https://www.uxbooth.com/articles/the-art-of-guerrilla-usability-testing/) op UX Booth
-- [UX Prototypes: Low Fidelity vs. High Fidelity](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/) van Nielsen Norman Group
-- [Usability Testing](http://opendesignkit.org/methods/usability-testing/) in de Open Design Kit
-- [Objectified: het verhaal van het ontwerp van een keukengereedschap](https://vimeo.com/106963722)
+- [User Testing: Why and How](https://www.nngroup.com/videos/user-testing-jakob-nielsen/) {{ <en /> }} van Jakob Nielsen
+- [Het usability-testscript van Steve Krug](https://web.archive.org/web/20200802013724/http://sensible.com/downloads-rsme.html) {{ <en /> }} (gearchiveerde kopie)
+- [Rocket Surgery Made Easy](https://web.archive.org/web/20201018173218/https://www.sensible.com/rsme.html) {{ <en /> }} van Steve Krug (gearchiveerde kopie)
+- [The art of guerrilla usability testing](https://www.uxbooth.com/articles/the-art-of-guerrilla-usability-testing/) {{ <en /> }} op UX Booth
+- [UX Prototypes: Low Fidelity vs. High Fidelity](https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/) {{ <en /> }} van Nielsen Norman Group
+- [Usability Testing](http://opendesignkit.org/methods/usability-testing/) {{ <en /> }} in de Open Design Kit
+- [Objectified: het verhaal van het ontwerp van een keukengereedschap](https://vimeo.com/106963722) {{ <en /> }}
 - [UI Design Workshop](/nl/practice/ui-design-workshop/) in de Open Practice Library

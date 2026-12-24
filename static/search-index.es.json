@@ -1,6 +1,18 @@
 {
   "practices": [
     {
+      "title": "Refinamiento del backlog",
+      "subtitle": "Entender, priorizar y aclarar los elementos del backlog para asegurar que estén listos para trabajar en ellos.",
+      "slug": "backlog-refinement",
+      "path": "/es/practice/backlog-refinement/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/backlog-refinement-illustration.webp",
+      "people": "2+",
+      "time": "30 minutos",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Tormenta de eventos",
       "subtitle": "Un método rápido e interactivo de descubrir los procesos de negocio.",
       "slug": "event-storming",
@@ -15,6 +27,19 @@
       "difficulty": "hard"
     },
     {
+      "title": "Cinco porqués (5 Whys)",
+      "subtitle": "Ir más allá de los síntomas de un problema hasta la causa raíz",
+      "slug": "five-whys-5-whys",
+      "path": "/es/practice/five-whys-5-whys/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/five-whys-5-whys-illustration.webp",
+      "people": "1+",
+      "difficulty": "easy"
+    },
+    {
       "title": "Meditación",
       "subtitle": "Generar emociones positivas para el equipo y ayudar a desarrollar una mentalidad empática hacia los miembros del equipo.",
       "slug": "meditation-to-generate-positive-emotions-for-the-team",
@@ -26,6 +51,52 @@
       "icon": "/images/meditation-illustration.webp",
       "people": "2+",
       "time": "10-15 minutos",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Retro Plus, Minus, Interesting (PMI +-?)",
+      "subtitle": "Una retrospectiva rápida de equipo, o una forma de evaluar ideas",
+      "slug": "pmi",
+      "path": "/es/practice/pmi/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn",
+        "insight"
+      ],
+      "icon": "/images/pmi-retro-illustration.webp",
+      "people": "1+",
+      "time": "15 a 30 minutos",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Retrospectiva en tiempo real",
+      "subtitle": "Obtener comentarios más rápido y mejorar la experiencia general de tu evento.",
+      "slug": "realtime-retrospective",
+      "path": "/es/practice/realtime-retrospective/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "learn"
+      ],
+      "icon": "/images/realtime-retrospective-illustration.webp",
+      "people": "2+",
+      "time": "Unos 10 minutos para montar y recoger; la pared se queda de 1 a 5 días",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Retrospectivas",
+      "subtitle": "Reflexionar sobre la forma de trabajar, revisarla y adaptarla para que el equipo mejore de forma continua",
+      "slug": "retrospectives",
+      "path": "/es/practice/retrospectives/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn",
+        "culture",
+        "delivery"
+      ],
+      "icon": "/images/retrospectives-illustration.webp",
+      "people": "2+",
+      "time": "30 a 60 minutos para un sprint de una semana",
       "difficulty": "easy"
     }
   ]

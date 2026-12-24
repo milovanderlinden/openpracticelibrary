@@ -85,7 +85,7 @@ Cuelga una leyenda junto a la pared, como estos carteles hechos a mano, para que
 - **Es iterativo.** Los facilitadores pueden agregar detalle sesión por sesión sin agotar a los participantes, escoger quién participa en cada sesión y dar descansos. Una tormenta de eventos cansa.
 - **Hace las preguntas importantes temprano.** Las preguntas sobre la experiencia del usuario surgen al inicio de la ideación, no durante la construcción.
 - **Muestra el panorama general.** Los detalles de implementación se ponen en el contexto del proceso de negocio.
-- **Es una forma eficaz de empezar con [Domain Driven Design](/blog/domain-driven-design/).** Los agregados y los límites que encuentras son un buen punto de partida para el diseño del sistema.
+- **Es una forma eficaz de empezar con [Domain Driven Design](/es/blog/domain-driven-design/).** Los agregados y los límites que encuentras son un buen punto de partida para el diseño del sistema.
 
 ## En la práctica
 
@@ -152,6 +152,6 @@ Una tormenta de eventos terminada puede cubrir una pared entera. Los eventos nar
 
 ## Enlaces que nos encantan
 
-- [Alberto Brandolini: Introducing Event Storming](http://ziobrando.blogspot.com/2013/11/introducing-event-storming.html) (en inglés)
-- [EventStorming.com](https://www.eventstorming.com/) (en inglés)
-- [Martin Fowler: DDD Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) (en inglés)
+- [Alberto Brandolini: Introducing Event Storming](http://ziobrando.blogspot.com/2013/11/introducing-event-storming.html) {{ <en /> }}
+- [EventStorming.com](https://www.eventstorming.com/) {{ <en /> }}
+- [Martin Fowler: DDD Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) {{ <en /> }}

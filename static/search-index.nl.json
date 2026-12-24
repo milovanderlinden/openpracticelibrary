@@ -1,6 +1,35 @@
 {
   "practices": [
     {
+      "title": "$100 Prioritisation",
+      "subtitle": "Om groepen te helpen wat dan ook te prioriteren",
+      "slug": "100-prioritisation",
+      "path": "/nl/practice/100-prioritisation/",
+      "mobiusTag": "options",
+      "tags": [
+        "methods",
+        "insight"
+      ],
+      "icon": "/images/100.webp",
+      "people": "4+",
+      "time": "30-60",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Backcasting / Pre-mortem (Premortem)",
+      "subtitle": "Een premortem houden voor een project of product",
+      "slug": "backcasting-pre-mortem-premortem",
+      "path": "/nl/practice/backcasting-pre-mortem-premortem/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/premortem-illustration.webp",
+      "people": "3+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
       "title": "Backlog Refinement",
       "subtitle": "Begrijp, prioriteer en verduidelijk de items in de backlog, zodat ze klaar zijn om aan te werken.",
       "slug": "backlog-refinement",
@@ -10,6 +39,218 @@
       "icon": "/images/backlog-refinement-illustration.webp",
       "people": "2+",
       "time": "30 minuten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Behavior-Driven Development",
+      "subtitle": "Een gedeeld begrip van eisen creëren in productteams",
+      "slug": "behavior-driven-development",
+      "path": "/nl/practice/behavior-driven-development/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/behavior-driven-development-illustration.webp",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Confidence Voting",
+      "subtitle": "Bereik consensus over hoeveel het team het eens of oneens is met de huidige activiteit, gebeurtenis of vragen",
+      "slug": "confidence-voting",
+      "path": "/nl/practice/confidence-voting/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/confidence-voting-illustration.webp",
+      "people": "2+",
+      "time": "1 minuut",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Crazy 8s",
+      "subtitle": "Een snelle schetsoefening om ideeën voor oplossingen te bedenken",
+      "slug": "crazy-8s",
+      "path": "/nl/practice/crazy-8s/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/crazy-8s-illustration.webp",
+      "people": "3+",
+      "time": "30 min",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Definition of Done",
+      "subtitle": "Gedeelde kennis en begrip van wat het betekent dat een werkitem af is voor een team",
+      "slug": "definition-of-done",
+      "path": "/nl/practice/definition-of-done/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/definition-of-done-illustration.webp",
+      "people": "2+",
+      "time": "15 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Definition of Ready",
+      "subtitle": "Gedeelde kennis over wat het betekent dat een werkitem klaar is om aan te beginnen",
+      "slug": "definition-of-ready",
+      "path": "/nl/practice/definition-of-ready/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/definition-of-ready-illustration.webp",
+      "people": "2+",
+      "time": "15 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Design of Experiments",
+      "subtitle": "Leer snel, beweeg nog sneller",
+      "slug": "design-of-experiments",
+      "path": "/nl/practice/design-of-experiments/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/design-of-experiments-illustration.webp",
+      "people": "2+",
+      "time": "60+ min",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Design Sprint",
+      "subtitle": "Een proces van vijf dagen om nieuwe ideeën te testen",
+      "slug": "design-sprint",
+      "path": "/nl/practice/design-sprint/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/design-sprint-illustration.webp",
+      "people": "4-7+",
+      "time": "5 dagen",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Domain Storytelling",
+      "subtitle": "Leer de taal van het domein. Praat over eisen. Vertel domeinverhalen.",
+      "slug": "domain-storytelling",
+      "path": "/nl/practice/domain-storytelling/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "ideate"
+      ],
+      "icon": "/images/domain-storytelling-illustration.webp",
+      "people": "2-20",
+      "time": "10-30 min per domeinverhaal",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Dot voting",
+      "subtitle": "Bouw snel consensus om de beschikbare opties te prioriteren",
+      "slug": "dot-voting",
+      "path": "/nl/practice/dot-voting/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/dot-voting-illustration.webp",
+      "people": "3+"
+    },
+    {
+      "title": "Event Modeling",
+      "subtitle": "Om event-driven softwaresystemen te modelleren",
+      "slug": "event-modeling",
+      "path": "/nl/practice/event-modeling/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/event-modeling-illustration.webp",
+      "people": "1+",
+      "time": "1 middag",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Event Storming",
+      "subtitle": "Een snelle, interactieve aanpak om bedrijfsprocessen te ontdekken en te ontwerpen, met modellen van hoge kwaliteit als resultaat",
+      "slug": "event-storming",
+      "path": "/nl/practice/event-storming/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/event-storming-illustration.webp",
+      "people": "5+",
+      "time": "~6 uur, pauzes niet meegerekend",
+      "difficulty": "hard"
+    },
+    {
+      "title": "Example Mapping",
+      "subtitle": "Belanghebbenden betrekken bij het opstellen van acceptatiecriteria",
+      "slug": "example-mapping",
+      "path": "/nl/practice/example-mapping/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/example-mapping-illustration.webp",
+      "people": "2+",
+      "time": "tot 30 minuten per story",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Five Whys (5 Whys)",
+      "subtitle": "Kom voorbij de symptomen van een probleem bij de grondoorzaak",
+      "slug": "five-whys-5-whys",
+      "path": "/nl/practice/five-whys-5-whys/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/five-whys-5-whys-illustration.webp",
+      "people": "1+",
+      "difficulty": "easy"
+    },
+    {
+      "title": "How Might We _____ ?",
+      "subtitle": "Inzichten omzetten in vragen die tot creatieve oplossingen leiden",
+      "slug": "hmw",
+      "path": "/nl/practice/hmw/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/hmw-illustration.webp",
+      "people": "2+",
+      "time": "30 tot 60 minuten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "How-Now-Wow Prioritization (Matrix)",
+      "subtitle": "Experimenten prioriteren",
+      "slug": "how-now-wow-prioritization-matrix",
+      "path": "/nl/practice/how-now-wow-prioritization-matrix/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/how-now-wow-prioritization-matrix-illustration.webp",
+      "people": "2+",
+      "time": "30 tot 60 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Impact Mapping",
+      "subtitle": "Een boeiende, grafische techniek voor strategische planning",
+      "slug": "impact-mapping",
+      "path": "/nl/practice/impact-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/impact-mapping-illustration.webp",
+      "people": "2+",
+      "time": "Ongeveer 4 uur, in sessies van 60 tot 90 minuten, plus voorbereiding",
       "difficulty": "moderate"
     },
     {
@@ -27,6 +268,176 @@
       "people": "3+",
       "time": "Doorlopend, één iteratie tegelijk",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Mood Marbles",
+      "subtitle": "Een manier om de stemming in een team te peilen.",
+      "slug": "mood-marbles",
+      "path": "/nl/practice/mood-marbles/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "insight"
+      ],
+      "icon": "/images/mood-marbles-illustration.webp",
+      "people": "2-100+",
+      "time": "Doorlopend",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Niko Niko Calendar",
+      "subtitle": "Volg dag voor dag hoe het team zich voelt.",
+      "slug": "niko-niko-board",
+      "path": "/nl/practice/niko-niko-board/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "measure"
+      ],
+      "icon": "/images/niko-niko-calendar-illustration.webp",
+      "people": "3+",
+      "time": "1 minuut per persoon per dag, plus een regelmatige terugblik",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Plus, Minus, Interesting (PMI +-?) Retro",
+      "subtitle": "Een snelle retrospective voor het team, of een manier om ideeën te beoordelen",
+      "slug": "pmi",
+      "path": "/nl/practice/pmi/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn",
+        "insight"
+      ],
+      "icon": "/images/pmi-retro-illustration.webp",
+      "people": "1+",
+      "time": "15 tot 30 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Realtime Retrospective",
+      "subtitle": "Sneller feedback krijgen en de ervaring van je evenement als geheel verbeteren.",
+      "slug": "realtime-retrospective",
+      "path": "/nl/practice/realtime-retrospective/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "learn"
+      ],
+      "icon": "/images/realtime-retrospective-illustration.webp",
+      "people": "2+",
+      "time": "Ongeveer 10 minuten om op te zetten en op te ruimen; de wand blijft 1 tot 5 dagen hangen",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Retrospectives",
+      "subtitle": "Reflecteer op je manier van werken, bekijk haar en pas haar aan, zodat het team blijft verbeteren",
+      "slug": "retrospectives",
+      "path": "/nl/practice/retrospectives/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn",
+        "culture",
+        "delivery"
+      ],
+      "icon": "/images/retrospectives-illustration.webp",
+      "people": "2+",
+      "time": "30 tot 60 minuten voor een sprint van een week",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Showcase",
+      "subtitle": "Een bijeenkomst om de resultaten en uitkomsten van het werk van een team over de afgelopen periode te laten zien",
+      "slug": "showcase",
+      "path": "/nl/practice/showcase/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "methods",
+        "delivery",
+        "validate"
+      ],
+      "icon": "/images/showcase-illustration.webp",
+      "people": "2+",
+      "time": "1 uur",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Social Contract",
+      "subtitle": "Bouw een constructieve, leuke teamcultuur",
+      "slug": "social-contract",
+      "path": "/nl/practice/social-contract/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/social-contract-illustration.webp",
+      "people": "3+",
+      "time": "30 tot 60 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Start At The End",
+      "subtitle": "Beschrijf hoe succes eruitziet en gebruik dat om het doel van de inspanning te bepalen",
+      "slug": "start-at-the-end",
+      "path": "/nl/practice/start-at-the-end/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "discovery",
+        "value",
+        "insight"
+      ],
+      "icon": "/images/start-at-the-end-illustration.webp",
+      "people": "3+",
+      "time": "1 tot 2 uur",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Target Outcomes",
+      "subtitle": "Leg de doelen en uitkomsten vast die een team wil opleveren, en verwoord ze",
+      "slug": "target-outcomes",
+      "path": "/nl/practice/target-outcomes/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure",
+        "discovery"
+      ],
+      "icon": "/images/target-outcomes-illustration.webp",
+      "people": "2+",
+      "time": "30 minuten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Team Sentiment",
+      "subtitle": "Volg de stemming in een team met zichtbare feedback",
+      "slug": "team-sentiment",
+      "path": "/nl/practice/team-sentiment/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/team-sentiment-illustration.webp",
+      "people": "3+",
+      "time": "5 tot 10 minuten om te beginnen, daarna doorlopend",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Ubiquitous Language",
+      "subtitle": "Leg de begrippen en concepten van een bedrijfsdomein ondubbelzinnig vast.",
+      "slug": "ubiquitous-language",
+      "path": "/nl/practice/ubiquitous-language/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "learn",
+        "foundation"
+      ],
+      "icon": "/images/ubiquitous-language-illustration.webp",
+      "people": "3+",
+      "time": "Doorlopend",
+      "difficulty": "easy"
     },
     {
       "title": "UI Design Workshop",

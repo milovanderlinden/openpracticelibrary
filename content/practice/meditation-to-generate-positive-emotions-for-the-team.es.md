@@ -46,7 +46,7 @@ Una meditación corta antes de una retrospectiva ayuda a que las personas llegue
 
 Valoramos a las personas y las interacciones sobre los procesos y las herramientas, por eso damos a los miembros del equipo herramientas para mejorar sus interacciones. En ocasiones, por el trabajo diario, surgen malentendidos en el equipo o falta de integración. Entonces necesitamos ayudar a generar empatía y emociones positivas dentro del equipo.
 
-Se sugiere hacer esta práctica antes del inicio de una [retrospectiva](/practice/retrospectives/), para que la gente esté más receptiva, empática y tranquila.
+Se sugiere hacer esta práctica antes del inicio de una [retrospectiva](/es/practice/retrospectives/), para que la gente esté más receptiva, empática y tranquila.
 
 ## En la práctica
 
@@ -124,6 +124,6 @@ Funciona bastante bien de forma remota. Todos los micrófonos deben estar silenc
 
 Estos enlaces te ayudan a profundizar en la práctica de Meditación con tu equipo, clientes o partes interesadas.
 
-- [Loving-kindness meditation](https://thebuddhistcentre.com/text/loving-kindness-meditation) en The Buddhist Centre (en inglés)
-- [Positive emotion](https://thebuddhistcentre.com/text/positive-emotion) en The Buddhist Centre (en inglés)
-- [Retrospectives](/practice/retrospectives/) (en inglés)
+- [Loving-kindness meditation](https://thebuddhistcentre.com/text/loving-kindness-meditation) {{ <en /> }} en The Buddhist Centre
+- [Positive emotion](https://thebuddhistcentre.com/text/positive-emotion) {{ <en /> }} en The Buddhist Centre
+- [Retrospectives](/es/practice/retrospectives/)

@@ -77,7 +77,7 @@ Dat gedeelde begrip gaat over drie dingen:
 
 Een goede sessie begint voordat iemand aanschuift. De Product Owner, of wie de items het best kent, kiest de items die besproken worden en verzamelt de details en het onderzoek die nodig zijn om vragen erover te beantwoorden. Houd de selectie klein. De items bovenaan de backlog verdienen de meeste aandacht, omdat daar als eerste aan gewerkt wordt.
 
-Zorg ook dat je [Definition of Ready](/practice/definition-of-ready/) en [Definition of Done](/practice/definition-of-done/) (beide Engels) bij de hand hebt, en houd ze zichtbaar tijdens het gesprek. Ze helpen het team te beoordelen of een item genoeg besproken is.
+Zorg ook dat je [Definition of Ready](/nl/practice/definition-of-ready/) en [Definition of Done](/nl/practice/definition-of-done/) bij de hand hebt, en houd ze zichtbaar tijdens het gesprek. Ze helpen het team te beoordelen of een item genoeg besproken is.
 
 ### De sessie
 
@@ -116,7 +116,7 @@ Deel de backlog in een online hulpmiddel, zodat iedereen naar dezelfde items kij
 {% </option> %}
 {% </options> %}
 
-Wil je eerst oefenen? [Weekend Escape](https://www.tastycupcakes.org/2015/05/weekend-escape/) (Engels) is een spel waarmee jij en je team beter worden in het op afstand verfijnen van een backlog.
+Wil je eerst oefenen? [Weekend Escape](https://www.tastycupcakes.org/2015/05/weekend-escape/) {{ <en /> }} is een spel waarmee jij en je team beter worden in het op afstand verfijnen van een backlog.
 
 ## Media
 {{ <youtube id="WuTF6Rng8Vk" /> }}
