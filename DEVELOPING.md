@@ -123,7 +123,8 @@ The site is in English, Spanish (`es`) and Dutch (`nl`). Each language has its o
 3. **Interface text** is in `data/i18n/<lang>.toml`, with the same keys as `en.toml`: navigation, labels, tag names (`tag_<slug>`), video links, dates (`date_format`) and the Learn page.
 4. **Links in templates** go through the `localize_path`, `tag_path` and `author_path` components with `lang={current_lang}`. They give `/<lang>/...` when that page exists in the language, from `data/i18n/available.toml`, which `scripts/generate-search-index.py` writes at build time. The header has a language switch: it goes to the translation of the page, or to the home page of the other language. On a first visit to an English address, `static/js/language.js` opens the translation in the browser's language if there is one. A language picked in the switch, or in the list of languages of a practice, is remembered (`opl-lang` in localStorage) and wins from then on.
 5. **For a new language**, add it to `config.toml` (`[languages.<lang>]` and `extra.language_names`), to the path list in `scripts/rebase-paths.py`, and add `data/i18n/<lang>.toml`. Then add `content/_index.<lang>.md`, `content/practice/_index.<lang>.md` (`render: false`), the tag pages (`content/tags/<tag>/_index.<lang>.md`) and the Mobius Loop texts (`content/mobius/*.<lang>.md`).
-6. If the translation used to be a practice of its own, keep its old address working with `aliases:` in the front matter.
+6. **Mark links to English** with `{{ <en /> }}` right after the link, for example `[Crazy 8s](/practice/crazy-8s/) {{ <en /> }}`. It shows a small "en" tag, with "In het Engels" or "En inglés" (`lang_tag_title`) on hover. When you translate a page, search the translations for its address followed by `<en />`: point those links to the translation and remove the tag.
+7. If the translation used to be a practice of its own, keep its old address working with `aliases:` in the front matter.
 
 ### Site structure
 

@@ -105,11 +105,15 @@ practice_details = "Details van de praktijk"
 search_people = "mensen"
 
 blog_published = "Gepubliceerd op"
-blog_latest_post = "Nieuwste bericht"
+blog_latest_post = "Nieuwste artikel"
 blog_more_posts = "Meer berichten"
+# under the title of the blog page
+blog_intro = "Perspectieven, verhalen en ideeën uit de community van de Open Practice Library."
+# hover text of the small "en" tag after a link to a page that is only in English
+lang_tag_title = "In het Engels"
 # on a blog card; {minutes} is the reading time
 blog_reading_time = "{minutes} min. lezen"
-blog_read_post = "Lees het bericht"
+blog_read_post = "Lees het artikel"
 
 video_watch_youtube = "Bekijk op YouTube"
 video_watch_vimeo = "Bekijk op Vimeo"

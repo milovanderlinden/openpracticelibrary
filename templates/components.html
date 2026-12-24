@@ -264,3 +264,8 @@
 {% component gallery() %}<div class="practice-gallery">
 {{ body | safe }}
 </div>{% endcomponent gallery %}
+
+{#- In a translation: marks a link to a page that is only in English, so it is easy to find once that page is translated.
+    [Event Storming](/practice/event-storming/) {{ <en /> }} -#}
+{#- The hover text is set per language by practice.html and blog.html (i18n.lang_tag_title). -#}
+{% component en() %}<abbr class="lang-tag" title="In English">en</abbr>{% endcomponent en %}

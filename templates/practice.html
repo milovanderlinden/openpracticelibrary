@@ -60,6 +60,7 @@
 {%- endif -%}
 
 <article class="content-width py-8 prose-opl">
-  {{ page.content | safe }}
+  {#- the "en" tag on links to English pages, with its hover text in the page's language -#}
+  {{ page.content | replace(from='<abbr class="lang-tag" title="In English">', to='<abbr class="lang-tag" title="' ~ i18n.lang_tag_title ~ '">') | safe }}
 </article>
 {% endblock content %}

@@ -107,6 +107,10 @@ search_people = "personas"
 blog_published = "Publicado el"
 blog_latest_post = "Última entrada"
 blog_more_posts = "Más entradas"
+# under the title of the blog page
+blog_intro = "Perspectivas, historias e ideas de la comunidad de la Open Practice Library."
+# hover text of the small "en" tag after a link to a page that is only in English
+lang_tag_title = "En inglés"
 # on a blog card; {minutes} is the reading time
 blog_reading_time = "{minutes} min de lectura"
 blog_read_post = "Leer la entrada"
