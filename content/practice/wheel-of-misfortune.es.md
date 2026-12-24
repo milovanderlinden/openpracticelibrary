@@ -105,7 +105,7 @@ Puedes usar la [herramienta Wheel of Misfortune](https://dastergon.github.io/whe
 
 Lo más importante: ¡diviértete!
 
-Para probar tus sistemas de verdad, consulta [Chaos Engineering](/practice/chaos-engineering/) {{ <en /> }}. Para aprender de incidentes reales, consulta el [Postmortem sin culpables](/es/practice/blameless-postmortem/).
+Para probar tus sistemas de verdad, consulta [Chaos Engineering](/es/practice/chaos-engineering/). Para aprender de incidentes reales, consulta el [Postmortem sin culpables](/es/practice/blameless-postmortem/).
 
 ## Enlaces que nos encantan
 

@@ -86,7 +86,7 @@ Zichtbaar voor iedereen.
 
 {% <steps> %}
 1. **Verzamel ideeën.** Breng het hele team samen, in een ruimte of in een gesprek. Begin met het herhalen van je missie en visie; ken je die niet, zorg dan eerst voor genoeg duidelijkheid dat jullie ongeveer dezelfde kant op wijzen. Denk daarna na over wat je als team op middellange tot lange termijn wilt bereiken. Gebruik plakbriefjes, [1-2-4-All](/nl/practice/1-2-4-all/) om groepsdenken te voorkomen, en [Dot Voting](/nl/practice/dot-voting/) om de vaart erin te houden. Verwoord ze nog niet als objectives; leg alleen de ideeën vast.
-2. **Prioriteer.** Heb je een lijst van vijf tot acht ideeën, denk dan na over wat succes in de weg kan staan, en kijk of dat andere belangrijke gebieden naar boven brengt. Kies daarna de top drie tot vijf, bijvoorbeeld met [Priority Sliders](/practice/priority-sliders/) {{ <en /> }} of [$100 Prioritisation](/nl/practice/100-prioritisation/).
+2. **Prioriteer.** Heb je een lijst van vijf tot acht ideeën, denk dan na over wat succes in de weg kan staan, en kijk of dat andere belangrijke gebieden naar boven brengt. Kies daarna de top drie tot vijf, bijvoorbeeld met [Priority Sliders](/nl/practice/priority-sliders/) of [$100 Prioritisation](/nl/practice/100-prioritisation/).
 3. **Schrijf de Objectives.** Herformuleer elk van je belangrijkste uitkomsten als Objective, en werk de verwoording iteratief bij. Een goede Objective laat mensen 's ochtends hun bed uit springen. Ze vertelt iedereen wat je wilt bereiken.
 4. **Schrijf de Key Results.** Brainstorm voor elke Objective over Key Results door te vragen: *hoe zouden we weten dat we onze Objective hebben gehaald?* Gebruik Dot Voting en 1-2-4-All om op drie tot vijf uit te komen. Bedenk ideeën als groep; werk de uiteindelijke verwoording en getallen alleen of in tweetallen uit.
 5. **Wijs eigenaren aan en deel.** Geef elke Objective en elk Key Result een eigenaar, die ze verder uitwerkt, afrondt en opschrijft waar iedereen ze kan zien.
@@ -128,6 +128,6 @@ Met deze links duik je dieper in het toepassen van Objectives & Key Results (OKR
 
 - [What Matters](https://www.whatmatters.com/) {{ <en /> }}, de website van John Doerr, die OKR's naar veel organisaties bracht
 - [Stellafai op Medium](https://medium.com/@stellafai) {{ <en /> }}, artikelen van de auteur van deze pagina
-- [NCTs (Narrative, Commitment, Task)](/practice/ncts-narrative-commitment-task/) {{ <en /> }}
-- [North Star Framework](/practice/north-star-framework/) {{ <en /> }}
-- [MBOs](/practice/mbos-management-by-objective/) {{ <en /> }}
+- [NCTs (Narrative, Commitment, Task)](/nl/practice/ncts-narrative-commitment-task/)
+- [North Star Framework](/nl/practice/north-star-framework/)
+- [MBOs](/nl/practice/mbos-management-by-objective/)

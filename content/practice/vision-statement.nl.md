@@ -98,7 +98,7 @@ Stel deze vragen over de definitieve visie:
 - "Aan het eind van het decennium één miljoen klanten online hebben", toegeschreven aan een grote bank.
 - Het doel van Jack Welch voor General Electric dat elk van de bedrijfsonderdelen nummer één of nummer twee in de eigen markt moest zijn.
 
-Verwante praktijken zijn [Start With Why](/practice/start-with-why/) {{ <en /> }}, [V2MOMs (Vision, Values, Methods, Obstacles, & Measures)](/practice/v2moms-vision-values-methods-obstacles-measures/) {{ <en /> }} en het [North Star Framework](/practice/north-star-framework/) {{ <en /> }}.
+Verwante praktijken zijn [Start With Why](/nl/practice/start-with-why/), [V2MOMs (Vision, Values, Methods, Obstacles, & Measures)](/nl/practice/v2moms-vision-values-methods-obstacles-measures/) en het [North Star Framework](/nl/practice/north-star-framework/).
 
 ## Links die we aanraden
 

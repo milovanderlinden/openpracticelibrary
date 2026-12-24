@@ -97,7 +97,7 @@ A menudo
 2. **Agrupad y comentad.** Poned las notas en la pared, agrupad las parecidas y hablad de ellas hasta que el equipo esté de acuerdo.
 3. **Firmadlo.** Cuando el equipo esté de acuerdo, todo el mundo firma el contrato.
 4. **Exponedlo.** Colgad el contrato donde todo el mundo, también las personas de fuera del equipo, pueda verlo.
-5. **Poned nombre al equipo.** Muchos equipos eligen también un nombre de equipo en este momento. Poner nombres es difícil; consulta [Team Identity](/practice/team-identity/) {{ <en /> }}.
+5. **Poned nombre al equipo.** Muchos equipos eligen también un nombre de equipo en este momento. Poner nombres es difícil; consulta [Team Identity](/es/practice/team-identity/).
 6. **Revisadlo.** Volved al contrato a menudo, por ejemplo en una [retrospectiva](/es/practice/retrospectives/). Cuando cambie, todo el mundo pone sus iniciales junto al cambio para mostrar que está de acuerdo.
 {% </steps> %}
 
@@ -114,7 +114,7 @@ Guía al equipo hacia un contrato de positividad, autonomía y respeto. Asegúra
 - **Cultura:** ¿qué tipo de cultura de equipo queréis? ¿Abierta, positiva, sin culpas, escuchándoos, divertida?
 - **Comprensión compartida:** ¿cómo evitáis la "magia" que solo entiende una persona? ¿Cómo celebráis los éxitos?
 - **Horario:** ¿en qué horario central debería estar disponible todo el mundo, por ejemplo de 10:00 a 15:00? No se trata de fichar, sino de que cada persona elija su horario mientras el equipo puede seguir reuniéndose.
-- **Trabajar juntos:** ¿qué os parece el [pair](/practice/pair-programming/) {{ <en /> }} o el [mob programming](/practice/mob-programming/) {{ <en /> }}? ¿Mob para aprender, pair para construir?
+- **Trabajar juntos:** ¿qué os parece el [pair](/es/practice/pair-programming/) o el [mob programming](/es/practice/mob-programming/)? ¿Mob para aprender, pair para construir?
 - **Reuniones:** ¿portátiles cerrados y móviles guardados? ¿Salir si necesitas trabajar en otra cosa?
 - **Seguimiento del trabajo:** ¿cómo vais a llevar el seguimiento de las tareas, para que nada se pase por alto ni se haga dos veces?
 

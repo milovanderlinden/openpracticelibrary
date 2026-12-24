@@ -147,6 +147,15 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Chaos Engineering",
+      "subtitle": "Chaos engineering is een manier om gedistribueerde software te testen door bewust storingen en foutscenario's te veroorzaken, om te controleren of de software bestand is tegen willekeurige verstoringen.",
+      "slug": "chaos-engineering",
+      "path": "/nl/practice/chaos-engineering/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/chaos-engineering-illustration.webp"
+    },
+    {
       "title": "Code Review",
       "subtitle": "Verbeter kwaliteit en kennisdeling door samenwerking en peer review.",
       "slug": "code-review",
@@ -175,6 +184,20 @@
       "difficulty": "easy"
     },
     {
+      "title": "Continuous Delivery",
+      "subtitle": "Software automatisch testen en releasen.",
+      "slug": "continuous-delivery",
+      "path": "/nl/practice/continuous-delivery/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/continuous-delivery-illustration.webp",
+      "people": "1+",
+      "time": "Minuten",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Crazy 8s",
       "subtitle": "Een snelle schetsoefening om ideeën voor oplossingen te bedenken",
       "slug": "crazy-8s",
@@ -200,6 +223,20 @@
       "icon": "/images/daily-standup-illustration.webp",
       "people": "2+",
       "time": "15 minuten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Dark Launches",
+      "subtitle": "Een kleine groep geïnteresseerde gebruikers features laten testen voordat anderen ze zien",
+      "slug": "dark-launches",
+      "path": "/nl/practice/dark-launches/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/dark-launches-illustration.webp",
+      "people": "2+",
+      "time": "2-10 weken",
       "difficulty": "moderate"
     },
     {
@@ -381,6 +418,18 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Feature Flag",
+      "subtitle": "Ook bekend als Feature Toggle / Bits / Flipping / Controls",
+      "slug": "feature-toggles",
+      "path": "/nl/practice/feature-toggles/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/feature-toggles-illustration.webp",
+      "people": "1+",
+      "time": "1+ uur",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Five Whys (5 Whys)",
       "subtitle": "Kom voorbij de symptomen van een probleem bij de grondoorzaak",
       "slug": "five-whys-5-whys",
@@ -458,6 +507,17 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Kanban",
+      "subtitle": "Een visuele methode om de stroom van werk te sturen, efficiënter te werken en wendbaarder te worden.",
+      "slug": "kanban",
+      "path": "/nl/practice/kanban/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/kanban-illustration.webp",
+      "people": "4+",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Kano-model",
       "subtitle": "Maak de impact en prioriteit van verschillende functies zichtbaar en leg ze uit.",
       "slug": "kano-model",
@@ -484,6 +544,50 @@
       "people": "1+",
       "time": "1 uur of meer",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Lean UX Workshop",
+      "subtitle": "Los echte problemen op voor echte gebruikers.",
+      "slug": "lean-ux-workshop",
+      "path": "/nl/practice/lean-ux-workshop/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/lean-ux-workshop-illustration.webp",
+      "people": "3+",
+      "time": "1 uur",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "MBOs (Management by Objective)",
+      "subtitle": "Verbetert de motivatie en betrokkenheid van medewerkers.",
+      "slug": "mbos-management-by-objective",
+      "path": "/nl/practice/mbos-management-by-objective/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "measure",
+        "culture"
+      ],
+      "icon": "/images/mbos-illustration.webp",
+      "people": "2+",
+      "time": "Een jaarlijkse cyclus",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Means to End",
+      "subtitle": "Bepaal en communiceer visie, missie, strategie, doelen, tactiek en doelstellingen.",
+      "slug": "means-to-end",
+      "path": "/nl/practice/means-to-end/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "foundation",
+        "value"
+      ],
+      "icon": "/images/means-to-end-illustration.webp",
+      "people": "3+",
+      "time": "Meerdere workshops, één per laag",
+      "difficulty": "hard"
     },
     {
       "title": "Psychologische veiligheid meten",
@@ -516,6 +620,22 @@
       "people": "2",
       "time": "10 minuten om kennis te maken, 30 minuten voor de afspraken, daarna regelmatige sessies",
       "difficulty": "easy"
+    },
+    {
+      "title": "Metrics Based Process Mapping (MBPM)",
+      "subtitle": "Breng je proces gedetailleerd in kaart en verzamel de belangrijkste nulmetingen.",
+      "slug": "metrics-based-process-mapping",
+      "path": "/nl/practice/metrics-based-process-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure",
+        "insight"
+      ],
+      "icon": "/images/metrics-based-process-mapping-illustration.webp",
+      "people": "2+",
+      "time": "2+ uur",
+      "difficulty": "moderate"
     },
     {
       "title": "Minimum Viable Product (MVP)",
@@ -581,6 +701,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "NCTs (Narrative, Commitment, Task)",
+      "subtitle": "Geef doelen een verhaal, zodat het team weet waarom ze ertoe doen.",
+      "slug": "ncts-narrative-commitment-task",
+      "path": "/nl/practice/ncts-narrative-commitment-task/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "discovery",
+        "options"
+      ],
+      "icon": "/images/ncts-illustration.webp",
+      "people": "3+",
+      "time": "1 tot 2 uur per kwartaal",
+      "difficulty": "easy"
+    },
+    {
       "title": "News Headlines aka Cover Story",
       "subtitle": "Van idee naar essentiële productfuncties en uitkomsten",
       "slug": "news-headlines-aka-cover-story",
@@ -609,6 +744,22 @@
       "people": "3+",
       "time": "1 minuut per persoon per dag, plus een regelmatige terugblik",
       "difficulty": "easy"
+    },
+    {
+      "title": "North Star Framework",
+      "subtitle": "Helpt om het eens te worden over het 'waarom' en het overkoepelende doel.",
+      "slug": "north-star-framework",
+      "path": "/nl/practice/north-star-framework/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "measure",
+        "value"
+      ],
+      "icon": "/images/north-star-framework-illustration.webp",
+      "people": "5+",
+      "time": "2 uur, of meerdere workshops",
+      "difficulty": "hard"
     },
     {
       "title": "Objectives & Key Results (OKR's)",
@@ -674,6 +825,35 @@
       "difficulty": "easy"
     },
     {
+      "title": "Parking Lot (Car Park)",
+      "subtitle": "Een zichtbare plek om belangrijke punten, ideeën, vragen en kwesties bij te houden die op dat moment niet belangrijk zijn om te bespreken, maar die de groep later wel wil bespreken.",
+      "slug": "parking-lot-car-park",
+      "path": "/nl/practice/parking-lot-car-park/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/parking-lot-illustration.webp",
+      "people": "2+",
+      "time": "Een paar seconden per punt, plus 5 tot 10 minuten aan het eind",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Ping-Pong Programming",
+      "subtitle": "Waar Pair Programming en TDD elkaar ontmoeten",
+      "slug": "ping-pong-programming",
+      "path": "/nl/practice/ping-pong-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "delivery"
+      ],
+      "icon": "/images/ping-pong-programming-illustration.webp",
+      "people": "2+",
+      "time": "De duur van een programmeersessie",
+      "difficulty": "medium"
+    },
+    {
       "title": "Plus, Minus, Interesting (PMI +-?) Retro",
       "subtitle": "Een snelle retrospective voor het team, of een manier om ideeën te beoordelen",
       "slug": "pmi",
@@ -687,6 +867,21 @@
       "people": "1+",
       "time": "15 tot 30 minuten",
       "difficulty": "easy"
+    },
+    {
+      "title": "Priority Sliders",
+      "subtitle": "Faciliteer gesprekken over relatieve prioriteiten om komende activiteiten te richten",
+      "slug": "priority-sliders",
+      "path": "/nl/practice/priority-sliders/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "value",
+        "options"
+      ],
+      "icon": "/images/priority-sliders-illustration.webp",
+      "people": "2+",
+      "time": "30 minuten",
+      "difficulty": "moderate"
     },
     {
       "title": "Proto-Persona",
@@ -763,6 +958,22 @@
       "icon": "/images/scrum-illustration.webp",
       "people": "3 tot 10 per team",
       "time": "Doorlopend, in sprints van één tot vier weken",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Service Blueprint",
+      "subtitle": "Een diagram van een bedrijfsproces, geanalyseerd vanuit het perspectief van mensen.",
+      "slug": "service-blueprint",
+      "path": "/nl/practice/service-blueprint/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate",
+        "discovery",
+        "insight"
+      ],
+      "icon": "/images/service-blueprint-illustration.webp",
+      "people": "3+",
+      "time": "4 uur of meer",
       "difficulty": "moderate"
     },
     {
@@ -859,6 +1070,22 @@
       "difficulty": "easy"
     },
     {
+      "title": "Start With Why",
+      "subtitle": "Maak verbinding met je bestaansrecht",
+      "slug": "start-with-why",
+      "path": "/nl/practice/start-with-why/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "insight",
+        "culture",
+        "value"
+      ],
+      "icon": "/images/start-with-why-illustration.webp",
+      "people": "1+",
+      "time": "1 dag tot 1 jaar",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Target Outcomes",
       "subtitle": "Leg de doelen en uitkomsten vast die een team wil opleveren, en verwoord ze",
       "slug": "target-outcomes",
@@ -936,6 +1163,22 @@
       "difficulty": "moderate"
     },
     {
+      "title": "The Flow Engineering Game",
+      "subtitle": "Laat een groep in 30 minuten of minder kennismaken met Rapid Value Stream Mapping.",
+      "slug": "the-flow-engineering-game",
+      "path": "/nl/practice/the-flow-engineering-game/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "discovery",
+        "measure",
+        "learn"
+      ],
+      "icon": "/images/the-flow-engineering-game-illustration.webp",
+      "people": "3+",
+      "time": "30 minuten",
+      "difficulty": "easy"
+    },
+    {
       "title": "Begrijpelijke taal",
       "subtitle": "Leg begrippen en concepten van een bedrijfsdomein ondubbelzinnig vast.",
       "slug": "ubiquitous-language",
@@ -984,6 +1227,22 @@
       "difficulty": "moderate"
     },
     {
+      "title": "User Persona",
+      "subtitle": "Maak gedetailleerde profielen van doelgebruikers om het ontwerp en de ontwikkeling van een product te onderbouwen en te sturen.",
+      "slug": "user-persona",
+      "path": "/nl/practice/user-persona/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "discovery",
+        "insight"
+      ],
+      "icon": "/images/user-persona-illustration.webp",
+      "people": "3+",
+      "time": "Een aantal dagen onderzoek, daarna 2 tot 4 uur workshops",
+      "difficulty": "moderate"
+    },
+    {
       "title": "User Story Mapping & Value Slicing",
       "subtitle": "Maak lichte releaseplannen door waarde uit een verzameling features te snijden",
       "slug": "user-story-mapping",
@@ -997,6 +1256,22 @@
       "people": "4+",
       "time": "Ongeveer 4 uur, in sessies van ongeveer 90 minuten",
       "difficulty": "easy"
+    },
+    {
+      "title": "V2MOMs (Vision, Values, Methods, Obstacles, & Measures)",
+      "subtitle": "Communiceer strategie, vooral als je sterke afstemming van boven naar beneden nodig hebt.",
+      "slug": "v2moms-vision-values-methods-obstacles-measures",
+      "path": "/nl/practice/v2moms-vision-values-methods-obstacles-measures/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "discovery",
+        "foundation",
+        "value"
+      ],
+      "icon": "/images/v2moms-illustration.webp",
+      "people": "3+",
+      "time": "2 tot 4 uur per V2MOM",
+      "difficulty": "moderate"
     },
     {
       "title": "Visie",
@@ -1013,6 +1288,38 @@
       "people": "2+",
       "time": "1 tot 3 uur",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Visualisation of Work",
+      "subtitle": "Maak elk aspect van het werk van je team zichtbaar.",
+      "slug": "visualisation-of-work",
+      "path": "/nl/practice/visualisation-of-work/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation",
+        "delivery"
+      ],
+      "icon": "/images/visualisation-of-work-illustration.webp",
+      "people": "3+",
+      "time": "5 tot 10 minuten per informatieradiator, daarna doorlopend bijwerken",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Value Stream Mapping",
+      "subtitle": "Maak zichtbaar hoe werk door je systeem stroomt, met metrics om verbeterbeslissingen te onderbouwen.",
+      "slug": "vsm-and-mbpm",
+      "path": "/nl/practice/vsm-and-mbpm/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "measure",
+        "delivery"
+      ],
+      "icon": "/images/value-stream-mapping-illustration.webp",
+      "people": "5 to 10",
+      "time": "2 tot 3 dagen",
+      "difficulty": "hard"
     },
     {
       "title": "Wheel-of-Misfortune",

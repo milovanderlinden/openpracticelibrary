@@ -46,7 +46,7 @@ De missie wijst iedereen dezelfde kant op, naar het doel waarvoor ze samenkwamen
 ## Waarom?
 
 - **Een gedeeld doel.** Een missie bepaalt het fundamentele doel van een organisatie, eenheid of opdracht. Ze vertelt iedereen, van bestuurders tot medewerkers, het overkoepelende doel dat ze samen als team willen bereiken.
-- **Een startpunt.** Ze kan het startpunt zijn van een groot initiatief binnen een groep, of van een strategie, bijvoorbeeld met [Means to End](/practice/means-to-end/) {{ <en /> }}.
+- **Een startpunt.** Ze kan het startpunt zijn van een groot initiatief binnen een groep, of van een strategie, bijvoorbeeld met [Means to End](/nl/practice/means-to-end/).
 - **Het ultieme hulpmiddel voor afstemming.** Een stevige missie brengt iedereen op één lijn over wat de organisatie probeert te bereiken.
 
 ## In de praktijk
@@ -118,5 +118,5 @@ Met deze links duik je dieper in het opstellen van een missie met je team, klant
 
 {{ <youtube id="LJhG3HZ7b4o" title="How to Write a Mission Statement That Doesn't Suck" lang="nl" /> }}
 
-- [Means to End](/practice/means-to-end/) {{ <en /> }}, dat begint bij de visie en missie
-- [Start with Why](/practice/start-with-why/) {{ <en /> }}
+- [Means to End](/nl/practice/means-to-end/), dat begint bij de visie en missie
+- [Start with Why](/nl/practice/start-with-why/)

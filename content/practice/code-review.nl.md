@@ -130,7 +130,7 @@ Een review werkt alleen als mensen zich veilig voelen om hun code te laten revie
 {% <example img="/images/code-review-efficiency.webp" alt="Technieken voor code review gerangschikt van hogere naar lagere efficiëntie: mob programming en pair programming, waarbij code wordt gereviewd terwijl je haar schrijft; dan pull requests, de efficiëntste techniek na het schrijven; dan code review-sessies, over de schouder meekijken, een code buddy, en via reviewtools"> %}
 #### Van hogere naar lagere efficiëntie
 
-[Mob programming](/nl/practice/mob-programming/), [pair programming](/nl/practice/pair-programming/) en varianten zoals [ping-pong programming](/practice/ping-pong-programming/) {{ <en /> }} geven je ook de voordelen van code review. Het verschil is dat de reviewer naast je zit, en je code reviewt terwijl je haar schrijft. Daarmee zijn het de efficiëntste technieken.
+[Mob programming](/nl/practice/mob-programming/), [pair programming](/nl/practice/pair-programming/) en varianten zoals [ping-pong programming](/nl/practice/ping-pong-programming/) geven je ook de voordelen van code review. Het verschil is dat de reviewer naast je zit, en je code reviewt terwijl je haar schrijft. Daarmee zijn het de efficiëntste technieken.
 
 Van de technieken waarbij code wordt gereviewd nadat ze is geschreven, zijn pull requests het efficiëntst. Daarom worden ze zo veel gebruikt op platforms als GitHub en GitLab.
 

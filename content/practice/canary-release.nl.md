@@ -35,11 +35,11 @@ extra:
 
 Mijnwerkers namen vroeger een kanarie in een kooitje mee de kolenmijn in. De vogel reageerde op gevaarlijke gassen lang voordat die levensgevaarlijk werden voor de mijnwerkers: een vroege waarschuwing, op tijd om naar buiten te gaan.
 
-Een Canary Release brengt die vroege waarschuwing naar software. Het is een vorm van [Continuous Delivery](/practice/continuous-delivery/) {{ <en /> }} waarbij maar een klein deel van de echte gebruikers van een product de nieuwe versie krijgt. Het team let op regressies, prestatieproblemen en andere nadelige effecten, en kan die gebruikers makkelijk terugzetten naar de oude, werkende versie als er een probleem opduikt. Gaat alles goed, dan gaan er steeds meer gebruikers naar de nieuwe versie, totdat iedereen erop zit.
+Een Canary Release brengt die vroege waarschuwing naar software. Het is een vorm van [Continuous Delivery](/nl/practice/continuous-delivery/) waarbij maar een klein deel van de echte gebruikers van een product de nieuwe versie krijgt. Het team let op regressies, prestatieproblemen en andere nadelige effecten, en kan die gebruikers makkelijk terugzetten naar de oude, werkende versie als er een probleem opduikt. Gaat alles goed, dan gaan er steeds meer gebruikers naar de nieuwe versie, totdat iedereen erop zit.
 
 ## Waarom?
 
-- **Snelle feedback uit echt gebruik.** Dit is een praktijk met een feedbacklus: het team krijgt snel feedback op de wijzigingen uit het echte gebruik. Het maakt [Continuous Delivery](/practice/continuous-delivery/) {{ <en /> }} mogelijk.
+- **Snelle feedback uit echt gebruik.** Dit is een praktijk met een feedbacklus: het team krijgt snel feedback op de wijzigingen uit het echte gebruik. Het maakt [Continuous Delivery](/nl/practice/continuous-delivery/) mogelijk.
 - **Veiligheid door gefaseerd uitrollen.** Het aantal gebruikers op de nieuwe versie groeit geleidelijk, terwijl het team de prestaties van het platform en de risico's van regressies, traagheid of zelfs downtime nauwlettend volgt.
 - **De meeste klanten merken nooit een probleem.** Als er nadelige effecten opduiken, draait het team de release terug voordat het merendeel van de klanten er last van heeft, ook al is het maar kort.
 
@@ -63,7 +63,7 @@ Bij elke stap meer gebruikers, totdat iedereen erop zit.
 ### Stap voor stap
 
 {% <steps> %}
-1. **Rol de nieuwe versie uit naast de oude.** Beide versies draaien in productie. De router, load balancer of een [feature toggle](/practice/feature-toggles/) {{ <en /> }} bepaalt welke gebruikers welke versie krijgen.
+1. **Rol de nieuwe versie uit naast de oude.** Beide versies draaien in productie. De router, load balancer of een [feature toggle](/nl/practice/feature-toggles/) bepaalt welke gebruikers welke versie krijgen.
 2. **Laat een kleine groep gebruikers de nieuwe versie zien.** Begin met een klein percentage, of met een groep die je kiest, zoals je eigen medewerkers of één regio.
 3. **Volg en vergelijk.** Houd de foutpercentages, responstijden en het gebruik van middelen van de nieuwe versie in de gaten, en vergelijk ze met de oude. Spreek vooraf af wat als probleem telt.
 4. **Breid stap voor stap uit, of draai terug.** Ziet alles er goed uit, zet dan meer gebruikers over op de nieuwe versie, en controleer opnieuw. Gaat er iets mis, zet de gebruikers dan meteen terug op de oude versie.
@@ -86,7 +86,7 @@ Net als een Canary Release laat [A/B-testen](/nl/practice/split-testing-a-b-test
 {% <option> %}
 #### Dark Launches
 
-Een [Dark Launch](/practice/dark-launches/) {{ <en /> }} laat ook een deel van de gebruikers een nieuwe functie zien. Die richt zich op hoe gebruikers op de functie reageren en hoe ze haar gebruiken. Een Canary Release richt zich op de technische prestaties van het gewijzigde product, of van een functie die in de architectuur te isoleren is.
+Een [Dark Launch](/nl/practice/dark-launches/) laat ook een deel van de gebruikers een nieuwe functie zien. Die richt zich op hoe gebruikers op de functie reageren en hoe ze haar gebruiken. Een Canary Release richt zich op de technische prestaties van het gewijzigde product, of van een functie die in de architectuur te isoleren is.
 {% </option> %}
 {% <option> %}
 #### Blue Green Deployments
@@ -95,7 +95,7 @@ Een [Dark Launch](/practice/dark-launches/) {{ <en /> }} laat ook een deel van d
 {% </option> %}
 {% </options> %}
 
-[Feature Toggles](/practice/feature-toggles/) {{ <en /> }} zijn een ondersteunende praktijk: ze maken het mogelijk Canary Releases in bestaande producten toe te passen.
+[Feature Toggles](/nl/practice/feature-toggles/) zijn een ondersteunende praktijk: ze maken het mogelijk Canary Releases in bestaande producten toe te passen.
 
 ## Media
 
@@ -107,8 +107,8 @@ Met deze links duik je dieper in het toepassen van de Canary Release met je team
 
 - [Canary Release](https://martinfowler.com/bliki/CanaryRelease.html) {{ <en /> }} door Danilo Sato, op de site van Martin Fowler
 - [Blue-green Deployments, A/B Testing, and Canary Releases](http://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/) {{ <en /> }} door Christian Posta
-- [Continuous Delivery](/practice/continuous-delivery/) {{ <en /> }}
+- [Continuous Delivery](/nl/practice/continuous-delivery/)
 - [Split Testing A B Testing](/nl/practice/split-testing-a-b-testing/)
-- [Dark Launches](/practice/dark-launches/) {{ <en /> }}
+- [Dark Launches](/nl/practice/dark-launches/)
 - [Blue Green Deployments](/nl/practice/blue-green-deployments/)
-- [Feature Toggles](/practice/feature-toggles/) {{ <en /> }}
+- [Feature Toggles](/nl/practice/feature-toggles/)

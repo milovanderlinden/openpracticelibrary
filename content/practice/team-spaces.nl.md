@@ -62,7 +62,7 @@ Deelt het team een open ruimte met andere teams, denk dan aan:
 {% <example img="/images/team-spaces-wall-photo.webp" alt="Een lange witte wand bedekt met rijen kleurige plakbriefjes, naast hoge tafels en stoelen in een verder lege teamruimte"> %}
 ### Wandruimte
 
-Om [het werk zichtbaar te maken](/practice/visualisation-of-work/) {{ <en /> }}, heeft het team veel wandruimte nodig, en ramen of glazen wanden werken ook. Informatieradiatoren laten het werk zien dat gedaan wordt, zodat iedereen kan zien hoe het ervoor staat door "langs de wanden te lopen". Geef de voorkeur aan visuele aanwijzingen op de wand boven een status die verstopt zit in computersystemen.
+Om [het werk zichtbaar te maken](/nl/practice/visualisation-of-work/), heeft het team veel wandruimte nodig, en ramen of glazen wanden werken ook. Informatieradiatoren laten het werk zien dat gedaan wordt, zodat iedereen kan zien hoe het ervoor staat door "langs de wanden te lopen". Geef de voorkeur aan visuele aanwijzingen op de wand boven een status die verstopt zit in computersystemen.
 
 - Spreek met de verhuurder of de facilitaire dienst af dat de wanden gebruikt mogen worden voor whiteboardfolie, papier en plakbriefjes.
 - Laat voor de wanden genoeg vrije ruimte voor stand-ups rond de borden.
@@ -147,7 +147,7 @@ Koffie en comfort
 
 Met deze links duik je dieper in het inrichten van teamruimtes met je team, klanten of belanghebbenden.
 
-- [Visualisation of Work](/practice/visualisation-of-work/) {{ <en /> }}
+- [Visualisation of Work](/nl/practice/visualisation-of-work/)
 - [Make Space](https://dschool.stanford.edu/resources/make-space-excerpts) {{ <en /> }}, fragmenten uit het boek van de Stanford d.school over het ontwerpen van flexibele ruimtes
 - [Innovate, disrupt: the lab space cluster](https://web.archive.org/web/20250912035310/https://redmonk.com/jgovernor/2017/05/18/innovate-disrupt-lab-space-cluster/) {{ <en /> }} door RedMonk (gearchiveerde kopie)
 - [The Open Innovation Labs wall graphic](https://web.archive.org/web/20171001011104/http://openstudio.redhat.com/open-innovation-labs-wall-graphic/) {{ <en /> }}, over het ontwerp van de labruimte in Boston (gearchiveerde kopie)

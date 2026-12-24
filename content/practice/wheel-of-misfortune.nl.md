@@ -105,7 +105,7 @@ Je kunt de [Wheel of Misfortune-tool](https://dastergon.github.io/wheel-of-misfo
 
 Het belangrijkste: heb plezier!
 
-Om je systemen echt te testen, zie [Chaos Engineering](/practice/chaos-engineering/) {{ <en /> }}. Om te leren van echte incidenten, zie [Blameless Postmortem](/nl/practice/blameless-postmortem/).
+Om je systemen echt te testen, zie [Chaos Engineering](/nl/practice/chaos-engineering/). Om te leren van echte incidenten, zie [Blameless Postmortem](/nl/practice/blameless-postmortem/).
 
 ## Links die we aanraden
 

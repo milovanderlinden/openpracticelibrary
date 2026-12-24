@@ -39,7 +39,7 @@ extra:
 
 ## Introductie
 
-Een proto-persona beschrijft de doelgebruikers van een product, op basis van wat de belanghebbenden en het team over hen aannemen. Het is een snelle, eerste versie van een [user persona](/practice/user-persona/) {{ <en /> }}.
+Een proto-persona beschrijft de doelgebruikers van een product, op basis van wat de belanghebbenden en het team over hen aannemen. Het is een snelle, eerste versie van een [user persona](/nl/practice/user-persona/).
 
 Omdat het begint bij wat mensen al weten, kan het team meteen beginnen met ontwerpen en bouwen, zonder vast te lopen op de details van gebruikersgedrag. Werk de proto-persona in de loop van het project bij met wat je leert, bijvoorbeeld uit enquêtes, usability-tests en interviews met gebruikers.
 
@@ -105,5 +105,5 @@ Met deze links duik je dieper in het toepassen van de Proto-Persona met je team,
 - [UX: Creating Proto-Personas](https://uxdesign.cc/ux-creating-proto-personas-76a1738401a2) {{ <en /> }} op UX Collective
 - [Personas vs. Proto-Personas](http://web.archive.org/web/20230307030506/https://newmediadenver.com/personas-vs-proto-personas/) {{ <en /> }} op New Media (gearchiveerde kopie)
 - [Boost Empathy Quickly With Proto-Personas](http://web.archive.org/web/20191120164846/https://blog.mural.co/2016/05/06/boost-empathy-quickly-with-proto-personas) {{ <en /> }} op de blog van Mural (gearchiveerde kopie)
-- [User Persona](/practice/user-persona/) {{ <en /> }}
+- [User Persona](/nl/practice/user-persona/)
 - [Empathy Mapping](/nl/practice/empathy-mapping/)

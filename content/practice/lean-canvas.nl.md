@@ -95,7 +95,7 @@ Vul de vakken in deze volgorde in:
 ### Varianten
 
 - **[Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) {{ <en /> }}.** Het origineel van Alexander Osterwalder richt zich op het ontwikkelen van een nieuw verdienmodel, het verbeteren van een bestaand model, of het begrijpen van het huidige. Dat is essentieel in een tijd waarin verdienmodellen op hun kop worden gezet. Het voegt belangrijke partners, belangrijke activiteiten, klantrelaties en klantsegmenten toe.
-- **[Lean UX Canvas](https://jeffgothelf.com/blog/leanuxcanvas/) {{ <en /> }}.** Jeff Gothelf baseerde het op het Lean Canvas en het Business Model Canvas, om organisaties te helpen user-centred design toe te passen en hypotheses te testen. Zie ook de [Lean UX Workshop](/practice/lean-ux-workshop/) {{ <en /> }}.
+- **[Lean UX Canvas](https://jeffgothelf.com/blog/leanuxcanvas/) {{ <en /> }}.** Jeff Gothelf baseerde het op het Lean Canvas en het Business Model Canvas, om organisaties te helpen user-centred design toe te passen en hypotheses te testen. Zie ook de [Lean UX Workshop](/nl/practice/lean-ux-workshop/).
 - **UX Strategy Guide,** hieronder.
 
 {% <example img="/images/ux-strategy-template.webp" alt="Het template van de UX Strategy Guide, een canvas met twaalf genummerde vakken: probleem, uitkomsten, uitdagingen, onderscheidende factoren, meten, ideeën voor oplossingen, gebruikers en klanten, voordelen voor gebruikers, go/no-go, hypotheses, riskantste aannames, experimenten om risico's te beheersen, en een vak voor het besluit"> %}

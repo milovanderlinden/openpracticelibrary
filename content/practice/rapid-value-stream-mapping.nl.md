@@ -33,7 +33,7 @@ extra:
 
 ## Introductie
 
-Rapid Value Stream Mapping is een snelle variant van [Value Stream Mapping](/practice/vsm-and-mbpm/) {{ <en /> }}. Ze komt uit Flow Engineering, en combineert de sterke kanten van [Event Storming](/nl/practice/event-storming/) en [Metrics-Based Process Mapping](/practice/metrics-based-process-mapping/) {{ <en /> }}. De kaart is eenvoudiger, en het doel is een "goed genoeg" beeld van hoe werk en gegevens stromen, in twee uur of minder.
+Rapid Value Stream Mapping is een snelle variant van [Value Stream Mapping](/nl/practice/vsm-and-mbpm/). Ze komt uit Flow Engineering, en combineert de sterke kanten van [Event Storming](/nl/practice/event-storming/) en [Metrics-Based Process Mapping](/nl/practice/metrics-based-process-mapping/). De kaart is eenvoudiger, en het doel is een "goed genoeg" beeld van hoe werk en gegevens stromen, in twee uur of minder.
 
 Ze is gemaakt voor digitale productontwikkeling en IT, en ontworpen voor teams op afstand die werken met videogesprekken en online whiteboards. Waar de traditionele Value Stream Mapping uit fabrieken, vrachtwagens en magazijnen kwam, maakt deze variant het onzichtbare werk van kenniswerkers zichtbaar, wat wat duidelijkheid brengt in onzekere, snel veranderende omgevingen.
 
@@ -132,5 +132,5 @@ Met deze links duik je dieper in het toepassen van Rapid Value Stream Mapping me
 
 - [The five maps of Flow Engineering](https://itrevolution.com/articles/the-five-maps-of-flow-engineering/) {{ <en /> }} op IT Revolution
 - [Value stream management](https://www.infoq.com/articles/value-stream-management/) {{ <en /> }} op InfoQ, met een beschrijving van Rapid Value Stream Mapping
-- [Value Stream Mapping](/practice/vsm-and-mbpm/) {{ <en /> }}
-- [The Flow Engineering Game](/practice/the-flow-engineering-game/) {{ <en /> }}
+- [Value Stream Mapping](/nl/practice/vsm-and-mbpm/)
+- [The Flow Engineering Game](/nl/practice/the-flow-engineering-game/)

@@ -15,6 +15,20 @@
       "difficulty": "easy"
     },
     {
+      "title": "Marco de observación AEIOU",
+      "subtitle": "Un marco heurístico para observaciones etnográficas.",
+      "slug": "aeiou-observation-framework",
+      "path": "/es/practice/aeiou-observation-framework/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/aeiou-observation-framework-illustration.webp",
+      "people": "2+",
+      "time": "1+ horas",
+      "difficulty": "easy"
+    },
+    {
       "title": "Mapa de afinidad (Affinity Mapping)",
       "subtitle": "Identifica hallazgos, patrones y tendencias en la investigación y las ideas",
       "slug": "affinity-mapping",
@@ -50,6 +64,15 @@
         "learn"
       ],
       "icon": "/images/blameless-postmortem-illustration.webp"
+    },
+    {
+      "title": "Ingeniería del caos (Chaos Engineering)",
+      "subtitle": "La ingeniería del caos es una práctica para probar software distribuido que introduce fallos y escenarios defectuosos a propósito, para verificar su resiliencia frente a interrupciones aleatorias.",
+      "slug": "chaos-engineering",
+      "path": "/es/practice/chaos-engineering/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/chaos-engineering-illustration.webp"
     },
     {
       "title": "Votación de confianza",
@@ -94,6 +117,18 @@
       "difficulty": "easy"
     },
     {
+      "title": "Diseño de experimentos",
+      "subtitle": "Aprende rápido, avanza aún más rápido",
+      "slug": "design-of-experiments",
+      "path": "/es/practice/design-of-experiments/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/design-of-experiments-illustration.webp",
+      "people": "2+",
+      "time": "60+ min",
+      "difficulty": "hard"
+    },
+    {
       "title": "Tormenta de eventos",
       "subtitle": "Un método rápido e interactivo de descubrir los procesos de negocio.",
       "slug": "event-storming",
@@ -135,6 +170,20 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Mapa de impacto (Impact Mapping)",
+      "subtitle": "Una técnica de planificación estratégica, gráfica y participativa",
+      "slug": "impact-mapping",
+      "path": "/es/practice/impact-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/impact-mapping-illustration.webp",
+      "people": "2+",
+      "time": "Unas 4 horas, en sesiones de 60 a 90 minutos, más la preparación",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Medir la seguridad psicológica",
       "subtitle": "Cómo medir la seguridad psicológica en equipos y organizaciones.",
       "slug": "measuring-psychological-safety",
@@ -165,6 +214,22 @@
       "difficulty": "easy"
     },
     {
+      "title": "Programación en grupo (Mob Programming)",
+      "subtitle": "Como la programación en pareja, pero con todo el equipo.",
+      "slug": "mob-programming",
+      "path": "/es/practice/mob-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "delivery",
+        "learn"
+      ],
+      "icon": "/images/mob-programming-illustration.webp",
+      "people": "3+",
+      "time": "Variable",
+      "difficulty": "easy"
+    },
+    {
       "title": "Mood Marbles",
       "subtitle": "Un mecanismo para medir el sentimiento del equipo.",
       "slug": "mood-marbles",
@@ -192,6 +257,22 @@
       "icon": "/images/niko-niko-calendar-illustration.webp",
       "people": "3+",
       "time": "1 minuto por persona al día, más una revisión periódica",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Programación en pareja (Pair Programming)",
+      "subtitle": "Más conocimiento compartido y más comunicación entre los miembros del equipo",
+      "slug": "pair-programming",
+      "path": "/es/practice/pair-programming/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture",
+        "delivery"
+      ],
+      "icon": "/images/pair-programming-illustration.webp",
+      "people": "2",
+      "time": "De una hora a un día entero, con pausas",
       "difficulty": "easy"
     },
     {
@@ -253,6 +334,37 @@
       "icon": "/images/social-contract-illustration.webp",
       "people": "3+",
       "time": "30 a 60 minutos",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Empezar por el final (Start At The End)",
+      "subtitle": "Describe cómo es el éxito y úsalo para definir el objetivo del esfuerzo",
+      "slug": "start-at-the-end",
+      "path": "/es/practice/start-at-the-end/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "discovery",
+        "value",
+        "insight"
+      ],
+      "icon": "/images/start-at-the-end-illustration.webp",
+      "people": "3+",
+      "time": "De 1 a 2 horas",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Identidad de equipo",
+      "subtitle": "Convertir grupos de personas en equipos de alto rendimiento",
+      "slug": "team-identity",
+      "path": "/es/practice/team-identity/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/team-identity-illustration.webp",
+      "people": "3+",
+      "time": "Continuo",
       "difficulty": "easy"
     },
     {

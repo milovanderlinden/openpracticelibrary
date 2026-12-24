@@ -120,7 +120,7 @@ De vorige iteratie is afgesloten. Het team heeft een afgesproken, realistische h
 Iteratieve planning werkt goed op afstand, maar voorbereiding is essentieel.
 
 - Zorg dat de backlog refinement heeft plaatsgevonden en de backlog op orde is: de items voldoen aan de Definition of Ready en zijn geprioriteerd.
-- Bereid het online bord vooraf voor, met ruimte voor het iteratiedoel, de teamkalender, de velocity van het team en een [Parking Lot (Car Park)](/practice/parking-lot-car-park/) {{ <en /> }}.
+- Bereid het online bord vooraf voor, met ruimte voor het iteratiedoel, de teamkalender, de velocity van het team en een [Parking Lot (Car Park)](/nl/practice/parking-lot-car-park/).
 - Gebruik een timer om gesprekken te begrenzen, en online tools voor schatten en inschalen.
 - Een gesprek voeren is online lastiger, dus de facilitator speelt een sleutelrol om het op koers te houden en te zorgen dat iedereen bijdraagt. Spreek aan het begin af wie faciliteert en dat iedereen samen het bord bewerkt.
 - Leg de uitkomst vast: een samenvatting van de afgesproken doelen en toezeggingen, en de stories met hun opdeling. Maak die voor iedereen beschikbaar.

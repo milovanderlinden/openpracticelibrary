@@ -38,7 +38,7 @@ Después de una lluvia de ideas o una ronda de entrevistas, la pared está llena
 Funciona con muchos tipos de material:
 
 - **Ideas** de una lluvia de ideas, como respuestas a una pregunta [¿Cómo podríamos…?](/es/practice/hmw/).
-- **Notas y hallazgos** de entrevistas de campo y de [indagación contextual](/practice/aeiou-observation-framework/) {{ <en /> }}, para sintetizar y analizar.
+- **Notas y hallazgos** de entrevistas de campo y de [indagación contextual](/es/practice/aeiou-observation-framework/), para sintetizar y analizar.
 - **Comentarios libres,** como respuestas abiertas de encuestas, registros de llamadas de soporte u otros datos cualitativos.
 
 ## ¿Por qué?

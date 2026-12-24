@@ -40,7 +40,7 @@ extra:
 
 De Emotional Journey is een onderzoekspraktijk om **in kaart te brengen en zichtbaar te maken hoe gebruikers zich voelen** in elke fase van een ervaring, terwijl ze een product of dienst gebruiken. Door die gevoelens in kaart te brengen, kan het team een positieve ervaring begrijpen, testen en leveren.
 
-Je kunt de emoties van de gebruiker laten zien met stippen, emoji, afbeeldingen, kleuren, curves of andere vormen die weergeven hoe die zich op elk moment van de reis voelt. De Emotional Journey is meestal een aanvulling op een User Journey Map of een [Service Blueprint](/practice/service-blueprint/) {{ <en /> }}.
+Je kunt de emoties van de gebruiker laten zien met stippen, emoji, afbeeldingen, kleuren, curves of andere vormen die weergeven hoe die zich op elk moment van de reis voelt. De Emotional Journey is meestal een aanvulling op een User Journey Map of een [Service Blueprint](/nl/practice/service-blueprint/).
 
 {% <example img="/images/emotional-journey-cinema.webp" alt="Een rij van vier roze actiekaarten: een slot voor inloggen, een filmstrook voor een film kiezen, een betaalkaart voor kaartjes kopen, en een telefoon met een barcode voor de kaartjes downloaden. Daaronder een lichtblauwe band met bovenaan een blij gezicht en onderaan een verdrietig gezicht. Een grijze curve met plakbriefjes en kleine gezichten gaat op en neer door de vier acties" wide={true}> %}
 #### Voorbeeld: bioscoopkaartjes kopen in een app
@@ -124,7 +124,7 @@ De emotional journey zit in het midden van de kaart, tussen de acties en de pijn
 {% <example img="/images/emotional-journey-blueprint.webp" alt="Een lichtblauwe band met stippellijnen, bovenaan een blij gezicht en onderaan een verdrietig gezicht. Drie gekleurde lijnen met cirkels op vier momenten kruisen elkaar: roze voor de klant, oranje voor de frontstage en paars voor de backstage. Twee tekstballonnen in oranje en paars bevatten opmerkingen" wide={true}> %}
 #### Meerdere actoren in een Service Blueprint
 
-Maak één Emotional Journey per gebruiker. In een [Service Blueprint](/practice/service-blueprint/) {{ <en /> }}, waar meerdere actoren bij betrokken zijn, kun je de reizen van allemaal in dezelfde ruimte laten zien. Gebruik voor elke actor een duidelijk andere kleur, bijvoorbeeld voor de klant, de medewerkers in de frontstage en de medewerkers in de backstage.
+Maak één Emotional Journey per gebruiker. In een [Service Blueprint](/nl/practice/service-blueprint/), waar meerdere actoren bij betrokken zijn, kun je de reizen van allemaal in dezelfde ruimte laten zien. Gebruik voor elke actor een duidelijk andere kleur, bijvoorbeeld voor de klant, de medewerkers in de frontstage en de medewerkers in de backstage.
 {% </example> %}
 
 ## Links die we aanraden

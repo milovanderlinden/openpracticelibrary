@@ -38,7 +38,7 @@ Een van de twee, laten we die **groen** noemen, is in bedrijf: ze krijgt het ver
 
 ## Waarom?
 
-- **Snelle feedback.** Dit is een praktijk met een feedbacklus: het team krijgt snel feedback uit het echte gebruik van de wijzigingen. Het maakt [Continuous Delivery](/practice/continuous-delivery/) {{ <en /> }} mogelijk.
+- **Snelle feedback.** Dit is een praktijk met een feedbacklus: het team krijgt snel feedback uit het echte gebruik van de wijzigingen. Het maakt [Continuous Delivery](/nl/practice/continuous-delivery/) mogelijk.
 - **Veiligheid bij complexe releases.** Het neemt de tijdsdruk weg, en brengt de downtime terug tot praktisch nul.
 - **Klanten merken het niet.** Zolang de nieuwe versie net zo goed presteert, zien gebruikers geen haperingen of onbeschikbaarheid van de dienst of het product.
 - **Direct een weg terug.** Heeft de nieuwe versie nadelige effecten, dan kan het team direct terugdraaien, wat de negatieve gevolgen voor klanten beperkt.
@@ -77,7 +77,7 @@ Gaat er iets mis, richt de router dan direct weer op groen.
 
 ### Verwante praktijken
 
-Blue Green Deployment schakelt alle gebruikers tegelijk om. Een [Canary Release](/nl/practice/canary-release/) brengt eerst een kleine groep gebruikers over naar de nieuwe versie. Met [Feature Toggles](/practice/feature-toggles/) {{ <en /> }} en [Dark Launches](/practice/dark-launches/) {{ <en /> }} breng je code uit zonder nieuwe functies meteen aan iedereen te laten zien.
+Blue Green Deployment schakelt alle gebruikers tegelijk om. Een [Canary Release](/nl/practice/canary-release/) brengt eerst een kleine groep gebruikers over naar de nieuwe versie. Met [Feature Toggles](/nl/practice/feature-toggles/) en [Dark Launches](/nl/practice/dark-launches/) breng je code uit zonder nieuwe functies meteen aan iedereen te laten zien.
 
 ## Links die we aanraden
 
@@ -85,7 +85,7 @@ Met deze links duik je dieper in het toepassen van Blue Green Deployments met je
 
 - [BlueGreenDeployment](https://martinfowler.com/bliki/BlueGreenDeployment.html) {{ <en /> }} door Martin Fowler
 - [Blue-green Deployments, A/B Testing, and Canary Releases](http://blog.christianposta.com/deploy/blue-green-deployments-a-b-testing-and-canary-releases/) {{ <en /> }} door Christian Posta
-- [Continuous Delivery](/practice/continuous-delivery/) {{ <en /> }}
-- [Feature Toggles](/practice/feature-toggles/) {{ <en /> }}
+- [Continuous Delivery](/nl/practice/continuous-delivery/)
+- [Feature Toggles](/nl/practice/feature-toggles/)
 - [Canary Release](/nl/practice/canary-release/)
-- [Dark Launches](/practice/dark-launches/) {{ <en /> }}
+- [Dark Launches](/nl/practice/dark-launches/)

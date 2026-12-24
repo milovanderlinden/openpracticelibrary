@@ -93,7 +93,7 @@ Een andere manier is *het bord aflopen*: loop het werk op het bord van het team 
 ### Advies
 
 - **Afstemming, geen statusrapport.** Het belangrijkste is afstemming. Zorg dat het niet afglijdt naar een statusupdate voor een manager: praat over wat de mensen om je heen moeten weten.
-- **Parkeer de details.** Als er een gesprek begint dat niet iedereen nodig heeft, parkeer het dan tot na de stand-up, op een [parkeerplaats](/practice/parking-lot-car-park/) {{ <en /> }} of een bord met blokkades, en ga verder met alleen de betrokken mensen.
+- **Parkeer de details.** Als er een gesprek begint dat niet iedereen nodig heeft, parkeer het dan tot na de stand-up, op een [parkeerplaats](/nl/practice/parking-lot-car-park/) of een bord met blokkades, en ga verder met alleen de betrokken mensen.
 - **Houd je aan de tijd.** Maximaal vijftien minuten. Gebruik een zichtbare timer.
 - **Het team is eigenaar.** Het team bepaalt de tijd, de plek en de vorm, en de stand-up is voor het team, niet voor wie er toekijkt.
 
@@ -130,6 +130,6 @@ Met deze links duik je dieper in het toepassen van de Daily Standup met je team,
 
 - [De Daily Scrum in de Scrum Guide](https://scrumguides.org/scrum-guide.html#daily-scrum) {{ <en /> }}
 - [Tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for-remote-sessions/)
-- [Parking Lot](/practice/parking-lot-car-park/) {{ <en /> }}
-- [Visualisation of Work](/practice/visualisation-of-work/) {{ <en /> }}
-- [Kanban](/practice/kanban/) {{ <en /> }}
+- [Parking Lot](/nl/practice/parking-lot-car-park/)
+- [Visualisation of Work](/nl/practice/visualisation-of-work/)
+- [Kanban](/nl/practice/kanban/)
