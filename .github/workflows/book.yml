@@ -1,0 +1,68 @@
+# Builds the book (PDF and EPUB) when a version is tagged, for example v1.2.0, and attaches it to the release
+# of that tag. The release is made if there is none yet. See book/README.md for the build itself.
+name: Book
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  # The versions the book is made with locally; a newer Typst lays out the template differently.
+  PANDOC_VERSION: "3.6.4"
+  PANDOC_SHA256: "68e5516a5464b12354146e9e23bc41a4c05f302f4ba5def9bdc49f1e2db0d1e0"
+  TYPST_VERSION: "0.13.1"
+  TYPST_SHA256: "7d214bfeffc2e585dc422d1a09d2b144969421281e8c7f5d784b65fc69b5673f"
+
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+
+      # DejaVu Sans is the font of the book; some practices use emoji.
+      - name: Install fonts
+        run: sudo apt-get update && sudo apt-get install -y fonts-dejavu-core fonts-noto-color-emoji
+
+      - name: Install Pandoc and Typst
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-1-amd64.deb"
+          echo "${PANDOC_SHA256}  pandoc-${PANDOC_VERSION}-1-amd64.deb" | sha256sum -c -
+          sudo dpkg -i "pandoc-${PANDOC_VERSION}-1-amd64.deb"
+          curl -fsSLO "https://github.com/typst/typst/releases/download/v${TYPST_VERSION}/typst-x86_64-unknown-linux-musl.tar.xz"
+          echo "${TYPST_SHA256}  typst-x86_64-unknown-linux-musl.tar.xz" | sha256sum -c -
+          tar xJf typst-x86_64-unknown-linux-musl.tar.xz
+          sudo install typst-x86_64-unknown-linux-musl/typst /usr/local/bin/typst
+          pandoc --version | head -1
+          typst --version
+
+      - name: Build the book
+        run: |
+          uv run python scripts/export-book.py
+          ./scripts/publish-book.sh all
+
+      - name: Attach it to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          files=(book/output/Open-Practice-Library.pdf book/output/Open-Practice-Library.epub)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${files[@]}" --clobber
+          else
+            gh release create "$TAG" "${files[@]}" --verify-tag \
+              --title "Open Practice Library book, ${TAG}" \
+              --notes "The Open Practice Library as a book, made from the practices on this site.
+
+          - **Open-Practice-Library.pdf**: US Letter, with a cover, a title page for each part of the Mobius Loop, every practice on its own pages, and an index of all links with QR codes.
+          - **Open-Practice-Library.epub**: for e-readers.
+
+          The content is licensed under CC BY 4.0."
+          fi

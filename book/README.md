@@ -16,8 +16,8 @@ uv sync
 
 | Tool | Purpose | Install |
 |------|---------|---------|
-| **Pandoc** ≥ 3.0 | Markdown → EPUB/PDF | [pandoc.org/installing](https://pandoc.org/installing.html) |
-| **Typst** | PDF engine for Pandoc | [github.com/typst/typst](https://github.com/typst/typst#installation) |
+| **Pandoc** 3.6.4 (≥ 3.0 works) | Markdown → EPUB/PDF | [pandoc.org/installing](https://pandoc.org/installing.html) |
+| **Typst** 0.13.1 (newer versions lay out the template differently) | PDF engine for Pandoc | [github.com/typst/typst](https://github.com/typst/typst#installation) |
 
 EPUB export requires Pandoc only. PDF export requires both Pandoc and Typst.
 
@@ -59,7 +59,9 @@ book/output/
   Open-Practice-Library.pdf
 ```
 
-The publish script uses `book/output/manuscript/BOOK-publish.md` — a Pandoc-ready copy with corrected asset paths and footnote definitions. Re-run `npm run export:book` after content changes before publishing.
+The publish script uses `book/output/manuscript/BOOK-publish.md` for the PDF and `BOOK-epub.md` for the EPUB: Pandoc-ready copies with corrected asset paths and footnote definitions. Re-run `npm run export:book` after content changes before publishing.
+
+**On GitHub:** pushing a version tag (for example `git tag v1.2.0 && git push origin v1.2.0`) runs `.github/workflows/book.yml`. It builds both files with the Pandoc and Typst versions above, and DejaVu Sans as the font, and attaches them to the release of that tag, which it creates if there is none yet.
 
 **Note:** The URL appendix includes ~979 QR code images. PDF builds may take several minutes and produce a large file (~200 MB).
 
