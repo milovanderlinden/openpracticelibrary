@@ -124,7 +124,7 @@ Een team bracht Ada in kaart, die vergaderruimtes boekt voor haar baas en voor g
 {% <example img="/images/aeiou-empathy-map-printable.webp" alt="Een AEIOU-empathy map om te printen: een hoofd van opzij in het midden, met een oor, een oog, een neus en een mond, omringd door vakken voor omgeving, activiteiten, interacties, objecten en gebruikers, met links vakken voor pijnpunten en doel"> %}
 #### Een empathy map om te printen
 
-Als je mensen observeert tijdens hun werk, gebruik dan deze empathy map uit het [AEIOU Observation Framework](/practice/aeiou-observation-framework/) {{ <en /> }}. Die zet de persoon in het midden, met wat je om de persoon heen ziet (omgeving, activiteiten, interacties, objecten en gebruikers) en ruimte voor de pijnpunten en het doel. Voor het klassieke canvas met zien, horen, zeggen, doen, denken en voelen download je het [Empathy Map Canvas](https://gamestorming.com/empathy-map/) {{ <en /> }} van Dave Gray.
+Als je mensen observeert tijdens hun werk, gebruik dan deze empathy map uit het [AEIOU Observation Framework](/nl/practice/aeiou-observation-framework/). Die zet de persoon in het midden, met wat je om de persoon heen ziet (omgeving, activiteiten, interacties, objecten en gebruikers) en ruimte voor de pijnpunten en het doel. Voor het klassieke canvas met zien, horen, zeggen, doen, denken en voelen download je het [Empathy Map Canvas](https://gamestorming.com/empathy-map/) {{ <en /> }} van Dave Gray.
 
 <p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Download de empathy map om te printen <span>PDF · zwart-wit · A4 liggend</span></a></p>
 {% </example> %}
@@ -143,4 +143,4 @@ Met deze links duik je dieper in het toepassen van Empathy Mapping met je team, 
 - [The Practical Guide to Empathy Maps: 10-Minute User Personas](https://www.uxpin.com/studio/blog/the-practical-guide-to-empathy-map-creating-a-10-minute-persona/) {{ <en /> }}, UXPin
 - [Empathy Mapping: A Guide to Getting Inside a User's Head](https://web.archive.org/web/20250511143126/https://uxbooth.com/articles/empathy-mapping-a-guide-to-getting-inside-a-users-head/) {{ <en /> }}, UX Booth (gearchiveerd)
 - [How to Run an Empathy & User Journey Mapping Workshop](https://medium.com/@harrybr/how-to-run-an-empathy-user-journey-mapping-workshop-813f3737067) {{ <en /> }}, Harry Brignull
-- [Proto-Persona](/practice/proto-persona/) {{ <en /> }} en [Emotional Journey](/practice/emotional-journey/) {{ <en /> }}
+- [Proto-Persona](/nl/practice/proto-persona/) en [Emotional Journey](/nl/practice/emotional-journey/)

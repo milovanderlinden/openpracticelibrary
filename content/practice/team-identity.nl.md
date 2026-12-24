@@ -85,8 +85,8 @@ Hoe we samenwerken
 - **Teamlogo.** Ontwerp een logo of embleem voor het team.
 - **Teamrituelen.** Houd regelmatig sociale activiteiten, teambuildingactiviteiten en vieringen van successen.
 - **Teamspullen.** Maak iets met het teamlogo erop, zoals een T-shirt of hoodie.
-- **[Teamruimte](/practice/team-spaces/) {{ <en /> }}.** Creëer een fysieke of virtuele werkplek die het team tot iets eigens maakt.
-- **[Missie](/practice/mission-statements/) {{ <en /> }}.** Schrijf een gemeenschappelijke missie die zegt waarom het team bestaat.
+- **[Teamruimte](/nl/practice/team-spaces/).** Creëer een fysieke of virtuele werkplek die het team tot iets eigens maakt.
+- **[Missie](/nl/practice/mission-statements/).** Schrijf een gemeenschappelijke missie die zegt waarom het team bestaat.
 - **[Social Contract](/nl/practice/social-contract/).** Spreek samen af hoe het team wil werken.
 
 ## Links die we aanraden
@@ -94,6 +94,6 @@ Hoe we samenwerken
 Met deze links duik je dieper in het werken aan teamidentiteit met je team, klanten of belanghebbenden.
 
 - [Team Sentiment](/nl/practice/team-sentiment/)
-- [Team Spaces](/practice/team-spaces/) {{ <en /> }}
+- [Team Spaces](/nl/practice/team-spaces/)
 - [Social Contract](/nl/practice/social-contract/)
-- [Team Canvas](/practice/team-canvas/) {{ <en /> }}
+- [Team Canvas](/nl/practice/team-canvas/)

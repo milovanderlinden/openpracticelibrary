@@ -1,5 +1,5 @@
 ---
-title: Ubiquitous Language
+title: Begrijpelijke taal
 template: practice.html
 lang: nl
 date: '2023-01-10T09:22:39.364000+00:00'
@@ -7,7 +7,7 @@ updated: '2026-12-24'
 extra:
   # the `updated` date of the English page this translation follows (scripts/check-translations.py)
   translated_from: '2026-12-22'
-  subtitle: Leg de begrippen en concepten van een bedrijfsdomein ondubbelzinnig vast.
+  subtitle: Leg begrippen en concepten van een bedrijfsdomein ondubbelzinnig vast.
   authors:
   - jtudelag
   - milovanderlinden
@@ -37,7 +37,7 @@ extra:
 
 ## Introductie
 
-Ubiquitous Language is de praktijk om een precieze, ondubbelzinnige taal op te bouwen die iedereen deelt die bij het ontwikkelen van de software betrokken is. Meestal is het een gemeenschappelijke taal van het ontwikkelteam en de gebruikers, maar het houdt daar niet op: de Product Owner en andere belanghebbenden nemen haar ook over.
+Begrijpelijke taal is de praktijk om een precieze, ondubbelzinnige taal op te bouwen die iedereen deelt die bij het ontwikkelen van de software betrokken is. Meestal is het een gemeenschappelijke taal van het ontwikkelteam en de gebruikers, maar het houdt daar niet op: de Product Owner en andere belanghebbenden nemen haar ook over.
 
 De praktijk komt uit Domain-Driven Design. Eric Evans introduceerde haar in 2003, in zijn boek "Domain-Driven Design: Tackling Complexity in the Heart of Software".
 
@@ -47,7 +47,7 @@ Als een bedrijfsdomein complex is, begrijpen teamleden en gebruikers hetzelfde c
 
 Zonder gedeeld begrip levert het team langzamer en met minder kwaliteit. Gebruikers raken ook gefrustreerd, omdat wat er gebouwd wordt niet is wat ze voor ogen hadden.
 
-Een Ubiquitous Language helpt om:
+Begrijpelijke taal helpt om:
 
 - het bedrijfsdomein en de gebruikers beter te begrijpen
 - dubbelzinnigheid uit het ontwikkelproces te halen

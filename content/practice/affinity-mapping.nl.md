@@ -38,7 +38,7 @@ Na een brainstorm of een ronde interviews hangt de wand vol plakbriefjes. Wat nu
 Het werkt voor veel soorten input:
 
 - **Ideeën** uit een brainstorm, zoals antwoorden op een [How Might We](/nl/practice/hmw/)-vraag.
-- **Aantekeningen en inzichten** uit interviews in het veld en [contextual inquiry](/practice/aeiou-observation-framework/) {{ <en /> }}, voor synthese en analyse.
+- **Aantekeningen en inzichten** uit interviews in het veld en [contextual inquiry](/nl/practice/aeiou-observation-framework/), voor synthese en analyse.
 - **Vrije opmerkingen**, zoals open antwoorden in enquêtes, logboeken van supportgesprekken of andere kwalitatieve gegevens.
 
 ## Waarom?

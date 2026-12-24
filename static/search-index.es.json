@@ -15,6 +15,20 @@
       "difficulty": "easy"
     },
     {
+      "title": "Mapa de afinidad (Affinity Mapping)",
+      "subtitle": "Identifica hallazgos, patrones y tendencias en la investigación y las ideas",
+      "slug": "affinity-mapping",
+      "path": "/es/practice/affinity-mapping/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/affinity-mapping-illustration.webp",
+      "people": "3+",
+      "time": "5-90 min",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Refinamiento del backlog",
       "subtitle": "Entender, priorizar y aclarar los elementos del backlog para asegurar que estén listos para trabajar en ellos.",
       "slug": "backlog-refinement",
@@ -36,6 +50,20 @@
         "learn"
       ],
       "icon": "/images/blameless-postmortem-illustration.webp"
+    },
+    {
+      "title": "Votación de confianza",
+      "subtitle": "Logra consenso sobre el acuerdo o desacuerdo de un equipo con la actividad, el evento o las preguntas del momento",
+      "slug": "confidence-voting",
+      "path": "/es/practice/confidence-voting/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/confidence-voting-illustration.webp",
+      "people": "2+",
+      "time": "1 minuto",
+      "difficulty": "easy"
     },
     {
       "title": "Definición de Terminado (Definition of Done)",
@@ -93,6 +121,36 @@
       "difficulty": "easy"
     },
     {
+      "title": "¿Cómo podríamos _____ ? (How Might We)",
+      "subtitle": "Convertir hallazgos en preguntas que impulsen soluciones creativas",
+      "slug": "hmw",
+      "path": "/es/practice/hmw/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/hmw-illustration.webp",
+      "people": "2+",
+      "time": "30 a 60 minutos",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Medir la seguridad psicológica",
+      "subtitle": "Cómo medir la seguridad psicológica en equipos y organizaciones.",
+      "slug": "measuring-psychological-safety",
+      "path": "/es/practice/measuring-psychological-safety/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "measure",
+        "insight"
+      ],
+      "icon": "/images/measuring-psychological-safety-illustration.webp",
+      "people": "1+",
+      "time": "15 minutos para la encuesta, cada 1-2 semanas en equipos nuevos y cada 2-3 meses en equipos maduros",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Meditación",
       "subtitle": "Generar emociones positivas para el equipo y ayudar a desarrollar una mentalidad empática hacia los miembros del equipo.",
       "slug": "meditation-to-generate-positive-emotions-for-the-team",
@@ -104,6 +162,36 @@
       "icon": "/images/meditation-illustration.webp",
       "people": "2+",
       "time": "10-15 minutos",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Mood Marbles",
+      "subtitle": "Un mecanismo para medir el sentimiento del equipo.",
+      "slug": "mood-marbles",
+      "path": "/es/practice/mood-marbles/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "insight"
+      ],
+      "icon": "/images/mood-marbles-illustration.webp",
+      "people": "2-100+",
+      "time": "De forma continua",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Calendario Niko Niko",
+      "subtitle": "Sigue cómo se siente el equipo, día a día.",
+      "slug": "niko-niko-board",
+      "path": "/es/practice/niko-niko-board/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "measure"
+      ],
+      "icon": "/images/niko-niko-calendar-illustration.webp",
+      "people": "3+",
+      "time": "1 minuto por persona al día, más una revisión periódica",
       "difficulty": "easy"
     },
     {
@@ -153,6 +241,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "Contrato social",
+      "subtitle": "Construye una cultura de equipo constructiva y divertida",
+      "slug": "social-contract",
+      "path": "/es/practice/social-contract/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/social-contract-illustration.webp",
+      "people": "3+",
+      "time": "30 a 60 minutos",
+      "difficulty": "easy"
+    },
+    {
       "title": "Sentimiento del equipo",
       "subtitle": "Sigue el estado de ánimo de un equipo con feedback visible",
       "slug": "team-sentiment",
@@ -165,6 +268,22 @@
       "icon": "/images/team-sentiment-illustration.webp",
       "people": "3+",
       "time": "De 5 a 10 minutos para empezar, después de forma continua",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Wheel-of-Misfortune",
+      "subtitle": "Un juego que da confianza al personal de ingeniería de guardia mediante caídas simuladas.",
+      "slug": "wheel-of-misfortune",
+      "path": "/es/practice/wheel-of-misfortune/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "learn",
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/wheel-of-misfortune-illustration.webp",
+      "people": "3 a 12",
+      "time": "1 a 2 horas",
       "difficulty": "easy"
     }
   ]

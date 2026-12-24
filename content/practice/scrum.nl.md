@@ -68,8 +68,8 @@ Organiseren zichzelf om van backlog-items een releasebaar increment te maken.
 ### Vijf events
 
 - **Sprint:** een timebox die het team naar het doel van die sprint brengt. Alle andere events vallen erbinnen.
-- **[Sprint Planning](/practice/iteration-planning/) {{ <en /> }}:** het team spreekt het werk voor de komende sprint af. Het resultaat is de sprint backlog.
-- **[Daily Scrum](/practice/daily-standup/) {{ <en /> }}** (of daily stand-up): een korte dagelijkse afstemming om de voortgang naar het doel te delen, te coördineren, en problemen aan te kaarten.
+- **[Sprint Planning](/nl/practice/iteration-planning/):** het team spreekt het werk voor de komende sprint af. Het resultaat is de sprint backlog.
+- **[Daily Scrum](/nl/practice/daily-standup/)** (of daily stand-up): een korte dagelijkse afstemming om de voortgang naar het doel te delen, te coördineren, en problemen aan te kaarten.
 - **Sprint Review:** het team laat aan de belanghebbenden zien wat het heeft afgerond, en verzamelt feedback. Zie [Showcase](/nl/practice/showcase/).
 - **[Sprint Retrospective](/nl/practice/retrospectives/):** het team denkt na over hoe het werkt, om steeds beter te worden.
 {% </example> %}
@@ -98,8 +98,8 @@ Met deze links duik je dieper in het toepassen van Scrum met je team, klanten of
 
 - [The Scrum Guide](https://scrumguides.org/) {{ <en /> }}, de officiële definitie van Scrum
 - [Scrum.org](https://www.scrum.org/) {{ <en /> }}
-- [Sprint Planning](/practice/iteration-planning/) {{ <en /> }}
-- [Daily Standup](/practice/daily-standup/) {{ <en /> }}
+- [Sprint Planning](/nl/practice/iteration-planning/)
+- [Daily Standup](/nl/practice/daily-standup/)
 - [Showcase](/nl/practice/showcase/)
 - [Retrospectives](/nl/practice/retrospectives/)
 - [Backlog Refinement](/nl/practice/backlog-refinement/)

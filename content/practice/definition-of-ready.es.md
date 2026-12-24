@@ -96,7 +96,7 @@ Mejórala a medida que el equipo aprende.
 1. **Reúne al equipo y al Product Owner** durante unos quince minutos.
 2. **Pregunta: ¿qué necesitamos saber de un elemento antes de empezar con él?** Todos escriben ideas en notas adhesivas: un objetivo claro, criterios de aceptación, dependencias conocidas, una estimación aproximada, diseños o datos disponibles.
 3. **Agrupad y comentad** las notas, y quitad los duplicados. INVEST es un buen punto de partida.
-4. **Acordad** una lista breve con la que todos puedan comprometerse. Comprobadlo con una votación romana (todo el mundo muestra a la vez el pulgar hacia arriba, de lado o hacia abajo), una [votación de confianza](/practice/confidence-voting/) {{ <en /> }}, o una nota adhesiva con el nombre de cada persona.
+4. **Acordad** una lista breve con la que todos puedan comprometerse. Comprobadlo con una votación romana (todo el mundo muestra a la vez el pulgar hacia arriba, de lado o hacia abajo), una [votación de confianza](/es/practice/confidence-voting/), o una nota adhesiva con el nombre de cada persona.
 5. **Usadla** en el [refinamiento del backlog](/es/practice/backlog-refinement/) y en la planificación: un elemento que no cumple la definición todavía no se incorpora.
 6. **Revisadla** con regularidad, por ejemplo en una [retrospectiva](/es/practice/retrospectives/).
 {% </steps> %}

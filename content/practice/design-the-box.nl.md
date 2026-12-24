@@ -55,7 +55,7 @@ Net als een echte doos in een schap heeft hij maar een paar seconden om iemand t
 - **Een concrete visie.** Het vertaalt een visie naar de kenmerken die beschrijven hoe het product eruit zou zien en zou voelen als het er eenmaal is.
 - **Een duidelijk doel.** Het maakt het makkelijk het doel van het product of de dienst onder woorden te brengen.
 - **Denk groot.** Het team denkt zonder de beperkingen van de huidige situatie, of van waar het vandaan komt.
-- **Een opstap.** De belangrijkste use cases, functies en voordelen op de doos zijn een goed begin voor een value proposition of een [Lean Canvas](/practice/lean-canvas/) {{ <en /> }}.
+- **Een opstap.** De belangrijkste use cases, functies en voordelen op de doos zijn een goed begin voor een value proposition of een [Lean Canvas](/nl/practice/lean-canvas/).
 - **Input voor Impact Mapping.** De doos geeft goede input voor het doel van een [Impact Mapping](/nl/practice/impact-mapping/)-sessie.
 
 ## In de praktijk
@@ -89,11 +89,11 @@ Verzamel wat de dozen gemeen hebben.
 #### Van doos naar volgende stap
 
 - **[Impact Mapping](/nl/practice/impact-mapping/).** Als het team het in een Impact Mapping-sessie lastig vindt het doel onder woorden te brengen, helpt de doos om de productvisie en ambities te verwoorden.
-- **[Lean Canvas](/practice/lean-canvas/) {{ <en /> }} of een value proposition.** De functies en voordelen op de doos zijn interessante input voor allebei.
+- **[Lean Canvas](/nl/practice/lean-canvas/) of een value proposition.** De functies en voordelen op de doos zijn interessante input voor allebei.
 - **[Event Storming](/nl/practice/event-storming/).** De doos is een goede brug van een visie naar een concretere beschrijving van hoe het product of de dienst gaat werken.
 {% </example> %}
 
-Verwante praktijken: [News Headlines](/nl/practice/news-headlines-aka-cover-story/) stelt zich het krantenartikel over je succes voor, en een [Vision Statement](/practice/vision-statement/) {{ <en /> }} vat de visie samen in één zin.
+Verwante praktijken: [News Headlines](/nl/practice/news-headlines-aka-cover-story/) stelt zich het krantenartikel over je succes voor, en een [Vision Statement](/nl/practice/vision-statement/) vat de visie samen in één zin.
 
 ## Links die we aanraden
 

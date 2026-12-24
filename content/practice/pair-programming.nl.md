@@ -104,7 +104,7 @@ Klein, vaak.
 
 ### Wat pairen niet is
 
-Bij pairen werk je samen aan de taak, als gelijken. Het is niet dat één persoon het domein uitlegt, mentort, de eigen code laat zien, om bevestiging vraagt, of op zoek gaat naar bugs in afgeronde code. Daarvoor passen andere praktijken beter, zoals [Mentorship](/practice/mentorship/) {{ <en /> }} of een [Code Review](/practice/code-review/) {{ <en /> }}.
+Bij pairen werk je samen aan de taak, als gelijken. Het is niet dat één persoon het domein uitlegt, mentort, de eigen code laat zien, om bevestiging vraagt, of op zoek gaat naar bugs in afgeronde code. Daarvoor passen andere praktijken beter, zoals [Mentorship](/nl/practice/mentorship/) of een [Code Review](/nl/practice/code-review/).
 
 ### Pairen op afstand
 

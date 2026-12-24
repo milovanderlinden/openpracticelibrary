@@ -110,4 +110,4 @@ Met deze links duik je dieper in het toepassen van het Open Decision Framework m
 
 - [Open Decision Framework op GitHub](https://github.com/open-organization/open-decision-framework) {{ <en /> }}
 - [The open source way](https://opensource.com/open-source-way) {{ <en /> }} op Opensource.com
-- [The Open Decision Framework](/blog/open-decision-framework/) {{ <en /> }} op de blog van de Open Practice Library
+- [The Open Decision Framework](/nl/blog/open-decision-framework/) op de blog van de Open Practice Library

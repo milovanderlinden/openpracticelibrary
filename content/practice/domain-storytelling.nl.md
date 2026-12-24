@@ -63,7 +63,7 @@ Een domeinverhaal beschrijft *één concreet voorbeeld*. Het laat zien wat er *w
 
 ## Waarom?
 
-- **Leer een nieuw domein kennen** en pik de taal ervan op, het begin van een [ubiquitous language](/nl/practice/ubiquitous-language/).
+- **Leer een nieuw domein kennen** en pik de taal ervan op, het begin van [begrijpelijke taal](/nl/practice/ubiquitous-language/).
 - **Haal eisen op** bij de mensen die het werk doen.
 - **Overbrug kloven** tussen afdelingen die alleen hun eigen deel van een proces kennen.
 - **Vind grenzen** voor (micro)services of bounded contexts, zoals in [Domain Driven Design](/nl/blog/domain-driven-design/).

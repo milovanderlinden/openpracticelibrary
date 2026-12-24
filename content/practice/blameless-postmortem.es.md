@@ -93,7 +93,7 @@ La conversación puede sacar a la luz problemas pequeños y grandes. Cuando el g
 
 Cierra la reunión cuando todas las personas participantes consideren que el incidente está explicado y bien entendido, y el resumen del postmortem esté preparado y aceptado por todos los presentes. El resumen para las partes interesadas y otras personas debe ser breve y preciso. Se centra en los hechos, deja de lado los factores personales y busca ayudar a otros a evitar los mismos errores.
 
-Por último, pero no menos importante, asegúrate de que se hace seguimiento de las acciones. Nada impulsa más el próximo postmortem que saber que el anterior mejoró de verdad la forma de trabajar de la organización. Un postmortem es también una gran fuente de guiones para otra práctica: la [Wheel of Misfortune](/practice/wheel-of-misfortune/) {{ <en /> }}.
+Por último, pero no menos importante, asegúrate de que se hace seguimiento de las acciones. Nada impulsa más el próximo postmortem que saber que el anterior mejoró de verdad la forma de trabajar de la organización. Un postmortem es también una gran fuente de guiones para otra práctica: la [Wheel of Misfortune](/es/practice/wheel-of-misfortune/).
 
 ### Consejos para quien facilita
 
@@ -107,7 +107,7 @@ Por último, pero no menos importante, asegúrate de que se hace seguimiento de 
 
 Estos enlaces te ayudan a profundizar en la práctica del Postmortem sin culpables con tu equipo, clientes o partes interesadas.
 
-- [Measuring Psychological Safety](/practice/measuring-psychological-safety/) {{ <en /> }}
+- [Measuring Psychological Safety](/es/practice/measuring-psychological-safety/)
 - [Debriefing Facilitation Guide](https://extfiles.etsy.com/DebriefingFacilitationGuide.pdf) {{ <en /> }}
-- [Wheel-of-Misfortune](/practice/wheel-of-misfortune/) {{ <en /> }}
+- [Wheel-of-Misfortune](/es/practice/wheel-of-misfortune/)
 - [Five Whys](/es/practice/five-whys-5-whys/)

@@ -49,7 +49,7 @@ De groep wordt aangemoedigd zelfs de wildste ideeën voor zich te zien, en te te
 - **Benoem het doel:** het maakt het doel van het product of de dienst makkelijk onder woorden te brengen. Dat helpt als het doel in een [Impact Mapping](/nl/practice/impact-mapping/)-sessie lastig te bepalen is.
 - **Denk groot:** het team kan denken zonder de beperkingen van het heden, de context waarin het zit, of waar het vandaan komt.
 - **Van functies naar uitkomsten:** het verhaal verschuift de focus geleidelijk van functies naar de voordelen voor gebruikers.
-- **Een opstap:** de belangrijkste use cases, functies en voordelen zijn goede input voor een value proposition, een [Lean Canvas](/practice/lean-canvas/) {{ <en /> }}, of een concreter ontwerp, bijvoorbeeld via [Event Storming](/nl/practice/event-storming/).
+- **Een opstap:** de belangrijkste use cases, functies en voordelen zijn goede input voor een value proposition, een [Lean Canvas](/nl/practice/lean-canvas/), of een concreter ontwerp, bijvoorbeeld via [Event Storming](/nl/practice/event-storming/).
 
 {% <example img="/images/news-headlines-template.webp" alt="Een getekend template op een groot vel: linksboven een tijdschriftcover met een ster, in het midden een hoofd met een bliksemschicht, rechtsboven een tekstballon; onderaan een open tijdschrift met een kop, drie fotolijsten, en twee kaarten in de kantlijn" wide={true}> %}
 #### Het template
@@ -100,4 +100,4 @@ Met deze links duik je dieper in het toepassen van News Headlines aka Cover Stor
 - [Cover Story](https://gamestorming.com/cover-story/) {{ <en /> }} op Gamestorming, met het oorspronkelijke template
 - [Event Storming](/nl/practice/event-storming/)
 - [Impact Mapping](/nl/practice/impact-mapping/)
-- [Lean Canvas](/practice/lean-canvas/) {{ <en /> }}
+- [Lean Canvas](/nl/practice/lean-canvas/)

@@ -88,13 +88,13 @@ Schrijf daarna functies op plakbriefjes, en zet elk briefje in de cirkel waar he
 
 ### Hoe het past
 
-Gebruik Whole Product Plotting met praktijken als [Impact Mapping](/nl/practice/impact-mapping/) en het [Lean Canvas](/practice/lean-canvas/) {{ <en /> }} om een visie voor een product of dienst op te bouwen, en die visie te vertalen naar een geprioriteerde set functies waar je mee aan de slag kunt.
+Gebruik Whole Product Plotting met praktijken als [Impact Mapping](/nl/practice/impact-mapping/) en het [Lean Canvas](/nl/practice/lean-canvas/) om een visie voor een product of dienst op te bouwen, en die visie te vertalen naar een geprioriteerde set functies waar je mee aan de slag kunt.
 
 De uitkomst kan leiden tot gebruikersonderzoek, of tot usability-reviews van een bestaand product of een bestaande dienst. Je kunt het ook gebruiken om de product backlog te prioriteren.
 
 ## Links die we aanraden
 
-- [Kano Model](/practice/kano-model/) {{ <en /> }}
+- [Kano Model](/nl/practice/kano-model/)
 - [Impact & Effort Prioritization (Matrix)](/nl/practice/impact-effort-prioritization-matrix/)
 - [How-Now-Wow Prioritization (Matrix)](/nl/practice/how-now-wow-prioritization-matrix/)
 - [Design of Experiments](/nl/practice/design-of-experiments/)

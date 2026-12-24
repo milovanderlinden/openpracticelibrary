@@ -54,7 +54,7 @@ Elige el planteamiento inicial del problema. En una pizarra, o en una pizarra di
 
 {% <steps> %}
 1. **Pregunta por qué.** Pide a todos que escriban tres razones por las que esto es un problema, cada una en su propia nota adhesiva.
-2. **Agrupa.** Agrupa las notas parecidas en el tablero y preséntalas al grupo. Para cada grupo, escribe una nota nueva con un planteamiento del problema que recoja la esencia de todas sus notas. El [Affinity Mapping](/practice/affinity-mapping/) {{ <en /> }} funciona bien para esto.
+2. **Agrupa.** Agrupa las notas parecidas en el tablero y preséntalas al grupo. Para cada grupo, escribe una nota nueva con un planteamiento del problema que recoja la esencia de todas sus notas. El [Affinity Mapping](/es/practice/affinity-mapping/) funciona bien para esto.
 3. **Vota.** Da a cada persona tres puntos para votar los planteamientos que más le gusten.
 4. **Sube un peldaño.** Coloca los tres planteamientos más votados en el peldaño siguiente.
 5. **Repite.** Repite los pasos 1 a 4 con los nuevos planteamientos dos veces más.
@@ -72,7 +72,7 @@ Muchas personas que facilitan bajan por la escalera con preguntas de "¿cómo?",
 
 ### Elige el problema que resolver
 
-Ahora tienes una serie de planteamientos relacionados, de abstractos en lo alto de la escalera a concretos abajo. En una última votación, pide a cada miembro del equipo que elija el planteamiento que, en su opinión, más merece resolverse para lograr el mayor impacto. Toma el planteamiento con más votos y ya puedes buscar soluciones, por ejemplo convirtiéndolo en una pregunta [How Might We](/practice/hmw/) {{ <en /> }}.
+Ahora tienes una serie de planteamientos relacionados, de abstractos en lo alto de la escalera a concretos abajo. En una última votación, pide a cada miembro del equipo que elija el planteamiento que, en su opinión, más merece resolverse para lograr el mayor impacto. Toma el planteamiento con más votos y ya puedes buscar soluciones, por ejemplo convirtiéndolo en una pregunta [How Might We](/es/practice/hmw/).
 
 {% <example img="/images/abstraction-ladder-example.webp" alt="Un rotafolio de un taller, con WHY arriba y HOW abajo. El problema del centro dice Fresh blood vs core customer, con muchas notas adhesivas encima y debajo."> %}
 #### Ejemplo: una escalera en un taller

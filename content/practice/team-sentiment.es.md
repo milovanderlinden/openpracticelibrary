@@ -42,7 +42,7 @@ extra:
 
 Las prácticas de sentimiento del equipo siguen el estado de ánimo de un equipo. Dan a sus miembros una forma rápida de compartir, abiertamente o de forma anónima, cuándo cambia su estado de ánimo.
 
-Un ejemplo sencillo son las [Mood Marbles](/practice/mood-marbles/) {{ <en /> }}: un tarro para los buenos estados de ánimo y otro para los malos, colocados donde todo el mundo pasa. Cada miembro del equipo pone una canica en el tarro que corresponde a su estado de ánimo, y puede moverla cada vez que este cambia.
+Un ejemplo sencillo son las [Mood Marbles](/es/practice/mood-marbles/): un tarro para los buenos estados de ánimo y otro para los malos, colocados donde todo el mundo pasa. Cada miembro del equipo pone una canica en el tarro que corresponde a su estado de ánimo, y puede moverla cada vez que este cambia.
 
 ## ¿Por qué?
 
@@ -93,8 +93,8 @@ Presentar la práctica no es difícil para quienes participan. Mantenerla viva e
 
 Estos enlaces te ayudan a profundizar en la práctica del Sentimiento del equipo con tu equipo, clientes o partes interesadas.
 
-- [Social Contract](/practice/social-contract/) {{ <en /> }}
+- [Social Contract](/es/practice/social-contract/)
 - [Retrospectiva en tiempo real](/es/practice/realtime-retrospective/)
-- [Mood Marbles](/practice/mood-marbles/) {{ <en /> }}
-- [Niko Niko Calendar](/practice/niko-niko-board/) {{ <en /> }}
+- [Mood Marbles](/es/practice/mood-marbles/)
+- [Niko Niko Calendar](/es/practice/niko-niko-board/)
 - [TeamMood](https://www.teammood.com/en/) {{ <en /> }}, una herramienta digital para seguir el estado de ánimo de un equipo

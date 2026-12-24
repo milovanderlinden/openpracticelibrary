@@ -97,7 +97,7 @@ Test het volgende idee
 Twee versies van een pagina zijn in alles gelijk op één ding na, hier de knop. Als de resultaten verschillen, weet je wat de oorzaak was. Als je meerdere dingen tegelijk verandert, kun je niet zeggen welke wijziging het verschil maakte.
 {% </example> %}
 
-Om versies aan sommige gebruikers wel en aan andere niet uit te brengen, kun je dezelfde technieken gebruiken als voor [Canary Releases](/practice/canary-release/) {{ <en /> }} en [Blue/Green Deployments](/practice/blue-green-deployments/) {{ <en /> }}.
+Om versies aan sommige gebruikers wel en aan andere niet uit te brengen, kun je dezelfde technieken gebruiken als voor [Canary Releases](/nl/practice/canary-release/) en [Blue/Green Deployments](/nl/practice/blue-green-deployments/).
 
 {{ <youtube id="zFMgpxG-chM" title="What is A/B Testing? | Data Science in Minutes" /> }}
 

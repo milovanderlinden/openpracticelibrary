@@ -99,7 +99,7 @@ Todo el equipo escribe los criterios en notas adhesivas, los agrupa y acuerda un
 1. **Reúne a todo el equipo,** con el Product Owner, durante unos quince minutos.
 2. **Pregunta: ¿qué debe cumplirse en cada elemento antes de darlo por terminado?** Todos escriben ideas en notas adhesivas: revisiones, pruebas, documentación, despliegue, seguridad, accesibilidad.
 3. **Agrupad y comentad** las notas, y quitad los duplicados.
-4. **Acordad** una lista breve con la que todos puedan comprometerse. Comprobadlo con una votación romana (todo el mundo muestra a la vez el pulgar hacia arriba, de lado o hacia abajo), una [votación de confianza](/practice/confidence-voting/) {{ <en /> }}, o una nota adhesiva con el nombre de cada persona.
+4. **Acordad** una lista breve con la que todos puedan comprometerse. Comprobadlo con una votación romana (todo el mundo muestra a la vez el pulgar hacia arriba, de lado o hacia abajo), una [votación de confianza](/es/practice/confidence-voting/), o una nota adhesiva con el nombre de cada persona.
 5. **Hacedla visible.** Colgadla junto al tablero del equipo, o fijadla en vuestras herramientas digitales, y compartidla con las partes interesadas.
 6. **Usadla** cada vez que alguien quiera mover un elemento a Terminado.
 7. **Revisadla** con regularidad, por ejemplo en una [retrospectiva](/es/practice/retrospectives/). A medida que el equipo mejora, la definición puede volverse más exigente.

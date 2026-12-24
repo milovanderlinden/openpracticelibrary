@@ -94,5 +94,5 @@ Met deze links duik je dieper in het toepassen van SMART-doelen met je team, kla
 
 - [The ultimate guide to SMART goals](https://www.forbes.com/advisor/business/smart-goals/) {{ <en /> }} op Forbes Advisor
 - [The essential guide to writing SMART goals](https://www.smartsheet.com/blog/essential-guide-writing-smart-goals) {{ <en /> }}, met een template, op Smartsheet
-- [Objectives & Key Results (OKRs)](/practice/objectives-key-results-okrs/) {{ <en /> }}
+- [Objectives & Key Results (OKRs)](/nl/practice/objectives-key-results-okrs/)
 - [Target Outcomes](/nl/practice/target-outcomes/)

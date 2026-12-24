@@ -44,6 +44,20 @@
       "difficulty": "easy"
     },
     {
+      "title": "AEIOU Observation Framework",
+      "subtitle": "Een heuristisch framework voor etnografische observaties.",
+      "slug": "aeiou-observation-framework",
+      "path": "/nl/practice/aeiou-observation-framework/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/aeiou-observation-framework-illustration.webp",
+      "people": "2+",
+      "time": "1+ uur",
+      "difficulty": "easy"
+    },
+    {
       "title": "Affinity Mapping",
       "subtitle": "Vind inzichten, patronen en trends in onderzoek en ideeën",
       "slug": "affinity-mapping",
@@ -107,6 +121,46 @@
       "icon": "/images/blameless-postmortem-illustration.webp"
     },
     {
+      "title": "Blue Green Deployments",
+      "subtitle": "Heb altijd een terugvaloptie",
+      "slug": "blue-green-deployments",
+      "path": "/nl/practice/blue-green-deployments/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/blue-green-deployments-illustration.webp",
+      "people": "2+",
+      "time": "2+ uur",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Canary Release",
+      "subtitle": "Een klein aantal echte gebruikers kennis laten maken met een nieuwe versie",
+      "slug": "canary-release",
+      "path": "/nl/practice/canary-release/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/canary-release-illustration.webp",
+      "people": "2+",
+      "time": "2+ uur",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Code Review",
+      "subtitle": "Verbeter kwaliteit en kennisdeling door samenwerking en peer review.",
+      "slug": "code-review",
+      "path": "/nl/practice/code-review/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/code-review-illustration.webp",
+      "people": "2+",
+      "time": "10-60 min",
+      "difficulty": "easy"
+    },
+    {
       "title": "Confidence Voting",
       "subtitle": "Bereik consensus over hoeveel het team het eens of oneens is met de huidige activiteit, gebeurtenis of vragen",
       "slug": "confidence-voting",
@@ -133,6 +187,20 @@
       "people": "3+",
       "time": "30 min",
       "difficulty": "easy"
+    },
+    {
+      "title": "Daily Standup",
+      "subtitle": "Een korte afstemming met een vaste tijdsduur over de activiteiten van het team, in een ritme dat het team bepaalt",
+      "slug": "daily-standup",
+      "path": "/nl/practice/daily-standup/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/daily-standup-illustration.webp",
+      "people": "2+",
+      "time": "15 minuten",
+      "difficulty": "moderate"
     },
     {
       "title": "Definition of Done",
@@ -226,6 +294,21 @@
       "tags": [],
       "icon": "/images/dot-voting-illustration.webp",
       "people": "3+"
+    },
+    {
+      "title": "Emotional Journey",
+      "subtitle": "Hoe gebruikers zich voelen in elke fase van de ervaring",
+      "slug": "emotional-journey",
+      "path": "/nl/practice/emotional-journey/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "validate"
+      ],
+      "icon": "/images/emotional-journey-illustration.webp",
+      "people": "2+",
+      "time": "1+ uur",
+      "difficulty": "easy"
     },
     {
       "title": "Empathy Mapping",
@@ -363,6 +446,46 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Iteration (Sprint) Planning",
+      "subtitle": "Een gezamenlijk overleg waarin de Product Owner en het team het werk en de inspanning bepalen die nodig zijn om het doel van de iteratie (sprint) te halen.",
+      "slug": "iteration-planning",
+      "path": "/nl/practice/iteration-planning/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/iteration-planning-illustration.webp",
+      "people": "3+",
+      "time": "1 tot 2 uur",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Kano-model",
+      "subtitle": "Maak de impact en prioriteit van verschillende functies zichtbaar en leg ze uit.",
+      "slug": "kano-model",
+      "path": "/nl/practice/kano-model/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate"
+      ],
+      "icon": "/images/kano-model-illustration.webp",
+      "people": "2+",
+      "time": "60 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Lean Canvas",
+      "subtitle": "Een ondernemingsplan op één pagina dat je helpt je te richten op problemen, oplossingen, kernmetrics en concurrentievoordelen.",
+      "slug": "lean-canvas",
+      "path": "/nl/practice/lean-canvas/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value"
+      ],
+      "icon": "/images/lean-canvas-illustration.webp",
+      "people": "1+",
+      "time": "1 uur of meer",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Psychologische veiligheid meten",
       "subtitle": "Hoe je de psychologische veiligheid in teams en organisaties meet.",
       "slug": "measuring-psychological-safety",
@@ -379,6 +502,22 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Mentorschap",
+      "subtitle": "Ondersteun mentoren en mentees met gestructureerd mentorschap.",
+      "slug": "mentorship",
+      "path": "/nl/practice/mentorship/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture",
+        "learn"
+      ],
+      "icon": "/images/mentorship-illustration.webp",
+      "people": "2",
+      "time": "10 minuten om kennis te maken, 30 minuten voor de afspraken, daarna regelmatige sessies",
+      "difficulty": "easy"
+    },
+    {
       "title": "Minimum Viable Product (MVP)",
       "subtitle": "MVP/ETP - Ontwikkel, haal feedback op, herhaal.",
       "slug": "minimum-viable-product-mvp",
@@ -392,6 +531,22 @@
       "icon": "/images/minimum-viable-product-illustration.webp",
       "people": "3+",
       "time": "Doorlopend, één iteratie tegelijk",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Missie",
+      "subtitle": "Leg een inspirerend doel van een organisatie vast als startpunt voor het ontwikkelen van een strategie.",
+      "slug": "mission-statements",
+      "path": "/nl/practice/mission-statements/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "foundation",
+        "value"
+      ],
+      "icon": "/images/mission-statements-illustration.webp",
+      "people": "2+",
+      "time": "2-4 uur",
       "difficulty": "moderate"
     },
     {
@@ -456,6 +611,22 @@
       "difficulty": "easy"
     },
     {
+      "title": "Objectives & Key Results (OKR's)",
+      "subtitle": "Breng mensen op één lijn rond een gedeeld ambitieus doel en houd de focus vast door de voortgang regelmatig te meten",
+      "slug": "objectives-key-results-okrs",
+      "path": "/nl/practice/objectives-key-results-okrs/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure",
+        "culture"
+      ],
+      "icon": "/images/okrs-illustration.webp",
+      "people": "3+",
+      "time": "Een halve dag om ze op te stellen, in cycli van meestal drie maanden die direct op elkaar volgen",
+      "difficulty": "hard"
+    },
+    {
       "title": "Open Decision Framework",
       "subtitle": "Hoe je transparante, inclusieve en klantgerichte besluiten neemt",
       "slug": "open-decision-framework",
@@ -516,6 +687,37 @@
       "people": "1+",
       "time": "15 tot 30 minuten",
       "difficulty": "easy"
+    },
+    {
+      "title": "Proto-Persona",
+      "subtitle": "Bepaal je doelgebruikers",
+      "slug": "proto-persona",
+      "path": "/nl/practice/proto-persona/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "discovery",
+        "insight"
+      ],
+      "icon": "/images/proto-persona-illustration.webp",
+      "people": "2+",
+      "time": "30 minuten tot 1 uur, afhankelijk van de complexiteit",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Rapid Value Stream Mapping",
+      "subtitle": "Maak de doorstroming van begin tot eind snel zichtbaar en meetbaar, om het belangrijkste aangrijpingspunt voor verbetering te vinden",
+      "slug": "rapid-value-stream-mapping",
+      "path": "/nl/practice/rapid-value-stream-mapping/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "measure",
+        "insight"
+      ],
+      "icon": "/images/rapid-value-stream-mapping-illustration.webp",
+      "people": "Tot 12",
+      "time": "2 uur de eerste keer; latere mappings 90 minuten of minder",
+      "difficulty": "moderate"
     },
     {
       "title": "Realtime Retrospective",
@@ -673,6 +875,22 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Team Canvas",
+      "subtitle": "Kom tot betere afstemming, samenwerking en productiviteit in het team.",
+      "slug": "team-canvas",
+      "path": "/nl/practice/team-canvas/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "methods",
+        "foundation"
+      ],
+      "icon": "/images/team-canvas-illustration.webp",
+      "people": "3+",
+      "time": "1,5 uur",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Teamidentiteit",
       "subtitle": "Van een groep individuen een goed presterend team maken",
       "slug": "team-identity",
@@ -703,8 +921,23 @@
       "difficulty": "easy"
     },
     {
-      "title": "Ubiquitous Language",
-      "subtitle": "Leg de begrippen en concepten van een bedrijfsdomein ondubbelzinnig vast.",
+      "title": "Teamruimtes",
+      "subtitle": "Hoe je de juiste werkruimte(s) creëert voor goed presterende teams",
+      "slug": "team-spaces",
+      "path": "/nl/practice/team-spaces/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/team-spaces-illustration.webp",
+      "people": "1+",
+      "time": "4 weken voorbereiding, 1 dag om in te richten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Begrijpelijke taal",
+      "subtitle": "Leg begrippen en concepten van een bedrijfsdomein ondubbelzinnig vast.",
       "slug": "ubiquitous-language",
       "path": "/nl/practice/ubiquitous-language/",
       "mobiusTag": "foundation",
@@ -763,6 +996,38 @@
       "icon": "/images/user-story-mapping-illustration.webp",
       "people": "4+",
       "time": "Ongeveer 4 uur, in sessies van ongeveer 90 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Visie",
+      "subtitle": "Leg een strategische bestemming vast voor een organisatie of een opdracht.",
+      "slug": "vision-statement",
+      "path": "/nl/practice/vision-statement/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "discovery",
+        "foundation"
+      ],
+      "icon": "/images/vision-statement-illustration.webp",
+      "people": "2+",
+      "time": "1 tot 3 uur",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Wheel-of-Misfortune",
+      "subtitle": "Een spel dat het vertrouwen van engineers met piketdienst opbouwt met gesimuleerde storingen.",
+      "slug": "wheel-of-misfortune",
+      "path": "/nl/practice/wheel-of-misfortune/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "learn",
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/wheel-of-misfortune-illustration.webp",
+      "people": "3 tot 12",
+      "time": "1 tot 2 uur",
       "difficulty": "easy"
     },
     {

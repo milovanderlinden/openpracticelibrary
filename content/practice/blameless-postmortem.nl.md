@@ -93,7 +93,7 @@ Het gesprek kan kleine en grote problemen aan het licht brengen. Als de groep he
 
 Sluit het overleg af als alle deelnemers het incident verklaard en goed begrepen vinden, en de samenvatting van de postmortem is opgesteld en door alle aanwezigen geaccepteerd. De samenvatting voor belanghebbenden en andere geïnteresseerden moet kort en precies zijn. Ze richt zich op feiten, laat persoonlijke factoren buiten beschouwing, en is bedoeld om anderen te helpen dezelfde fouten te voorkomen.
 
-Tot slot: zorg dat de actiepunten worden opgevolgd. Niets geeft de volgende postmortem meer vaart dan weten dat de vorige de manier van werken van de organisatie echt verbeterde. Een postmortem is ook een prima bron van scripts voor een andere praktijk: het [Wheel of Misfortune](/practice/wheel-of-misfortune/) {{ <en /> }}.
+Tot slot: zorg dat de actiepunten worden opgevolgd. Niets geeft de volgende postmortem meer vaart dan weten dat de vorige de manier van werken van de organisatie echt verbeterde. Een postmortem is ook een prima bron van scripts voor een andere praktijk: het [Wheel of Misfortune](/nl/practice/wheel-of-misfortune/).
 
 ### Tips voor de facilitator
 
@@ -109,5 +109,5 @@ Met deze links duik je dieper in het toepassen van de Blameless Postmortem met j
 
 - [Measuring Psychological Safety](/nl/practice/measuring-psychological-safety/)
 - [Debriefing Facilitation Guide](https://extfiles.etsy.com/DebriefingFacilitationGuide.pdf) {{ <en /> }}
-- [Wheel-of-Misfortune](/practice/wheel-of-misfortune/) {{ <en /> }}
+- [Wheel-of-Misfortune](/nl/practice/wheel-of-misfortune/)
 - [Five Whys](/nl/practice/five-whys-5-whys/)

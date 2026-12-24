@@ -33,7 +33,7 @@ extra:
 
 ## Introductie
 
-Outcome Mapping is een gezamenlijke, visuele praktijk die een groep op één lijn brengt rond een gedeeld doel, en een duidelijke weg om het te bereiken. Ze ontstond uit de behoefte aan focus voor een workshop [Value Stream Mapping](/practice/rapid-value-stream-mapping/) {{ <en /> }}, maar werkt in elke situatie waarin een groep duidelijkheid, afstemming en focus nodig heeft.
+Outcome Mapping is een gezamenlijke, visuele praktijk die een groep op één lijn brengt rond een gedeeld doel, en een duidelijke weg om het te bereiken. Ze ontstond uit de behoefte aan focus voor een workshop [Value Stream Mapping](/nl/practice/rapid-value-stream-mapping/), maar werkt in elke situatie waarin een groep duidelijkheid, afstemming en focus nodig heeft.
 
 Het resultaat is de **Outcome Map**. Die verbindt één gewenste uitkomst met de acties die nodig zijn om haar te bereiken, met oog voor de obstakels. Je bouwt de map van links naar rechts: **uitkomst, voordelen, obstakels, volgende stappen**. Zo draagt elke actie bij aan de uitkomst, of pakt ze een specifiek obstakel aan.
 
@@ -126,7 +126,7 @@ Dit loopt vooruit op wrijving. De obstakels wijzen vaak al op de beperkingen die
 Dit houdt de vaart erin, ook als het werk hier stopt, en vindt acties die geen diepere mapping nodig hebben.
 
 - **Parallelle acties:** vind quick wins, "gewoon doen"-items die geen value stream map nodig hebben.
-- **Volgende workshop:** plan de sessie [Value Stream Mapping](/practice/rapid-value-stream-mapping/) {{ <en /> }} als volgende stap.
+- **Volgende workshop:** plan de sessie [Value Stream Mapping](/nl/practice/rapid-value-stream-mapping/) als volgende stap.
 - **Eigenaren:** elk briefje in deze kolom krijgt een naam.
 
 ## Links die we aanraden
