@@ -3,7 +3,7 @@ title: Kanban Picture
 template: practice.html
 lang: en
 date: '2019-10-15T18:32:07.285000+00:00'
-updated: '2026-12-22'
+updated: '2026-12-24'
 extra:
   participants:
   - Delivery team
@@ -11,6 +11,7 @@ extra:
   - Stakeholders
   people: 3+
   difficulty: easy
+  time: 15 minutes
   subtitle: The Kanban Picture suggests a "work dynamic" for teams starting with the Kanban Method.
   authors:
   - andresuman
@@ -19,7 +20,7 @@ extra:
   - author: andresuman
     date: '2019-10-15'
   - author: milovanderlinden
-    date: '2026-12-22'
+    date: '2026-12-24'
   tags:
   - delivery
   jumbotronAlt: A drawn dark Kanban board with five columns of coloured sticky notes, two striped barriers above the middle columns, and a white arrow along the bottom ending in a green tick
@@ -33,12 +34,14 @@ extra:
 The Kanban Picture is a single picture that explains how to start working with the Kanban Method. It shows a simple "work dynamic" on one board: the columns of a workflow, the limits on work in progress, the meetings, and the metrics. Teams that are new to Kanban can use it to explain the method, and as a starting point for their own board.
 
 <div class="practice-example practice-example--wide">
-<img src="/images/kanban-picture-english.webp" alt="The Kanban Picture by Andre Suman: a chalkboard with the columns Backlog, To Dev, Dev, To Test, Test, Done and Demo, WIP limits of 4, 4, 2 and 2, and labels for replenishment, functional item, class of service, Kanban meeting, throughput, lead time, retrospectives, explicit policies, CFD and SDM" loading="lazy">
+<img src="/images/kanban-picture-english.webp" alt="The Kanban Picture 2.1 by Andre Suman: a dark board with the columns Backlog, To Dev, Dev, To Test, Test, Done and Demo, and WIP limits of 4, 4, 2 and 2. Emojis mark the elements: a rat, dog, elephant and camel for the functional item, a bride and a ring for commitment, a leopard on fire for class of service, a microphone for the daily Kanban meeting, a parcel for throughput, a television for the demo, alarm clocks for lead time start and stop, and a one-way arrow. Below the board: retrospectives every 2 to 3 weeks, explicit process policies, CFD and SDM" loading="lazy">
 <div>
 
 #### The Kanban Picture
 
-The original Kanban Picture (version 1.1, in English) by Andre Suman. Each element on the board is explained below. There is more background on the [Kanban Picture page](https://blogdocaze.com.br/kanbanpicture/) of the author's blog (in Portuguese).
+The Kanban Picture (version 2.1, in English) by Andre Suman. Each element on the board is explained below. There is more background on the author's [Kanban Picture page](https://andresuman.com/kanban-picture/), and the picture is also available in Portuguese, Spanish, German and French.
+
+*Kanban Picture © Andre Suman. Free to use with credit, image must not be modified.*
 
 </div>
 </div>
@@ -65,7 +68,21 @@ Each card delivers value. Avoid items that are much too small or much too large.
 <img src="/images/kanban-picture-replenishment.webp" alt="" loading="lazy">
 <p class="practice-stage__label">Replenishment</p>
 
-Commit to new work. After this point, you don't give up an item.
+Understand the demand, and pull new work in.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-picture-commitment.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Commitment</p>
+
+The point where an option becomes work the team has agreed to deliver.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-picture-class-of-service.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Class of service</p>
+
+How an item is treated, based on its cost of delay.
 
 </div>
 <div class="practice-stage">
@@ -90,18 +107,49 @@ Cards only move forward.
 
 </div>
 <div class="practice-stage">
+<img src="/images/kanban-picture-lead-time.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Lead time</p>
+
+The clock starts at commitment and stops at delivery.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-picture-throughput.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Throughput</p>
+
+The number of items delivered in a period.
+
+</div>
+<div class="practice-stage">
+<img src="/images/kanban-picture-demo.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Demo</p>
+
+Show the done work to the stakeholders.
+
+</div>
+<div class="practice-stage">
 <img src="/images/kanban-picture-retrospective.webp" alt="" loading="lazy">
 <p class="practice-stage__label">Retrospective</p>
 
 Look back at regular intervals, and improve.
 
 </div>
+<div class="practice-stage">
+<img src="/images/kanban-picture-explicit-policies.webp" alt="" loading="lazy">
+<p class="practice-stage__label">Explicit policies</p>
+
+The rules for how you work, visible to everyone.
+
 </div>
+</div>
+
+The drawings use the same emojis as the Kanban Picture, from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google (Apache License 2.0).
 
 ### The work
 
 - **Functional item.** "Between dogs and camels, all things are animals. You should avoid rats and elephants." Items vary in size, but avoid the extremes. A functional item generates value: each card on the board is a delivery of value that the business notices. If you want a dog, its leg, tail or head alone does not generate value.
-- **Replenishment** is the act of understanding and committing to demand. It is like a wedding: after the commitment point you don't want to give up the item, although it may happen. Kanban is a pull system. Frequent replenishment is more agile; replenishment on demand is the most agile.
+- **Replenishment** is the act of understanding the demand and choosing what to pull in next. Kanban is a pull system. Frequent replenishment is more agile; replenishment on demand is the most agile.
+- **Commitment** is the boundary between options (upstream) and work the team has agreed to deliver (downstream). It is like a wedding: after the commitment point you don't want to give up the item, although it may happen. The lead time clock starts here.
 - **Class of service.** A class of service is based on the cost of delay, and defines how an item of that kind is treated. A "tiger on fire" (expedite) has priority over the other animals (standard). The most common classes of service are standard, expedite, fixed date and intangible.
 
 ### The flow
@@ -125,7 +173,7 @@ Look back at regular intervals, and improve.
 #### Metrics
 
 - **Throughput** (the parcel): the number of items delivered in a period, usually a week.
-- **Lead time** (the stopwatch): the clock starts at replenishment and stops when the item is delivered. The number of calendar days in between is the lead time.
+- **Lead time** (the stopwatch): the clock starts at the commitment point and stops when the item is delivered. The number of calendar days in between is the lead time.
 - **Cumulative flow diagram (CFD)**: shows the demand, the work in progress, the approximate average lead time (the white line) and the delivery rate.
 
 To collect these metrics, you only need the start and end date of each item. Then count how many items there are in each column on each day.
@@ -135,6 +183,6 @@ To collect these metrics, you only need the start and end date of each item. The
 
 ## Links we love
 
-- [Kanban Picture](https://blogdocaze.com.br/kanbanpicture/) by Andre Suman (in Portuguese)
+- [Kanban Picture](https://andresuman.com/kanban-picture/) by Andre Suman
 - [Kanban](/practice/kanban/) and [Kanban Priorities](/practice/kanban-priorities/) in the Open Practice Library
 - [Retrospectives](/practice/retrospectives/)
