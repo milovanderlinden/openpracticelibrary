@@ -1,5 +1,5 @@
 ---
-title: Iteration (Sprint) Planning
+title: Iteratieve (Sprint) planning
 template: practice.html
 lang: nl
 date: '2018-08-29T19:32:32.594000+00:00'
@@ -50,7 +50,7 @@ extra:
 
 ## Introductie
 
-Iteration Planning, in Scrum Sprint Planning, is een overleg aan het begin van elke iteratie. Het ontwikkelteam en de Product Owner spreken het doel en de uitkomst af waar het team zich in de volgende iteratie op richt.
+Iteratieve planning, in Scrum Sprint Planning, is een overleg aan het begin van elke iteratie. Het ontwikkelteam en de Product Owner spreken het doel en de uitkomst af waar het team zich in de volgende iteratie op richt.
 
 - Het team bouwt een gedeeld begrip op van de acceptatiecriteria (of voorwaarden voor tevredenheid) van de Product Owner voor de features die het oppakt. De Product Owner vertegenwoordigt hier de belanghebbenden.
 - Het team deelt de features op in taken, met alles wat nodig is om aan de voorwaarden van de Product Owner en de Definition of Done van het team te voldoen.
@@ -117,7 +117,7 @@ De vorige iteratie is afgesloten. Het team heeft een afgesproken, realistische h
 
 ### Tips voor sessies op afstand
 
-Iteration Planning werkt goed op afstand, maar voorbereiding is essentieel.
+Iteratieve planning werkt goed op afstand, maar voorbereiding is essentieel.
 
 - Zorg dat de backlog refinement heeft plaatsgevonden en de backlog op orde is: de items voldoen aan de Definition of Ready en zijn geprioriteerd.
 - Bereid het online bord vooraf voor, met ruimte voor het iteratiedoel, de teamkalender, de velocity van het team en een [Parking Lot (Car Park)](/practice/parking-lot-car-park/) {{ <en /> }}.
@@ -130,7 +130,7 @@ Iteration Planning werkt goed op afstand, maar voorbereiding is essentieel.
 
 ## Links die we aanraden
 
-Met deze links duik je dieper in het toepassen van Iteration (Sprint) Planning met je team, klanten of belanghebbenden.
+Met deze links duik je dieper in het toepassen van Iteratieve (Sprint) planning met je team, klanten of belanghebbenden.
 
 - [Sprint Planning in de Scrum Guide](https://www.scrumguides.org/scrum-guide.html#events-planning) {{ <en /> }}
 - [Tips voor het faciliteren op afstand](/nl/blog/facilitation-tips-for-remote-sessions/)

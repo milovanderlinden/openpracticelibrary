@@ -76,7 +76,7 @@ Een eigen plek
 {% <stage img="/images/team-identity-mission.webp" label="Missie"> %}
 Een gemeenschappelijk doel
 {% </stage> %}
-{% <stage img="/images/team-identity-contract.webp" label="Social contract"> %}
+{% <stage img="/images/team-identity-contract.webp" label="Sociaal contract"> %}
 Hoe we samenwerken
 {% </stage> %}
 {% </stages> %}
@@ -87,7 +87,7 @@ Hoe we samenwerken
 - **Teamspullen.** Maak iets met het teamlogo erop, zoals een T-shirt of hoodie.
 - **[Teamruimte](/nl/practice/team-spaces/).** Creëer een fysieke of virtuele werkplek die het team tot iets eigens maakt.
 - **[Missie](/nl/practice/mission-statements/).** Schrijf een gemeenschappelijke missie die zegt waarom het team bestaat.
-- **[Social Contract](/nl/practice/social-contract/).** Spreek samen af hoe het team wil werken.
+- **[Sociaal contract](/nl/practice/social-contract/).** Spreek samen af hoe het team wil werken.
 
 ## Links die we aanraden
 
@@ -95,5 +95,5 @@ Met deze links duik je dieper in het werken aan teamidentiteit met je team, klan
 
 - [Team Sentiment](/nl/practice/team-sentiment/)
 - [Team Spaces](/nl/practice/team-spaces/)
-- [Social Contract](/nl/practice/social-contract/)
+- [Sociaal contract](/nl/practice/social-contract/)
 - [Team Canvas](/nl/practice/team-canvas/)

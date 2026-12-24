@@ -93,7 +93,7 @@ De praktijk introduceren is niet moeilijk voor de deelnemers. Haar gaande houden
 
 Met deze links duik je dieper in het toepassen van Team Sentiment met je team, klanten of belanghebbenden.
 
-- [Social Contract](/nl/practice/social-contract/)
+- [Sociaal contract](/nl/practice/social-contract/)
 - [Realtime Retrospective](/nl/practice/realtime-retrospective/)
 - [Mood Marbles](/nl/practice/mood-marbles/)
 - [Niko Niko Calendar](/nl/practice/niko-niko-board/)

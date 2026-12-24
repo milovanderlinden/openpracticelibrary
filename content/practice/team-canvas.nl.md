@@ -98,4 +98,4 @@ Met deze links duik je dieper in het toepassen van het Team Canvas met je team, 
 - [The Team Canvas](https://www.theteamcanvas.com/) {{ <en /> }}, de officiële site met de templates
 - [The Team Canvas template](https://miro.com/miroverse/the-team-canvas/) {{ <en /> }} op Miroverse
 - [Team Canvas template](https://www.sessionlab.com/templates/team-canvas/) {{ <en /> }} op SessionLab
-- [Social Contract](/nl/practice/social-contract/)
+- [Sociaal contract](/nl/practice/social-contract/)

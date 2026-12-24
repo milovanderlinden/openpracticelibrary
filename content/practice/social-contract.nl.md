@@ -1,5 +1,5 @@
 ---
-title: Social Contract
+title: Sociaal contract
 template: practice.html
 lang: nl
 date: '2017-11-21T05:00:00+00:00'
@@ -56,11 +56,11 @@ extra:
 
 ## Introductie
 
-Een Social Contract is een afspraak die een team voor zichzelf schrijft over hoe de leden willen samenwerken. Het legt het gedrag en de verwachtingen vast waar het team het over eens is: hoe mensen met elkaar praten, wanneer ze bereikbaar zijn, hoe ze werk verdelen en hoe ze met problemen omgaan.
+Een sociaal contract is een afspraak die een team voor zichzelf schrijft over hoe de leden willen samenwerken. Het legt het gedrag en de verwachtingen vast waar het team het over eens is: hoe mensen met elkaar praten, wanneer ze bereikbaar zijn, hoe ze werk verdelen en hoe ze met problemen omgaan.
 
 Het team maakt het en is er eigenaar van; geen manager legt het op. Elk lid ondertekent het, en niemand staat erboven. Het hangt waar iedereen het kan zien, zodat het ook management en belanghebbenden laat zien hoe het team wil werken.
 
-Een Social Contract is een levend document. Het team komt er vaak op terug, en past het aan als de manier van werken verandert.
+Een sociaal contract is een levend document. Het team komt er vaak op terug, en past het aan als de manier van werken verandert.
 
 ## Waarom?
 
@@ -72,7 +72,7 @@ Een Social Contract is een levend document. Het team komt er vaak op terug, en p
 
 ## In de praktijk
 
-Maak een Social Contract als een team ontstaat, of als mensen erbij komen of vertrekken. Je hebt ruimte op een wand nodig of een groot vel posterpapier, plakbriefjes in een paar kleuren en stiften. Een team op afstand kan een gedeeld whiteboard gebruiken.
+Maak een sociaal contract als een team ontstaat, of als mensen erbij komen of vertrekken. Je hebt ruimte op een wand nodig of een groot vel posterpapier, plakbriefjes in een paar kleuren en stiften. Een team op afstand kan een gedeeld whiteboard gebruiken.
 
 {% <stages count={5}> %}
 {% <stage img="/images/social-contract-write.webp" label="Schrijven"> %}
@@ -102,7 +102,7 @@ Vaak
 {% </steps> %}
 
 {% <example img="/images/social-contract-flipchart-photo.webp" alt="Foto van een flip-over met de titel Social Contract en zes plakbriefjes, over mobben om te leren en pairen om te bouwen, kerntijden van tien tot drie, een wekelijks currybuffet, plezier maken (having the craic), geen zwarte magie, en succes vieren, omringd door de handtekeningen van het team"> %}
-### Een echt Social Contract
+### Een echt sociaal contract
 
 Dit team sprak af te mobben om te leren en te pairen om te bouwen, legde kerntijden vast van 10:00 tot 15:00, en plande een wekelijks currybuffet. Ze spraken ook af plezier te hebben, succes te vieren, en "zwarte magie" te vermijden, zodat iedereen begrijpt hoe dingen werken. Elk teamlid ondertekende het.
 {% </example> %}
@@ -120,7 +120,7 @@ Leid het team naar een contract van positiviteit, autonomie en respect. Zorg dat
 
 ### Wat je moet vermijden
 
-Een Social Contract mag nooit schuld geven of command and control aanmoedigen. Dit zijn voorbeelden van wat je *niet* moet afspreken:
+Een sociaal contract mag nooit schuld geven of command and control aanmoedigen. Dit zijn voorbeelden van wat je *niet* moet afspreken:
 
 - Lange kerntijden, met het idee dat meer tijd achter een bureau meer gedaan werk betekent.
 - Met meerdere projecten tegelijk jongleren om productief te lijken.
@@ -147,7 +147,7 @@ Een contract op afstand kan bijvoorbeeld bevatten: één gesprek tegelijk; ga ui
 
 ## Links die we aanraden
 
-Met deze links duik je dieper in het toepassen van het Social Contract met je team, klanten of belanghebbenden.
+Met deze links duik je dieper in het toepassen van het sociaal contract met je team, klanten of belanghebbenden.
 
 - [Social Contracts: the best thing your teams aren't doing](https://medium.com/@springdo/social-contracts-6c62c4588b6e) {{ <en /> }} van Donal Spring
 - [Social Contract](https://theagileexecutive.com/tag/social-contract/) {{ <en /> }} op The Agile Executive
