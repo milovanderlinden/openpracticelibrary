@@ -54,8 +54,11 @@ CIRCLE_GRID = re.compile(
     r"\{%\s*</?circle_grid\b[^%]*%\}",
     re.IGNORECASE,
 )
+CODE_BLOCK = re.compile(r"(^```.*?^```[ \t]*$)", re.M | re.S)
+HTML_LINK = re.compile(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', re.I | re.S)
 MARKDOWN_LINK = re.compile(r"\[([^\]]*)\]\(([^)]+)\)")
-BARE_URL = re.compile(r"(?<![(\[])(https?://[^\s<>\"]+)")
+# A URL in the text, but not one that already has its footnote (a link whose text is its URL).
+BARE_URL = re.compile(r"(?<![(\[])(https?://[^\s<>\"\[\]]++)(?!\[\^)")
 MARKDOWN_IMAGE = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
 HTML_TAG = re.compile(r"</?(?:ol|ul|li|p|div|span)[^>]*>", re.IGNORECASE)
 # Block components of practice pages (templates/components.html): {% <name args> %} ... {% </name> %},
@@ -458,19 +461,25 @@ class BookExporter:
         return HTML_TAG.sub("", text)
 
     def _transform_body(self, body: str) -> str:
-        text = body
+        # Code blocks keep their text as written: links in them are not turned into footnotes.
+        parts = CODE_BLOCK.split(body)
+        text = "".join(part if i % 2 else self._transform_prose(part) for i, part in enumerate(parts))
+        text = re.sub(r"\n{3,}", "\n\n", text)
+        return text.strip()
+
+    def _transform_prose(self, text: str) -> str:
         text = YOUTUBE_COMPONENT.sub(self._transform_youtube, text)
         text = VIMEO_COMPONENT.sub(self._transform_vimeo, text)
         text = CIRCLE_GRID.sub("", text)
         text = CONTENT_CIRCLE.sub(self._transform_content_circle, text)
         text = MARKDOWN_IMAGE.sub(self._transform_image, text)
+        # HTML links (picture credits, lists written in HTML) as Markdown links, so they get a footnote too.
+        text = HTML_LINK.sub(lambda m: f"[{m.group(2)}]({html.unescape(m.group(1))})", text)
         text = MARKDOWN_LINK.sub(self._transform_link, text)
         text = BARE_URL.sub(self._transform_bare_url, text)
         text = self._strip_html_blocks(text)
         # Prevent "text[^85]:" in body from being parsed as a footnote definition.
-        text = re.sub(r"(\[\^\d+\]):", r"\1\\:", text)
-        text = re.sub(r"\n{3,}", "\n\n", text)
-        return text.strip()
+        return re.sub(r"(\[\^\d+\]):", r"\1\\:", text)
 
     def _book_header(
         self,
