@@ -42,6 +42,10 @@ YOUTUBE_COMPONENT = re.compile(
     r"\{\{\s*<youtube\s+id=\"([^\"]+)\"(?:\s+title=\"([^\"]*)\")?\s*/>\s*\}\}",
     re.IGNORECASE,
 )
+VIMEO_COMPONENT = re.compile(
+    r"\{\{\s*<vimeo\s+id=\"([^\"]+)\"(?:\s+title=\"([^\"]*)\")?\s*/>\s*\}\}",
+    re.IGNORECASE,
+)
 CONTENT_CIRCLE = re.compile(
     r"\{\{\s*<content_circle\b(.*?)/>\s*\}\}",
     re.IGNORECASE,
@@ -54,6 +58,13 @@ MARKDOWN_LINK = re.compile(r"\[([^\]]*)\]\(([^)]+)\)")
 BARE_URL = re.compile(r"(?<![(\[])(https?://[^\s<>\"]+)")
 MARKDOWN_IMAGE = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
 HTML_TAG = re.compile(r"</?(?:ol|ul|li|p|div|span)[^>]*>", re.IGNORECASE)
+# Block components of practice pages (templates/components.html): {% <name args> %} ... {% </name> %},
+# {{ <stage ... /> }} for a stage without text. The book expands them to the HTML they render.
+BLOCK_OPEN = re.compile(r"\{%\s*<(panel|example|stages|stage|steps|elements|element|options|option|gallery|value_grid)\b(.*?)>\s*%\}")
+BLOCK_CLOSE = re.compile(r"\{%\s*</(panel|example|stages|stage|steps|elements|element|options|option|gallery|value_grid)>\s*%\}")
+VALUE_CARD = re.compile(r"\{\{\s*<value_card\b(.*?)/>\s*\}\}")
+STAGE_SELF = re.compile(r"\{\{\s*<stage\b(.*?)/>\s*\}\}")
+BLOCK_ARG = re.compile(r"(\w+)(?:=(?:\"([^\"]*)\"|`([^`]*)`|'([^']*)'|\{([^}]*)\}))?")
 FRONTMATTER = re.compile(r"^(?:---|\+\+\+)\r?\n.*?\r?\n(?:---|\+\+\+)\r?\n", re.DOTALL)
 
 
@@ -83,6 +94,60 @@ def parse_frontmatter(text: str) -> dict[str, Any]:
         else:
             data[key] = value
     return data
+
+
+def block_args(raw: str) -> dict[str, str]:
+    args = {}
+    for m in BLOCK_ARG.finditer(raw):
+        values = [v for v in m.groups()[1:] if v is not None]
+        args[m.group(1)] = values[0] if values else ""
+    return args
+
+
+HTML_IMG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
+HTML_ATTR = re.compile(r'(\w+)="([^"]*)"')
+
+
+def md_image(src: str, alt: str, size: str) -> str:
+    """A Markdown image; with alt text it becomes a figure with that caption, without it an inline picture."""
+    alt = alt.replace("[", "(").replace("]", ")")
+    return f"![{alt}]({src}){{{size}}}"
+
+
+def expand_blocks(body: str, extra: dict[str, Any]) -> str:
+    """Write the block components of a page (templates/components.html) and <img> tags as Markdown for the book."""
+
+    def opening(name: str, args: dict[str, str]) -> str:
+        if name == "panel":
+            return md_image(extra.get("icon", ""), extra.get("jumbotronAlt", ""), "width=60%") + "\n\n"
+        if name == "example":
+            size = "width=80%" if args.get("wide") == "true" else "width=60%"
+            return md_image(args.get("img", ""), args.get("alt", ""), size) + "\n\n"
+        if name == "stage":
+            # A small picture with the label beside it, the text on the next line.
+            return md_image(args.get("img", ""), "", "width=12%") + f" **{args.get('label', '')}**\\"
+        if name == "element":
+            return (f"#### {args.get('title', '')}\n\n" + md_image(args.get("img", ""), "", "width=20%")
+                    + f"\n\n*{args.get('position', '')}*\n\n")
+        if name == "option" and args.get("img"):
+            return md_image(args["img"], args.get("alt", ""), "width=50%") + "\n\n"
+        return ""
+
+    def html_img(match: re.Match[str]) -> str:
+        attrs = dict(HTML_ATTR.findall(match.group(0)))
+        if not attrs.get("src"):
+            return ""
+        return "\n\n" + md_image(attrs["src"], html.unescape(attrs.get("alt", "")), "width=60%") + "\n\n"
+
+    def value_card(match: re.Match[str]) -> str:
+        args = block_args(match.group(1))
+        return md_image(args.get("img", ""), "", "width=12%") + f" **{args.get('title', '')}**\\\n{args.get('text', '')}"
+
+    text = VALUE_CARD.sub(value_card, body)
+    text = STAGE_SELF.sub(lambda m: opening("stage", block_args(m.group(1))).rstrip("\\") + "\n\n", text)
+    text = BLOCK_OPEN.sub(lambda m: opening(m.group(1), block_args(m.group(2))), text)
+    text = BLOCK_CLOSE.sub("", text)
+    return HTML_IMG.sub(html_img, text)
 
 
 def body_without_frontmatter(text: str) -> str:
@@ -248,6 +313,12 @@ class BookExporter:
         label = title if title else "Watch video"
         return f"{label}{self.registry.ref_mark(ref_id)}"
 
+    def _transform_vimeo(self, match: re.Match[str]) -> str:
+        url = f"https://vimeo.com/{match.group(1)}"
+        ref_id = self.registry.register(url)
+        title = html.unescape(match.group(2) or "")
+        return f"{title or 'Watch video'}{self.registry.ref_mark(ref_id)}"
+
     def _parse_component_args(self, raw: str) -> dict[str, str]:
         return {k: html.unescape(v) for k, v in re.findall(r'(\w+)="([^"]*)"', raw)}
 
@@ -389,6 +460,7 @@ class BookExporter:
     def _transform_body(self, body: str) -> str:
         text = body
         text = YOUTUBE_COMPONENT.sub(self._transform_youtube, text)
+        text = VIMEO_COMPONENT.sub(self._transform_vimeo, text)
         text = CIRCLE_GRID.sub("", text)
         text = CONTENT_CIRCLE.sub(self._transform_content_circle, text)
         text = MARKDOWN_IMAGE.sub(self._transform_image, text)
@@ -439,12 +511,19 @@ class BookExporter:
         anchor: str | None = None,
         heading_level: int = 1,
     ) -> None:
-        transformed = self._transform_body(body)
+        transformed = self._transform_body(expand_blocks(body, fm.get("extra") or {}))
         header = self._book_header(fm, source, mobius=mobius, kind=kind)
         title = fm.get("title") or source.stem
+        # A heading at the very start of the body repeats the title in other words: the Mobius texts start
+        # with "# Foundation" or "# The Mobius Loop". The chapter title takes its place.
+        transformed = re.sub(rf"\A\s*(?:#[ \t]+[^\n]*|#+[ \t]+{re.escape(str(title))}[ \t]*)\n", "", transformed)
         hashes = "#" * heading_level
         anchor_suffix = f" {{#{anchor}}}" if anchor else ""
-        content = f"{header}\n\n{hashes} {title}{anchor_suffix}\n\n{transformed}\n"
+        if kind == "section-intro":
+            # The part heading ("Part: Foundation") already names this text.
+            content = f"{header}\n\n{transformed.lstrip()}\n"
+        else:
+            content = f"{header}\n\n{hashes} {title}{anchor_suffix}\n\n{transformed}\n"
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(content, encoding="utf-8")
@@ -599,16 +678,45 @@ class BookExporter:
             "Scan a QR code to open the linked website.",
             "",
         ]
-        for entry in self.registry.to_json():
-            ref_id = entry["id"]
-            url = entry["url"]
+        # Fifteen QR codes per page in the PDF, three across and five down; rows of three in the EPUB.
+        entries = self.registry.to_json()
+        per_page = 15
+        for start in range(0, len(entries), per_page):
+            page = entries[start : start + per_page]
+            cells = []
+            for entry in page:
+                # Zero-width spaces let a long URL wrap after its separators. A very long one is cut short
+                # to fit three lines: the QR code holds all of it, and so does the footnote in the text.
+                url = entry["url"] if len(entry["url"]) <= 100 else entry["url"][:99] + "…"
+                shown = re.sub(r"([/.?&=_-])", "\\1\u200b", url).replace("\\", "\\\\").replace('"', '\\"')
+                cells.append(
+                    f'block(breakable: false, width: 100%, height: 1.5in)[#set par(leading: 0.4em, spacing: 0.3em);'
+                    f' #align(center)[#image("../assets/qr/{entry["id"]}.png", width: 0.95in)'
+                    f' #text(size: 9pt, weight: "bold")[{entry["id"]}] \\ #text(size: 6.5pt, fill: luma(90), "{shown}")]]'
+                )
+            if start:
+                lines.extend(["```{=typst}", "#pagebreak()", "```", ""])
             lines.extend(
                 [
-                    f"## Reference {ref_id} {{#ref-{ref_id}}}",
+                    "```{=typst}",
+                    "#grid(columns: (1fr, 1fr, 1fr), column-gutter: 14pt, row-gutter: 8pt,",
+                    *[f"  {cell}," for cell in cells],
+                    ")",
+                    "```",
                     "",
-                    url,
+                    "<!-- epub -->",
                     "",
-                    f"![QR code for reference {ref_id}](../assets/qr/{ref_id}.png)",
+                    "|   |   |   |",
+                    "|:-:|:-:|:-:|",
+                    *[
+                        "| " + " | ".join(
+                            f'![QR code for reference {e["id"]}](../assets/qr/{e["id"]}.png){{width=100%}}<br>**{e["id"]}** {e["url"]}'
+                            for e in page[row : row + 3]
+                        ) + " |" * (1 + 3 - len(page[row : row + 3]))
+                        for row in range(0, len(page), 3)
+                    ],
+                    "",
+                    "<!-- /epub -->",
                     "",
                 ]
             )
@@ -625,12 +733,10 @@ class BookExporter:
 
     def _write_book_concat(self) -> None:
         """Concatenate all manuscript files into BOOK.md for future Pandoc use."""
+        # The title and subtitle are on the cover (book/templates/book.typ) and the EPUB title page,
+        # from book/publish.yaml, so the book starts with its first chapter.
         book_parts: list[str] = []
         book_meta = self.config
-        book_parts.append(f"# {book_meta.get('title', 'Open Practice Library')}")
-        if book_meta.get("subtitle"):
-            book_parts.append(f"\n*{book_meta['subtitle']}*")
-        book_parts.append("")
 
         ordered_dirs = [
             "00-front-matter",
@@ -642,6 +748,11 @@ class BookExporter:
             "06-blog",
         ]
         mobius_labels = book_meta.get("mobius_labels", {})
+        # The PDF header names the section of each page: a part of the loop, or one of these.
+        section_names = {"05-editorial": "Contributing", "06-blog": "Blog"}
+
+        def section_marker(name: str) -> str:
+            return f'```{{=typst}}\n#pagebreak(weak: true)\n#metadata("{name}") <section>\n```\n'
 
         for dir_name in ordered_dirs:
             section_path = MANUSCRIPT / dir_name
@@ -652,6 +763,8 @@ class BookExporter:
                 mobius_key = dir_name.split("-", 1)[1]
                 label = mobius_labels.get(mobius_key, mobius_key.title())
                 book_parts.append(f"\n# Part: {label}\n")
+            elif dir_name in section_names:
+                book_parts.append(section_marker(section_names[dir_name]))
 
             files = sorted(section_path.glob("*.md"), key=lambda p: (p.name != "_intro.md", p.name))
             for md_file in files:
@@ -664,6 +777,7 @@ class BookExporter:
         appendix = MANUSCRIPT / "appendix-url-index.md"
         if appendix.exists():
             text = FRONTMATTER.sub("", appendix.read_text(encoding="utf-8"), count=1).strip()
+            book_parts.append(section_marker("References"))
             book_parts.append(text)
 
         book_body = "\n\n".join(book_parts).strip() + "\n"
@@ -691,7 +805,12 @@ class BookExporter:
         # Typst treats @word as citations; URLs already encode @ as %40.
         publish_body = re.sub(r"(?<!%)@", r"\\@", publish_body)
         publish_body += self._footnote_definitions()
-        (MANUSCRIPT / "BOOK-publish.md").write_text(publish_body, encoding="utf-8")
+        # The QR appendix has a Typst grid for the PDF and a table of images for the EPUB.
+        epub_only = re.compile(r"<!-- epub -->\n.*?<!-- /epub -->\n", re.S)
+        typst_only = re.compile(r"```\{=typst\}\n.*?```\n", re.S)
+        (MANUSCRIPT / "BOOK-publish.md").write_text(epub_only.sub("", publish_body), encoding="utf-8")
+        epub_body = typst_only.sub("", publish_body).replace("<!-- epub -->\n", "").replace("<!-- /epub -->\n", "")
+        (MANUSCRIPT / "BOOK-epub.md").write_text(epub_body, encoding="utf-8")
 
     def _clean_output(self) -> None:
         if OUTPUT.exists():
@@ -699,6 +818,16 @@ class BookExporter:
         MANUSCRIPT.mkdir(parents=True, exist_ok=True)
         IMAGES_OUT.mkdir(parents=True, exist_ok=True)
         QR_OUT.mkdir(parents=True, exist_ok=True)
+
+    def _write_cover_images(self) -> None:
+        """The site's logo and loop as PNG for the cover (Typst cannot read WebP)."""
+        from PIL import Image
+
+        cover = ASSETS / "cover"
+        cover.mkdir(parents=True, exist_ok=True)
+        for name in ("opl-logo", "loop"):
+            with Image.open(IMAGES_SRC / f"{name}.webp") as img:
+                img.save(cover / f"{name}.png", format="PNG")
 
     def run(self) -> None:
         self._clean_output()
@@ -710,6 +839,7 @@ class BookExporter:
         self._generate_qr_codes()
         self._write_appendix()
         self._write_book_concat()
+        self._write_cover_images()
 
         references_path = OUTPUT / "references.json"
         references_path.write_text(

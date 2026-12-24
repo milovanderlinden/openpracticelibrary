@@ -38,11 +38,11 @@ publish_epub() {
   echo "Building EPUB..."
   (
     cd book/output
-    pandoc manuscript/BOOK-publish.md \
+    pandoc manuscript/BOOK-epub.md \
       --from markdown+footnotes \
       --metadata-file=../publish.yaml \
       --resource-path=. \
-      --toc --toc-depth=3 \
+      --toc --toc-depth=1 \
       --split-level=1 \
       -o Open-Practice-Library.epub
   )
@@ -60,7 +60,7 @@ publish_pdf() {
       --resource-path=. \
       --pdf-engine=typst \
       --template=../templates/book.typ \
-      --toc --toc-depth=3 \
+      --toc --toc-depth=1 \
       -o Open-Practice-Library.pdf
   )
   echo "Wrote book/output/Open-Practice-Library.pdf"
