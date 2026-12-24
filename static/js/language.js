@@ -11,14 +11,16 @@
   const links = Array.from(nav.querySelectorAll("a[hreflang]"));
   const site = [current, ...links.map((a) => a.hreflang)];
 
-  // a choice in the switch is remembered, and from then on the browser language no longer applies
-  links.forEach((a) =>
-    a.addEventListener("click", () => {
-      try {
-        localStorage.setItem("opl-lang", a.hreflang);
-      } catch (e) {}
-    })
-  );
+  // A choice is remembered, and from then on the browser language no longer applies: a language in the
+  // header switch, or in the list of languages of a practice (partials/practice-languages.html). That list
+  // comes later in the page, so the click is caught on the document.
+  document.addEventListener("click", (event) => {
+    const a = event.target.closest && event.target.closest("[data-language-switch] a[hreflang], .practice-languages a[hreflang]");
+    if (!a) return;
+    try {
+      localStorage.setItem("opl-lang", a.hreflang);
+    } catch (e) {}
+  });
 
   let wanted = null;
   try {
