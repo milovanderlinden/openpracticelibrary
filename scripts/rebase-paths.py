@@ -29,7 +29,7 @@ REFRESH = re.compile(r'(;\s*url=)' + ROOT_PATH)
 # the script in Zola's redirect page for an alias
 REDIRECT_TARGET = re.compile(r'(const target = ")' + ROOT_PATH)
 # JSON string values and string literals in scripts that start with a root-relative path.
-STRING = re.compile(r'(["`])' + r"/(?=(?:images|practice|tags|downloads|blog|page|learn|perspective|search-index|es)\b)")
+STRING = re.compile(r'(["`])' + r"/(?=(?:images|practice|tags|downloads|blog|page|learn|perspective|search-index|es|nl)\b)")
 
 
 def rebase_html(text: str, prefix: str) -> str:

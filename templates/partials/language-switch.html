@@ -1,13 +1,16 @@
-{#- Links to the other languages of the site, by their own names. A page with a translation links to it;
-    otherwise the link goes to the home page of that language (an untranslated page is left out of it). -#}
+{#- Links to the other languages of the site, by their own names. A page with a translation links to it
+    (data-translated); otherwise the link goes to the home page of that language (an untranslated page is
+    left out of it). static/js/language.js uses the links to open the visitor's language on a first visit. -#}
 {%- set translations = page?.translations or section?.translations or [] -%}
-<nav class="site-header__languages" aria-label="{{ i18n.language_switch_label }}">
+<nav class="site-header__languages" aria-label="{{ i18n.language_switch_label }}" data-language-switch data-current="{{ current_lang }}" data-default="{{ config.default_language }}">
   {%- for code, name in config.extra.language_names %}
   {%- if code != current_lang %}
   {%- set_global target = "" -%}
   {%- for translation in translations %}{% if translation.lang == code %}{% set_global target = translation.permalink %}{% endif %}{% endfor -%}
+  {%- set translated = target != "" -%}
   {%- if not target %}{% if code == config.default_language %}{% set_global target = "/" %}{% else %}{% set_global target = "/" ~ code ~ "/" %}{% endif %}{% endif %}
-  <a class="site-header__language" href="{{ target | safe }}" hreflang="{{ code }}" lang="{{ code }}">{{ name }}</a>
+  <a class="site-header__language" href="{{ target | safe }}" hreflang="{{ code }}" lang="{{ code }}"{% if translated %} data-translated{% endif %}>{{ name }}</a>
   {%- endif %}
   {%- endfor %}
 </nav>
+<script src="{{ get_url(path='js/language.js') | safe }}"></script>
