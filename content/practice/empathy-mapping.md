@@ -3,7 +3,7 @@ title: Empathy Mapping
 template: practice.html
 lang: en
 date: '2018-09-09T11:16:56.080000+00:00'
-updated: '2026-12-22'
+updated: '2026-12-25'
 extra:
   subtitle: A collaborative tool for gaining insight about humans (customers, users, stakeholders, etc.).
   authors:
@@ -42,25 +42,25 @@ An empathy map is a collaborative tool to gain insight into people: customers, u
 - It helps you understand users better, and build personas.
 - A team can fill it in as a brainstorm, to bring out its assumptions about the people.
 - You can also fill it in directly from interviews, observation and other conversations.
-- It captures what the person sees, hears, says, does, thinks and feels, on a big visible chart.
+- It captures who the person is, where they are, what they do, with whom and with what, and their pains and goal, on a big visible chart.
 
 The Empathy Map was created by Dave Gray of [XPLANE](https://www.xplane.com/).
 
 {% <example img="/images/empathy-mapping-canvas.webp" alt="An empathy map: a rectangle divided by diagonal lines, with a large head in profile in the middle, and sticky notes in every area. Around the head: a building for the environment at the top, speech bubbles for interactions and a cube for objects on the right, a group for users at the bottom, and a running figure for activities on the left. Inside the head, a lightning bolt for pains and a flag for the goal" wide={true}> %}
-#### The Empathy Map Canvas
+#### The empathy map
 
-Fill in the canvas in this order:
+Draw the head in the middle and the five areas around it, and keep room for the pains and the goal. Fill in the map in this order:
 
-1. **Who are we empathising with?** Who is the person, what situation are they in, and what is their role in it?
-2. **What do they need to do?** What do they need to do differently, which jobs or decisions, and how will we know they were successful? Together with the first question, this is the goal.
-3. **What do they see?** In the marketplace, in their environment, in what others say and do, and in what they watch and read.
-4. **What do they say?** What have we heard them say, and what can we imagine them saying?
-5. **What do they do?** Today, in the behaviour we observed, and in what we can imagine them doing.
-6. **What do they hear?** From others, friends and colleagues, and second-hand.
-7. **What do they think and feel?** Their *pains*: fears, frustrations and anxieties. Their *gains*: wants, needs, hopes and dreams. And what other thoughts and feelings might drive their behaviour?
+1. **Users: who is involved?** Who is the person, what is their role, and how do they behave? Who else is involved?
+2. **Goal: what are they trying to achieve?** Which jobs or decisions, and how will we know they were successful?
+3. **Environment: where does it happen?** What is the setting like, and what do they see around them?
+4. **Activities: what are they doing to reach their goal?** Today, in the behaviour we observed, and in what we can imagine them doing.
+5. **Interactions: with whom or what, and how?** What have we heard them say, and what do others tell them?
+6. **Objects: which things do they use?** Tools, devices, documents and systems.
+7. **Pains: what frustrates them, or gets in the way?** Their fears, frustrations and anxieties.
 {% </example> %}
 
-<p class="practice-credit">The canvas is redrawn from the <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> by Dave Gray, XPLANE (2017), where you can download the original.</p>
+<p class="practice-credit">The areas of this map come from the <a href="/practice/aeiou-observation-framework/">AEIOU Observation Framework</a>. For the original canvas with see, hear, say, do, think and feel, download the <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> by Dave Gray, XPLANE (2017).</p>
 
 ## Why?
 
@@ -122,7 +122,7 @@ A team mapped Ada, who books meeting rooms for her boss and for large meetings. 
 {% <example img="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, facing right, surrounded by areas for environment, activities, interactions, objects and users, each with its icon, and boxes for pains and goal on the left"> %}
 #### A printable empathy map
 
-When you observe people at work, use this empathy map from the [AEIOU Observation Framework](/practice/aeiou-observation-framework/). It puts the person in the middle, with what you observe around them (environment, activities, interactions, objects and users) and room for their pains and goal. For the classic canvas with see, hear, say, do, think and feel, download Dave Gray's [Empathy Map Canvas](https://gamestorming.com/empathy-map/).
+Print this map to fill it in on paper, for example while you observe people at work. It has the same areas as the map above, with the pains and the goal in boxes on the left.
 
 <p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Download the empathy map for printing <span>PDF · black and white · A4 landscape</span></a></p>
 {% </example> %}

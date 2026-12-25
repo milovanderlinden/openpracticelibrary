@@ -3,7 +3,7 @@ title: Empathy Mapping
 template: practice.html
 lang: nl
 date: '2018-09-09T11:16:56.080000+00:00'
-updated: '2026-12-24'
+updated: '2026-12-25'
 extra:
   # the `updated` date of the English page this translation follows (scripts/check-translations.py)
   translated_from: '2026-12-22'
@@ -44,25 +44,25 @@ Een empathy map is een gezamenlijk hulpmiddel om inzicht te krijgen in mensen: k
 - Het helpt je gebruikers beter te begrijpen en persona's te maken.
 - Een team kan hem invullen als brainstorm, om de eigen aannames over de mensen naar boven te halen.
 - Je kunt hem ook direct invullen op basis van interviews, observatie en andere gesprekken.
-- Hij legt op een grote, zichtbare kaart vast wat de persoon ziet, hoort, zegt, doet, denkt en voelt.
+- Hij legt op een grote, zichtbare kaart vast wie de persoon is, waar die is, wat die doet, met wie en waarmee, en wat de pijnpunten en het doel zijn.
 
 De Empathy Map is bedacht door Dave Gray van [XPLANE](https://www.xplane.com/) {{ <en /> }}.
 
 {% <example img="/images/empathy-mapping-canvas.webp" alt="Een empathy map: een rechthoek verdeeld door diagonale lijnen, met in het midden een groot hoofd van opzij, en sticky notes in elk vak. Rond het hoofd: een gebouw voor de omgeving bovenaan, tekstballonnen voor interacties en een kubus voor objecten rechts, een groep voor gebruikers onderaan, en een rennend figuur voor activiteiten links. In het hoofd een bliksemschicht voor pijnpunten en een vlag voor het doel" wide={true}> %}
-#### Het Empathy Map Canvas
+#### De empathy map
 
-Vul het canvas in deze volgorde in:
+Teken het hoofd in het midden en de vijf vakken eromheen, en houd ruimte vrij voor de pijnpunten en het doel. Vul de map in deze volgorde in:
 
-1. **Met wie leven we ons in?** Wie is de persoon, in welke situatie bevindt die zich, en wat is de eigen rol daarin?
-2. **Wat moet de persoon doen?** Wat moet die anders doen, welke taken of besluiten, en hoe weten we dat dat gelukt is? Samen met de eerste vraag is dit het doel.
-3. **Wat ziet de persoon?** In de markt, in de eigen omgeving, in wat anderen zeggen en doen, en in wat die bekijkt en leest.
-4. **Wat zegt de persoon?** Wat hebben we de persoon horen zeggen, en wat kunnen we ons voorstellen dat die zegt?
-5. **Wat doet de persoon?** Vandaag, in het gedrag dat we zagen, en in wat we ons kunnen voorstellen dat die doet.
-6. **Wat hoort de persoon?** Van anderen, vrienden en collega's, en uit de tweede hand.
-7. **Wat denkt en voelt de persoon?** De *pijnpunten*: angsten, frustraties en zorgen. De *winst*: wensen, behoeften, hoop en dromen. En welke andere gedachten en gevoelens kunnen het gedrag sturen?
+1. **Gebruikers: wie zijn erbij betrokken?** Wie is de persoon, wat is de rol, en hoe gedraagt die zich? Wie zijn er verder bij betrokken?
+2. **Doel: wat wil de persoon bereiken?** Welke taken of besluiten, en hoe weten we dat dat gelukt is?
+3. **Omgeving: waar gebeurt het?** Hoe ziet de plek eruit, en wat ziet de persoon om zich heen?
+4. **Activiteiten: wat doet de persoon om het doel te bereiken?** Vandaag, in het gedrag dat we zagen, en in wat we ons kunnen voorstellen dat die doet.
+5. **Interacties: met wie of wat, en hoe?** Wat hebben we de persoon horen zeggen, en wat vertellen anderen?
+6. **Objecten: welke dingen gebruikt de persoon?** Gereedschap, apparaten, documenten en systemen.
+7. **Pijnpunten: wat frustreert de persoon, of zit in de weg?** Angsten, frustraties en zorgen.
 {% </example> %}
 
-<p class="practice-credit">Het canvas is nagetekend naar het <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> van Dave Gray, XPLANE (2017), waar je het origineel kunt downloaden.</p>
+<p class="practice-credit">De vakken van deze map komen uit het <a href="/nl/practice/aeiou-observation-framework/">AEIOU Observation Framework</a>. Voor het oorspronkelijke canvas met zien, horen, zeggen, doen, denken en voelen download je het <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> van Dave Gray, XPLANE (2017).</p>
 
 ## Waarom?
 
@@ -124,7 +124,7 @@ Een team bracht Ada in kaart, die vergaderruimtes boekt voor haar baas en voor g
 {% <example img="/images/aeiou-empathy-map-printable.webp" alt="Een AEIOU-empathy map om te printen: een hoofd van opzij in het midden, naar rechts gekeerd, omringd door vakken voor omgeving, activiteiten, interacties, objecten en gebruikers, elk met een eigen icoon, met links vakken voor pijnpunten en doel"> %}
 #### Een empathy map om te printen
 
-Als je mensen observeert tijdens hun werk, gebruik dan deze empathy map uit het [AEIOU Observation Framework](/nl/practice/aeiou-observation-framework/). Die zet de persoon in het midden, met wat je om de persoon heen ziet (omgeving, activiteiten, interacties, objecten en gebruikers) en ruimte voor de pijnpunten en het doel. Voor het klassieke canvas met zien, horen, zeggen, doen, denken en voelen download je het [Empathy Map Canvas](https://gamestorming.com/empathy-map/) {{ <en /> }} van Dave Gray.
+Print deze map om hem op papier in te vullen, bijvoorbeeld als je mensen observeert tijdens hun werk. Hij heeft dezelfde vakken als de map hierboven, met de pijnpunten en het doel in vakken links.
 
 <p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Download de empathy map om te printen <span>PDF · zwart-wit · A4 liggend</span></a></p>
 {% </example> %}

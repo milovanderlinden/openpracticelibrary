@@ -43,25 +43,25 @@ Un mapa de empatía es una herramienta colaborativa para comprender mejor a las 
 - Te ayuda a entender mejor a los usuarios, y a construir personas.
 - Un equipo puede rellenarlo como lluvia de ideas, para sacar a la luz sus suposiciones sobre las personas.
 - También puedes rellenarlo directamente a partir de entrevistas, observación y otras conversaciones.
-- Recoge lo que la persona ve, oye, dice, hace, piensa y siente, en un gran mapa visible.
+- Recoge quién es la persona, dónde está, qué hace, con quién y con qué, y sus dolores y su objetivo, en un gran mapa visible.
 
 El mapa de empatía lo creó Dave Gray, de [XPLANE](https://www.xplane.com/) {{ <en /> }}.
 
 {% <example img="/images/empathy-mapping-canvas.webp" alt="Un mapa de empatía: un rectángulo dividido por líneas diagonales, con una gran cabeza de perfil en el centro y notas adhesivas en cada zona. Alrededor de la cabeza: un edificio para el entorno arriba, unos bocadillos para las interacciones y un cubo para los objetos a la derecha, un grupo para los usuarios abajo, y una figura corriendo para las actividades a la izquierda. Dentro de la cabeza, un rayo para los dolores y una bandera para el objetivo" wide={true}> %}
-#### El Empathy Map Canvas
+#### El mapa de empatía
 
-Rellena el lienzo en este orden:
+Dibuja la cabeza en el centro y las cinco zonas a su alrededor, y deja espacio para los dolores y el objetivo. Rellena el mapa en este orden:
 
-1. **¿Con quién empatizamos?** ¿Quién es la persona, en qué situación está, y qué papel tiene en ella?
-2. **¿Qué tiene que hacer?** ¿Qué tiene que hacer de otra manera, qué tareas o decisiones, y cómo sabremos que lo ha conseguido? Junto con la primera pregunta, este es el objetivo.
-3. **¿Qué ve?** En el mercado, en su entorno, en lo que otras personas dicen y hacen, y en lo que mira y lee.
-4. **¿Qué dice?** ¿Qué le hemos oído decir, y qué podemos imaginar que diría?
-5. **¿Qué hace?** Hoy, en el comportamiento que hemos observado, y en lo que podemos imaginar que haría.
-6. **¿Qué oye?** De otras personas, amistades y colegas, y de segunda mano.
-7. **¿Qué piensa y siente?** Sus *dolores*: miedos, frustraciones y ansiedades. Sus *ganancias*: deseos, necesidades, esperanzas y sueños. ¿Y qué otros pensamientos y sentimientos podrían guiar su comportamiento?
+1. **Usuarios: ¿quién participa?** ¿Quién es la persona, qué papel tiene, y cómo se comporta? ¿Quién más participa?
+2. **Objetivo: ¿qué intenta conseguir?** ¿Qué tareas o decisiones, y cómo sabremos que lo ha conseguido?
+3. **Entorno: ¿dónde ocurre?** ¿Cómo es el lugar, y qué ve a su alrededor?
+4. **Actividades: ¿qué hace para conseguir su objetivo?** Hoy, en el comportamiento que hemos observado, y en lo que podemos imaginar que haría.
+5. **Interacciones: ¿con quién o con qué, y cómo?** ¿Qué le hemos oído decir, y qué le cuentan otras personas?
+6. **Objetos: ¿qué cosas usa?** Herramientas, dispositivos, documentos y sistemas.
+7. **Dolores: ¿qué le frustra, o se interpone en su camino?** Sus miedos, frustraciones y ansiedades.
 {% </example> %}
 
-<p class="practice-credit">El lienzo está redibujado a partir del <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> de Dave Gray, XPLANE (2017), donde puedes descargar el original.</p>
+<p class="practice-credit">Las zonas de este mapa vienen del <a href="/es/practice/aeiou-observation-framework/">Marco de observación AEIOU</a>. Para el lienzo original con ver, oír, decir, hacer, pensar y sentir, descarga el <a href="https://gamestorming.com/empathy-map/">Empathy Map Canvas</a> de Dave Gray, XPLANE (2017).</p>
 
 ## ¿Por qué?
 
@@ -123,7 +123,7 @@ Un equipo hizo el mapa de Ada, que reserva salas de reuniones para su responsabl
 {% <example img="/images/aeiou-empathy-map-printable.webp" alt="Un mapa de empatía AEIOU para imprimir: una cabeza de perfil en el centro, mirando a la derecha, rodeada de zonas para entorno, actividades, interacciones, objetos y usuarios, cada una con su icono, y casillas para dolores y objetivo a la izquierda"> %}
 #### Un mapa de empatía para imprimir
 
-Cuando observes a personas trabajando, usa este mapa de empatía del [Marco de observación AEIOU](/es/practice/aeiou-observation-framework/). Pone a la persona en el centro, con lo que observas a su alrededor (entorno, actividades, interacciones, objetos y usuarios) y espacio para sus dolores y su objetivo. Para el lienzo clásico con ver, oír, decir, hacer, pensar y sentir, descarga el [Empathy Map Canvas](https://gamestorming.com/empathy-map/) {{ <en /> }} de Dave Gray.
+Imprime este mapa para rellenarlo en papel, por ejemplo cuando observes a personas trabajando. Tiene las mismas zonas que el mapa de arriba, con los dolores y el objetivo en casillas a la izquierda.
 
 <p><a class="practice-download" href="/downloads/aeiou-empathy-map.pdf" download>Descarga el mapa de empatía para imprimir <span>PDF · blanco y negro · A4 apaisado</span></a></p>
 {% </example> %}
