@@ -18,7 +18,7 @@ extra:
   - ideate
   mobiusTag: discovery
   icon: /images/crazy-8s-illustration.webp
-  jumbotronAlt: A sheet of paper folded into eight panels. Seven panels hold quick line sketches, such as a phone screen, a list, a chart and a map pin; a marker is about to fill the eighth. Next to it, an orange timer is running
+  jumbotronAlt: A sheet of paper folded into eight panels. Seven panels hold quick line sketches, such as a phone screen, a list, a chart and a map pin; a pencil is about to fill the eighth. Next to it, a timer runs for eight minutes
   participants:
   - Product Manager/Owner
   - Tech Lead
@@ -40,7 +40,7 @@ The goal is to push beyond your first idea, which is often the least innovative,
 
 Often, a team comes up with one solution and starts building it straight away, without asking whether it's a good one. But "good" is relative: you can only tell which idea is best when you have several to compare. Crazy 8s makes sure the team takes the time to put user needs first, and to generate enough solutions to broaden the chance of finding the best one.
 
-{% <example img="/images/crazy-8s-minutes.webp" alt="Eight sketch cards in two rows: a phone screen, a list, a grid, a chart, a map pin, a profile card, a flow diagram and a star. Below them, a timeline of eight dots, one per minute: orange for the first minutes, yellow in the middle, green for the last" wide={true}> %}
+{% <example img="/images/crazy-8s-minutes.webp" alt="Eight sketch cards in two rows: a phone screen, a list, a grid, a chart, a map pin, a profile picture, a flow diagram and a star. Below them, a timeline of eight dots, one per minute: orange for the first minutes, yellow in the middle, green for the last" wide={true}> %}
 #### Past the first idea
 
 The first ideas come easily, because they are the ones everyone already had. The time pressure helps: with only a minute per panel, there's no time to polish or to judge, so people keep going. The later panels are where the surprising ideas tend to appear. In the drawing, the dots under the panels go from orange, the obvious ideas of the first minutes, to green, the surprising ones at the end.

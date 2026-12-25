@@ -19,7 +19,7 @@ extra:
     date: '2026-12-22'
   mobiusTag: foundation
   icon: /images/fire-drills-illustration.webp
-  jumbotronAlt: A drawn server rack with a flame on top, a ringing alarm bell, and a team of people with two laptops ready to respond
+  jumbotronAlt: A stack of servers with a flame on top, a ringing alarm bell, and a team of people with two laptops ready to respond
   people: 5+ (2 Persons to facilitate and at least a team of 3+ to experience the Fire Drill.)
   time: 3 days (minimum)
   difficulty: hard
@@ -84,7 +84,7 @@ A fire drill can take parts of a day or whole days. The idea is that players exp
 
 ### Roles
 
-{% <example img="/images/fire-drills-roles.webp" alt="Three cards. The first shows a group of people with a green seal: the game council. The second shows one person with a die and a small flame: the game moderator. The third shows a team with a laptop: the players" wide={true}> %}
+{% <example img="/images/fire-drills-roles.webp" alt="Three cards. The first shows a group of people with a green check mark: the game council. The second shows one person with a die and a small flame: the game moderator. The third shows a team with a laptop: the players" wide={true}> %}
 #### Game council, game moderator and players
 
 - **The game council** has a small role. It is an independent party that makes sure the scenarios match what the product owner wants.

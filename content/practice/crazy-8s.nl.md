@@ -20,7 +20,7 @@ extra:
   - ideate
   mobiusTag: discovery
   icon: /images/crazy-8s-illustration.webp
-  jumbotronAlt: Een vel papier gevouwen in acht vakken. Zeven vakken bevatten snelle lijnschetsen, zoals een telefoonscherm, een lijst, een grafiek en een locatiespeld; een stift staat op het punt het achtste te vullen. Ernaast loopt een oranje timer
+  jumbotronAlt: Een vel papier gevouwen in acht vakken. Zeven vakken bevatten snelle lijnschetsen, zoals een telefoonscherm, een lijst, een grafiek en een locatiespeld; een potlood staat op het punt het achtste te vullen. Ernaast loopt een timer van acht minuten
   participants:
   - Productmanager/Product Owner
   - Tech lead
@@ -42,7 +42,7 @@ Het doel is verder te komen dan je eerste idee, dat vaak het minst vernieuwend i
 
 Vaak bedenkt een team één oplossing en begint het die meteen te bouwen, zonder zich af te vragen of het een goede is. Maar "goed" is relatief: je kunt pas zien welk idee het beste is als je er meerdere hebt om te vergelijken. Crazy 8s zorgt dat het team de tijd neemt om de behoeften van gebruikers voorop te zetten, en genoeg oplossingen bedenkt om de kans op de beste te vergroten.
 
-{% <example img="/images/crazy-8s-minutes.webp" alt="Acht schetskaarten in twee rijen: een telefoonscherm, een lijst, een raster, een grafiek, een locatiespeld, een profielkaart, een stroomdiagram en een ster. Daaronder een tijdlijn van acht stippen, één per minuut: oranje voor de eerste minuten, geel in het midden, groen voor de laatste" wide={true}> %}
+{% <example img="/images/crazy-8s-minutes.webp" alt="Acht schetskaarten in twee rijen: een telefoonscherm, een lijst, een raster, een grafiek, een locatiespeld, een profielfoto, een stroomdiagram en een ster. Daaronder een tijdlijn van acht stippen, één per minuut: oranje voor de eerste minuten, geel in het midden, groen voor de laatste" wide={true}> %}
 #### Voorbij het eerste idee
 
 De eerste ideeën komen makkelijk, omdat iedereen ze al had. De tijdsdruk helpt: met maar een minuut per vak is er geen tijd om te verfijnen of te oordelen, dus mensen gaan door. In de latere vakken verschijnen meestal de verrassende ideeën. In de tekening gaan de stippen onder de vakken van oranje, de voor de hand liggende ideeën van de eerste minuten, naar groen, de verrassende aan het eind.
