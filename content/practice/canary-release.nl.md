@@ -20,7 +20,7 @@ extra:
   - learn
   mobiusTag: delivery
   icon: /images/canary-release-illustration.webp
-  jumbotronAlt: Gebruikers verbinden met een router, die 95 procent van het verkeer naar versie 1.0 stuurt en 5 procent naar versie 1.1. Een gele kanarie zit boven op versie 1.1
+  jumbotronAlt: Gebruikers verbinden met een router, die 95 procent van het verkeer via een dikke lijn naar versie 1.0 stuurt en 5 procent via een dunne lijn naar versie 1.1. Een gele kanarie zit boven op versie 1.1
   participants:
   - DevOps-team
   area: delivery-measure-and-learn

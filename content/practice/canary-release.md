@@ -18,7 +18,7 @@ extra:
   - learn
   mobiusTag: delivery
   icon: /images/canary-release-illustration.webp
-  jumbotronAlt: Users connect to a router, which sends 95 percent of the traffic to version 1.0 and 5 percent to version 1.1. A yellow canary sits on top of version 1.1
+  jumbotronAlt: Users connect to a router, which sends 95 percent of the traffic to version 1.0 along a thick line and 5 percent to version 1.1 along a thin line. A yellow canary sits on top of version 1.1
   participants:
   - DevOps Team
   area: delivery-measure-and-learn
