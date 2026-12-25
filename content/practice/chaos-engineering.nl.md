@@ -26,7 +26,7 @@ extra:
 
 Wat gebeurt er als midden op de dag een server uitvalt? Met Chaos Engineering wacht je niet af tot je het merkt. Het is een praktijk waarin een organisatie het onvoorspelbare probeert te voorspellen, door met opzet storingen te veroorzaken op productiesystemen, om te zien hoe ze de chaos doorstaan. Het helpt om veerkracht op te bouwen tegen storingen in de infrastructuur, het netwerk en de applicaties.
 
-Tests, bijvoorbeeld bij [test-driven development](/practice/test-driven-development/) {{ <en /> }}, controleren meestal op fouten die je kunt voorspellen: dat 2 + 2 = 4, of dat een database beschikbaar is voordat je ernaar schrijft. Chaos engineering gaat verder, met verstoringen waardoor applicaties op onvoorspelbare manieren reageren. Als een verstoring een probleem veroorzaakt, wordt de applicatie verbeterd zodat ze dat specifieke foutscenario doorstaat.
+Tests, bijvoorbeeld bij [test-driven development](/nl/practice/test-driven-development/), controleren meestal op fouten die je kunt voorspellen: dat 2 + 2 = 4, of dat een database beschikbaar is voordat je ernaar schrijft. Chaos engineering gaat verder, met verstoringen waardoor applicaties op onvoorspelbare manieren reageren. Als een verstoring een probleem veroorzaakt, wordt de applicatie verbeterd zodat ze dat specifieke foutscenario doorstaat.
 
 ## Waarom?
 
@@ -82,7 +82,7 @@ Laat een CPU volledig draaien, of vul een schijf.
 
 ### Waar je op moet letten
 
-- **Zorg dat je kunt zien wat er gebeurt.** Zonder goede [observability](/practice/observability/) {{ <en /> }} en [service level indicators](/practice/service-level-indicators/) {{ <en /> }} kun je niet zien of de stabiele toestand standhield.
+- **Zorg dat je kunt zien wat er gebeurt.** Zonder goede [observability](/nl/practice/observability/) en [service level indicators](/nl/practice/service-level-indicators/) kun je niet zien of de stabiele toestand standhield.
 - **Laat het mensen weten.** Vertel de teams en de mensen met dienst wanneer een experiment loopt, in elk geval in het begin.
 - **Leer zonder schuld.** Als een experiment een zwakke plek blootlegt, helpt een [blameless postmortem](/nl/practice/blameless-postmortem/) het team om ervan te leren.
 
@@ -93,5 +93,5 @@ Met deze links duik je dieper in het toepassen van Chaos Engineering met je team
 - [Principles of Chaos Engineering](https://principlesofchaos.org/) {{ <en /> }}
 - [Chaos Engineering explained by Dynatrace](https://www.dynatrace.com/news/blog/what-is-chaos-engineering/) {{ <en /> }}
 - [Chaos engineering op Wikipedia](https://en.wikipedia.org/wiki/Chaos_engineering) {{ <en /> }}
-- [Observability](/practice/observability/) {{ <en /> }}
+- [Observability](/nl/practice/observability/)
 - [Blameless Postmortem](/nl/practice/blameless-postmortem/)

@@ -15,6 +15,20 @@
       "difficulty": "easy"
     },
     {
+      "title": "10-for-10",
+      "subtitle": "De ultieme brainstormoefening!",
+      "slug": "10-for-10",
+      "path": "/nl/practice/10-for-10/",
+      "mobiusTag": "options",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/10-for-10-illustration.webp",
+      "people": "Min. 2",
+      "time": "10 min",
+      "difficulty": "easy"
+    },
+    {
       "title": "$100 Prioritisation",
       "subtitle": "Om groepen te helpen wat dan ook te prioriteren",
       "slug": "100-prioritisation",
@@ -133,6 +147,32 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Burndown",
+      "subtitle": "Visualisatie van het werk dat nog gedaan moet worden binnen een bepaalde periode",
+      "slug": "burndown",
+      "path": "/nl/practice/burndown/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture"
+      ],
+      "icon": "/images/burndown-illustration.webp",
+      "people": "2+",
+      "time": "5-10 minuten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Burnup Chart",
+      "subtitle": "Het belangrijkste doel van een Burnup Chart is de voortgang van een project door de tijd heen te volgen.",
+      "slug": "burnup-chart",
+      "path": "/nl/practice/burnup-chart/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "measure"
+      ],
+      "icon": "/images/burnup-chart-illustration.webp",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Canary Release",
       "subtitle": "Een klein aantal echte gebruikers kennis laten maken met een nieuwe versie",
       "slug": "canary-release",
@@ -184,6 +224,18 @@
       "difficulty": "easy"
     },
     {
+      "title": "Container",
+      "subtitle": "Een softwarepakket dat alles bevat wat de software nodig heeft om te draaien.",
+      "slug": "containers",
+      "path": "/nl/practice/containers/",
+      "mobiusTag": "foundation",
+      "tags": [],
+      "icon": "/images/containers-illustration.webp",
+      "people": "1",
+      "time": "Doorlopend",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Continuous Delivery",
       "subtitle": "Software automatisch testen en releasen.",
       "slug": "continuous-delivery",
@@ -193,6 +245,33 @@
         "methods"
       ],
       "icon": "/images/continuous-delivery-illustration.webp",
+      "people": "1+",
+      "time": "Minuten",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Continuous Deployment",
+      "subtitle": "Wijzigingen vaker uitrollen om sneller feedback van eindgebruikers te krijgen.",
+      "slug": "continuous-deployment",
+      "path": "/nl/practice/continuous-deployment/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/continuous-deployment-illustration.webp",
+      "people": "1+",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Continuous Integration",
+      "subtitle": "Lever kleine, frequente wijzigingen in plaats van grote, zeldzame wijzigingen",
+      "slug": "continuous-integration",
+      "path": "/nl/practice/continuous-integration/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/continuous-integration-illustration.webp",
       "people": "1+",
       "time": "Minuten",
       "difficulty": "moderate"
@@ -390,6 +469,17 @@
       "difficulty": "hard"
     },
     {
+      "title": "Everything-as-Code",
+      "subtitle": "Sla alles op als code - configuratie, infrastructuur en pipelines",
+      "slug": "everything-as-code",
+      "path": "/nl/practice/everything-as-code/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods"
+      ],
+      "icon": "/images/everything-as-code-illustration.webp"
+    },
+    {
       "title": "Example Mapping",
       "subtitle": "Belanghebbenden betrekken bij het opstellen van acceptatiecriteria",
       "slug": "example-mapping",
@@ -400,6 +490,15 @@
       "people": "2+",
       "time": "tot 30 minuten per story",
       "difficulty": "easy"
+    },
+    {
+      "title": "Expand and Contract Pattern",
+      "subtitle": "Een patroon dat helpt bij moderniserings- en migratieprojecten.",
+      "slug": "expand-and-contract-pattern",
+      "path": "/nl/practice/expand-and-contract-pattern/",
+      "mobiusTag": "delivery",
+      "tags": [],
+      "icon": "/images/expand-and-contract-pattern-illustration.webp"
     },
     {
       "title": "Experiment Canvas",
@@ -505,6 +604,34 @@
       "people": "3+",
       "time": "1 tot 2 uur",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Kanban Picture",
+      "subtitle": "De Kanban Picture stelt een \"werkdynamiek\" voor aan teams die beginnen met de Kanban-methode.",
+      "slug": "kanban-picture",
+      "path": "/nl/practice/kanban-picture/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "delivery"
+      ],
+      "icon": "/images/kanban-picture-illustration.webp",
+      "people": "3+",
+      "time": "15 minuten",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Kanban Priorities",
+      "subtitle": "Prioriteer de taken op het bord vóór de daily stand-up, voor betere communicatie en samenwerking.",
+      "slug": "kanban-priorities",
+      "path": "/nl/practice/kanban-priorities/",
+      "mobiusTag": "options",
+      "tags": [
+        "insight"
+      ],
+      "icon": "/images/kanban-priorities-illustration.webp",
+      "people": "2+",
+      "time": "15 minuten, of 20 voor een groter team",
+      "difficulty": "easy"
     },
     {
       "title": "Kanban",
@@ -701,6 +828,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "MSPOTs (Mission, Strategy, Plays, Omissions & Targets)",
+      "subtitle": "Stel productdoelen als je je team wilt verenigen rond een strategische visie.",
+      "slug": "mspots-mission-strategy-plays-omissions-targets",
+      "path": "/nl/practice/mspots-mission-strategy-plays-omissions-targets/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure"
+      ],
+      "icon": "/images/mspots-illustration.webp",
+      "people": "2+",
+      "time": "Meerdere sessies, daarna een jaarlijkse cyclus",
+      "difficulty": "moderate"
+    },
+    {
       "title": "NCTs (Narrative, Commitment, Task)",
       "subtitle": "Geef doelen een verhaal, zodat het team weet waarom ze ertoe doen.",
       "slug": "ncts-narrative-commitment-task",
@@ -778,6 +920,22 @@
       "difficulty": "hard"
     },
     {
+      "title": "Observability",
+      "subtitle": "Omgaan met de onbekende onbekenden.",
+      "slug": "observability",
+      "path": "/nl/practice/observability/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "insight",
+        "measure"
+      ],
+      "icon": "/images/observability-illustration.webp",
+      "people": "2+",
+      "time": "Doorlopend, onderdeel van het bouwen en draaien van het systeem",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Open Decision Framework",
       "subtitle": "Hoe je transparante, inclusieve en klantgerichte besluiten neemt",
       "slug": "open-decision-framework",
@@ -839,6 +997,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "Pick-Play-Pass",
+      "subtitle": "Maak groepsbetrokkenheid tot een spel",
+      "slug": "pick-play-pass",
+      "path": "/nl/practice/pick-play-pass/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "options"
+      ],
+      "icon": "/images/pick-play-pass-illustration.webp",
+      "people": "2+",
+      "time": "15 tot 45 minuten, afhankelijk van het aantal onderwerpen en mensen",
+      "difficulty": "easy"
+    },
+    {
       "title": "Ping-Pong Programming",
       "subtitle": "Waar Pair Programming en TDD elkaar ontmoeten",
       "slug": "ping-pong-programming",
@@ -897,6 +1070,22 @@
       "people": "2+",
       "time": "30 minuten tot 1 uur, afhankelijk van de complexiteit",
       "difficulty": "easy"
+    },
+    {
+      "title": "Purpose to Practice (P2P)",
+      "subtitle": "Laat belanghebbenden samen het succes van hun initiatief vormgeven.",
+      "slug": "purpose-to-practice-p2p",
+      "path": "/nl/practice/purpose-to-practice-p2p/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate",
+        "culture",
+        "methods"
+      ],
+      "icon": "/images/purpose-to-practice-illustration.webp",
+      "people": "4+",
+      "time": "Ongeveer 2 tot 3 uur, of meerdere sessies voor een groot initiatief",
+      "difficulty": "moderate"
     },
     {
       "title": "Rapid Value Stream Mapping",
@@ -974,6 +1163,21 @@
       "icon": "/images/service-blueprint-illustration.webp",
       "people": "3+",
       "time": "4 uur of meer",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Service Level Indicators",
+      "subtitle": "Maak de kwaliteit van je dienst meetbaar",
+      "slug": "service-level-indicators",
+      "path": "/nl/practice/service-level-indicators/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "measure"
+      ],
+      "icon": "/images/service-level-indicators-illustration.webp",
+      "people": "3+",
+      "time": "1 tot 2 uur voor een eerste sessie, daarna 1 tot 2 weken observeren",
       "difficulty": "moderate"
     },
     {
@@ -1163,6 +1367,22 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Test Driven Development",
+      "subtitle": "Je software verbeteren in korte ontwikkelcycli.",
+      "slug": "test-driven-development",
+      "path": "/nl/practice/test-driven-development/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "foundation",
+        "delivery"
+      ],
+      "icon": "/images/test-driven-development-illustration.webp",
+      "people": "1+",
+      "time": "Minuten per cyclus, doorlopend",
+      "difficulty": "moderate"
+    },
+    {
       "title": "The Flow Engineering Game",
       "subtitle": "Laat een groep in 30 minuten of minder kennismaken met Rapid Value Stream Mapping.",
       "slug": "the-flow-engineering-game",
@@ -1177,6 +1397,22 @@
       "people": "3+",
       "time": "30 minuten",
       "difficulty": "easy"
+    },
+    {
+      "title": "The Theory of Constraints",
+      "subtitle": "\"Elke verbetering die ergens anders dan bij de bottleneck wordt gemaakt, is een illusie.\"",
+      "slug": "the-theory-of-constraints",
+      "path": "/nl/practice/the-theory-of-constraints/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "foundation",
+        "measure"
+      ],
+      "icon": "/images/the-theory-of-constraints-illustration.webp",
+      "people": "1+",
+      "time": "Doorlopend",
+      "difficulty": "moderate"
     },
     {
       "title": "Begrijpelijke taal",

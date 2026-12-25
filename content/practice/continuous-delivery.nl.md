@@ -39,9 +39,9 @@ extra:
 
 ## Introductie
 
-Continuous Delivery (CD) is een engineeringpraktijk waarin elke wijziging naar productie zou kunnen. Het bouwt voort op [Continuous Integration](/practice/continuous-integration/) {{ <en /> }}: waar integratie eindigt met een wijziging die gebouwd en getest is, gaat delivery verder. Het verpakt de wijziging als release-artefact, zet dat artefact uit in testomgevingen, en voert daar de [acceptatietests](https://en.wikipedia.org/wiki/Acceptance_testing) {{ <en /> }} uit.
+Continuous Delivery (CD) is een engineeringpraktijk waarin elke wijziging naar productie zou kunnen. Het bouwt voort op [Continuous Integration](/nl/practice/continuous-integration/): waar integratie eindigt met een wijziging die gebouwd en getest is, gaat delivery verder. Het verpakt de wijziging als release-artefact, zet dat artefact uit in testomgevingen, en voert daar de [acceptatietests](https://en.wikipedia.org/wiki/Acceptance_testing) {{ <en /> }} uit.
 
-Een echte delivery is meer dan een bestand dat toevallig werkt. Het is netjes verpakt als [OCI](https://opencontainers.org/) {{ <en /> }}-pakket: de [container](/practice/containers/) {{ <en /> }}-images, de deploymentconfiguratie, een software bill of materials en een verslag van hoe het gebouwd is, allemaal in één pakket met een versie, opgeslagen in een registry en ondertekend. Iedereen die het ontvangt, kan controleren waar het vandaan komt en dat niemand het onderweg veranderd heeft.
+Een echte delivery is meer dan een bestand dat toevallig werkt. Het is netjes verpakt als [OCI](https://opencontainers.org/) {{ <en /> }}-pakket: de [container](/nl/practice/containers/)-images, de deploymentconfiguratie, een software bill of materials en een verslag van hoe het gebouwd is, allemaal in één pakket met een versie, opgeslagen in een registry en ondertekend. Iedereen die het ontvangt, kan controleren waar het vandaan komt en dat niemand het onderweg veranderd heeft.
 
 Wat er aan het eind uitkomt, is een release die klaar is om te gaan. Of die naar productie gaat, en wanneer, is een zakelijke beslissing; het doen is een kwestie van op een knop drukken.
 
@@ -69,7 +69,7 @@ De blauwe stappen zijn Continuous Integration; Continuous Delivery voegt de oran
 - **Een beschermde supply chain.** Ondertekende pakketten, die vóór de deployment gecontroleerd worden, maken het moeilijk om een gewijzigd of vreemd artefact in productie te krijgen. Zie de beveiliging van de [software supply chain](https://en.wikipedia.org/wiki/Software_supply_chain) {{ <en /> }}.
 - **Minder verrassingen voor beheer.** Wat er gereleased wordt, is getest zoals het in productie zal draaien.
 - **Kleine, saaie releases.** Vaak releasen betekent dat elke release klein is, dus er kan minder misgaan en er hoeft minder teruggedraaid te worden.
-- **Klaar voor deployments met één druk op de knop.** De volgende stap is [Continuous Deployment](/practice/continuous-deployment/) {{ <en /> }}, waarbij elke wijziging die slaagt vanzelf naar productie gaat.
+- **Klaar voor deployments met één druk op de knop.** De volgende stap is [Continuous Deployment](/nl/practice/continuous-deployment/), waarbij elke wijziging die slaagt vanzelf naar productie gaat.
 
 {% <example img="/images/continuous-delivery-vs-deployment.webp" alt="Twee pipelines. Boven: een commit gaat door de pipeline, daarna drukt iemand op een knop om hem naar productie te sturen. Onder: een commit gaat door de pipeline, en een groen tandwiel stuurt hem automatisch naar productie" wide={true}> %}
 #### Delivery of deployment?
@@ -136,7 +136,7 @@ zarf package deploy oci://registry.example.com/team/my-app:1.4.2 --key cosign.pu
 - **Kleine wijzigingen, vaak.** Hoe kleiner de wijziging, hoe makkelijker ze te testen, te reviewen en terug te draaien is.
 - **Scheid uitrollen van releasen.** Met [feature toggles](/nl/practice/feature-toggles/) of [dark launches](/nl/practice/dark-launches/) kan code in productie staan voordat gebruikers haar zien.
 - **Release met zorg.** [Blue Green Deployments](/nl/practice/blue-green-deployments/) en [Canary Releases](/nl/practice/canary-release/) maken releasen veiliger.
-- **Alles in versiebeheer.** Bewaar ook de pipeline, de infrastructuur en de configuratie in versiebeheer, zoals beschreven in [Everything as Code](/practice/everything-as-code/) {{ <en /> }}.
+- **Alles in versiebeheer.** Bewaar ook de pipeline, de infrastructuur en de configuratie in versiebeheer, zoals beschreven in [Everything as Code](/nl/practice/everything-as-code/).
 
 ## Media
 
@@ -148,7 +148,7 @@ Met deze links duik je dieper in het toepassen van Continuous Delivery met je te
 
 - [Jenkins](https://jenkins.io/) {{ <en /> }}
 - [Tekton](https://tekton.dev/) {{ <en /> }}
-- [Continuous Deployment](/practice/continuous-deployment/) {{ <en /> }}
+- [Continuous Deployment](/nl/practice/continuous-deployment/)
 - [Continuous delivery op Wikipedia](https://en.wikipedia.org/wiki/Continuous_delivery) {{ <en /> }}
 - [continuousdelivery.com](https://continuousdelivery.com/) {{ <en /> }}, van Jez Humble
 - [Documentatie van Zarf](https://docs.zarf.dev/) {{ <en /> }}

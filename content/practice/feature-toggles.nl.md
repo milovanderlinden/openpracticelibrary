@@ -92,7 +92,7 @@ Zet iets meteen uit als het zich misdraagt.
 Schakel tijdens een migratie of upgrade tussen een oude en een nieuwe dienst.
 {% </stage> %}
 {% <stage img="/images/feature-toggles-trunk.webp" label="Trunk-based development"> %}
-Voeg onaf werk dagelijks samen, uitgeschakeld. Zie [Continuous Deployment](/practice/continuous-deployment/) {{ <en /> }}.
+Voeg onaf werk dagelijks samen, uitgeschakeld. Zie [Continuous Deployment](/nl/practice/continuous-deployment/).
 {% </stage> %}
 {% </stages> %}
 
@@ -118,7 +118,7 @@ Voeg onaf werk dagelijks samen, uitgeschakeld. Zie [Continuous Deployment](/prac
 
 ### Combineren met andere praktijken
 
-Feature flags maken het veel makkelijker om [A/B-testen](/nl/practice/split-testing-a-b-testing/), [Canary Release](/nl/practice/canary-release/) en [Dark Launches](/nl/practice/dark-launches/) toe te passen, waarbij de flag de nieuwe feature of versie aanzet voor een bepaalde groep gebruikers. Ze zijn onmisbaar voor de praktijk [Design of Experiments](/nl/practice/design-of-experiments/), en ze werken goed samen met [Blue Green Deployments](/nl/practice/blue-green-deployments/) en het [Expand and Contract Pattern](/practice/expand-and-contract-pattern/) {{ <en /> }}.
+Feature flags maken het veel makkelijker om [A/B-testen](/nl/practice/split-testing-a-b-testing/), [Canary Release](/nl/practice/canary-release/) en [Dark Launches](/nl/practice/dark-launches/) toe te passen, waarbij de flag de nieuwe feature of versie aanzet voor een bepaalde groep gebruikers. Ze zijn onmisbaar voor de praktijk [Design of Experiments](/nl/practice/design-of-experiments/), en ze werken goed samen met [Blue Green Deployments](/nl/practice/blue-green-deployments/) en het [Expand and Contract Pattern](/nl/practice/expand-and-contract-pattern/).
 
 ## Links die we aanraden
 

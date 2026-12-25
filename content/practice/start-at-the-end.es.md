@@ -88,7 +88,7 @@ Los participantes no necesitan preparación. Las notas adhesivas y los rotulador
 2. **Imagina el fracaso.** Pregunta: "Han pasado 12 meses y esta iniciativa ha sido un fracaso total. ¿Qué pasó?"
 3. **Enumera las preguntas.** A partir de las historias de éxito y de fracaso, pregunta: ¿qué necesitamos saber para asegurarnos de tener éxito? Anota las preguntas que descubren lo desconocido y las incertidumbres.
 4. **Enumera las suposiciones.** ¿En qué creencias te apoyas que todavía no has comprobado? Anótalas como suposiciones que verificar.
-5. **Prioriza.** Elige las preguntas y las suposiciones que abordar primero, por ejemplo con [dot voting](/practice/dot-voting/) {{ <en /> }}.
+5. **Prioriza.** Elige las preguntas y las suposiciones que abordar primero, por ejemplo con [dot voting](/es/practice/dot-voting/).
 {% </steps> %}
 
 {% <example img="/images/start-at-the-end-board-drawing.webp" alt="Un tablero dibujado en cuatro partes: arriba a la izquierda en verde, con una bandera, una estrella y notas adhesivas verdes; arriba a la derecha en rojo, con una señal de advertencia y notas rosas; abajo a la izquierda en azul, con un signo de interrogación y notas azules; abajo a la derecha en amarillo, con un signo de exclamación y notas amarillas; puntos rojos de votación en algunas notas"> %}
@@ -96,7 +96,7 @@ Los participantes no necesitan preparación. Las notas adhesivas y los rotulador
 
 Divide una pared o un tablero digital en cuatro áreas: éxito, fracaso, preguntas y suposiciones. Llena primero las dos de arriba, y luego úsalas para llenar las dos de abajo. Los puntos muestran qué preguntas y suposiciones abordará primero el equipo.
 
-Mantén el tablero a la vista en el espacio del equipo durante todo el trabajo. También puedes usar el objetivo como punto de partida de los [Target Outcomes](/practice/target-outcomes/) {{ <en /> }} o de un [Mapa de impacto](/es/practice/impact-mapping/).
+Mantén el tablero a la vista en el espacio del equipo durante todo el trabajo. También puedes usar el objetivo como punto de partida de los [Target Outcomes](/es/practice/target-outcomes/) o de un [Mapa de impacto](/es/practice/impact-mapping/).
 {% </example> %}
 
 {% <example img="/images/start-at-the-end-board-template.webp" alt="Una captura de pantalla del tablero digital de Start at the End de la Open Practice Library, con los pasos, consejos y materiales a la izquierda, y áreas para éxito, fracaso, preguntas y suposiciones"> %}
@@ -113,4 +113,4 @@ Estos enlaces te ayudan a profundizar en la práctica de Empezar por el final co
 - [How to apply a design thinking, HCD, UX or any creative process from scratch](https://web.archive.org/web/20261124183404/https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812) {{ <en /> }}, sobre el Double Diamond (copia archivada)
 - [Why and how visioning works](https://www.zingtrain.com/content/why-and-how-visioning-works) {{ <en /> }} en ZingTrain
 - [Plantilla de Start at the End](https://miro.com/miroverse/start-at-the-end/) {{ <en /> }} en Miroverse
-- [Backcasting / Pre-mortem](/practice/backcasting-pre-mortem-premortem/) {{ <en /> }}
+- [Backcasting / Pre-mortem](/es/practice/backcasting-pre-mortem-premortem/)

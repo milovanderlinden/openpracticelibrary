@@ -26,7 +26,7 @@ extra:
 
 ¿Qué pasa cuando un servidor se cae en mitad del día? Con la ingeniería del caos no esperas a descubrirlo. Es una práctica en la que una organización intenta predecir lo impredecible, introduciendo fallos a propósito en sistemas de producción, para ver cómo resisten el caos. Ayuda a construir resiliencia frente a fallos de infraestructura, de red y de aplicaciones.
 
-Las pruebas, por ejemplo en [test-driven development](/practice/test-driven-development/) {{ <en /> }}, suelen comprobar contratiempos que se pueden predecir: que 2 + 2 = 4, o que una base de datos está disponible antes de escribir en ella. La ingeniería del caos va más allá, con interrupciones que hacen que las aplicaciones respondan de formas impredecibles. Cuando una interrupción causa un problema, se mejora la aplicación para que resista ese escenario de fallo concreto.
+Las pruebas, por ejemplo en [test-driven development](/es/practice/test-driven-development/), suelen comprobar contratiempos que se pueden predecir: que 2 + 2 = 4, o que una base de datos está disponible antes de escribir en ella. La ingeniería del caos va más allá, con interrupciones que hacen que las aplicaciones respondan de formas impredecibles. Cuando una interrupción causa un problema, se mejora la aplicación para que resista ese escenario de fallo concreto.
 
 ## ¿Por qué?
 
@@ -82,7 +82,7 @@ Satura una CPU o llena un disco.
 
 ### Aspectos a tener en cuenta
 
-- **Asegúrate de poder ver lo que pasa.** Sin una buena [observabilidad](/practice/observability/) {{ <en /> }} y unos buenos [indicadores de nivel de servicio](/practice/service-level-indicators/) {{ <en /> }}, no puedes saber si el estado estable se mantuvo.
+- **Asegúrate de poder ver lo que pasa.** Sin una buena [observabilidad](/es/practice/observability/) y unos buenos [indicadores de nivel de servicio](/es/practice/service-level-indicators/), no puedes saber si el estado estable se mantuvo.
 - **Avisa a la gente.** Informa a los equipos y a las personas de guardia cuando se ejecuta un experimento, al menos al principio.
 - **Aprende sin culpas.** Cuando un experimento descubre una debilidad, un [postmortem sin culpables](/es/practice/blameless-postmortem/) ayuda al equipo a aprender de ella.
 
@@ -93,5 +93,5 @@ Estos enlaces te ayudan a profundizar en la práctica de la Ingeniería del caos
 - [Principles of Chaos Engineering](https://principlesofchaos.org/) {{ <en /> }}
 - [Chaos Engineering explained by Dynatrace](https://www.dynatrace.com/news/blog/what-is-chaos-engineering/) {{ <en /> }}
 - [Definición de Chaos Engineering en Wikipedia](https://en.wikipedia.org/wiki/Chaos_engineering) {{ <en /> }}
-- [Observability](/practice/observability/) {{ <en /> }}
+- [Observability](/es/practice/observability/)
 - [Postmortem sin culpables](/es/practice/blameless-postmortem/)

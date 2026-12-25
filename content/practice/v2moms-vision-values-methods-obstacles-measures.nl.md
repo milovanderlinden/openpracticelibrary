@@ -35,7 +35,7 @@ extra:
 
 V2MOM staat voor Vision, Values, Methods, Obstacles en Measures (visie, waarden, methodes, obstakels en maatstaven). Het is een plan op één pagina dat vijf vragen beantwoordt: wat willen we, wat vinden we belangrijk, hoe komen we er, wat staat ons in de weg, en hoe weten we dat we er zijn?
 
-Het raamwerk is bij Salesforce ontstaan, waar het gebruikt wordt om het hele bedrijf op één lijn te brengen. Het lijkt op [MSPOTs (Mission, Strategy, Plays, Omissions & Targets)](/practice/mspots-mission-strategy-plays-omissions-targets/) {{ <en /> }}, en werkt goed als je een strategie moet communiceren en sterke afstemming van boven naar beneden nodig hebt.
+Het raamwerk is bij Salesforce ontstaan, waar het gebruikt wordt om het hele bedrijf op één lijn te brengen. Het lijkt op [MSPOTs (Mission, Strategy, Plays, Omissions & Targets)](/nl/practice/mspots-mission-strategy-plays-omissions-targets/), en werkt goed als je een strategie moet communiceren en sterke afstemming van boven naar beneden nodig hebt.
 
 ## Waarom?
 

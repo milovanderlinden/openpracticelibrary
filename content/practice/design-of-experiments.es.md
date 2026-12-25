@@ -42,7 +42,7 @@ El diseño de experimentos toma otro camino. Convierte ideas, hipótesis y supos
 {% <example img="/images/design-of-experiments-loop.webp" alt="Un bucle de tres círculos alrededor de una bombilla amarilla, la idea: un engranaje azul para construir, una línea naranja ascendente para medir y una flecha circular verde para aprender, con flechas de construir a medir, a aprender y de vuelta a construir" wide={true}> %}
 #### Construir, medir, aprender
 
-El diseño de experimentos es la forma en que un equipo recorre el bucle Construir-Medir-Aprender de [Lean Startup](https://en.wikipedia.org/wiki/Lean_startup) {{ <en /> }}. Cada vuelta del bucle responde a una pregunta. Algunos experimentos siguen abiertos hasta que el equipo tiene pruebas del mundo real, por ejemplo de un [split test](/practice/split-testing-a-b-testing/) {{ <en /> }}.
+El diseño de experimentos es la forma en que un equipo recorre el bucle Construir-Medir-Aprender de [Lean Startup](https://en.wikipedia.org/wiki/Lean_startup) {{ <en /> }}. Cada vuelta del bucle responde a una pregunta. Algunos experimentos siguen abiertos hasta que el equipo tiene pruebas del mundo real, por ejemplo de un [split test](/es/practice/split-testing-a-b-testing/).
 {% </example> %}
 
 ## ¿Por qué?
@@ -69,12 +69,12 @@ Analiza, decide, diseña el siguiente.
 {% </stage> %}
 {% </stages> %}
 
-Un experimento suele cambiar solo una pequeña parte del producto o servicio, para ver cómo afecta ese cambio a tus objetivos, tus [target outcomes](/practice/target-outcomes/) {{ <en /> }}. Una idea puede necesitar más de un experimento: el número depende de lo que quieras aprender y de cuántos cambios distintos hagas.
+Un experimento suele cambiar solo una pequeña parte del producto o servicio, para ver cómo afecta ese cambio a tus objetivos, tus [target outcomes](/es/practice/target-outcomes/). Una idea puede necesitar más de un experimento: el número depende de lo que quieras aprender y de cuántos cambios distintos hagas.
 
 {% <example img="/images/design-of-experiments-card.webp" alt="Una tarjeta de experimento con siete filas, cada una con su propio color e icono: una bombilla para la hipótesis, un reloj para la condición actual, una diana para la condición objetivo, una señal de advertencia para los obstáculos, una marca verde para el criterio de éxito, una línea ascendente para las mediciones y una flecha circular para el aprendizaje" wide={true}> %}
 #### Diseña el experimento
 
-El formato importa poco; hay muchos lienzos, como el [Experiment Canvas](/practice/experiment-canvas/) {{ <en /> }}. Lo que importa es el contenido. Un buen experimento tiene al menos:
+El formato importa poco; hay muchos lienzos, como el [Experiment Canvas](/es/practice/experiment-canvas/). Lo que importa es el contenido. Un buen experimento tiene al menos:
 
 - **Hipótesis:** una frase, que a menudo expresa una suposición.
 - **Condición actual:** la situación de ahora, lo más medible posible.
@@ -88,8 +88,8 @@ Por ejemplo, para una tienda online: *creemos que mostrar la fecha de entrega en
 {% </example> %}
 
 {% <steps> %}
-1. **Reúne las ideas, hipótesis y suposiciones** más importantes, por ejemplo de una [tormenta de eventos](/es/practice/event-storming/), de [mapas de empatía](/practice/empathy-mapping/) {{ <en /> }} o de la investigación de usuarios, formuladas como preguntas [¿Cómo podríamos…?](/es/practice/hmw/).
-2. **Priorízalas,** por ejemplo con una matriz de [Impact-Effort](/practice/impact-effort-prioritization-matrix/) {{ <en /> }} o de [How-Now-Wow](/practice/how-now-wow-prioritization-matrix/) {{ <en /> }}. Solo puedes ejecutar un número limitado de experimentos en el tiempo que tienes.
+1. **Reúne las ideas, hipótesis y suposiciones** más importantes, por ejemplo de una [tormenta de eventos](/es/practice/event-storming/), de [mapas de empatía](/es/practice/empathy-mapping/) o de la investigación de usuarios, formuladas como preguntas [¿Cómo podríamos…?](/es/practice/hmw/).
+2. **Priorízalas,** por ejemplo con una matriz de [Impact-Effort](/es/practice/impact-effort-prioritization-matrix/) o de [How-Now-Wow](/es/practice/how-now-wow-prioritization-matrix/). Solo puedes ejecutar un número limitado de experimentos en el tiempo que tienes.
 3. **Diseña un experimento** para cada una, con los detalles de arriba. Decide de antemano cómo medirás el resultado y recogerás los datos: la calidad de las conclusiones depende de ello.
 4. **Ejecútalo.** Construye el cambio, haz su seguimiento y mídelo.
 5. **Analiza los resultados.** A veces hay un éxito o un fracaso claro; más a menudo necesitas estadística para ver si el cambio causó una diferencia [significativa](https://en.wikipedia.org/wiki/Statistical_significance) {{ <en /> }} en el resultado.
@@ -109,8 +109,8 @@ El diseño de experimentos no es nada sin ejecución, así que funciona mejor ju
 {% <example img="/images/design-of-eperiments.webp" alt="Foto: un flujo dibujado a mano en papel. La tormenta de eventos, los mapas de empatía, la investigación de usuarios y otras prácticas llevan a preguntas de ¿Cómo podríamos…?, y de ahí al diseño de experimentos. Un camino pasa por charlas relámpago, prototipos y pruebas con usuarios hasta las una a tres mejores ideas, y una decisión: sí va a la columna de pendientes del backlog, no vuelve atrás. El otro camino construye las una o dos mejores ideas, que pasan a pruebas A/B y pruebas con usuarios"> %}
 #### De la idea a producción
 
-- **Primero, un prototipo.** Los experimentos a menudo se ejecutan primero como prototipo y se prueban con usuarios mediante [pruebas de usabilidad](/practice/usability-testing/) {{ <en /> }}. Así aprendes antes de escribir una sola línea de código.
-- **Después, prueba en producción.** Los experimentos en producción son la validación definitiva, porque se basan en datos reales y acciones reales de los clientes. Las [pruebas A/B](/practice/split-testing-a-b-testing/) {{ <en /> }} y las [pruebas multivariantes](/practice/split-testing-multivari-testing/) {{ <en /> }} son buenas compañeras.
+- **Primero, un prototipo.** Los experimentos a menudo se ejecutan primero como prototipo y se prueban con usuarios mediante [pruebas de usabilidad](/es/practice/usability-testing/). Así aprendes antes de escribir una sola línea de código.
+- **Después, prueba en producción.** Los experimentos en producción son la validación definitiva, porque se basan en datos reales y acciones reales de los clientes. Las [pruebas A/B](/es/practice/split-testing-a-b-testing/) y las [pruebas multivariantes](/es/practice/split-testing-multivari-testing/) son buenas compañeras.
 - **Fíltralos como en un embudo.** A menudo un conjunto de experimentos pasa primero por prototipos e investigación de usuarios, y solo los que tienen éxito llegan a producción para hacer split testing.
 {% </example> %}
 
@@ -118,10 +118,10 @@ El diseño de experimentos no es nada sin ejecución, así que funciona mejor ju
 
 Estos enlaces te ayudan a profundizar en la práctica del Diseño de experimentos con tu equipo, clientes o partes interesadas.
 
-- [Experiment Canvas](/practice/experiment-canvas/) {{ <en /> }} y la [plantilla de Miro del Experiment Canvas](https://miro.com/miroverse/the-experiment-canvas/) {{ <en /> }}
+- [Experiment Canvas](/es/practice/experiment-canvas/) y la [plantilla de Miro del Experiment Canvas](https://miro.com/miroverse/the-experiment-canvas/) {{ <en /> }}
 - [Experiment tracker](https://leanchange.org/wp-content/uploads/2015/09/Lean-Change-Management-Experiment-Tracker-1.0.pdf) {{ <en /> }} de Lean Change Management (PDF)
-- [Split Testing: A/B Testing](/practice/split-testing-a-b-testing/) {{ <en /> }}
-- [Split Testing: Multivariate Testing](/practice/split-testing-multivari-testing/) {{ <en /> }}
+- [Split Testing: A/B Testing](/es/practice/split-testing-a-b-testing/)
+- [Split Testing: Multivariate Testing](/es/practice/split-testing-multivari-testing/)
 - [Design of Experiments from a Lean Six Sigma perspective](https://www.moresteam.com/toolbox/design-of-experiments.cfm) {{ <en /> }}
 - [Diseño de experimentos en Wikipedia](https://en.wikipedia.org/wiki/Design_of_experiments) {{ <en /> }}
 - [How to Measure Anything: Finding the Value of "Intangibles" in Business](https://www.howtomeasureanything.com/) {{ <en /> }}, de Douglas Hubbard

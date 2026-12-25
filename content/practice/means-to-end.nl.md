@@ -73,7 +73,7 @@ Tactiek dient doelstellingen.
 ### De visionaire laag
 
 {% <steps start={1}> %}
-2. **Brainstorm over visie en missie.** Gebruik een [10 for 10](/practice/10-for-10/)-brainstorm {{ <en /> }}, of nog beter [Start with Why](/nl/practice/start-with-why/). Vraag de groep:
+2. **Brainstorm over visie en missie.** Gebruik een [10 for 10](/nl/practice/10-for-10/)-brainstorm, of nog beter [Start with Why](/nl/practice/start-with-why/). Vraag de groep:
    - Visie: hoe ziet onze organisatie of ons team er over 2 tot 5 jaar uit? Hoe dient dat ons bestaansrecht?
    - Missie: wat doen we elke dag om onze visie te bereiken en ons bestaansrecht waar te maken?
 3. **Breng samen.** Haal dubbelingen weg en voeg de visies samen tot één. Haal daarna dubbele missies weg en stem over de top vijf (hoogstens) die de visie ondersteunen.

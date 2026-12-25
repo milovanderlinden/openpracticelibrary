@@ -43,6 +43,20 @@
       "difficulty": "moderate"
     },
     {
+      "title": "Pre-mortem (Backcasting / Premortem)",
+      "subtitle": "Hacer un premortem de un proyecto o producto",
+      "slug": "backcasting-pre-mortem-premortem",
+      "path": "/es/practice/backcasting-pre-mortem-premortem/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "ideate"
+      ],
+      "icon": "/images/premortem-illustration.webp",
+      "people": "3+",
+      "time": "30-60 min",
+      "difficulty": "easy"
+    },
+    {
       "title": "Refinamiento del backlog",
       "subtitle": "Entender, priorizar y aclarar los elementos del backlog para asegurar que estén listos para trabajar en ellos.",
       "slug": "backlog-refinement",
@@ -73,6 +87,20 @@
       "mobiusTag": "delivery",
       "tags": [],
       "icon": "/images/chaos-engineering-illustration.webp"
+    },
+    {
+      "title": "Revisión de código (Code Review)",
+      "subtitle": "Mejora la calidad y comparte conocimiento mediante la colaboración y la revisión entre pares.",
+      "slug": "code-review",
+      "path": "/es/practice/code-review/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "learn"
+      ],
+      "icon": "/images/code-review-illustration.webp",
+      "people": "2+",
+      "time": "10-60 min",
+      "difficulty": "easy"
     },
     {
       "title": "Votación de confianza",
@@ -129,6 +157,30 @@
       "difficulty": "hard"
     },
     {
+      "title": "Votación por puntos (Dot Voting)",
+      "subtitle": "Llega rápido a un consenso para priorizar las opciones disponibles",
+      "slug": "dot-voting",
+      "path": "/es/practice/dot-voting/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/dot-voting-illustration.webp",
+      "people": "3+"
+    },
+    {
+      "title": "Mapa de empatía (Empathy Mapping)",
+      "subtitle": "Una herramienta colaborativa para comprender mejor a las personas (clientes, usuarios, partes interesadas, etc.).",
+      "slug": "empathy-mapping",
+      "path": "/es/practice/empathy-mapping/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "insights"
+      ],
+      "icon": "/images/empathy-mapping-illustration.webp",
+      "people": "2+",
+      "time": "30 minutos",
+      "difficulty": "easy"
+    },
+    {
       "title": "Tormenta de eventos",
       "subtitle": "Un método rápido e interactivo de descubrir los procesos de negocio.",
       "slug": "event-storming",
@@ -141,6 +193,22 @@
       "people": "5+",
       "time": "4 horas o más",
       "difficulty": "hard"
+    },
+    {
+      "title": "Lienzo de experimentos (Experiment Canvas)",
+      "subtitle": "Concreta tus experimentos con ideas para mejorar el alcance, la colaboración y la alineación",
+      "slug": "experiment-canvas",
+      "path": "/es/practice/experiment-canvas/",
+      "mobiusTag": "options",
+      "tags": [
+        "validate",
+        "measure",
+        "learn"
+      ],
+      "icon": "/images/experiment-canvas-illustration.webp",
+      "people": "1-25",
+      "time": "1 h",
+      "difficulty": "moderate"
     },
     {
       "title": "Cinco porqués (5 Whys)",
@@ -168,6 +236,30 @@
       "people": "2+",
       "time": "30 a 60 minutos",
       "difficulty": "moderate"
+    },
+    {
+      "title": "Matriz de priorización How-Now-Wow",
+      "subtitle": "Priorización de experimentos",
+      "slug": "how-now-wow-prioritization-matrix",
+      "path": "/es/practice/how-now-wow-prioritization-matrix/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/how-now-wow-prioritization-matrix-illustration.webp",
+      "people": "2+",
+      "time": "30 a 60 minutos",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Matriz de priorización impacto y esfuerzo",
+      "subtitle": "Priorización de experimentos",
+      "slug": "impact-effort-prioritization-matrix",
+      "path": "/es/practice/impact-effort-prioritization-matrix/",
+      "mobiusTag": "options",
+      "tags": [],
+      "icon": "/images/impact-effort-prioritization-matrix-illustration.webp",
+      "people": "2+",
+      "time": "30 a 60 minutos",
+      "difficulty": "easy"
     },
     {
       "title": "Mapa de impacto (Impact Mapping)",
@@ -214,6 +306,38 @@
       "difficulty": "easy"
     },
     {
+      "title": "Mentoría (Mentorship)",
+      "subtitle": "Da recursos a mentores y mentorizados con una mentoría estructurada.",
+      "slug": "mentorship",
+      "path": "/es/practice/mentorship/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "culture",
+        "learn"
+      ],
+      "icon": "/images/mentorship-illustration.webp",
+      "people": "2",
+      "time": "10 minutos para conoceros, 30 minutos para el acuerdo, y después sesiones regulares",
+      "difficulty": "easy"
+    },
+    {
+      "title": "Declaraciones de misión (Mission Statements)",
+      "subtitle": "Recoge y define un propósito inspirador de una organización como punto de partida de un proceso de desarrollo de estrategia.",
+      "slug": "mission-statements",
+      "path": "/es/practice/mission-statements/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "validate",
+        "foundation",
+        "value"
+      ],
+      "icon": "/images/mission-statements-illustration.webp",
+      "people": "2+",
+      "time": "2-4 horas",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Programación en grupo (Mob Programming)",
       "subtitle": "Como la programación en pareja, pero con todo el equipo.",
       "slug": "mob-programming",
@@ -258,6 +382,22 @@
       "people": "3+",
       "time": "1 minuto por persona al día, más una revisión periódica",
       "difficulty": "easy"
+    },
+    {
+      "title": "Observabilidad (Observability)",
+      "subtitle": "Gestionar lo que no sabemos que no sabemos.",
+      "slug": "observability",
+      "path": "/es/practice/observability/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "insight",
+        "measure"
+      ],
+      "icon": "/images/observability-illustration.webp",
+      "people": "2+",
+      "time": "Continuo, parte de construir y operar el sistema",
+      "difficulty": "moderate"
     },
     {
       "title": "Programación en pareja (Pair Programming)",
@@ -322,6 +462,21 @@
       "difficulty": "easy"
     },
     {
+      "title": "Indicadores de nivel de servicio (SLI)",
+      "subtitle": "Cuantifica la calidad de tu servicio",
+      "slug": "service-level-indicators",
+      "path": "/es/practice/service-level-indicators/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "measure"
+      ],
+      "icon": "/images/service-level-indicators-illustration.webp",
+      "people": "3+",
+      "time": "De 1 a 2 horas para una primera sesión, y luego de 1 a 2 semanas de observación",
+      "difficulty": "moderate"
+    },
+    {
       "title": "Contrato social",
       "subtitle": "Construye una cultura de equipo constructiva y divertida",
       "slug": "social-contract",
@@ -335,6 +490,37 @@
       "people": "3+",
       "time": "30 a 60 minutos",
       "difficulty": "easy"
+    },
+    {
+      "title": "Pruebas A/B (Split Testing - A/B Testing)",
+      "subtitle": "Prueba cuantitativa de dos diseños alternativos para saber cuál lleva mejor a un objetivo concreto",
+      "slug": "split-testing-a-b-testing",
+      "path": "/es/practice/split-testing-a-b-testing/",
+      "mobiusTag": "options",
+      "tags": [
+        "measure",
+        "validate",
+        "options"
+      ],
+      "icon": "/images/split-testing-illustration.webp",
+      "people": "2+",
+      "time": "Varios días",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Pruebas multivariantes (Split Testing - Multivariate Testing)",
+      "subtitle": "Prueba de forma cuantitativa cómo influyen varios factores en el éxito de un diseño",
+      "slug": "split-testing-multivari-testing",
+      "path": "/es/practice/split-testing-multivari-testing/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "validate",
+        "measure"
+      ],
+      "icon": "/images/multivariate-testing-illustration.webp",
+      "people": "2+",
+      "time": "2 a 12 semanas",
+      "difficulty": "hard"
     },
     {
       "title": "Empezar por el final (Start At The End)",
@@ -351,6 +537,38 @@
       "people": "3+",
       "time": "De 1 a 2 horas",
       "difficulty": "easy"
+    },
+    {
+      "title": "Resultados objetivo (Target Outcomes)",
+      "subtitle": "Recoge y formula los objetivos y resultados que un equipo se esfuerza por lograr",
+      "slug": "target-outcomes",
+      "path": "/es/practice/target-outcomes/",
+      "mobiusTag": "discovery",
+      "tags": [
+        "value",
+        "measure",
+        "discovery"
+      ],
+      "icon": "/images/target-outcomes-illustration.webp",
+      "people": "2+",
+      "time": "30 minutos",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Lienzo de equipo (Team Canvas)",
+      "subtitle": "Logra más alineación, colaboración y productividad en el equipo.",
+      "slug": "team-canvas",
+      "path": "/es/practice/team-canvas/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "methods",
+        "foundation"
+      ],
+      "icon": "/images/team-canvas-illustration.webp",
+      "people": "3+",
+      "time": "1,5 horas",
+      "difficulty": "moderate"
     },
     {
       "title": "Identidad de equipo",
@@ -381,6 +599,53 @@
       "people": "3+",
       "time": "De 5 a 10 minutos para empezar, después de forma continua",
       "difficulty": "easy"
+    },
+    {
+      "title": "Espacios de trabajo del equipo (Team Workspaces)",
+      "subtitle": "Cómo crear el espacio o los espacios de trabajo adecuados para equipos de alto rendimiento",
+      "slug": "team-spaces",
+      "path": "/es/practice/team-spaces/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "culture",
+        "foundation"
+      ],
+      "icon": "/images/team-spaces-illustration.webp",
+      "people": "1+",
+      "time": "4 semanas de preparación, 1 día para montarlo",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Desarrollo guiado por pruebas (Test Driven Development)",
+      "subtitle": "Mejorar tu software en ciclos de desarrollo cortos.",
+      "slug": "test-driven-development",
+      "path": "/es/practice/test-driven-development/",
+      "mobiusTag": "foundation",
+      "tags": [
+        "methods",
+        "foundation",
+        "delivery"
+      ],
+      "icon": "/images/test-driven-development-illustration.webp",
+      "people": "1+",
+      "time": "Minutos por ciclo, de forma continua",
+      "difficulty": "moderate"
+    },
+    {
+      "title": "Pruebas de usabilidad (Usability Testing)",
+      "subtitle": "Observa y aprende de usuarios reales",
+      "slug": "usability-testing",
+      "path": "/es/practice/usability-testing/",
+      "mobiusTag": "delivery",
+      "tags": [
+        "validate",
+        "delivery",
+        "insight"
+      ],
+      "icon": "/images/usability-testing-illustration.webp",
+      "people": "2+",
+      "time": "30 minutos por sesión",
+      "difficulty": "moderate"
     },
     {
       "title": "Wheel-of-Misfortune",

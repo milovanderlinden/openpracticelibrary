@@ -104,7 +104,7 @@ En pequeño, a menudo.
 
 ### Lo que no es trabajar en pareja
 
-Trabajar en pareja consiste en hacer la tarea juntos, de igual a igual. No es que una persona enseñe el dominio, haga de mentora, muestre su código, pida confirmación o busque errores en código terminado. Para eso encajan mejor otras prácticas, como [Mentorship](/practice/mentorship/) {{ <en /> }} o una [Code Review](/practice/code-review/) {{ <en /> }}.
+Trabajar en pareja consiste en hacer la tarea juntos, de igual a igual. No es que una persona enseñe el dominio, haga de mentora, muestre su código, pida confirmación o busque errores en código terminado. Para eso encajan mejor otras prácticas, como [Mentorship](/es/practice/mentorship/) o una [Code Review](/es/practice/code-review/).
 
 ### Trabajar en pareja en remoto
 

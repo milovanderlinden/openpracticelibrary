@@ -119,7 +119,7 @@ Werkt het team op afstand, gebruik dan een gedeeld online whiteboard.
 
 VSM gaat goed samen met [Metrics Based Process Mapping (MBPM)](/nl/practice/metrics-based-process-mapping/). Samen laat VSM de stroom van waarde op hoofdlijnen zien om strategische verbeteringen te maken, en laat MBPM de gedetailleerde stroom binnen een deel ervan zien om tactische verbeteringen te maken.
 
-Voor een snellere, lichtere versie, zie [Rapid Value Stream Mapping](/nl/practice/rapid-value-stream-mapping/). Om je te richten op de ene stap die de hele stroom beperkt, zie [The Theory of Constraints](/practice/the-theory-of-constraints/) {{ <en /> }}.
+Voor een snellere, lichtere versie, zie [Rapid Value Stream Mapping](/nl/practice/rapid-value-stream-mapping/). Om je te richten op de ene stap die de hele stroom beperkt, zie [The Theory of Constraints](/nl/practice/the-theory-of-constraints/).
 
 ## Links die we aanraden
 

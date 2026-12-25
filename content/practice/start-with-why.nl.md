@@ -127,4 +127,4 @@ Met deze links duik je dieper in het toepassen van Start With Why met je team, k
 - [Open Decision Framework](https://github.com/red-hat-people-team/open-decision-framework) {{ <en /> }} op GitHub
 - [Samenvatting van Start With Why](https://web.archive.org/web/20201124101813/https://www.freshworks.com/freshsales-crm/resources/summary-of-start-with-why-blog/) {{ <en /> }} op Freshworks (gearchiveerde kopie)
 - [Explaining your why](https://opensource.com/open-organization/18/6/explaining-your-why) {{ <en /> }} op Opensource.com
-- [Purpose to Practice (P2P)](/practice/purpose-to-practice-p2p/) {{ <en /> }}
+- [Purpose to Practice (P2P)](/nl/practice/purpose-to-practice-p2p/)

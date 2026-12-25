@@ -122,6 +122,6 @@ Kanban werkt ook voor teams op afstand.
 
 Met deze links duik je dieper in het toepassen van Kanban met je team, klanten of belanghebbenden.
 
-- [Kanban Picture](/practice/kanban-picture/) {{ <en /> }} en [Kanban Priorities](/practice/kanban-priorities/) {{ <en /> }}
+- [Kanban Picture](/nl/practice/kanban-picture/) en [Kanban Priorities](/nl/practice/kanban-priorities/)
 - [The Official Guide to The Kanban Method](https://kanban.university/kanban-guide/) {{ <en /> }} van Kanban University
 - [What is Kanban?](https://www.atlassian.com/agile/kanban) {{ <en /> }} van Atlassian

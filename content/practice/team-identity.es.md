@@ -85,8 +85,8 @@ Cómo trabajamos juntos
 - **Logotipo del equipo.** Diseñad un logotipo o emblema para el equipo.
 - **Rituales del equipo.** Organizad eventos sociales periódicos, actividades de team building y celebraciones de los éxitos.
 - **Merchandising del equipo.** Haced algo con el logotipo del equipo, como una camiseta o una sudadera.
-- **[Espacio del equipo](/practice/team-spaces/) {{ <en /> }}.** Cread un espacio de trabajo físico o virtual que el equipo haga suyo.
-- **[Declaración de misión](/practice/mission-statements/) {{ <en /> }}.** Escribid una misión común que diga por qué existe el equipo.
+- **[Espacio del equipo](/es/practice/team-spaces/).** Cread un espacio de trabajo físico o virtual que el equipo haga suyo.
+- **[Declaración de misión](/es/practice/mission-statements/).** Escribid una misión común que diga por qué existe el equipo.
 - **[Contrato social](/es/practice/social-contract/).** Acordad juntos cómo quiere trabajar el equipo.
 
 ## Enlaces que nos encantan
@@ -94,6 +94,6 @@ Cómo trabajamos juntos
 Estos enlaces te ayudan a profundizar en la práctica de la Identidad de equipo con tu equipo, clientes o partes interesadas.
 
 - [Sentimiento del equipo](/es/practice/team-sentiment/)
-- [Team Spaces](/practice/team-spaces/) {{ <en /> }}
+- [Team Spaces](/es/practice/team-spaces/)
 - [Contrato social](/es/practice/social-contract/)
-- [Team Canvas](/practice/team-canvas/) {{ <en /> }}
+- [Team Canvas](/es/practice/team-canvas/)

@@ -97,4 +97,4 @@ Met deze links duik je dieper in het toepassen van Priority Sliders met je team,
 - [Trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs) {{ <en /> }} in het Atlassian Team Playbook
 - [Priority Sliders online example](http://web.archive.org/web/20240715235237/https://www.ready-to-innovate.com/priority-sliders/) {{ <en /> }} op Ready to Innovate (gearchiveerde kopie)
 - [Tips voor facilitatie op afstand](/nl/blog/facilitation-tips-for-remote-sessions/)
-- [Pick-Play-Pass](/practice/pick-play-pass/) {{ <en /> }}
+- [Pick-Play-Pass](/nl/practice/pick-play-pass/)

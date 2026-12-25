@@ -117,7 +117,7 @@ Gebruik voor een team op afstand een gedeeld online whiteboard of grote gedeelde
 - [Sociaal contract](/nl/practice/social-contract/)
 - [User Story Mapping & Value Slicing](/nl/practice/user-story-mapping/)
 - productbacklogs en sprintborden
-- [Burndown](/practice/burndown/) {{ <en /> }} en [Burnup Chart](/practice/burnup-chart/) {{ <en /> }}
+- [Burndown](/nl/practice/burndown/) en [Burnup Chart](/nl/practice/burnup-chart/)
 - build- en CI/CD-monitoren
 - [Retrospectives](/nl/practice/retrospectives/) en de [Realtime Retrospective](/nl/practice/realtime-retrospective/)
 - [Team Sentiment](/nl/practice/team-sentiment/)

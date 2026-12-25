@@ -32,7 +32,7 @@ extra:
 ---
 ## Introductie
 
-Ping-Pong Programming, ook wel Ping-Pong Pair Programming, combineert [Pair Programming](/nl/practice/pair-programming/) met [Test-Driven Development](/practice/test-driven-development/) {{ <en /> }} (TDD). Twee ontwikkelaars delen één stuk werk en zijn om beurten aan zet: de een schrijft een falende test, de ander schrijft net genoeg code om die te laten slagen en schrijft dan de volgende falende test. Het werk stuitert heen en weer als een bal over een pingpongnet.
+Ping-Pong Programming, ook wel Ping-Pong Pair Programming, combineert [Pair Programming](/nl/practice/pair-programming/) met [Test-Driven Development](/nl/practice/test-driven-development/) (TDD). Twee ontwikkelaars delen één stuk werk en zijn om beurten aan zet: de een schrijft een falende test, de ander schrijft net genoeg code om die te laten slagen en schrijft dan de volgende falende test. Het werk stuitert heen en weer als een bal over een pingpongnet.
 
 ## Waarom?
 
@@ -97,4 +97,4 @@ Met deze links duik je dieper in het toepassen van Ping-Pong Programming met je 
 - [The Three Rules of TDD](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd) {{ <en /> }} van Robert C. Martin
 - [Pair Programming](/nl/practice/pair-programming/)
 - [Mob Programming](/nl/practice/mob-programming/)
-- [Test-Driven Development](/practice/test-driven-development/) {{ <en /> }}
+- [Test-Driven Development](/nl/practice/test-driven-development/)
