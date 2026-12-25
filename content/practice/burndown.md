@@ -21,7 +21,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/burndown-illustration.webp
-  jumbotronAlt: A flip chart on an easel with a sprint burndown chart. An orange line of the work left follows the dashed target line down to zero, where a green flag marks the end of the sprint
+  jumbotronAlt: A canvas with a sprint burndown chart. An orange line of the work left follows the dashed target line down to zero, where a green flag marks the end of the sprint. Next to the chart are two sticky notes and a pencil
   difficulty: moderate
   participants:
   - Facilitator (such as a ScrumMaster)

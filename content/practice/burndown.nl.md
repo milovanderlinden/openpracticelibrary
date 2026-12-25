@@ -23,7 +23,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/burndown-illustration.webp
-  jumbotronAlt: Een flip-over op een ezel met een sprint burndown chart. Een oranje lijn van het resterende werk volgt de gestreepte doellijn omlaag naar nul, waar een groene vlag het eind van de sprint markeert
+  jumbotronAlt: Een canvas met een sprint burndown chart. Een oranje lijn van het resterende werk volgt de gestreepte doellijn omlaag naar nul, waar een groene vlag het eind van de sprint markeert. Naast de grafiek liggen twee plakbriefjes en een potlood
   difficulty: moderate
   participants:
   - Facilitator (zoals een Scrum Master)

@@ -20,7 +20,7 @@ extra:
   - measure
   mobiusTag: delivery
   icon: /images/burnup-chart-illustration.webp
-  jumbotronAlt: Een bord met een burnup chart. Een groene lijn van afgerond werk stijgt naar een blauwe scopelijn die twee keer omhoog stapt. Een gestreepte voorspelling raakt de scopelijn bij een groene vlag. Plakbriefjes zeggen 38 van 52 af en +8 stories
+  jumbotronAlt: Een canvas met een burnup chart. Een groene lijn van afgerond werk stijgt naar een blauwe scopelijn die twee keer omhoog stapt. Een gestreepte voorspelling raakt de scopelijn bij een groene vlag. Naast de grafiek liggen twee plakbriefjes, één met een plus voor het werk dat erbij kwam, en een potlood
   difficulty: moderate
   participants:
   - Het team

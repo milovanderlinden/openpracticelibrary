@@ -20,7 +20,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/silent-brainstorming-illustration.webp
-  jumbotronAlt: Four drawn people around a table, each with their own small pile of colourful sticky notes; above them, a crossed-out speech bubble shows that nobody talks, next to a running stopwatch
+  jumbotronAlt: Five drawn people at a table, each with their own small pile of colourful sticky notes above them; higher up, a speech bubble with a cross shows that nobody talks, next to a five-minute timer
   people: 2+
   time: 5 to 15 minutes
   difficulty: easy
@@ -74,7 +74,7 @@ Where everyone can see them.
 5. **Put the notes up** when the time is up, somewhere everyone can see them, such as a wall or a flip chart.
 {% </steps> %}
 
-{% <example img="/images/silent-brainstorming-next.webp" alt="Drawn sticky notes grouped into three dashed circles, one per colour, with red voting dots above each group: five above the first, two above the second, three above the third; a group of people below discuss them, with speech bubbles"> %}
+{% <example img="/images/silent-brainstorming-next.webp" alt="Drawn sticky notes grouped into three dashed circles, one per colour, with orange voting dots above each group: five above the first, two above the second, three above the third; a group of people below discuss them, with speech bubbles"> %}
 ### What comes next
 
 Group similar ideas with [Affinity Mapping](/practice/affinity-mapping/), vote with [Dot Voting](/practice/dot-voting/) to find the most promising ones, and discuss them together. Silent brainstorming is also the first step of other practices, such as [10-for-10](/practice/10-for-10/) and [Retrospectives](/practice/retrospectives/).

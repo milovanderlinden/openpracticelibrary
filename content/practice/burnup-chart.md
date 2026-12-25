@@ -18,7 +18,7 @@ extra:
   - measure
   mobiusTag: delivery
   icon: /images/burnup-chart-illustration.webp
-  jumbotronAlt: A board with a burnup chart. A green line of finished work rises towards a blue scope line that steps up twice. A dashed forecast meets the scope line at a green flag. Sticky notes say 38 of 52 done and +8 stories
+  jumbotronAlt: A canvas with a burnup chart. A green line of finished work rises towards a blue scope line that steps up twice. A dashed forecast meets the scope line at a green flag. Next to the chart are two sticky notes, one with a plus for the work added, and a pencil
   difficulty: moderate
   participants:
   - The team
