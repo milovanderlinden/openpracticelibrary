@@ -19,7 +19,7 @@ extra:
   - methods
   mobiusTag: foundation
   icon: /images/leadership-map-illustration.webp
-  jumbotronAlt: Four coloured quadrants around a compass, with a person in a circle, a group of people, two people side by side and two gears
+  jumbotronAlt: Four coloured quadrants around a compass, with a person in a circle, a group of people, a puzzle piece and a network of boxes
   participants:
   - Leadership team
   - Facilitator
@@ -37,8 +37,8 @@ The Leadership Map is a facilitation framework that helps leadership teams find 
 
 - **Leading ourselves** (the person in the circle): self-awareness and sustainable leadership habits.
 - **Leading our teams** (the group): vision, clarity and care for the team's success.
-- **Leading together** (the two people): trust and decision-making within the leadership team.
-- **Leading our systems** (the gears): aligning processes and skills, for example to work well remotely.
+- **Leading together** (the puzzle piece): trust and decision-making within the leadership team.
+- **Leading our systems** (the network): aligning processes and skills, for example to work well remotely.
 {% </panel> %}
 
 Teams use assessment data, a canvas and structured dialogue to find their challenges, and turn them into a prioritised improvement backlog.

@@ -21,7 +21,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/alternative-worlds-illustration.webp
-  jumbotronAlt: 'A card asking how would … solve our problem, surrounded by six small planets, each with its own symbol: a rocket, a circus tent, a heart, a person, a star and a globe'
+  jumbotronAlt: 'A card with a question mark and three sticky notes, surrounded by six small planets with rings, each with its own symbol: a heart, a person, a shop, a star, a rocket and a globe'
   people: 1-10+
   time: 15-60 min
   difficulty: easy
@@ -64,10 +64,17 @@ There are many variations of this activity. The approach below has worked best f
 6. **Analyse the ideas.** Make sense of all the ideas with another visual group process, such as [affinity mapping](/practice/affinity-mapping/) or [impact/effort prioritisation](/practice/impact-effort-prioritization-matrix/).
 {% </steps> %}
 
-{% <example img="/images/alternative-worlds-inspiration.webp" alt="Six categories of inspiration, each with examples and room to write your own. Creative organisations: a space agency, a circus company, a film studio. Charities and public service: Doctors Without Borders, a national park service, a local food bank. Innovative business models: a streaming service, a ride-sharing app, a warehouse club. Individual people: a famous inventor, a best-selling author, your grandmother. Great customer experience: a luxury hotel, a coffee chain, an online shoe shop. Global reach: the Olympics, a parcel delivery company, the International Space Station" wide={true}> %}
+{% <example img="/images/alternative-worlds-inspiration.webp" alt="Six cards, one for each kind of inspiration, each with its icon: a rocket, a heart, a star, a person, a shop and a globe. Each card has three rows for examples and a dashed row to write your own" wide={true}> %}
 #### Stuck for inspiration?
 
-Groups sometimes find it hard to come up with inspirations in step 2. Categories help: think of creative organisations, charities, innovative business models, individual people, great customer experiences, or organisations with a global reach.
+Groups sometimes find it hard to come up with inspirations in step 2. Categories help, each with a few examples and room to add your own:
+
+- **Creative organisations:** a space agency, a circus company, a film studio.
+- **Charities and public service:** Doctors Without Borders, a national park service, a local food bank.
+- **Innovative business models:** a streaming service, a ride-sharing app, a warehouse club.
+- **Individual people:** a famous inventor, a best-selling author, your grandmother.
+- **Great customer experience:** a luxury hotel, a coffee chain, an online shoe shop.
+- **Global reach:** the Olympics, a parcel delivery company, the International Space Station.
 
 The best inspiration is one that everyone in the group knows well. Your grandmother can be just as inspiring as a space agency.
 {% </example> %}
