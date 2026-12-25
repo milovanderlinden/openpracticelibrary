@@ -25,3 +25,5 @@ See also: [Code of Conduct](CODE_OF_CONDUCT.md).
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
+
+The video and podcast symbols in the link cards are icons from [Iconoir](https://github.com/iconoir-icons/iconoir) by Luca Burgio, under the MIT License — see [LICENSE-iconoir.txt](LICENSE-iconoir.txt).

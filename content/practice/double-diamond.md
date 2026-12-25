@@ -21,7 +21,7 @@ extra:
   - methods
   mobiusTag: foundation
   icon: /images/double-diamond-illustration.webp
-  jumbotronAlt: Two diamonds side by side, each split by a yellow line, with grey clouds inside. A dark square marks the start on the left, a light bulb shines between the diamonds, and a dark square with a tick marks the end on the right
+  jumbotronAlt: Two diamonds side by side, each split by a yellow line, with grey clouds inside. A dark diamond with an arrow marks the start on the left, a light bulb sits between the diamonds, and a dark circle with a tick marks the end on the right
   participants: []
 ---
 
