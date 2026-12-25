@@ -26,7 +26,7 @@ extra:
   tags:
   - insights
   icon: /images/empathy-mapping-illustration.webp
-  jumbotronAlt: Een getekend hoofd van opzij, met een oor, een oog en een neus. In het hoofd een hart en een ster aan weerszijden van een lijn. Er omheen gekleurde plakbriefjes
+  jumbotronAlt: Een hoofd van opzij, naar rechts gekeerd. In het hoofd een hart en een ster aan weerszijden van een lijn. Er omheen gekleurde plakbriefjes
   people: 2+
   time: 30 minuten
   difficulty: easy
@@ -48,7 +48,7 @@ Een empathy map is een gezamenlijk hulpmiddel om inzicht te krijgen in mensen: k
 
 De Empathy Map is bedacht door Dave Gray van [XPLANE](https://www.xplane.com/) {{ <en /> }}.
 
-{% <example img="/images/empathy-mapping-canvas.webp" alt="Het Empathy Map Canvas nagetekend: een rechthoek verdeeld door diagonale lijnen, met in het midden een groot hoofd van opzij. In de grijze band bovenaan een persoon voor met wie we ons inleven, en een vlag voor wat die moet doen. Rond het hoofd: een oog voor wat de persoon ziet, een tekstballon voor wat die zegt, een hand voor wat die doet, en een oor voor wat die hoort. In het hoofd een bliksemschicht voor pijnpunten en een ster voor winst" wide={true}> %}
+{% <example img="/images/empathy-mapping-canvas.webp" alt="Een empathy map: een rechthoek verdeeld door diagonale lijnen, met in het midden een groot hoofd van opzij, en sticky notes in elk vak. Rond het hoofd: een gebouw voor de omgeving bovenaan, tekstballonnen voor interacties en een kubus voor objecten rechts, een groep voor gebruikers onderaan, en een rennend figuur voor activiteiten links. In het hoofd een bliksemschicht voor pijnpunten en een vlag voor het doel" wide={true}> %}
 #### Het Empathy Map Canvas
 
 Vul het canvas in deze volgorde in:
@@ -121,7 +121,7 @@ Die legt de menselijke verbinding.
 Een team bracht Ada in kaart, die vergaderruimtes boekt voor haar baas en voor grote overleggen. Haar **taken** (tasks) zijn onder meer alle vrije ruimtes zien, ieders agenda bekijken en tot 30 dagen vooruit boeken. Haar **gevoelens** (feelings): ze wil gebruiksgemak, voelt zich succesvol als ze de ruimte krijgt, en geërgerd of gestrest als haar boeking wordt verdrongen. Haar **invloeden** (influences): mails over gewenste tijden, haar werkdruk, en haar trage internet als ze thuiswerkt. Haar **pijnpunten** (pain points): het huidige systeem is lastig te gebruiken, er is geen handleiding, en ze wil weten wanneer haar boeking wordt verdrongen. Haar **overkoepelende doel** (overall goal): een makkelijk planningssysteem om overleggen en evenementen voor veel mensen te organiseren.
 {% </example> %}
 
-{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Een AEIOU-empathy map om te printen: een hoofd van opzij in het midden, met een oor, een oog, een neus en een mond, omringd door vakken voor omgeving, activiteiten, interacties, objecten en gebruikers, met links vakken voor pijnpunten en doel"> %}
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Een AEIOU-empathy map om te printen: een hoofd van opzij in het midden, naar rechts gekeerd, omringd door vakken voor omgeving, activiteiten, interacties, objecten en gebruikers, elk met een eigen icoon, met links vakken voor pijnpunten en doel"> %}
 #### Een empathy map om te printen
 
 Als je mensen observeert tijdens hun werk, gebruik dan deze empathy map uit het [AEIOU Observation Framework](/nl/practice/aeiou-observation-framework/). Die zet de persoon in het midden, met wat je om de persoon heen ziet (omgeving, activiteiten, interacties, objecten en gebruikers) en ruimte voor de pijnpunten en het doel. Voor het klassieke canvas met zien, horen, zeggen, doen, denken en voelen download je het [Empathy Map Canvas](https://gamestorming.com/empathy-map/) {{ <en /> }} van Dave Gray.

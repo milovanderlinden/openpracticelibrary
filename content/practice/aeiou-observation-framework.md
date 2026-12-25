@@ -80,7 +80,7 @@ Write down what you see in the column where it fits. The guiding question at the
 <p><a class="practice-download" href="/downloads/aeiou-observation-worksheet.pdf" download>Download the worksheet for printing <span>PDF · black and white · A4 landscape</span></a></p>
 {% </example> %}
 
-{% <example img="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left"> %}
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, facing right, surrounded by areas for environment, activities, interactions, objects and users, each with its icon, and boxes for pains and goal on the left"> %}
 #### Or as an empathy map
 
 The worksheet can also be more playful. An AEIOU empathy map puts the person in the middle, with the five categories around them and room for their pains and goal. It works well when you observe one person at a time.

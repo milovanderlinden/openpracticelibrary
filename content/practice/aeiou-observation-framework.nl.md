@@ -82,7 +82,7 @@ Schrijf wat je ziet op in de kolom waar het past. De leidende vraag boven elke k
 <p><a class="practice-download" href="/downloads/aeiou-observation-worksheet.pdf" download>Download het formulier om te printen <span>PDF · zwart-wit · A4 liggend</span></a></p>
 {% </example> %}
 
-{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Een AEIOU-empathy map om te printen: een hoofd van opzij in het midden, met een oor, een oog, een neus en een mond, omringd door vakken voor omgeving, activiteiten, interacties, objecten en gebruikers, met links vakken voor pijnpunten en doel"> %}
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Een AEIOU-empathy map om te printen: een hoofd van opzij in het midden, naar rechts gekeerd, omringd door vakken voor omgeving, activiteiten, interacties, objecten en gebruikers, elk met een eigen icoon, met links vakken voor pijnpunten en doel"> %}
 #### Of als empathy map
 
 Het formulier kan ook speelser. Een AEIOU-empathy map zet de persoon in het midden, met de vijf categorieën eromheen en ruimte voor de pijnpunten en het doel. Die werkt goed als je één persoon tegelijk observeert.

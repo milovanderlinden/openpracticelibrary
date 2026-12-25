@@ -26,7 +26,7 @@ extra:
   tags:
   - insights
   icon: /images/empathy-mapping-illustration.webp
-  jumbotronAlt: Una cabeza dibujada de perfil, con una oreja, un ojo y una nariz. Dentro de la cabeza, un corazón y una estrella a cada lado de una línea. Alrededor hay notas adhesivas de colores
+  jumbotronAlt: Una cabeza de perfil, mirando a la derecha. Dentro de la cabeza, un corazón y una estrella a cada lado de una línea. Alrededor hay notas adhesivas de colores
   people: 2+
   time: 30 minutos
   difficulty: easy
@@ -47,7 +47,7 @@ Un mapa de empatía es una herramienta colaborativa para comprender mejor a las 
 
 El mapa de empatía lo creó Dave Gray, de [XPLANE](https://www.xplane.com/) {{ <en /> }}.
 
-{% <example img="/images/empathy-mapping-canvas.webp" alt="El Empathy Map Canvas redibujado: un rectángulo dividido por líneas diagonales, con una gran cabeza de perfil en el centro. En la franja gris superior, una persona para con quién empatizamos, y una bandera para lo que tiene que hacer. Alrededor de la cabeza: un ojo para lo que ve, un bocadillo para lo que dice, una mano para lo que hace, y una oreja para lo que oye. Dentro de la cabeza, un rayo para los dolores y una estrella para las ganancias" wide={true}> %}
+{% <example img="/images/empathy-mapping-canvas.webp" alt="Un mapa de empatía: un rectángulo dividido por líneas diagonales, con una gran cabeza de perfil en el centro y notas adhesivas en cada zona. Alrededor de la cabeza: un edificio para el entorno arriba, unos bocadillos para las interacciones y un cubo para los objetos a la derecha, un grupo para los usuarios abajo, y una figura corriendo para las actividades a la izquierda. Dentro de la cabeza, un rayo para los dolores y una bandera para el objetivo" wide={true}> %}
 #### El Empathy Map Canvas
 
 Rellena el lienzo en este orden:
@@ -120,7 +120,7 @@ Crea la conexión humana.
 Un equipo hizo el mapa de Ada, que reserva salas de reuniones para su responsable y para reuniones grandes. Entre sus **tareas**: ver todas las salas libres, ver las agendas de todo el mundo y reservar con hasta 30 días de antelación. Sus **sentimientos**: quiere facilidad de uso, se siente satisfecha cuando consigue la sala, y molesta o estresada cuando le quitan la reserva. Sus **influencias**: correos sobre los horarios deseados, su carga de trabajo, y su internet lento cuando trabaja desde casa. Sus **puntos de dolor**: el sistema actual es difícil de usar, no hay manual de usuario, y quiere saber cuándo le quitan una reserva. Su **objetivo general**: un sistema de reservas fácil para organizar reuniones y eventos para muchas personas.
 {% </example> %}
 
-{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Un mapa de empatía AEIOU para imprimir: una cabeza de perfil en el centro, con una oreja, un ojo, una nariz y una boca, rodeada de zonas para entorno, actividades, interacciones, objetos y usuarios, con casillas para dolores y objetivo a la izquierda"> %}
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Un mapa de empatía AEIOU para imprimir: una cabeza de perfil en el centro, mirando a la derecha, rodeada de zonas para entorno, actividades, interacciones, objetos y usuarios, cada una con su icono, y casillas para dolores y objetivo a la izquierda"> %}
 #### Un mapa de empatía para imprimir
 
 Cuando observes a personas trabajando, usa este mapa de empatía del [Marco de observación AEIOU](/es/practice/aeiou-observation-framework/). Pone a la persona en el centro, con lo que observas a su alrededor (entorno, actividades, interacciones, objetos y usuarios) y espacio para sus dolores y su objetivo. Para el lienzo clásico con ver, oír, decir, hacer, pensar y sentir, descarga el [Empathy Map Canvas](https://gamestorming.com/empathy-map/) {{ <en /> }} de Dave Gray.

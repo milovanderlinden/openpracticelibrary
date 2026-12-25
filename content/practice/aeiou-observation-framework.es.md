@@ -82,7 +82,7 @@ Anota lo que ves en la columna donde encaja. La pregunta guía en la parte super
 <p><a class="practice-download" href="/downloads/aeiou-observation-worksheet.pdf" download>Descarga la hoja de trabajo para imprimir <span>PDF · blanco y negro · A4 apaisado</span></a></p>
 {% </example> %}
 
-{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Un mapa de empatía AEIOU para imprimir: una cabeza de perfil en el centro, con una oreja, un ojo, una nariz y una boca, rodeada de áreas para entorno, actividades, interacciones, objetos y usuarios, con recuadros para dolores y objetivo a la izquierda"> %}
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="Un mapa de empatía AEIOU para imprimir: una cabeza de perfil en el centro, mirando a la derecha, rodeada de áreas para entorno, actividades, interacciones, objetos y usuarios, cada una con su icono, y recuadros para dolores y objetivo a la izquierda"> %}
 #### O como mapa de empatía
 
 La hoja de trabajo también puede ser más lúdica. Un mapa de empatía AEIOU pone a la persona en el centro, con las cinco categorías alrededor y espacio para sus dolores y su objetivo. Funciona bien cuando observas a una persona cada vez.

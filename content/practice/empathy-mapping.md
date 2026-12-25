@@ -24,7 +24,7 @@ extra:
   tags:
   - insights
   icon: /images/empathy-mapping-illustration.webp
-  jumbotronAlt: A drawn head in profile, with an ear, an eye and a nose. Inside the head, a heart and a star on either side of a line. Coloured sticky notes are placed around it
+  jumbotronAlt: A head in profile, facing right. Inside the head, a heart and a star on either side of a line. Coloured sticky notes are placed around it
   people: 2+
   time: 30 minutes
   difficulty: easy
@@ -46,7 +46,7 @@ An empathy map is a collaborative tool to gain insight into people: customers, u
 
 The Empathy Map was created by Dave Gray of [XPLANE](https://www.xplane.com/).
 
-{% <example img="/images/empathy-mapping-canvas.webp" alt="The Empathy Map Canvas redrawn: a rectangle divided by diagonal lines, with a large head in profile in the middle. In the grey top band, a person for who we empathise with, and a flag for what they need to do. Around the head: an eye for what they see, a speech bubble for what they say, a hand for what they do, and an ear for what they hear. Inside the head, a lightning bolt for pains and a star for gains" wide={true}> %}
+{% <example img="/images/empathy-mapping-canvas.webp" alt="An empathy map: a rectangle divided by diagonal lines, with a large head in profile in the middle, and sticky notes in every area. Around the head: a building for the environment at the top, speech bubbles for interactions and a cube for objects on the right, a group for users at the bottom, and a running figure for activities on the left. Inside the head, a lightning bolt for pains and a flag for the goal" wide={true}> %}
 #### The Empathy Map Canvas
 
 Fill in the canvas in this order:
@@ -119,7 +119,7 @@ It makes the human connection.
 A team mapped Ada, who books meeting rooms for her boss and for large meetings. Her **tasks** include seeing all open rooms, viewing everyone's schedules and booking up to 30 days ahead. Her **feelings**: she wants ease of use, feels successful when she gets the room, and annoyed or stressed when her booking gets bumped. Her **influences**: emails about desired times, her workload, and her slow internet when she works from home. Her **pain points**: the current system is hard to use, there is no user manual, and she wants to know when she gets bumped. Her **overall goal**: an easy scheduling system to organise meetings and events for many people.
 {% </example> %}
 
-{% <example img="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, with an ear, an eye, a nose and a mouth, surrounded by areas for environment, activities, interactions, objects and users, with boxes for pains and goal on the left"> %}
+{% <example img="/images/aeiou-empathy-map-printable.webp" alt="A printable AEIOU empathy map: a head in profile in the centre, facing right, surrounded by areas for environment, activities, interactions, objects and users, each with its icon, and boxes for pains and goal on the left"> %}
 #### A printable empathy map
 
 When you observe people at work, use this empathy map from the [AEIOU Observation Framework](/practice/aeiou-observation-framework/). It puts the person in the middle, with what you observe around them (environment, activities, interactions, objects and users) and room for their pains and goal. For the classic canvas with see, hear, say, do, think and feel, download Dave Gray's [Empathy Map Canvas](https://gamestorming.com/empathy-map/).
