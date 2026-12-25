@@ -58,6 +58,8 @@ More users at each step, until everyone is on it.
 {% </stage> %}
 {% </stages> %}
 
+<p class="practice-credit">The canary in the drawings is based on <a href="https://commons.wikimedia.org/wiki/File:Domestic_canary_silhouette.svg">Domestic canary silhouette</a> by Skimel. The drawings with the canary are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+
 ### Step by step
 
 {% <steps> %}

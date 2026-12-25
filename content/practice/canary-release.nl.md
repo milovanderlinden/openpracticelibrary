@@ -60,6 +60,8 @@ Bij elke stap meer gebruikers, totdat iedereen erop zit.
 {% </stage> %}
 {% </stages> %}
 
+<p class="practice-credit">De kanarie in de tekeningen is gebaseerd op <a href="https://commons.wikimedia.org/wiki/File:Domestic_canary_silhouette.svg">Domestic canary silhouette</a> van Skimel. De tekeningen met de kanarie vallen onder <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+
 ### Stap voor stap
 
 {% <steps> %}
