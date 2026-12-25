@@ -40,7 +40,7 @@ extra:
   tags: []
   mobiusTag: options
   icon: /images/backlog-refinement-illustration.webp
-  jumbotronAlt: Een rommelige stapel plakbriefjes met vraagtekens verandert in een geordende lijst, waarvan de bovenste items als klaar zijn gemarkeerd
+  jumbotronAlt: Een rommelige stapel plakbriefjes met een potlood verandert in een geordende lijst, waarvan de bovenste items als klaar zijn gemarkeerd
   participants:
   - Product Owner
   - Teamleden

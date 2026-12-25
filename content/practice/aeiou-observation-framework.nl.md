@@ -26,7 +26,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/aeiou-observation-framework-illustration.webp
-  jumbotronAlt: Een klembord met een observatieformulier in vijf kolommen, A, E, I, O en U, gevuld met plakbriefjes, en een vergrootglas
+  jumbotronAlt: Een bord in vijf kolommen, A, E, I, O en U, gevuld met plakbriefjes, en een vergrootglas
   people: 2+
   time: 1+ uur
   difficulty: easy

@@ -20,7 +20,7 @@ extra:
   - methods
   mobiusTag: foundation
   icon: /images/behavior-driven-development-illustration.webp
-  jumbotronAlt: Iemand uit de business met een hoge hoed en een ontwikkelaar met een tandwiel delen één tekstballon met Given, When en Then, en een groen vinkje
+  jumbotronAlt: Iemand uit de business met een tas en een ontwikkelaar met code in het hoofd delen één tekstballon met de drie stappen van een scenario, en een groen vinkje
   difficulty: moderate
   participants:
   - Product_Owner

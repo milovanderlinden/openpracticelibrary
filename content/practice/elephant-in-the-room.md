@@ -18,7 +18,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/elephant-in-the-room-illustration.webp
-  jumbotronAlt: A friendly elephant stands behind a meeting table, while the four people sitting there look the other way
+  jumbotronAlt: A friendly elephant stands behind a meeting table, between the four people sitting there, who carry on with their meeting
   people: 2+
   difficulty: easy
   participants:

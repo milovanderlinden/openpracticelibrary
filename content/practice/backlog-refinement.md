@@ -38,7 +38,7 @@ extra:
   tags: []
   mobiusTag: options
   icon: /images/backlog-refinement-illustration.webp
-  jumbotronAlt: A messy pile of sticky notes with question marks turns into an ordered list, with the top items marked as ready
+  jumbotronAlt: A messy pile of sticky notes with a pencil turns into an ordered list, with the top items marked as ready
   participants:
   - Product Owner
   - Team Members

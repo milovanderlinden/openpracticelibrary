@@ -40,7 +40,7 @@ extra:
   tags: []
   mobiusTag: options
   icon: /images/backlog-refinement-illustration.webp
-  jumbotronAlt: Un montón desordenado de notas adhesivas con signos de interrogación se convierte en una lista ordenada, con los primeros elementos marcados como listos
+  jumbotronAlt: Un montón desordenado de notas adhesivas con un lápiz se convierte en una lista ordenada, con los primeros elementos marcados como listos
   participants:
   - Product Owner
   - Miembros del equipo

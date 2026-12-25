@@ -24,7 +24,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/aeiou-observation-framework-illustration.webp
-  jumbotronAlt: A clipboard with an observation worksheet in five columns, A, E, I, O and U, filled with sticky notes, and a magnifying glass
+  jumbotronAlt: A board in five columns, A, E, I, O and U, filled with sticky notes, and a magnifying glass
   people: 2+
   time: 1+ Hours
   difficulty: easy

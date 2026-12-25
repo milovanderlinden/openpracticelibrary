@@ -26,7 +26,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/aeiou-observation-framework-illustration.webp
-  jumbotronAlt: Una carpeta con pinza con una hoja de observación en cinco columnas, A, E, I, O y U, llena de notas adhesivas, y una lupa
+  jumbotronAlt: Un tablero en cinco columnas, A, E, I, O y U, lleno de notas adhesivas, y una lupa
   people: 2+
   time: 1+ horas
   difficulty: easy
