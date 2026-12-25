@@ -27,7 +27,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/confidence-voting-illustration.webp
-  jumbotronAlt: Six people raise one hand each, showing different votes, from a fist to an open hand with five fingers. Above them, a speech bubble says 1, 2, 3!
+  jumbotronAlt: A person calls 1, 2, 3! in a speech bubble, and six hands go up, showing different votes, from a fist to an open hand with five fingers
   difficulty: easy
   participants:
   - Anybody
@@ -97,14 +97,14 @@ Tally the votes, then talk.
 ### Three goals, three next steps
 
 {% <options count={3}> %}
-{% <option img="/images/confidence-voting-checkin.webp" alt="Three people raise hands with three, four and three fingers. A speech bubble asks: how are we?"> %}
+{% <option img="/images/confidence-voting-checkin.webp" alt="Three hands, with three, four and three fingers up. A speech bubble asks: how are we?"> %}
 #### Check in
 
 Announce the results, and use them to adjust the session, make changes or start a discussion. Was the vote what you expected? Different? Are changes needed?
 
 *"We're doing this vote to check in. Our average was 3.2, which means that the team feels good about things, on average. Was this what you expected?"*
 {% </option> %}
-{% <option img="/images/confidence-voting-consensus.webp" alt="Four people raise their hands. Three show four or five fingers; one shows a fist, which is circled. A speech bubble asks: why the fist?"> %}
+{% <option img="/images/confidence-voting-consensus.webp" alt="Four hands. Three show four or five fingers; one is a fist, which is circled. A speech bubble asks: why the fist?"> %}
 #### Learn and gain consensus
 
 If you see some 0s, 1s or 2s, ask for the reasons: a brief summary, the bottom line. Ask others for their bottom line too. Then vote again; you may learn enough to restate the question first.
@@ -122,7 +122,7 @@ If everyone shows fingers, it's a yes. If everyone shows a fist, it's a clear no
 
 A variation on *vote and move forward*: announce a cut-off score beforehand, for example "2 or below means we don't go ahead; anything above 2 is a go". Then calculate the average, and use the result to move forward quickly.
 
-{% <example img="/images/confidence-voting-example.webp" alt="An example vote on the question: should we release on Friday? Seven people vote: Ana 4, Ben 4, Chen 5, Dev 3, Eva 1, Femi 4 and Gus 0. Eva's and Gus's votes are outlined. The average is 3.0" wide={true}> %}
+{% <example img="/images/confidence-voting-example.webp" alt="An example vote on the question: should we release on Friday? Seven hands vote, each with a name: Ana 4, Ben 4, Chen 5, Dev 3, Eva 1, Femi 4 and Gus 0. Eva's and Gus's votes are outlined. The average is 3.0" wide={true}> %}
 #### Look beyond the average
 
 An example vote. The average of 3.0 suggests the team supports a Friday release. But Eva has serious reservations, and Gus shows a fist, which blocks the decision. Before you move on, ask them for their reasons. They may know something the rest of the team doesn't.

@@ -20,7 +20,7 @@ extra:
   - learn
   mobiusTag: foundation
   icon: /images/c4-architecture-illustration.webp
-  jumbotronAlt: 'Four nested frames, one inside the other: 1, Context, with a person; 2, Containers, with a database; 3, Components, with boxes; 4, Code, with classes. A magnifying glass zooms in'
+  jumbotronAlt: 'Four nested frames, one inside the other: the context, with a person; the containers, with a database; the components, with a shield and a list; and the code, with curly brackets and three classes. A magnifying glass zooms in'
   people: 3+
   time: Initially, 2 hours
   difficulty: easy

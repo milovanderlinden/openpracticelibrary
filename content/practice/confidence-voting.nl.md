@@ -29,7 +29,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/confidence-voting-illustration.webp
-  jumbotronAlt: Zes mensen steken elk een hand op en laten verschillende stemmen zien, van een vuist tot een open hand met vijf vingers. Boven hen zegt een tekstballon 1, 2, 3!
+  jumbotronAlt: Iemand roept 1, 2, 3! in een tekstballon, en zes handen gaan omhoog met verschillende stemmen, van een vuist tot een open hand met vijf vingers
   difficulty: easy
   participants:
   - Iedereen
@@ -99,14 +99,14 @@ Tel de stemmen, en praat dan.
 ### Drie doelen, drie volgende stappen
 
 {% <options count={3}> %}
-{% <option img="/images/confidence-voting-checkin.webp" alt="Drie mensen steken hun hand op met drie, vier en drie vingers. Een tekstballon vraagt: hoe staan we ervoor?"> %}
+{% <option img="/images/confidence-voting-checkin.webp" alt="Drie handen, met drie, vier en drie vingers omhoog. Een tekstballon vraagt: hoe staan we ervoor?"> %}
 #### Inchecken
 
 Maak de uitkomst bekend, en gebruik haar om de sessie bij te sturen, dingen te veranderen of een gesprek te beginnen. Was de stemming wat je verwachtte? Anders? Zijn er veranderingen nodig?
 
 *"We doen deze stemming om in te checken. Ons gemiddelde was 3,2, wat betekent dat het team zich gemiddeld goed voelt over hoe het gaat. Had je dat verwacht?"*
 {% </option> %}
-{% <option img="/images/confidence-voting-consensus.webp" alt="Vier mensen steken hun hand op. Drie laten vier of vijf vingers zien; één laat een vuist zien, die omcirkeld is. Een tekstballon vraagt: waarom de vuist?"> %}
+{% <option img="/images/confidence-voting-consensus.webp" alt="Vier handen. Drie laten vier of vijf vingers zien; één is een vuist, die omcirkeld is. Een tekstballon vraagt: waarom de vuist?"> %}
 #### Leren en consensus bereiken
 
 Zie je een paar nullen, enen of tweeën, vraag dan naar de redenen: een korte samenvatting, de kern. Vraag anderen ook naar hun kern. Stem daarna opnieuw; misschien leer je genoeg om eerst de vraag anders te stellen.
@@ -124,7 +124,7 @@ Als iedereen vingers laat zien, is het ja. Als iedereen een vuist laat zien, is 
 
 Een variant op *stemmen en verder gaan*: maak vooraf een grens bekend, bijvoorbeeld "2 of lager betekent dat we niet doorgaan; alles boven 2 is een go". Bereken dan het gemiddelde, en gebruik de uitkomst om snel verder te gaan.
 
-{% <example img="/images/confidence-voting-example.webp" alt="Een voorbeeldstemming over de vraag: zullen we op vrijdag releasen? Zeven mensen stemmen: Ana 4, Ben 4, Chen 5, Dev 3, Eva 1, Femi 4 en Gus 0. De stemmen van Eva en Gus zijn omlijnd. Het gemiddelde is 3,0" wide={true}> %}
+{% <example img="/images/confidence-voting-example.webp" alt="Een voorbeeldstemming over de vraag: zullen we op vrijdag releasen? Zeven handen stemmen, elk met een naam: Ana 4, Ben 4, Chen 5, Dev 3, Eva 1, Femi 4 en Gus 0. De stemmen van Eva en Gus zijn omlijnd. Het gemiddelde is 3,0" wide={true}> %}
 #### Kijk verder dan het gemiddelde
 
 Een voorbeeldstemming. Het gemiddelde van 3,0 doet vermoeden dat het team een release op vrijdag steunt. Maar Eva heeft ernstige bedenkingen, en Gus laat een vuist zien, die het besluit blokkeert. Vraag hen naar hun redenen voordat je verdergaat. Misschien weten ze iets wat de rest van het team niet weet.

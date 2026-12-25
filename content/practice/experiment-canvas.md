@@ -38,7 +38,7 @@ The Experiment Canvas, created by Chris Stone, is a practice and an artefact tha
 
 If the team doesn't yet have a firm grasp of the problem, start with a practice such as the [Abstraction Ladder](/practice/abstraction-ladder/) to explore and map out the problem space first.
 
-{% <example img="/images/experiment-canvas-canvas.webp" alt="The Experiment Canvas redrawn without words: a grid of three by three boxes with yellow sticky notes, around a box in the middle with a flask and a space for the experiment's name. Top row: the scientists (people with a flask), the problem (an exclamation mark) and the outcome (a clipboard with ticks). Middle row: the hypothesis (four coloured bars) and the results (a tick and a cross). Bottom row: the people (a group), the litmus test (test strips) and the trials (a calendar)" wide={true}> %}
+{% <example img="/images/experiment-canvas-canvas.webp" alt="The Experiment Canvas redrawn without words: a grid of three by three boxes with sticky notes in many colours, around a box in the middle with a flask and a space for the experiment's name. Top row: the scientists (people with a flask), the problem (an exclamation mark) and the outcome (a clipboard with a tick). Middle row: the hypothesis (four coloured bars) and the results (a tick and a cross). Bottom row: the people (a group), the litmus test (three test tubes) and the trials (a calendar)" wide={true}> %}
 #### The canvas
 
 The canvas has eight sections around the name of the experiment in the middle:
@@ -121,12 +121,12 @@ Who carries out the experiment, with which roles?
    - The scientists differ from the people in section 2: they will spend the most time running the experiment.
 {% </steps> %}
 
-{% <example img="/images/experiment-canvas-hypothesis.webp" alt="Four coloured bars, one under the other: a yellow bar with a target, a blue bar with a gear, a green bar with a rising arrow, and a pink bar with a heart"> %}
+{% <example img="/images/experiment-canvas-hypothesis.webp" alt="Four coloured bars, one under the other: a yellow bar with a flag, a blue bar with a gear, a green bar with a rising line, and a pink bar with a heart"> %}
 #### If, by, will, because
 
-- **If** (target): rewrite the problem statement as if it had been solved.
+- **If** (flag): rewrite the problem statement as if it had been solved.
 - **By** (gear): describe the solution. If the team has no clear solution yet, run a "How might we…" session to come up with ideas and vote on them.
-- **Will** (rising arrow): the main outcomes the solution will achieve if it works. Look at the outcome section.
+- **Will** (rising line): the main outcomes the solution will achieve if it works. Look at the outcome section.
 - **Because** (heart): why you believe the solution will achieve the outcome. It helps to start this note with "We believe…".
 {% </example> %}
 

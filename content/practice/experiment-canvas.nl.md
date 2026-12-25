@@ -40,7 +40,7 @@ Het Experiment Canvas, bedacht door Chris Stone, is een praktijk en een artefact
 
 Heeft het team het probleem nog niet goed in de vingers, begin dan met een praktijk als de [Abstraction Ladder](/nl/practice/abstraction-ladder/) om eerst de probleemruimte te verkennen en in kaart te brengen.
 
-{% <example img="/images/experiment-canvas-canvas.webp" alt="Het Experiment Canvas nagetekend zonder woorden: een raster van drie bij drie vakken met gele plakbriefjes, rond een vak in het midden met een kolf en ruimte voor de naam van het experiment. Bovenste rij: de wetenschappers (mensen met een kolf), het probleem (een uitroepteken) en de uitkomst (een klembord met vinkjes). Middelste rij: de hypothese (vier gekleurde balken) en de resultaten (een vinkje en een kruis). Onderste rij: de mensen (een groep), de lakmoesproef (teststrips) en de proeven (een kalender)" wide={true}> %}
+{% <example img="/images/experiment-canvas-canvas.webp" alt="Het Experiment Canvas nagetekend zonder woorden: een raster van drie bij drie vakken met plakbriefjes in allerlei kleuren, rond een vak in het midden met een kolf en ruimte voor de naam van het experiment. Bovenste rij: de wetenschappers (mensen met een kolf), het probleem (een uitroepteken) en de uitkomst (een klembord met een vinkje). Middelste rij: de hypothese (vier gekleurde balken) en de resultaten (een vinkje en een kruis). Onderste rij: de mensen (een groep), de lakmoesproef (drie reageerbuisjes) en de proeven (een kalender)" wide={true}> %}
 #### Het canvas
 
 Het canvas heeft acht vakken rond de naam van het experiment in het midden:
@@ -123,12 +123,12 @@ Wie voert het experiment uit, met welke rollen?
    - De wetenschappers verschillen van de mensen in vak 2: zij besteden de meeste tijd aan het uitvoeren van het experiment.
 {% </steps> %}
 
-{% <example img="/images/experiment-canvas-hypothesis.webp" alt="Vier gekleurde balken onder elkaar: een gele balk met een doelwit, een blauwe balk met een tandwiel, een groene balk met een stijgende pijl, en een roze balk met een hart"> %}
+{% <example img="/images/experiment-canvas-hypothesis.webp" alt="Vier gekleurde balken onder elkaar: een gele balk met een vlag, een blauwe balk met een tandwiel, een groene balk met een stijgende lijn, en een roze balk met een hart"> %}
 #### Als, door, zal, omdat
 
-- **Als** (doelwit): herschrijf de probleemstelling alsof het probleem is opgelost.
+- **Als** (vlag): herschrijf de probleemstelling alsof het probleem is opgelost.
 - **Door** (tandwiel): beschrijf de oplossing. Heeft het team nog geen duidelijke oplossing, doe dan een "Hoe zouden we…"-sessie om ideeën te bedenken en erover te stemmen.
-- **Zal** (stijgende pijl): de belangrijkste uitkomsten die de oplossing bereikt als ze werkt. Kijk naar het vak met de uitkomst.
+- **Zal** (stijgende lijn): de belangrijkste uitkomsten die de oplossing bereikt als ze werkt. Kijk naar het vak met de uitkomst.
 - **Omdat** (hart): waarom je gelooft dat de oplossing de uitkomst bereikt. Het helpt dit briefje te beginnen met "We geloven…".
 {% </example> %}
 

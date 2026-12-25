@@ -39,7 +39,7 @@ El Experiment Canvas, creado por Chris Stone, es una práctica y un artefacto qu
 
 Si el equipo todavía no entiende bien el problema, empieza con una práctica como la [Escalera de abstracción](/es/practice/abstraction-ladder/) para explorar y trazar primero el espacio del problema.
 
-{% <example img="/images/experiment-canvas-canvas.webp" alt="El Experiment Canvas redibujado sin palabras: una cuadrícula de tres por tres casillas con notas adhesivas amarillas, alrededor de una casilla central con un matraz y un espacio para el nombre del experimento. Fila superior: los científicos (personas con un matraz), el problema (un signo de exclamación) y el resultado (una tablilla con marcas). Fila central: la hipótesis (cuatro barras de colores) y los resultados medidos (una marca y una cruz). Fila inferior: las personas (un grupo), la prueba de tornasol (tiras reactivas) y los ensayos (un calendario)" wide={true}> %}
+{% <example img="/images/experiment-canvas-canvas.webp" alt="El Experiment Canvas redibujado sin palabras: una cuadrícula de tres por tres casillas con notas adhesivas de muchos colores, alrededor de una casilla central con un matraz y un espacio para el nombre del experimento. Fila superior: los científicos (personas con un matraz), el problema (un signo de exclamación) y el resultado (una tablilla con una marca). Fila central: la hipótesis (cuatro barras de colores) y los resultados medidos (una marca y una cruz). Fila inferior: las personas (un grupo), la prueba de tornasol (tres tubos de ensayo) y los ensayos (un calendario)" wide={true}> %}
 #### El lienzo
 
 El lienzo tiene ocho secciones alrededor del nombre del experimento, en el centro:
@@ -122,12 +122,12 @@ Si, mediante, logrará, porque.
    - Los científicos son distintos de las personas de la sección 2: son quienes más tiempo dedicarán a llevar a cabo el experimento.
 {% </steps> %}
 
-{% <example img="/images/experiment-canvas-hypothesis.webp" alt="Cuatro barras de colores, una debajo de otra: una barra amarilla con una diana, una barra azul con un engranaje, una barra verde con una flecha ascendente, y una barra rosa con un corazón"> %}
+{% <example img="/images/experiment-canvas-hypothesis.webp" alt="Cuatro barras de colores, una debajo de otra: una barra amarilla con una bandera, una barra azul con un engranaje, una barra verde con una línea ascendente, y una barra rosa con un corazón"> %}
 #### Si, mediante, logrará, porque
 
-- **Si** (diana): reescribe la formulación del problema como si ya estuviera resuelto.
+- **Si** (bandera): reescribe la formulación del problema como si ya estuviera resuelto.
 - **Mediante** (engranaje): describe la solución. Si el equipo todavía no tiene una solución clara, haz una sesión de "¿Cómo podríamos…?" para generar ideas y votarlas.
-- **Logrará** (flecha ascendente): los principales resultados que la solución logrará si funciona. Mira la sección del resultado esperado.
+- **Logrará** (línea ascendente): los principales resultados que la solución logrará si funciona. Mira la sección del resultado esperado.
 - **Porque** (corazón): por qué crees que la solución logrará el resultado. Ayuda empezar esta nota con "Creemos que…".
 {% </example> %}
 

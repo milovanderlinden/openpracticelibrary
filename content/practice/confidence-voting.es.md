@@ -29,7 +29,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/confidence-voting-illustration.webp
-  jumbotronAlt: Seis personas levantan una mano cada una y muestran votos distintos, desde un puño hasta una mano abierta con cinco dedos. Encima, un bocadillo dice 1, 2, 3!
+  jumbotronAlt: Una persona dice 1, 2, 3! en un bocadillo, y seis manos se levantan con votos distintos, desde un puño hasta una mano abierta con cinco dedos
   difficulty: easy
   participants:
   - Cualquier persona
@@ -99,14 +99,14 @@ Cuenta los votos y luego hablad.
 ### Tres objetivos, tres pasos siguientes
 
 {% <options count={3}> %}
-{% <option img="/images/confidence-voting-checkin.webp" alt="Tres personas levantan la mano con tres, cuatro y tres dedos. Un bocadillo pregunta: ¿cómo estamos?"> %}
+{% <option img="/images/confidence-voting-checkin.webp" alt="Tres manos, con tres, cuatro y tres dedos levantados. Un bocadillo pregunta: ¿cómo estamos?"> %}
 #### Tomar el pulso
 
 Anuncia los resultados y úsalos para ajustar la sesión, hacer cambios o iniciar una conversación. ¿Fue el voto lo que esperabas? ¿Distinto? ¿Hacen falta cambios?
 
 *"Hacemos esta votación para tomar el pulso. La media fue 3,2, lo que significa que el equipo se siente bien con las cosas, de media. ¿Es lo que esperabais?"*
 {% </option> %}
-{% <option img="/images/confidence-voting-consensus.webp" alt="Cuatro personas levantan la mano. Tres muestran cuatro o cinco dedos; una muestra un puño, que está rodeado con un círculo. Un bocadillo pregunta: ¿por qué el puño?"> %}
+{% <option img="/images/confidence-voting-consensus.webp" alt="Cuatro manos. Tres muestran cuatro o cinco dedos; una es un puño, que está rodeado con un círculo. Un bocadillo pregunta: ¿por qué el puño?"> %}
 #### Aprender y lograr consenso
 
 Si ves algunos 0, 1 o 2, pregunta los motivos: un resumen breve, lo esencial. Pide también lo esencial a los demás. Después volved a votar; puede que aprendáis lo suficiente para replantear antes la pregunta.
@@ -124,7 +124,7 @@ Si todo el mundo muestra dedos, es un sí. Si todo el mundo muestra un puño, es
 
 Una variante de *votar y avanzar*: anuncia de antemano una puntuación de corte, por ejemplo "2 o menos significa que no seguimos; por encima de 2, adelante". Después calcula la media y usa el resultado para avanzar rápido.
 
-{% <example img="/images/confidence-voting-example.webp" alt="Una votación de ejemplo sobre la pregunta: ¿publicamos el viernes? Votan siete personas: Ana 4, Ben 4, Chen 5, Dev 3, Eva 1, Femi 4 y Gus 0. Los votos de Eva y Gus están resaltados. La media es 3,0" wide={true}> %}
+{% <example img="/images/confidence-voting-example.webp" alt="Una votación de ejemplo sobre la pregunta: ¿publicamos el viernes? Votan siete manos, cada una con un nombre: Ana 4, Ben 4, Chen 5, Dev 3, Eva 1, Femi 4 y Gus 0. Los votos de Eva y Gus están resaltados. La media es 3,0" wide={true}> %}
 #### Mira más allá de la media
 
 Una votación de ejemplo. La media de 3,0 sugiere que el equipo apoya publicar el viernes. Pero Eva tiene reservas serias, y Gus muestra un puño, que bloquea la decisión. Antes de seguir, pregúntales sus motivos. Puede que sepan algo que el resto del equipo no sabe.
