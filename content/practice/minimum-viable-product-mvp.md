@@ -20,7 +20,7 @@ extra:
   - validate
   mobiusTag: options
   icon: /images/minimum-viable-product-illustration.webp
-  jumbotronAlt: A drawn skateboard, scooter, bicycle and car in a row, with arrows leading from one to the next and a face above each that smiles wider at every step, from a small smile over the skateboard to a big open grin over the car
+  jumbotronAlt: A drawn skateboard, scooter, bicycle, motorcycle and car in a row, with arrows leading from one to the next and a face above each that smiles wider at every step, from a small smile over the skateboard to a big open grin over the car
   people: 3+
   time: Ongoing, one iteration at a time
   difficulty: moderate
@@ -50,7 +50,7 @@ Each version solves the user's problem, getting around, a little better than the
 
 The feedback you gain along the way also helps make sure you are building the right thing. Perhaps it shows that a simple solution is enough, which is cheaper and quicker. Or perhaps you find you can build something the customer never imagined they needed, but that could help them immensely.
 
-{% <example img="/images/minimum-viable-product-overlap.webp" alt="Two overlapping circles. The red circle on the left holds a dashed, unfinished box with a red cross; the green circle on the right holds a grid of nine green squares; the yellow overlap in the middle holds one simple box with a green tick"> %}
+{% <example img="/images/minimum-viable-product-overlap.webp" alt="Two overlapping circles. The red circle on the left holds a dashed, unfinished blue box with a red cross; the green circle on the right holds a grid of four blue squares; the yellow overlap in the middle holds one simple blue box with a green tick"> %}
 #### Minimum and viable
 
 - **Minimum only** (red): a raw product that customers don't need.

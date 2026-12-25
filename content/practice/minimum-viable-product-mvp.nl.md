@@ -22,7 +22,7 @@ extra:
   - validate
   mobiusTag: options
   icon: /images/minimum-viable-product-illustration.webp
-  jumbotronAlt: Een getekend skateboard, een step, een fiets en een auto op rij, met pijlen van de een naar de ander en een gezicht dat bij elke stap breder lacht, van een kleine glimlach boven het skateboard tot een grote, open grijns boven de auto
+  jumbotronAlt: Een getekend skateboard, een step, een fiets, een motor en een auto op rij, met pijlen van de een naar de ander en een gezicht dat bij elke stap breder lacht, van een kleine glimlach boven het skateboard tot een grote, open grijns boven de auto
   people: 3+
   time: Doorlopend, één iteratie tegelijk
   difficulty: moderate
@@ -52,7 +52,7 @@ Elke versie lost een probleem van de gebruiker een beetje beter op dan de vorige
 
 De feedback die je onderweg krijgt, helpt je ook om zeker te weten dat je het juiste bouwt. Misschien blijkt een eenvoudige oplossing genoeg te zijn, en die is goedkoper en sneller. Of misschien ontdek je dat je iets kunt bouwen waarvan de klant nooit dacht dat hij het nodig had, maar dat hem enorm kan helpen.
 
-{% <example img="/images/minimum-viable-product-overlap.webp" alt="Twee cirkels die elkaar overlappen. In de rode cirkel links staat een gestreepte, onafgemaakte doos met een rood kruis; in de groene cirkel rechts staat een raster van negen groene vierkanten; in de gele overlap in het midden staat één eenvoudige doos met een groen vinkje"> %}
+{% <example img="/images/minimum-viable-product-overlap.webp" alt="Twee cirkels die elkaar overlappen. In de rode cirkel links staat een gestreepte, onafgemaakte blauwe doos met een rood kruis; in de groene cirkel rechts staat een raster van vier blauwe vierkanten; in de gele overlap in het midden staat één eenvoudige blauwe doos met een groen vinkje"> %}
 #### Minimaal en levensvatbaar
 
 - **Alleen minimaal** (rood): een onaf product waar klanten geen behoefte aan hebben.
