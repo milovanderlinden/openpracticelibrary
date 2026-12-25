@@ -17,7 +17,7 @@ extra:
   tags: []
   mobiusTag: delivery
   icon: /images/blue-green-deployments-illustration.webp
-  jumbotronAlt: Users connect to a router, which sends their traffic to the blue environment with version 1.1, while the green environment with version 1.0 stands by for a roll back
+  jumbotronAlt: Users connect to a router, which sends their traffic to the blue environment with the new version, while the green environment with the previous version stands by for a roll back
   participants:
   - DevOps Team
   area: delivery-deliver

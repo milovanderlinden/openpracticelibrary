@@ -18,7 +18,7 @@ extra:
   - methods
   mobiusTag: foundation
   icon: /images/behavior-driven-development-illustration.webp
-  jumbotronAlt: A business person with a bag and a developer with code in their head share one speech bubble with the three steps of a scenario, and a green check mark
+  jumbotronAlt: A business person with a bag and a developer with a thought in their head share one speech bubble with the three steps of a scenario, and a green check mark
   difficulty: moderate
   participants:
   - Product_Owner

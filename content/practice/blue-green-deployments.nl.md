@@ -19,7 +19,7 @@ extra:
   tags: []
   mobiusTag: delivery
   icon: /images/blue-green-deployments-illustration.webp
-  jumbotronAlt: Gebruikers verbinden met een router, die hun verkeer naar de blauwe omgeving met versie 1.1 stuurt, terwijl de groene omgeving met versie 1.0 klaarstaat om terug te draaien
+  jumbotronAlt: Gebruikers verbinden met een router, die hun verkeer naar de blauwe omgeving met de nieuwe versie stuurt, terwijl de groene omgeving met de vorige versie klaarstaat om terug te draaien
   participants:
   - DevOps-team
   area: delivery-deliver
