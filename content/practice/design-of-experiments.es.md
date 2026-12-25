@@ -30,7 +30,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: hard
-  jumbotronAlt: Una tarjeta con una hipótesis lleva a tres tubos de ensayo y un matraz, y luego a un círculo amarillo con una marca, lo que se ha aprendido
+  jumbotronAlt: Una página con una bombilla, la hipótesis, lleva hacia abajo a dos tubos de ensayo y un matraz, y hacia arriba a un círculo verde con una marca, el criterio de éxito
 ---
 
 ## Introducción
@@ -71,7 +71,7 @@ Analiza, decide, diseña el siguiente.
 
 Un experimento suele cambiar solo una pequeña parte del producto o servicio, para ver cómo afecta ese cambio a tus objetivos, tus [target outcomes](/es/practice/target-outcomes/). Una idea puede necesitar más de un experimento: el número depende de lo que quieras aprender y de cuántos cambios distintos hagas.
 
-{% <example img="/images/design-of-experiments-card.webp" alt="Una tarjeta de experimento con siete filas, cada una con su propio color e icono: una bombilla para la hipótesis, un reloj para la condición actual, una diana para la condición objetivo, una señal de advertencia para los obstáculos, una marca verde para el criterio de éxito, una línea ascendente para las mediciones y una flecha circular para el aprendizaje" wide={true}> %}
+{% <example img="/images/design-of-experiments-card.webp" alt="Una tarjeta de experimento con siete filas, cada una con su propio color e icono: una bombilla para la hipótesis, un reloj para la condición actual, una bandera para la condición objetivo, una señal de advertencia para los obstáculos, una marca verde para el criterio de éxito, una línea ascendente para las mediciones y una flecha circular para el aprendizaje" wide={true}> %}
 #### Diseña el experimento
 
 El formato importa poco; hay muchos lienzos, como el [Experiment Canvas](/es/practice/experiment-canvas/). Lo que importa es el contenido. Un buen experimento tiene al menos:

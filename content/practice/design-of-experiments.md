@@ -28,7 +28,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: hard
-  jumbotronAlt: A hypothesis card leads to three test tubes and a flask, and on to a yellow circle with a tick, what was learned
+  jumbotronAlt: A page with a lightbulb, the hypothesis, leads down to two test tubes and a flask, and up to a green circle with a tick, the pass
 ---
 
 ## Introduction
@@ -69,7 +69,7 @@ Analyse, decide, design the next one.
 
 An experiment usually changes only a small part of the product or service, to see how that change affects your goals, your [target outcomes](/practice/target-outcomes/). One idea may need more than one experiment: the number depends on what you want to learn and how many distinct changes you make.
 
-{% <example img="/images/design-of-experiments-card.webp" alt="An experiment card with seven rows, each with its own colour and icon: a lightbulb for the hypothesis, a clock for the current condition, a target for the target condition, a warning sign for the obstacles, a green tick for pass, a rising line for the measures, and a circular arrow for the learning" wide={true}> %}
+{% <example img="/images/design-of-experiments-card.webp" alt="An experiment card with seven rows, each with its own colour and icon: a lightbulb for the hypothesis, a clock for the current condition, a flag for the target condition, a warning sign for the obstacles, a green tick for pass, a rising line for the measures, and a circular arrow for the learning" wide={true}> %}
 #### Design the experiment
 
 The format doesn't matter much; there are many canvases, such as the [Experiment Canvas](/practice/experiment-canvas/). What matters is the content. A good experiment has at least:

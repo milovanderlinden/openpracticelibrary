@@ -30,7 +30,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: hard
-  jumbotronAlt: Een kaart met een hypothese leidt naar drie reageerbuisjes en een kolf, en verder naar een gele cirkel met een vinkje, wat er geleerd is
+  jumbotronAlt: Een pagina met een gloeilamp, de hypothese, leidt omlaag naar twee reageerbuisjes en een kolf, en omhoog naar een groene cirkel met een vinkje, geslaagd
 ---
 
 ## Introductie
@@ -71,7 +71,7 @@ Analyseer, besluit, ontwerp het volgende.
 
 Een experiment verandert meestal maar een klein deel van het product of de dienst, om te zien hoe die verandering je doelen beïnvloedt, je [target outcomes](/nl/practice/target-outcomes/). Eén idee kan meer dan één experiment nodig hebben: het aantal hangt af van wat je wilt leren en hoeveel afzonderlijke veranderingen je aanbrengt.
 
-{% <example img="/images/design-of-experiments-card.webp" alt="Een experimentkaart met zeven rijen, elk met een eigen kleur en pictogram: een gloeilamp voor de hypothese, een klok voor de huidige toestand, een roos voor de doeltoestand, een waarschuwingsbord voor de obstakels, een groen vinkje voor geslaagd, een stijgende lijn voor de metingen, en een ronde pijl voor wat je leert" wide={true}> %}
+{% <example img="/images/design-of-experiments-card.webp" alt="Een experimentkaart met zeven rijen, elk met een eigen kleur en pictogram: een gloeilamp voor de hypothese, een klok voor de huidige toestand, een vlag voor de doeltoestand, een waarschuwingsbord voor de obstakels, een groen vinkje voor geslaagd, een stijgende lijn voor de metingen, en een ronde pijl voor wat je leert" wide={true}> %}
 #### Ontwerp het experiment
 
 De vorm maakt niet veel uit; er zijn veel canvassen, zoals het [Experiment Canvas](/nl/practice/experiment-canvas/). Waar het om gaat, is de inhoud. Een goed experiment heeft minstens:
