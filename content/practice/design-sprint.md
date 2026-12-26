@@ -38,7 +38,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: hard
-  jumbotronAlt: A row of five coloured dots, the days of the week. Below, sticky notes with ideas lead to a phone prototype, and on to a user who gives a speech bubble with a green tick
+  jumbotronAlt: 'Five calendar pages in a row, the five days of the sprint, each with the icon of its phase: a map, a sketch, a ticked sticky note, a hammer and a user. Below, sticky notes with ideas lead to a phone prototype, and on to a user who gives a speech bubble with a tick'
 ---
 
 ## Introduction
@@ -53,7 +53,7 @@ During a Design Sprint you:
 - **prototype** your solution and bring it to life;
 - **test the prototype** with people who would use it.
 
-{% <example img="/images/design-sprint-phases.webp" alt="Five arrow-shaped panels in a row, one per phase: a map, a sketch with a marker, three options with a tick on one, a hammer, and a person with a speech bubble" wide={true}> %}
+{% <example img="/images/design-sprint-phases.webp" alt="Five calendar pages in a row, one per day and phase, joined by arrows: a map, a sketch, a sticky note with a tick, a hammer, and a user" wide={true}> %}
 #### Five phases, one week
 
 The [GV Design Sprint](https://www.gv.com/sprint/) has five phases: **map** the problem and pick a target, **sketch** competing solutions, **decide** on the best one and turn it into a storyboard, build a realistic **prototype**, and **test** it with real users. The [Google Design Sprint Kit](https://designsprintkit.withgoogle.com/) uses six phases: understand, define, sketch, decide, prototype and validate.
@@ -110,7 +110,7 @@ The prototype only has to be real enough for users to react to it. A clickable m
 
 ### Tips for remote working
 
-{% <example img="/images/design-sprint-remote.webp" alt="A video call. On the left, a shared whiteboard with six sticky notes, each starting with a short heading; on the right, six people in their own windows" wide={true}> %}
+{% <example img="/images/design-sprint-remote.webp" alt="A video call. On the left, a shared whiteboard with six sticky notes; on the right, six people in their own windows, and below the call buttons" wide={true}> %}
 #### A remote sprint
 
 A Design Sprint also works remotely, on a video call with a shared online whiteboard. Spread the sprint over shorter days, prepare the board and templates in advance, and give people time away from the screen to sketch on paper. In the drawing, the team collects How Might We notes together.

@@ -40,7 +40,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: hard
-  jumbotronAlt: Een rij van vijf gekleurde stippen, de dagen van de week. Daaronder leiden plakbriefjes met ideeën naar een prototype op een telefoon, en verder naar een gebruiker met een tekstballon met een groen vinkje
+  jumbotronAlt: 'Vijf kalenderbladen op een rij, de vijf dagen van de sprint, elk met het pictogram van zijn fase: een kaart, een schets, een afgevinkt plakbriefje, een hamer en een gebruiker. Daaronder leiden plakbriefjes met ideeën naar een prototype op een telefoon, en verder naar een gebruiker met een tekstballon met een vinkje'
 ---
 
 ## Introductie
@@ -55,7 +55,7 @@ Tijdens een Design Sprint:
 - **maak je een prototype** van je oplossing en breng je haar tot leven;
 - **test je het prototype** met mensen die het zouden gebruiken.
 
-{% <example img="/images/design-sprint-phases.webp" alt="Vijf pijlvormige vlakken op een rij, één per fase: een kaart, een schets met een stift, drie opties met een vinkje bij één, een hamer, en een persoon met een tekstballon" wide={true}> %}
+{% <example img="/images/design-sprint-phases.webp" alt="Vijf kalenderbladen op een rij, één per dag en fase, verbonden door pijlen: een kaart, een schets, een plakbriefje met een vinkje, een hamer, en een gebruiker" wide={true}> %}
 #### Vijf fasen, één week
 
 De [GV Design Sprint](https://www.gv.com/sprint/) {{ <en /> }} heeft vijf fasen: het probleem **in kaart brengen** en een doel kiezen, concurrerende oplossingen **schetsen**, over de beste **beslissen** en die tot een storyboard uitwerken, een realistisch **prototype** bouwen, en het **testen** met echte gebruikers. De [Google Design Sprint Kit](https://designsprintkit.withgoogle.com/) {{ <en /> }} gebruikt zes fasen: begrijpen, definiëren, schetsen, beslissen, prototypen en valideren.
@@ -112,7 +112,7 @@ Het prototype hoeft alleen echt genoeg te zijn om gebruikers erop te laten reage
 
 ### Tips voor werken op afstand
 
-{% <example img="/images/design-sprint-remote.webp" alt="Een videogesprek. Links een gedeeld whiteboard met zes plakbriefjes, elk beginnend met een korte kop; rechts zes mensen, elk in een eigen venster" wide={true}> %}
+{% <example img="/images/design-sprint-remote.webp" alt="Een videogesprek. Links een gedeeld whiteboard met zes plakbriefjes; rechts zes mensen, elk in een eigen venster, en eronder de knoppen van het gesprek" wide={true}> %}
 #### Een sprint op afstand
 
 Een Design Sprint werkt ook op afstand, in een videogesprek met een gedeeld online whiteboard. Spreid de sprint over kortere dagen, bereid het bord en de templates vooraf voor, en geef mensen tijd weg van het scherm om op papier te schetsen. In de tekening verzamelt het team samen How Might We-briefjes.
