@@ -36,7 +36,7 @@ extra:
   - learn
   mobiusTag: delivery
   icon: /images/daily-standup-illustration.webp
-  jumbotronAlt: Five people stand in front of a team board with three columns; one note in the middle column has a red exclamation mark. Next to the board, an orange timer is running
+  jumbotronAlt: Five people stand in front of a team board with four columns of sticky notes; one note in the second column has a red exclamation mark. On the top right corner of the board, a 15-minute timer is running
   difficulty: moderate
   participants:
   - Product Owner
@@ -76,7 +76,7 @@ Longer talks happen afterwards.
 {% </stage> %}
 {% </stages> %}
 
-{% <example img="/images/daily-standup-two-ways.webp" alt="Two ways to run a stand-up. Left, person by person: three cards, each with a person, for yesterday (a circular arrow), today (an arrow forward) and blockers (a red exclamation mark). Right, walk the board: a board with four columns, and below it an orange arrow from right to left" wide={true}> %}
+{% <example img="/images/daily-standup-two-ways.webp" alt="Two ways to run a stand-up. Left, person by person: three cards, each with a person, for yesterday (an arrow turning back), today (the same arrow turning forward) and blockers (a red exclamation mark). Right, walk the board: a board with four columns, and below it an orange arrow from right to left" wide={true}> %}
 #### Person by person, or walk the board
 
 Many teams use three questions, answered in turn by each person:
@@ -103,7 +103,7 @@ A stand-up in front of a team's board: the sprint goal and burndown chart on the
 
 ### Tips for remote working
 
-{% <example img="/images/daily-standup-remote.webp" alt="A video call with six people, each in their own window. Next to it, an orange visual timer and a parking lot list with three coloured topics" wide={true}> %}
+{% <example img="/images/daily-standup-remote.webp" alt="A video call with six people, each in their own window. Next to it, a 15-minute timer and a parking lot: a parking sign with three sticky notes for the topics" wide={true}> %}
 #### Everyone on their own screen
 
 - **Cameras on, and everyone contributes.**

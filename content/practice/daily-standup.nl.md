@@ -38,7 +38,7 @@ extra:
   - learn
   mobiusTag: delivery
   icon: /images/daily-standup-illustration.webp
-  jumbotronAlt: Vijf mensen staan voor een teambord met drie kolommen; één briefje in de middelste kolom heeft een rood uitroepteken. Naast het bord loopt een oranje timer
+  jumbotronAlt: Vijf mensen staan voor een teambord met vier kolommen plakbriefjes; één briefje in de tweede kolom heeft een rood uitroepteken. Op de rechterbovenhoek van het bord loopt een timer van 15 minuten
   difficulty: moderate
   participants:
   - Product Owner
@@ -78,7 +78,7 @@ Langere gesprekken komen daarna.
 {% </stage> %}
 {% </stages> %}
 
-{% <example img="/images/daily-standup-two-ways.webp" alt="Twee manieren om een stand-up te doen. Links persoon voor persoon: drie kaarten, elk met een persoon, voor gisteren (een ronde pijl), vandaag (een pijl vooruit) en blokkades (een rood uitroepteken). Rechts het bord aflopen: een bord met vier kolommen, met daaronder een oranje pijl van rechts naar links" wide={true}> %}
+{% <example img="/images/daily-standup-two-ways.webp" alt="Twee manieren om een stand-up te doen. Links persoon voor persoon: drie kaarten, elk met een persoon, voor gisteren (een pijl die terugdraait), vandaag (dezelfde pijl die vooruit draait) en blokkades (een rood uitroepteken). Rechts het bord aflopen: een bord met vier kolommen, met daaronder een oranje pijl van rechts naar links" wide={true}> %}
 #### Persoon voor persoon, of het bord aflopen
 
 Veel teams gebruiken drie vragen, die iedereen om de beurt beantwoordt:
@@ -105,7 +105,7 @@ Een stand-up voor het bord van een team: het sprintdoel en de burndown chart lin
 
 ### Tips voor werken op afstand
 
-{% <example img="/images/daily-standup-remote.webp" alt="Een videogesprek met zes mensen, elk in een eigen venster. Ernaast een oranje visuele timer en een parkeerlijst met drie gekleurde onderwerpen" wide={true}> %}
+{% <example img="/images/daily-standup-remote.webp" alt="Een videogesprek met zes mensen, elk in een eigen venster. Ernaast een timer van 15 minuten en een parkeerplaats: een parkeerbord met drie plakbriefjes voor de onderwerpen" wide={true}> %}
 #### Iedereen op een eigen scherm
 
 - **Camera's aan, en iedereen draagt bij.**
