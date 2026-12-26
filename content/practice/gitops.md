@@ -18,7 +18,7 @@ extra:
   - methods
   mobiusTag: foundation
   icon: /images/gitops-illustration.webp
-  jumbotronAlt: A drawn Git repository, an arrow to a gear inside two green sync arrows, and lines from there to three hexagons that stand for clusters
+  jumbotronAlt: An orange Git repository tile with a branch on it, an orange arrow to a gear inside two green sync arrows, and lines from there to three hexagons that stand for clusters
   people: 2+
   difficulty: moderate
   participants:

@@ -112,14 +112,31 @@ HTML_IMG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
 HTML_ATTR = re.compile(r'(\w+)="([^"]*)"')
 
 
-def md_image(src: str, alt: str, size: str) -> str:
+def _md_image(src: str, alt: str, size: str) -> str:
     """A Markdown image; with alt text it becomes a figure with that caption, without it an inline picture."""
     alt = alt.replace("[", "(").replace("]", ")")
     return f"![{alt}]({src}){{{size}}}"
 
 
+IN_PRACTICE = re.compile(r"^## In practice[^\n]*\n.*?(?=^## |\Z)", re.MULTILINE | re.DOTALL)
+MD_IMAGE_ANY = re.compile(r"!\[[^\]]*\]\([^)]*\)(\{[^}]*\})?")
+
+
 def expand_blocks(body: str, extra: dict[str, Any]) -> str:
-    """Write the block components of a page (templates/components.html) and <img> tags as Markdown for the book."""
+    """Write the block components of a page (templates/components.html) and <img> tags as Markdown for the book.
+
+    The "In practice" section keeps its text but loses its pictures, to keep the book short."""
+    parts, last = [], 0
+    for m in IN_PRACTICE.finditer(body):
+        parts += [_expand(body[last:m.start()], extra, True), _expand(m.group(0), extra, False)]
+        last = m.end()
+    parts.append(_expand(body[last:], extra, True))
+    return "".join(parts)
+
+
+def _expand(body: str, extra: dict[str, Any], images: bool) -> str:
+    def md_image(src: str, alt: str, size: str) -> str:
+        return _md_image(src, alt, size) if images else ""
 
     def opening(name: str, args: dict[str, str]) -> str:
         if name == "panel":
@@ -151,7 +168,8 @@ def expand_blocks(body: str, extra: dict[str, Any]) -> str:
     text = STAGE_SELF.sub(lambda m: opening("stage", block_args(m.group(1))).rstrip("\\") + "\n\n", text)
     text = BLOCK_OPEN.sub(lambda m: opening(m.group(1), block_args(m.group(2))), text)
     text = BLOCK_CLOSE.sub("", text)
-    return HTML_IMG.sub(html_img, text)
+    text = HTML_IMG.sub(html_img, text)
+    return text if images else MD_IMAGE_ANY.sub("", text)
 
 
 def body_without_frontmatter(text: str) -> str:

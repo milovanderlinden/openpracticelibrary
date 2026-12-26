@@ -203,7 +203,8 @@ $endif$
 
   set par(
     justify: false,
-    leading: linestretch * 0.65em
+    leading: linestretch * 0.45em,
+    spacing: 0.8em
   )
   set text(lang: lang,
     region: region,

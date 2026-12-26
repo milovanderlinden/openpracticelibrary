@@ -19,7 +19,7 @@ extra:
   - insight
   mobiusTag: options
   icon: /images/dissent-cards-illustration.webp
-  jumbotronAlt: A fan of six playing cards, five dark and one red. On the left, a person with a question in a speech bubble; on the right, a person in red with an exclamation mark
+  jumbotronAlt: A fan of dark blue playing cards. On the left, a person with a question mark in a speech bubble; on the right, a person in red with an exclamation mark in a red speech bubble
   people: 3+
   difficulty: moderate
   participants: []

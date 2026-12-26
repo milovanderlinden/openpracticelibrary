@@ -39,7 +39,7 @@ You don't have to agree to commit. What matters is that the team can act togethe
 
 A common problem for teams and organisations is *analysis paralysis*: being unable to move from thinking about a problem to acting on it. Solving complex problems needs both collaboration and an experimental approach. Teams disagree and commit to lower the barrier between thinking about and designing an experiment, and committing to run it.
 
-{% <example img="/images/disagree-and-commit-commitment.webp" alt="Two scenes. Left: one person with a megaphone talks at three grey people who lean away, and a small grey arrow goes nowhere much. Right: four people, each with their own view in a speech bubble (a tick, a cross, a question mark and a tick), stand above one big green arrow that leads to a green flag" wide={true}> %}
+{% <example img="/images/disagree-and-commit-commitment.webp" alt="Two scenes. Left: one person with a megaphone talks at three grey people who lean away, and a small grey arrow goes nowhere much. Right: four people, each with their own view in a speech bubble (a tick, a cross, a question mark and a tick), stand above one big orange arrow that leads to a green flag" wide={true}> %}
 #### Commitment, not compliance
 
 A common misconception is that collaboration eventually needs consensus. It doesn't, and consensus can come at a high cost to the team. When a team disagrees, consensus is often reached by pressure: people try to be compelling rather than curious, ask leading questions, suppress dissent and push for agreement. The result is *compliance*, not commitment.

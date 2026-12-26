@@ -18,7 +18,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/candy-or-swag-illustration.webp
-  jumbotronAlt: Two playing cards, the Candy card with a cookie and the Swag card with a t-shirt. Below them, a pile of cookies and a stack of t-shirts
+  jumbotronAlt: Two playing cards, the Candy card with an orange wrapped sweet and the Swag card with a blue t-shirt. Below them, a pile of sweets and a fan of t-shirts in many colours
   participants:
   - The Team
   area: foundation-culture-and-collaboration
@@ -49,7 +49,7 @@ The game demonstrates that, even in the simplest group scenarios, outcomes impro
 - **Swag:** one piece per participant, plus spares. This is the higher-value prize, such as t-shirts, phone chargers or pens.
 - **Cards:** two cards per participant, one that says "Candy" and one that says "Swag".
 
-{% <example img="/images/candy-or-swag-cards-printable.webp" alt="A printable page with four cards, separated by dashed cutting lines: two Candy cards with a cookie, and two Swag cards with a t-shirt"> %}
+{% <example img="/images/candy-or-swag-cards-printable.webp" alt="A printable page with four cards, separated by dashed cutting lines: two Candy cards with a wrapped sweet, and two Swag cards with a t-shirt"> %}
 #### Print the cards
 
 Each page holds the cards for two participants: cut along the dashed lines. The second page is a facilitator sheet with the rules and the three phases.

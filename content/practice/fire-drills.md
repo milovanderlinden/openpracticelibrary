@@ -19,7 +19,7 @@ extra:
     date: '2026-12-22'
   mobiusTag: foundation
   icon: /images/fire-drills-illustration.webp
-  jumbotronAlt: A stack of servers with a flame on top, a ringing alarm bell, and a team of people with two laptops ready to respond
+  jumbotronAlt: A stack of servers with a flame on top, a flashing alarm light, and a team of people with two laptops ready to respond
   people: 5+ (2 Persons to facilitate and at least a team of 3+ to experience the Fire Drill.)
   time: 3 days (minimum)
   difficulty: hard

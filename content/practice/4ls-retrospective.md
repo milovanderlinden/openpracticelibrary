@@ -18,7 +18,7 @@ extra:
   - measure
   mobiusTag: delivery
   icon: /images/4ls-retrospective-illustration.webp
-  jumbotronAlt: A board in four coloured quarters for liked, learned, lacked and longed for, each with its icon, a heart, a light bulb, a dashed square with a question mark and a star, and sticky notes in its colour
+  jumbotronAlt: A board in four coloured quarters for liked, learned, lacked and longed for, each with its icon, a heart, a light bulb, a nearly empty battery and a star, and sticky notes in its colour
   time: 30-60 minutes
   difficulty: easy
   participants:
