@@ -22,7 +22,7 @@ extra:
   - ideate
   mobiusTag: discovery
   icon: /images/domain-storytelling-illustration.webp
-  jumbotronAlt: A domain expert with a speech bubble tells a story. A moderator in red draws it on a board as pictograms, people, a speech bubble, a document and a laptop, linked by arrows with orange sequence markers
+  jumbotronAlt: A domain expert with a speech bubble tells a story. A moderator with a pencil draws it on a board as pictograms, people, a speech bubble, a document and a laptop, linked by orange arrows
   participants:
   - moderator
   - domain experts
@@ -43,7 +43,7 @@ Domain Storytelling is a workshop format that helps people understand how other 
 
 The workshop is driven by domain experts. They tell typical examples of how they work: these are the *domain stories*. While they talk, a moderator records each story with a simple pictographic language, so the experts can see straight away whether the moderator has understood them. The moderator guides the experts with questions: *who* does *what*, *with what*, and *why*?
 
-{% <example img="/images/domain-storytelling-story.webp" alt="A domain story drawn in pictograms. On the left a customer, in the middle a cashier, on the right a laptop for the ticket system. Speech bubbles, two documents for the screen plan and an information sign for the reservation number lie between them, linked by arrows. Orange markers on the arrows show the order of the sentences" wide={true}> %}
+{% <example img="/images/domain-storytelling-story.webp" alt="A domain story drawn in pictograms. On the left a customer, in the middle a cashier, on the right a laptop for the ticket system. Speech bubbles, two documents for the screen plan and an information sign for the reservation number lie between them, linked by arrows" wide={true}> %}
 #### A domain story: booking cinema tickets
 
 1. The customer asks the cashier for a reservation: movie, time and number of seats.
@@ -54,7 +54,7 @@ The workshop is driven by domain experts. They tell typical examples of how they
 6. The ticket system generates a reservation number.
 7. The cashier tells the customer the reservation number.
 
-People and systems are *actors*. The speech bubbles, documents and the information sign are *work objects*. Each arrow is an *activity*, and the orange markers give the order of the sentences.
+People and systems are *actors*. The speech bubbles, documents and the information sign are *work objects*. Each arrow is an *activity*; on a real board you number the activities to show the order of the sentences.
 {% </example> %}
 
 A domain story covers *one concrete example*. It shows what *actually* happens, rather than everything that could *possibly* happen. After a few stories, the participants can talk about the people, activities, tools, work objects and events in the domain. The conversation that starts with Domain Storytelling often continues with [user story mapping](/practice/user-story-mapping/), [example mapping](/practice/example-mapping/) or [event storming](/practice/event-storming/).

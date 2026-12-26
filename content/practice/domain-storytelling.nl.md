@@ -24,7 +24,7 @@ extra:
   - ideate
   mobiusTag: discovery
   icon: /images/domain-storytelling-illustration.webp
-  jumbotronAlt: Een domeinexpert met een tekstballon vertelt een verhaal. Een moderator in het rood tekent het op een bord als pictogrammen, mensen, een tekstballon, een document en een laptop, verbonden door pijlen met oranje volgnummers
+  jumbotronAlt: Een domeinexpert met een tekstballon vertelt een verhaal. Een moderator met een potlood tekent het op een bord als pictogrammen, mensen, een tekstballon, een document en een laptop, verbonden door oranje pijlen
   participants:
   - moderator
   - domeinexperts
@@ -45,7 +45,7 @@ Domain Storytelling is een workshopvorm die mensen helpt te begrijpen hoe andere
 
 De workshop wordt gedragen door domeinexperts. Zij vertellen typische voorbeelden van hoe ze werken: dat zijn de *domeinverhalen*. Terwijl ze praten, legt een moderator elk verhaal vast in een eenvoudige beeldtaal van pictogrammen, zodat de experts meteen zien of de moderator hen goed begrepen heeft. De moderator leidt de experts met vragen: *wie* doet *wat*, *waarmee*, en *waarom*?
 
-{% <example img="/images/domain-storytelling-story.webp" alt="Een domeinverhaal getekend in pictogrammen. Links een klant, in het midden een kassamedewerker, rechts een laptop voor het kaartsysteem. Tekstballonnen, twee documenten voor de zaalplattegrond en een informatiebord voor het reserveringsnummer liggen ertussen, verbonden door pijlen. Oranje markeringen op de pijlen geven de volgorde van de zinnen aan" wide={true}> %}
+{% <example img="/images/domain-storytelling-story.webp" alt="Een domeinverhaal getekend in pictogrammen. Links een klant, in het midden een kassamedewerker, rechts een laptop voor het kaartsysteem. Tekstballonnen, twee documenten voor de zaalplattegrond en een informatiebord voor het reserveringsnummer liggen ertussen, verbonden door pijlen" wide={true}> %}
 #### Een domeinverhaal: bioscoopkaartjes reserveren
 
 1. De klant vraagt de kassamedewerker om een reservering: film, tijd en aantal stoelen.
@@ -56,7 +56,7 @@ De workshop wordt gedragen door domeinexperts. Zij vertellen typische voorbeelde
 6. Het kaartsysteem maakt een reserveringsnummer aan.
 7. De kassamedewerker geeft de klant het reserveringsnummer.
 
-Mensen en systemen zijn *actoren*. De tekstballonnen, documenten en het informatiebord zijn *werkobjecten*. Elke pijl is een *activiteit*, en de oranje markeringen geven de volgorde van de zinnen.
+Mensen en systemen zijn *actoren*. De tekstballonnen, documenten en het informatiebord zijn *werkobjecten*. Elke pijl is een *activiteit*; op een echt bord nummer je de activiteiten om de volgorde van de zinnen te laten zien.
 {% </example> %}
 
 Een domeinverhaal beschrijft *één concreet voorbeeld*. Het laat zien wat er *werkelijk* gebeurt, in plaats van alles wat er *mogelijk* zou kunnen gebeuren. Na een paar verhalen kunnen de deelnemers praten over de mensen, activiteiten, hulpmiddelen, werkobjecten en gebeurtenissen in het domein. Het gesprek dat met Domain Storytelling begint, gaat vaak verder met [User Story Mapping](/nl/practice/user-story-mapping/), [Example Mapping](/nl/practice/example-mapping/) of [Event Storming](/nl/practice/event-storming/).
