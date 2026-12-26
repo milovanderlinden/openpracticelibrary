@@ -55,7 +55,7 @@ On this board, the journey was: *Learn: EL interviews*, *Learn: dashboard interv
 
 ### Before the retro
 
-{% <example img="/images/design-retro-active-before.webp" alt="Four preparation steps with arrows between them: a document and a pen for the diary, a screen and a presenter for the lightning talks, two people talking for the briefing, and a chart with a sticky note for the feedback the Product Owner gathers" wide={true}> %}
+{% <example img="/images/design-retro-active-before.webp" alt="Four preparation steps with arrows between them: a diary and a pencil for the diary, a presentation board and a presenter for the lightning talks, two people with a speech bubble for the briefing, and a chart with a sticky note for the feedback the Product Owner gathers" wide={true}> %}
 #### Prepare during the engagement
 
 1. **Keep a diary** of the process and practices you use in the design journey.
