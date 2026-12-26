@@ -22,7 +22,7 @@ extra:
   - options
   mobiusTag: options
   icon: /images/user-story-mapping-illustration.webp
-  jumbotronAlt: A drawn story map with an arrow along the top, a row of magenta activity cards, columns of blue story notes below them, and three dashed slice lines in green, yellow and grey, each with a small rocket on the left
+  jumbotronAlt: "A story map on a board: an arrow along the top, a row of magenta activity sticky notes, columns of blue story sticky notes below them, and three dashed slice lines in green, yellow and grey, each slice with a rocket in its colour on the left"
   people: 4+
   time: About 4 hours, in sessions of about 90 minutes
   difficulty: easy
@@ -53,7 +53,7 @@ User Story Mapping is an evolution of the traditional agile backlog, made popula
 
 ## In practice
 
-{% <example img="/images/user-story-mapping-slices.webp" alt="A story map: an arrow along the top, a row of magenta activity cards, columns of blue stories below, and three dashed slice lines in green, yellow and grey. The stories above the green line are highlighted as the first slice"> %}
+{% <example img="/images/user-story-mapping-slices.webp" alt="A story map on a board: an arrow along the top, a row of magenta activity sticky notes, columns of blue story sticky notes below, and three dashed slice lines in green, yellow and grey. The stories above the green line are highlighted as the first slice"> %}
 ### The map and the slices
 
 The backbone along the top holds the user's activities, from left to right in the order they happen. Below each activity, the stories that support it are stacked from most to least important. Horizontal lines slice the map into releases: each slice cuts across all the activities, so every release delivers a thin, working version of the whole journey.

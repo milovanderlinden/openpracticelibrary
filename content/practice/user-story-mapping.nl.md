@@ -24,7 +24,7 @@ extra:
   - options
   mobiusTag: options
   icon: /images/user-story-mapping-illustration.webp
-  jumbotronAlt: Een getekende story map met een pijl langs de bovenkant, een rij magenta kaarten met activiteiten, kolommen blauwe story-briefjes daaronder en drie gestippelde snijlijnen in groen, geel en grijs, elk met een kleine raket aan de linkerkant
+  jumbotronAlt: "Een story map op een bord: een pijl langs de bovenkant, een rij magenta plakbriefjes met activiteiten, kolommen blauwe plakbriefjes met stories daaronder en drie gestippelde snijlijnen in groen, geel en grijs, met links bij elke plak een raket in de kleur ervan"
   people: 4+
   time: Ongeveer 4 uur, in sessies van ongeveer 90 minuten
   difficulty: easy
@@ -55,7 +55,7 @@ User Story Mapping is een doorontwikkeling van de traditionele agile backlog, be
 
 ## In de praktijk
 
-{% <example img="/images/user-story-mapping-slices.webp" alt="Een story map: een pijl langs de bovenkant, een rij magenta kaarten met activiteiten, kolommen blauwe stories daaronder en drie gestippelde snijlijnen in groen, geel en grijs. De stories boven de groene lijn zijn uitgelicht als de eerste plak"> %}
+{% <example img="/images/user-story-mapping-slices.webp" alt="Een story map op een bord: een pijl langs de bovenkant, een rij magenta plakbriefjes met activiteiten, kolommen blauwe plakbriefjes met stories daaronder en drie gestippelde snijlijnen in groen, geel en grijs. De stories boven de groene lijn zijn uitgelicht als de eerste plak"> %}
 ### De map en de plakken
 
 De ruggengraat langs de bovenkant bevat de activiteiten van de gebruiker, van links naar rechts in de volgorde waarin ze gebeuren. Onder elke activiteit liggen de stories die haar ondersteunen, gestapeld van meest naar minst belangrijk. Horizontale lijnen snijden de map in releases: elke plak loopt dwars door alle activiteiten, zodat elke release een dunne, werkende versie van de hele reis oplevert.
