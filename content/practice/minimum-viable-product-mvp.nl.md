@@ -22,7 +22,7 @@ extra:
   - validate
   mobiusTag: options
   icon: /images/minimum-viable-product-illustration.webp
-  jumbotronAlt: Een getekend skateboard, een step, een fiets, een motor en een auto op rij, met pijlen van de een naar de ander en een gezicht dat bij elke stap breder lacht, van een kleine glimlach boven het skateboard tot een grote, open grijns boven de auto
+  jumbotronAlt: Een getekend persoon op een skateboard, een step, een persoon op een fiets, een motor en een auto op rij, met pijlen van de een naar de ander en een gezicht dat bij elke stap breder lacht, van een kleine glimlach boven het skateboard tot een grote, open grijns boven de auto
   people: 3+
   time: Doorlopend, één iteratie tegelijk
   difficulty: moderate

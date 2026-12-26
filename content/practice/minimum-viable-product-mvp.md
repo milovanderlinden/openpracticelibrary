@@ -20,7 +20,7 @@ extra:
   - validate
   mobiusTag: options
   icon: /images/minimum-viable-product-illustration.webp
-  jumbotronAlt: A drawn skateboard, scooter, bicycle, motorcycle and car in a row, with arrows leading from one to the next and a face above each that smiles wider at every step, from a small smile over the skateboard to a big open grin over the car
+  jumbotronAlt: A drawn person on a skateboard, a scooter, a person on a bicycle, a motorcycle and a car in a row, with arrows leading from one to the next and a face above each that smiles wider at every step, from a small smile over the skateboard to a big open grin over the car
   people: 3+
   time: Ongoing, one iteration at a time
   difficulty: moderate
