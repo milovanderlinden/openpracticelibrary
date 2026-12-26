@@ -26,7 +26,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/definition-of-done-illustration.webp
-  jumbotronAlt: Una nota adhesiva naranja, un elemento de trabajo, pasa por un portapapeles con cinco puntos marcados y sale verde, con una gran marca de verificación verde
+  jumbotronAlt: Una nota adhesiva naranja, un elemento de trabajo, pasa por un portapapeles con una marca de verificación y sale verde, con una gran marca de verificación verde
   participants:
   - El equipo
   area: foundation-culture-and-collaboration
@@ -64,7 +64,7 @@ La Definición de Terminado de un equipo en un rotafolio:
 - **Sin trabajo oculto.** Desaparece el "terminado, pero falta probarlo". Terminado significa terminado.
 - **Progreso honesto.** Solo cuentan como acabados los elementos que cumplen la definición, así que los planes y los gráficos muestran dónde está realmente el equipo.
 
-{% <example img="/images/definition-of-done-vs-acceptance-criteria.webp" alt="Tres elementos de trabajo en notas adhesivas, cada uno con su propio número de criterios de aceptación mostrados como puntos, llevan todos a un portapapeles con cinco criterios marcados, la Definición de Terminado. Una flecha sigue hacia una gran marca de verificación verde" wide={true}> %}
+{% <example img="/images/definition-of-done-vs-acceptance-criteria.webp" alt="Tres elementos de trabajo en notas adhesivas, cada uno con su propio número de criterios de aceptación mostrados como puntos, llevan todos a un portapapeles con una marca de verificación, la Definición de Terminado. Una flecha sigue hacia una gran marca de verificación verde" wide={true}> %}
 #### No es lo mismo que los criterios de aceptación
 
 Los criterios de aceptación describen lo que debe hacer un elemento concreto, y son distintos para cada elemento. La Definición de Terminado se aplica a todos los elementos por igual. Una regla habitual de la Definición de Terminado es que se cumplen los criterios de aceptación del elemento. Por ejemplo, *buscar libros*, *reservar un libro* y *pagar una multa* tienen cada uno sus propios criterios de aceptación, pero los tres deben ser revisados por pares, pasar las pruebas del pipeline, poder desplegarse, tener la documentación actualizada y cumplir sus criterios de aceptación.

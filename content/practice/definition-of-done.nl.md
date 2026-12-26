@@ -26,7 +26,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/definition-of-done-illustration.webp
-  jumbotronAlt: Een oranje plakbriefje, een werkitem, gaat door een klembord met vijf afgevinkte punten en komt er groen uit, met een groot groen vinkje
+  jumbotronAlt: Een oranje plakbriefje, een werkitem, gaat door een klembord met een vinkje en komt er groen uit, met een groot groen vinkje
   participants:
   - Het team
   area: foundation-culture-and-collaboration
@@ -64,7 +64,7 @@ De Definition of Done van een team op een flip-over:
 - **Geen verborgen werk.** "Af, maar moet nog getest worden" verdwijnt. Af is af.
 - **Eerlijke voortgang.** Alleen items die aan de definitie voldoen, tellen als af, dus plannen en grafieken laten zien waar het team echt staat.
 
-{% <example img="/images/definition-of-done-vs-acceptance-criteria.webp" alt="Drie werkitems op plakbriefjes, elk met een eigen aantal acceptatiecriteria als stippen, leiden allemaal naar één klembord met vijf afgevinkte criteria, de Definition of Done. Een pijl leidt verder naar een groot groen vinkje" wide={true}> %}
+{% <example img="/images/definition-of-done-vs-acceptance-criteria.webp" alt="Drie werkitems op plakbriefjes, elk met een eigen aantal acceptatiecriteria als stippen, leiden allemaal naar één klembord met een vinkje, de Definition of Done. Een pijl leidt verder naar een groot groen vinkje" wide={true}> %}
 #### Niet hetzelfde als acceptatiecriteria
 
 Acceptatiecriteria beschrijven wat één bepaald item moet doen, en ze verschillen per item. De Definition of Done geldt voor alle items op dezelfde manier. Een veelvoorkomende regel in de Definition of Done is dat aan de acceptatiecriteria van het item is voldaan. Zo hebben *boeken zoeken*, *een boek reserveren* en *een boete betalen* elk hun eigen acceptatiecriteria, maar alle drie moeten ze door een collega gereviewd zijn, de tests in de pipeline doorstaan, uitrolbaar zijn, bijgewerkte documentatie hebben en aan hun acceptatiecriteria voldoen.

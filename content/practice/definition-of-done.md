@@ -24,7 +24,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/definition-of-done-illustration.webp
-  jumbotronAlt: An orange sticky note, a work item, goes through a clipboard with five ticked items, and comes out green, with a big green tick
+  jumbotronAlt: An orange sticky note, a work item, goes through a clipboard with a tick, and comes out green, with a big green tick
   participants:
   - The Team
   area: foundation-culture-and-collaboration
@@ -62,7 +62,7 @@ A team's Definition of Done on a flip chart:
 - **No hidden work.** "Done, but still needs testing" disappears. Done means done.
 - **Honest progress.** Only items that meet the definition count as finished, so plans and charts show where the team really stands.
 
-{% <example img="/images/definition-of-done-vs-acceptance-criteria.webp" alt="Three work items on sticky notes, each with its own number of acceptance criteria shown as dots, all lead to one clipboard with five ticked criteria, the Definition of Done. An arrow leads on to a big green tick" wide={true}> %}
+{% <example img="/images/definition-of-done-vs-acceptance-criteria.webp" alt="Three work items on sticky notes, each with its own number of acceptance criteria shown as dots, all lead to one clipboard with a tick, the Definition of Done. An arrow leads on to a big green tick" wide={true}> %}
 #### Not the same as acceptance criteria
 
 Acceptance criteria describe what one particular item must do, and they differ for every item. The Definition of Done applies to all items in the same way. A common rule in the Definition of Done is that the item's acceptance criteria are met. For example, *search books*, *reserve a book* and *pay a fine* each have their own acceptance criteria, but all three must be peer reviewed, pass the tests in the pipeline, be deployable, have updated documentation and meet their acceptance criteria.
