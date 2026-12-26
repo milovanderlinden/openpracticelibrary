@@ -23,7 +23,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/definition-of-ready-illustration.webp
-  jumbotronAlt: Een geel plakbriefje, een backlogitem, gaat door een klembord met vijf afgevinkte punten naar twee mensen van het team, die eraan beginnen
+  jumbotronAlt: Een geel plakbriefje, een backlogitem, gaat door een klembord met een vinkje naar het team, dat eraan begint
   participants:
   - Product Owner
   - Het team
@@ -41,7 +41,7 @@ Een Definition of Ready is een korte lijst criteria waaraan een werkitem moet vo
 
 Hij beantwoordt één vraag: weten we genoeg over dit item om te beginnen? Een item dat aan de definitie voldoet, heeft een duidelijk doel en acceptatiecriteria, en is klein genoeg om af te maken. Een item dat er niet aan voldoet, gaat eerst terug voor [refinement](/nl/practice/backlog-refinement/).
 
-{% <example img="/images/definition-of-ready-flow.webp" alt="Een bord met drie kolommen plakbriefjes: backlog, bezig en klaar. Tussen de eerste twee kolommen staat een klembord met een blauwe pijl eronder, de Definition of Ready; tussen de laatste twee een klembord met een oranje pijl, de Definition of Done" wide={true}> %}
+{% <example img="/images/definition-of-ready-flow.webp" alt="Een bord met drie kolommen plakbriefjes: backlog, bezig en klaar. Tussen de eerste twee kolommen staat een klembord met een pijl eronder, de Definition of Ready; tussen de laatste twee een klembord met een pijl, de Definition of Done" wide={true}> %}
 #### Ready aan het begin, done aan het eind
 
 De Definition of Ready bewaakt het begin van het werk: wat een item nodig heeft voordat het team het oppakt. Zijn tegenhanger, de [Definition of Done](/nl/practice/definition-of-done/), bewaakt het eind: wat een item nodig heeft voordat het team het af noemt. In de tekening staat de blauwe pijl voor de Definition of Ready en de oranje pijl voor de Definition of Done.
@@ -56,7 +56,7 @@ De Definition of Ready bewaakt het begin van het werk: wat een item nodig heeft 
 
 ## In de praktijk
 
-{% <example img="/images/definition-of-ready-invest.webp" alt="Zes kaarten, één voor elke letter van INVEST: een schakel van een ketting voor independent, een tekstballon voor negotiable, een edelsteen voor valuable, een rekenmachine voor estimable, een klein vierkant naast een groot gestippeld vierkant voor small, en een kolf voor testable" wide={true}> %}
+{% <example img="/images/definition-of-ready-invest.webp" alt="Zes kaarten, één voor elke letter van INVEST: een gierzwaluw, een vogel in vlucht, voor independent, een tekstballon voor negotiable, een ster voor valuable, een rekenmachine voor estimable, twee pijlen die van boven en onder op een lijn drukken voor small, en een kolf voor testable" wide={true}> %}
 #### Een voorbeeld: INVEST
 
 Elk team schrijft zijn eigen Definition of Ready, maar het helpt om te zien wat andere teams gebruiken. Een team bij AXA PPP Healthcare gebruikte deze:

@@ -23,7 +23,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/definition-of-ready-illustration.webp
-  jumbotronAlt: Una nota adhesiva amarilla, un elemento del backlog, pasa por un portapapeles con cinco puntos marcados hasta dos personas del equipo que empiezan con él
+  jumbotronAlt: Una nota adhesiva amarilla, un elemento del backlog, pasa por un portapapeles con una marca de verificación hasta el equipo, que empieza con él
   participants:
   - Product Owner
   - El equipo
@@ -41,7 +41,7 @@ Una Definición de Listo (Definition of Ready) es una lista breve de criterios q
 
 Responde a una pregunta: ¿sabemos lo suficiente de este elemento para empezar? Un elemento que cumple la definición tiene un objetivo claro, criterios de aceptación, y es lo bastante pequeño para terminarlo. Uno que no la cumple vuelve primero a [refinamiento](/es/practice/backlog-refinement/).
 
-{% <example img="/images/definition-of-ready-flow.webp" alt="Un tablero con tres columnas de notas adhesivas: backlog, en curso y terminado. Entre las dos primeras columnas hay un portapapeles con una flecha azul debajo, la Definición de Listo; entre las dos últimas, un portapapeles con una flecha naranja, la Definición de Terminado" wide={true}> %}
+{% <example img="/images/definition-of-ready-flow.webp" alt="Un tablero con tres columnas de notas adhesivas: backlog, en curso y terminado. Entre las dos primeras columnas hay un portapapeles con una flecha debajo, la Definición de Listo; entre las dos últimas, un portapapeles con una flecha, la Definición de Terminado" wide={true}> %}
 #### Listo al principio, terminado al final
 
 La Definición de Listo protege el inicio del trabajo: lo que necesita un elemento antes de que el equipo lo coja. Su contrapartida, la [Definición de Terminado](/es/practice/definition-of-done/), protege el final: lo que necesita un elemento antes de que el equipo lo dé por acabado. En el dibujo, la flecha azul marca la Definición de Listo y la flecha naranja la Definición de Terminado.
@@ -56,7 +56,7 @@ La Definición de Listo protege el inicio del trabajo: lo que necesita un elemen
 
 ## En la práctica
 
-{% <example img="/images/definition-of-ready-invest.webp" alt="Seis tarjetas, una por cada letra de INVEST: un eslabón de cadena para independiente, un bocadillo para negociable, una gema para valioso, una calculadora para estimable, un cuadrado pequeño junto a uno grande discontinuo para pequeño, y un matraz para comprobable" wide={true}> %}
+{% <example img="/images/definition-of-ready-invest.webp" alt="Seis tarjetas, una por cada letra de INVEST: un vencejo, un pájaro en vuelo, para independiente, un bocadillo para negociable, una estrella para valioso, una calculadora para estimable, dos flechas que presionan una línea desde arriba y abajo para pequeño, y un matraz para comprobable" wide={true}> %}
 #### Un ejemplo: INVEST
 
 Cada equipo escribe su propia Definición de Listo, pero ayuda ver lo que usan otros equipos. Un equipo de AXA PPP Healthcare usaba esta:

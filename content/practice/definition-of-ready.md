@@ -21,7 +21,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/definition-of-ready-illustration.webp
-  jumbotronAlt: A yellow sticky note, a backlog item, goes through a clipboard with five ticked items, to two people of the team who start on it
+  jumbotronAlt: A yellow sticky note, a backlog item, goes through a clipboard with a tick, to the team, who start on it
   participants:
   - Product Owner
   - The Team
@@ -39,7 +39,7 @@ A Definition of Ready is a short list of criteria that a work item must meet bef
 
 It answers one question: do we know enough about this item to start? An item that meets the definition has a clear goal, acceptance criteria, and is small enough to finish. An item that doesn't goes back for [refinement](/practice/backlog-refinement/) first.
 
-{% <example img="/images/definition-of-ready-flow.webp" alt="A board with three columns of sticky notes: backlog, in progress and done. Between the first two columns stands a clipboard with a blue arrow below it, the Definition of Ready; between the last two a clipboard with an orange arrow, the Definition of Done" wide={true}> %}
+{% <example img="/images/definition-of-ready-flow.webp" alt="A board with three columns of sticky notes: backlog, in progress and done. Between the first two columns stands a clipboard with an arrow below it, the Definition of Ready; between the last two a clipboard with an arrow, the Definition of Done" wide={true}> %}
 #### Ready at the start, done at the end
 
 The Definition of Ready guards the start of the work: what an item needs before the team picks it up. Its counterpart, the [Definition of Done](/practice/definition-of-done/), guards the end: what an item needs before the team calls it finished. In the drawing, the blue arrow marks the Definition of Ready and the orange arrow the Definition of Done.
@@ -54,7 +54,7 @@ The Definition of Ready guards the start of the work: what an item needs before 
 
 ## In practice
 
-{% <example img="/images/definition-of-ready-invest.webp" alt="Six cards, one for each letter of INVEST: a chain link for independent, a speech bubble for negotiable, a gem for valuable, a calculator for estimable, a small square next to a big dashed one for small, and a flask for testable" wide={true}> %}
+{% <example img="/images/definition-of-ready-invest.webp" alt="Six cards, one for each letter of INVEST: a swift, a bird in flight, for independent, a speech bubble for negotiable, a star for valuable, a calculator for estimable, two arrows pressing in on a line for small, and a flask for testable" wide={true}> %}
 #### An example: INVEST
 
 Every team writes its own Definition of Ready, but it helps to see what other teams use. A team at AXA PPP Healthcare used this one:
