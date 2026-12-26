@@ -25,7 +25,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/design-the-box-illustration.webp
-  jumbotronAlt: An orange product box with a name, a starburst, a picture of an app on the front and a feature list on the side. A marker is drawing on it, and two people stand on either side
+  jumbotronAlt: An orange product box with a name, a starburst, a phone on the front and a feature list on the side. A pencil is drawing on it, and two people stand on either side
   people: 2+
   time: 30-60 min
   difficulty: easy

@@ -27,7 +27,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/design-the-box-illustration.webp
-  jumbotronAlt: Een oranje productdoos met een naam, een sterretje, een afbeelding van een app op de voorkant en een lijst met functies op de zijkant. Een stift tekent erop, en aan weerszijden staan twee mensen
+  jumbotronAlt: Een oranje productdoos met een naam, een sterretje, een telefoon op de voorkant en een lijst met functies op de zijkant. Een potlood tekent erop, en aan weerszijden staan twee mensen
   people: 2+
   time: 30-60 min
   difficulty: easy
