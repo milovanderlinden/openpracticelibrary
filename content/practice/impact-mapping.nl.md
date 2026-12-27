@@ -29,7 +29,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/impact-mapping-illustration.webp
-  jumbotronAlt: Een getekende impact map. Een rode roos aan de linkerkant vertakt naar drie mensen, elke persoon vertakt naar groene pijlen voor impacts, en elke pijl vertakt naar oranje pakketjes voor deliverables
+  jumbotronAlt: Een getekende impact map op een bord. Een rode roos aan de linkerkant vertakt naar drie mensen, elke persoon vertakt naar groene pijlen voor impacts, en elke pijl vertakt naar oranje pakketjes voor deliverables
   participants:
   - Facilitator
   - Product Owner

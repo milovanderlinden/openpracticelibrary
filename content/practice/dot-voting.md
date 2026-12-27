@@ -22,7 +22,7 @@ extra:
     date: '2026-12-22'
   mobiusTag: options
   icon: /images/dot-voting-illustration.webp
-  jumbotronAlt: A board with four options, each with a row of coloured dots. The second option has the most dots and a green tick. A person reaches out to add a red dot to the last option
+  jumbotronAlt: A board with four options, each with a row of coloured dots. The second option has the most dots and a green tick.
   people: 3+
   participants: []
 ---
@@ -51,7 +51,7 @@ Dot voting works at any scale. Jason Diceman photographed a [public dot voting b
 
 ## In practice
 
-{% <example img="/images/dot-voting-materials.webp" alt="On the left, a sheet of sticky dots in four colours and a marker. In the middle, three option cards with a few dots next to each. On the right, a screen with the same three options and small circles placed next to them, for online voting" wide={true}> %}
+{% <example img="/images/dot-voting-materials.webp" alt="On the left, a sheet of sticky dots in four colours and a pencil. In the middle, three options on sticky notes with a few dots on each. On the right, a screen with the same three options and small circles placed next to them, for online voting" wide={true}> %}
 #### What you need
 
 - A list of the options to vote on, on a whiteboard, a poster or online.

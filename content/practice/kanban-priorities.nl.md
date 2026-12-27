@@ -20,7 +20,7 @@ extra:
   - insight
   mobiusTag: options
   icon: /images/kanban-priorities-illustration.webp
-  jumbotronAlt: Twee getekende panelen, een avondpaneel met een maan waarin een persoon de kaarten in een kolom herschikt, en een ochtendpaneel met een zon waarin een team naar de kolom kijkt met de rode kaart bovenaan
+  jumbotronAlt: Twee panelen op een bord, een avondpaneel met een maan waarin een persoon de plakbriefjes in een kolom herschikt, en een ochtendpaneel met een zon waarin een team naar de kolom kijkt met het rode briefje bovenaan
   participants:
   - Product Owner
   - Deliveryteam
@@ -73,7 +73,7 @@ Teamleden nemen eerst de hoogste prioriteit.
 4. **Pak het werk op.** Teamleden kiezen taken op volgorde, te beginnen met de hoogste prioriteit.
 {% </steps> %}
 
-{% <example img="/images/kanban-priorities-colour-code.webp" alt="Een legenda van vier gekleurde vierkantjes, rood, oranje, groen en blauw, met vier, drie, twee en één donkere balk ernaast, en een bord met drie kolommen gekleurde kaarten"> %}
+{% <example img="/images/kanban-priorities-colour-code.webp" alt="Een legenda van vier plakbriefjes, rood, oranje, groen en blauw, met vier, drie, twee en één oranje stip ernaast, en een bord met drie kolommen gekleurde plakbriefjes"> %}
 #### Gebruik een kleurcode
 
 Kleuren maken de prioriteiten in één oogopslag zichtbaar. Gebruik de kleuren plakbriefjes die je hebt, en geef de opvallendste kleuren aan de hoogste prioriteiten. Bijvoorbeeld:

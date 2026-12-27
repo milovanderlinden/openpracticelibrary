@@ -20,7 +20,7 @@ extra:
   - ideate
   mobiusTag: discovery
   icon: /images/hmw-illustration.webp
-  jumbotronAlt: Una gran nota adhesiva amarilla con un signo de interrogación, con líneas de puntos hacia notas más pequeñas con signos de interrogación y hacia bombillas a su alrededor
+  jumbotronAlt: Una gran nota adhesiva amarilla con texto y un signo de interrogación en un círculo en la esquina sobre un tablero, con líneas de puntos hacia notas más pequeñas con texto y hacia bombillas a su alrededor
   participants:
   - Product Owner o product manager
   - Diseñadores y diseñadoras UX
@@ -43,7 +43,7 @@ Puedes usar preguntas HMW para empezar una lluvia de ideas, pero HMW no es en s�
 
 Procter & Gamble popularizó la expresión en los años setenta, pero la idea de hacer preguntas abiertas para explorar un problema se remonta a los filósofos griegos.
 
-{% <example img="/images/hmw-flow.webp" alt="Una tarjeta con una lupa y líneas de notas, una flecha naranja hacia tres notas adhesivas con signos de interrogación, y otra flecha naranja hacia seis bombillas"> %}
+{% <example img="/images/hmw-flow.webp" alt="Una tarjeta con una lupa y líneas de notas, una flecha naranja hacia tres notas adhesivas, cada una con texto y un signo de interrogación en un círculo en su esquina, y otra flecha naranja hacia seis bombillas"> %}
 #### Del hallazgo a las ideas
 
 Un hallazgo (la lupa) se convierte en varias preguntas How Might We (las notas adhesivas). Cada pregunta abre el camino a muchas ideas (las bombillas).

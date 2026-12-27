@@ -24,7 +24,7 @@ extra:
     date: '2026-12-25'
   mobiusTag: options
   icon: /images/dot-voting-illustration.webp
-  jumbotronAlt: Un tablero con cuatro opciones, cada una con una fila de puntos de colores. La segunda opción tiene más puntos y una marca verde. Una persona alarga la mano para añadir un punto rojo a la última opción
+  jumbotronAlt: Un tablero con cuatro opciones, cada una con una fila de puntos de colores. La segunda opción tiene más puntos y una marca verde.
   people: 3+
   participants: []
 ---
@@ -52,7 +52,7 @@ La votación por puntos funciona a cualquier escala. Jason Diceman fotografió u
 
 ## En la práctica
 
-{% <example img="/images/dot-voting-materials.webp" alt="A la izquierda, una hoja de puntos adhesivos en cuatro colores y un rotulador. En el centro, tres tarjetas de opciones con algunos puntos junto a cada una. A la derecha, una pantalla con las mismas tres opciones y pequeños círculos colocados a su lado, para votar en línea" wide={true}> %}
+{% <example img="/images/dot-voting-materials.webp" alt="A la izquierda, una hoja de puntos adhesivos en cuatro colores y un lápiz. En el centro, tres opciones en notas adhesivas con algunos puntos en cada una. A la derecha, una pantalla con las mismas tres opciones y pequeños círculos colocados a su lado, para votar en línea" wide={true}> %}
 #### Qué necesitas
 
 - Una lista de las opciones a votar, en una pizarra, un póster o en línea.

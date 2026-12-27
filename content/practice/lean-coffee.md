@@ -18,7 +18,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/lean-coffee-illustration.webp
-  jumbotronAlt: A drawn steaming cup of coffee next to a board with three columns, four sticky notes in the first, one in the middle and two in the last, and an orange stopwatch below
+  jumbotronAlt: A cup of coffee next to a board with three columns, four sticky notes in the first, one in the middle and two in the last, and a 30-minute timer below
   difficulty: easy
   participants:
   - Open to anyone
@@ -54,7 +54,7 @@ All you need is a simple board, sticky notes, a timer and people who want to tal
 - A timer.
 - A wall or table.
 
-{% <example img="/images/lean-coffee-board.webp" alt="A drawn board with three columns. The first holds four sticky notes and three magenta voting dots, the middle one sticky note, and the last three. Orange arrows point from each column to the next, and an orange stopwatch sits in the middle column"> %}
+{% <example img="/images/lean-coffee-board.webp" alt="A board with three columns. The first holds four sticky notes and three magenta voting dots, the middle one sticky note, and the last three. Orange arrows point from each column to the next, and a 30-minute timer sits in the middle column"> %}
 #### The board
 
 Set up a personal Kanban board with three columns:

@@ -28,7 +28,7 @@ extra:
   - insight
   mobiusTag: discovery
   icon: /images/start-at-the-end-illustration.webp
-  jumbotronAlt: Una persona dibujada con una chincheta de mapa verde sobre la cabeza, al principio de un camino punteado que sube serpenteando hasta una bandera roja con una estrella amarilla; una flecha naranja vuelve de la bandera hacia la persona
+  jumbotronAlt: Una persona con una chincheta de mapa verde sobre la cabeza en un tablero, al principio de un camino punteado que serpentea hasta una bandera verde con una estrella amarilla; una flecha naranja vuelve de la bandera hacia la persona
   area: discovery-loop-why
   people: 3+
   time: De 1 a 2 horas

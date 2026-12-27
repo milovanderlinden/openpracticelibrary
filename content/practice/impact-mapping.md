@@ -27,7 +27,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/impact-mapping-illustration.webp
-  jumbotronAlt: A drawn impact map. A red target on the left branches to three people, each person branches to green arrows for impacts, and each arrow branches to orange packages for deliverables
+  jumbotronAlt: A drawn impact map on a board. A red target on the left branches to three people, each person branches to green arrows for impacts, and each arrow branches to orange packages for deliverables
   participants:
   - Facilitator
   - Product owner

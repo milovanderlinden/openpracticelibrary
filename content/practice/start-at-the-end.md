@@ -26,7 +26,7 @@ extra:
   - insight
   mobiusTag: discovery
   icon: /images/start-at-the-end-illustration.webp
-  jumbotronAlt: A drawn person with a green map pin above their head, at the start of a dotted path that winds up to a red flag with a yellow star; an orange arrow leads back from the flag towards the person
+  jumbotronAlt: A person with a green map pin above their head on a board, at the start of a dotted path that winds to a green flag with a yellow star; an orange arrow leads back from the flag towards the person
   area: discovery-loop-why
   people: 3+
   time: 1 to 2 hours

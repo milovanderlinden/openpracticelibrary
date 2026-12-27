@@ -33,7 +33,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: easy
-  jumbotronAlt: Una matriz de dos por dos dibujada con ejes. Arriba a la izquierda gris con una cruz, arriba a la derecha amarillo con un signo de interrogación, abajo a la izquierda azul con una marca, y abajo a la derecha verde con una estrella, rodeado de verde
+  jumbotronAlt: Una matriz de dos por dos con ejes sobre un tablero. Arriba a la izquierda gris con una cruz, arriba a la derecha amarillo con un signo de interrogación, abajo a la izquierda azul con una marca, y abajo a la derecha verde con una estrella, rodeado de verde
 ---
 ## Introducción
 

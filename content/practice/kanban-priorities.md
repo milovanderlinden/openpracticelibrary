@@ -18,7 +18,7 @@ extra:
   - insight
   mobiusTag: options
   icon: /images/kanban-priorities-illustration.webp
-  jumbotronAlt: Two drawn panels, an evening panel with a moon where a person reorders the cards in a column, and a morning panel with a sun where a team looks at the column with the red card on top
+  jumbotronAlt: Two panels on a board, an evening panel with a moon where a person reorders the sticky notes in a column, and a morning panel with a sun where a team looks at the column with the red note on top
   participants:
   - Product Owner
   - Delivery team
@@ -72,7 +72,7 @@ Team members take the highest priority first.
 4. **Pick the work.** Team members choose tasks in order, starting with the highest priority.
 {% </steps> %}
 
-{% <example img="/images/kanban-priorities-colour-code.webp" alt="A legend of four coloured squares, red, orange, green and blue, with four, three, two and one dark bars next to them, and a board with three columns of coloured cards"> %}
+{% <example img="/images/kanban-priorities-colour-code.webp" alt="A legend of four sticky notes, red, orange, green and blue, with four, three, two and one orange dots next to them, and a board with three columns of coloured sticky notes"> %}
 #### Use a colour code
 
 Colours make the priorities visible at a glance. Use the colours of the sticky notes you have, and give the most eye-catching colours to the highest priorities. For example:

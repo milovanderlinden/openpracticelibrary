@@ -18,7 +18,7 @@ extra:
     date: '2026-12-24'
   mobiusTag: delivery
   icon: /images/kanban-illustration.webp
-  jumbotronAlt: Een getekend Kanbanbord met drie kolommen gekleurde kaarten, drie stippen boven de middelste kolom als limiet, een oranje pijl die een kaart naar de middelste kolom verplaatst en een groen vinkje in de laatste kolom
+  jumbotronAlt: Een Kanbanbord met drie kolommen gekleurde beschreven plakbriefjes, drie stippen boven de middelste kolom als limiet, een oranje pijl die een briefje naar de middelste kolom verplaatst en een groen vinkje in de laatste kolom
   people: 4+
   difficulty: moderate
   participants:
@@ -86,7 +86,7 @@ Het hele team dat aan ontwikkeling, levering en uitrol werkt, de Product Owner, 
 - **Een Kanbanbord,** fysiek of virtueel, met een kolom voor elke stap van het proces. Iedereen in het team weet wat elke kolom betekent.
 - **Een sjabloon voor Kanbankaarten.** De eigenschappen die een werkitem tijdens het proces beschrijven. Het team gebruikt het om de kaarten te maken.
 
-{% <example img="/images/kanban-card.webp" alt="Een grote gele kaart met een donkere titelbalk, drie grijze tekstregels, een persoonsicoon en een oranje stopwatch"> %}
+{% <example img="/images/kanban-card.webp" alt="Een grote gele kaart met een donkere titelbalk, drie grijze tekstregels, een persoonsicoon en een oranje kalender met een klok voor de deadline"> %}
 #### Een Kanbankaart
 
 Een kaart bevat de nuttige informatie over een werkitem en de status ervan: bijvoorbeeld een samenvatting, de verantwoordelijke persoon en een deadline. Gebruik voor elke kaart hetzelfde sjabloon, zodat iedereen het bord in één oogopslag kan lezen.
@@ -96,7 +96,7 @@ Een kaart bevat de nuttige informatie over een werkitem en de status ervan: bijv
 
 Kanban geeft je metrics om je proces te meten. Ze helpen je de flow te verbeteren, en te vinden waar het misgaat.
 
-{% <example img="/images/kanban-metrics.webp" alt="Een bord met vier kolommen met een gele, een blauwe en een groene kaart en een pakketje. Daaronder een lange oranje balk van de eerste kolom tot de laatste, een kortere blauwe balk van de tweede kolom tot de laatste, en een stopwatch"> %}
+{% <example img="/images/kanban-metrics.webp" alt="Een bord met vier kolommen met een geel, een blauw en een groen plakbriefje en een oranje pakketje. Daaronder een lange oranje balk van de eerste kolom tot de laatste en een kortere blauwe balk van de tweede kolom tot de laatste"> %}
 #### Doorlooptijd, cyclustijd en throughput
 
 - **Doorlooptijd** (lead time, de lange oranje balk): hoe lang een taak op het bord staat, vanaf het moment dat ze binnenkomt tot ze vertrekt. Dit is wat je klanten merken.

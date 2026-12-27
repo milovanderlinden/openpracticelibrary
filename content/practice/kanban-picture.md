@@ -23,7 +23,7 @@ extra:
     date: '2026-12-24'
   tags:
   - delivery
-  jumbotronAlt: A drawn dark Kanban board with five columns of coloured sticky notes, two striped barriers above the middle columns, and a white arrow along the bottom ending in a green tick
+  jumbotronAlt: A white Kanban board with five columns of coloured sticky notes with writing, two boom gates above the middle columns, and an orange arrow along the bottom ending in a green tick
   area: delivery-deliver
   icon: /images/kanban-picture-illustration.webp
   mobiusTag: delivery
@@ -113,12 +113,12 @@ The drawings use the same emojis as the Kanban Picture, from [Noto Emoji](https:
 - **Explicit policies.** Policies are the rules for how you work. Develop them together, and post them where everyone can see them. Examples are pull criteria, WIP limits and the day of the week to deploy.
 - **Service Delivery Manager (SDM).** A suggested role to manage the flow. The SDM handles blockers, collects the metrics and helps the team improve the flow.
 
-{% <example img="/images/kanban-picture-metrics.webp" alt="A cumulative flow diagram with green, blue and yellow bands rising from left to right, a white line across the bands, an orange stopwatch and a brown parcel"> %}
+{% <example img="/images/kanban-picture-metrics.webp" alt="A cumulative flow diagram on a light grid with green, blue and yellow bands rising from left to right, an orange line with a dot at each end across the blue band, an orange calendar with a clock and an orange package"> %}
 #### Metrics
 
-- **Throughput** (the parcel): the number of items delivered in a period, usually a week.
-- **Lead time** (the stopwatch): the clock starts at the commitment point and stops when the item is delivered. The number of calendar days in between is the lead time.
-- **Cumulative flow diagram (CFD)**: shows the demand, the work in progress, the approximate average lead time (the white line) and the delivery rate.
+- **Throughput** (the package): the number of items delivered in a period, usually a week.
+- **Lead time** (the calendar with a clock): the clock starts at the commitment point and stops when the item is delivered. The number of calendar days in between is the lead time.
+- **Cumulative flow diagram (CFD)**: shows the demand, the work in progress, the approximate average lead time (the orange line) and the delivery rate.
 
 To collect these metrics, you only need the start and end date of each item. Then count how many items there are in each column on each day.
 {% </example> %}

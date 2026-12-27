@@ -20,7 +20,7 @@ extra:
   - ideate
   mobiusTag: discovery
   icon: /images/hmw-illustration.webp
-  jumbotronAlt: Een groot geel plakbriefje met een vraagteken, met stippellijnen naar kleinere plakbriefjes met vraagtekens en naar gloeilampen eromheen
+  jumbotronAlt: Een groot geel beschreven plakbriefje met een vraagteken in een cirkel in de hoek op een bord, met stippellijnen naar kleinere beschreven plakbriefjes en naar gloeilampen eromheen
   participants:
   - Product Owner of productmanager
   - UX-ontwerpers
@@ -43,7 +43,7 @@ Je kunt HMW-vragen gebruiken om een brainstorm te beginnen, maar HMW is zelf gee
 
 Procter & Gamble maakte de uitdrukking populair in de jaren zeventig, maar het idee om open vragen te stellen om een probleem te verkennen gaat terug tot de Griekse filosofen.
 
-{% <example img="/images/hmw-flow.webp" alt="Een kaart met een vergrootglas en regels aantekeningen, een oranje pijl naar drie plakbriefjes met vraagtekens, en nog een oranje pijl naar zes gloeilampen"> %}
+{% <example img="/images/hmw-flow.webp" alt="Een kaart met een vergrootglas en regels aantekeningen, een oranje pijl naar drie beschreven plakbriefjes met elk een vraagteken in een cirkel in de hoek, en nog een oranje pijl naar zes gloeilampen"> %}
 #### Van inzicht naar ideeën
 
 Een inzicht (het vergrootglas) wordt een aantal How Might We-vragen (de plakbriefjes). Elke vraag opent de weg naar veel ideeën (de gloeilampen).

@@ -16,7 +16,7 @@ extra:
     date: '2026-12-22'
   mobiusTag: delivery
   icon: /images/kanban-illustration.webp
-  jumbotronAlt: A drawn Kanban board with three columns of coloured cards, three dots above the middle column as its limit, an orange arrow moving a card into the middle column and a green tick in the last column
+  jumbotronAlt: A Kanban board with three columns of coloured sticky notes with writing, three dots above the middle column as its limit, an orange arrow moving a note into the middle column and a green tick in the last column
   people: 4+
   difficulty: moderate
   participants:
@@ -85,7 +85,7 @@ The whole team that works on development, delivery and deployment, the Product O
 - **A Kanban board,** physical or virtual, with a column for each step of the process. Everybody in the team knows what each column means.
 - **A Kanban card template.** The properties that describe a work item during the process. The team uses it to create the cards.
 
-{% <example img="/images/kanban-card.webp" alt="A large yellow card with a dark title bar, three grey lines of text, a person icon and an orange stopwatch"> %}
+{% <example img="/images/kanban-card.webp" alt="A large yellow card with a dark title bar, three grey lines of text, a person icon and an orange calendar with a clock for the deadline"> %}
 #### A Kanban card
 
 A card holds the useful information about a work item and its status: for example a summary, the person responsible and a deadline. Use the same template for every card, so everybody can read the board at a glance.
@@ -95,7 +95,7 @@ A card holds the useful information about a work item and its status: for exampl
 
 Kanban gives you metrics to measure your process. They help you improve the flow, and find where it fails.
 
-{% <example img="/images/kanban-metrics.webp" alt="A board with four columns holding a yellow, a blue and a green card and a parcel. Below it a long orange bar from the first column to the last, a shorter blue bar from the second column to the last, and a stopwatch"> %}
+{% <example img="/images/kanban-metrics.webp" alt="A board with four columns holding a yellow, a blue and a green sticky note and an orange package. Below it a long orange bar from the first column to the last and a shorter blue bar from the second column to the last"> %}
 #### Lead time, cycle time and throughput
 
 - **Lead time** (the long orange bar): how long a task is on the board, from when it comes in until it goes out. This is the measure your customers notice.

@@ -24,7 +24,7 @@ extra:
     date: '2026-12-24'
   mobiusTag: options
   icon: /images/dot-voting-illustration.webp
-  jumbotronAlt: Een bord met vier opties, elk met een rij gekleurde stippen. De tweede optie heeft de meeste stippen en een groen vinkje. Iemand steekt een hand uit om een rode stip bij de laatste optie te plakken
+  jumbotronAlt: Een bord met vier opties, elk met een rij gekleurde stippen. De tweede optie heeft de meeste stippen en een groen vinkje.
   people: 3+
   participants: []
 ---
@@ -53,7 +53,7 @@ Dot voting werkt op elke schaal. Jason Diceman fotografeerde een [openbaar bord 
 
 ## In de praktijk
 
-{% <example img="/images/dot-voting-materials.webp" alt="Links een vel stickerstippen in vier kleuren en een stift. In het midden drie optiekaarten met elk een paar stippen ernaast. Rechts een scherm met dezelfde drie opties en kleine cirkels ernaast, om online te stemmen" wide={true}> %}
+{% <example img="/images/dot-voting-materials.webp" alt="Links een vel stickerstippen in vier kleuren en een potlood. In het midden drie opties op plakbriefjes met op elk een paar stippen. Rechts een scherm met dezelfde drie opties en kleine cirkels ernaast, om online te stemmen" wide={true}> %}
 #### Wat je nodig hebt
 
 - Een lijst van de opties waarover je stemt, op een whiteboard, een poster of online.

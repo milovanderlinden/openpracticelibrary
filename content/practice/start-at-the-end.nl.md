@@ -28,7 +28,7 @@ extra:
   - insight
   mobiusTag: discovery
   icon: /images/start-at-the-end-illustration.webp
-  jumbotronAlt: Een getekende persoon met een groene locatiespeld boven het hoofd, aan het begin van een stippelpad dat omhoog kronkelt naar een rode vlag met een gele ster; een oranje pijl leidt van de vlag terug naar de persoon
+  jumbotronAlt: Een persoon met een groene locatiespeld boven het hoofd op een bord, aan het begin van een stippelpad dat kronkelt naar een groene vlag met een gele ster; een oranje pijl leidt van de vlag terug naar de persoon
   area: discovery-loop-why
   people: 3+
   time: 1 tot 2 uur

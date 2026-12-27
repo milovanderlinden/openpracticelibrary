@@ -79,7 +79,7 @@ Share patterns and insights together
 4. **Rounds 2 and 3 (20 to 30 minutes each).** The table host welcomes the newcomers and briefly shares the essence of the previous conversation. The travellers share key insights from their former tables. Then the group continues the conversation, building on the ideas. Repeat this for two or three rounds.
 {% </steps> %}
 
-{% <example img="/images/world-coffee-rotation.webp" alt="Three drawn café tables, each with a yellow dot marking the table host who stays, and coloured dashed arrows showing the other people travelling to different tables"> %}
+{% <example img="/images/world-coffee-rotation.webp" alt="Three drawn café tables, each with a yellow star marking the table host who stays, and coloured dashed arrows showing the other people travelling to different tables"> %}
 ### Hosts and travellers
 
 Each table keeps one host, marked here with a yellow dot. The host carries the conversation of that table from round to round. The travellers carry ideas from table to table, so that by the end, ideas from every table have met.

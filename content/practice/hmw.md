@@ -18,7 +18,7 @@ extra:
   - ideate
   mobiusTag: discovery
   icon: /images/hmw-illustration.webp
-  jumbotronAlt: A large yellow sticky note with a question mark, with dotted lines to smaller sticky notes with question marks and to light bulbs around it
+  jumbotronAlt: A large yellow sticky note with writing and a question mark in a circle in its corner on a board, with dotted lines to smaller sticky notes with writing and to light bulbs around it
   participants:
   - Product owner or product manager
   - UX designers
@@ -41,7 +41,7 @@ You can use HMW questions to start a brainstorm, but HMW is not a brainstorming 
 
 Procter & Gamble made the phrase popular in the 1970s, but the idea of asking open questions to explore a problem goes back as far as the Greek philosophers.
 
-{% <example img="/images/hmw-flow.webp" alt="A card with a magnifying glass and lines of notes, an orange arrow to three sticky notes with question marks, and another orange arrow to six light bulbs"> %}
+{% <example img="/images/hmw-flow.webp" alt="A card with a magnifying glass and lines of notes, an orange arrow to three sticky notes, each with writing and a question mark in a circle in its corner, and another orange arrow to six light bulbs"> %}
 #### From insight to ideas
 
 An insight (the magnifying glass) becomes several How Might We questions (the sticky notes). Each question opens the way to many ideas (the light bulbs).

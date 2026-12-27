@@ -25,7 +25,7 @@ extra:
     date: '2026-12-25'
   tags:
   - delivery
-  jumbotronAlt: Een getekend donker Kanbanbord met vijf kolommen gekleurde plakbriefjes, twee gestreepte slagbomen boven de middelste kolommen, en een witte pijl langs de onderkant die eindigt in een groen vinkje
+  jumbotronAlt: Een wit Kanbanbord met vijf kolommen gekleurde beschreven plakbriefjes, twee slagbomen boven de middelste kolommen, en een oranje pijl langs de onderkant die eindigt in een groen vinkje
   area: delivery-deliver
   icon: /images/kanban-picture-illustration.webp
   mobiusTag: delivery
@@ -114,12 +114,12 @@ De tekeningen gebruiken dezelfde emoji als de Kanban Picture, uit [Noto Emoji](h
 - **Expliciete afspraken.** Afspraken zijn de regels voor hoe je werkt. Stel ze samen op, en hang ze op waar iedereen ze kan zien. Voorbeelden zijn criteria om werk op te pakken, WIP-limieten en de dag van de week waarop je uitrolt.
 - **Service Delivery Manager (SDM).** Een voorgestelde rol om de flow te sturen. De SDM pakt blokkades aan, verzamelt de metrics en helpt het team de flow te verbeteren.
 
-{% <example img="/images/kanban-picture-metrics.webp" alt="Een cumulatief stroomdiagram met groene, blauwe en gele banden die van links naar rechts stijgen, een witte lijn dwars over de banden, een oranje stopwatch en een bruin pakketje"> %}
+{% <example img="/images/kanban-picture-metrics.webp" alt="Een cumulatief stroomdiagram op een licht raster met groene, blauwe en gele banden die van links naar rechts stijgen, een oranje lijn met een stip aan elk eind dwars over de blauwe band, een oranje kalender met een klok en een oranje pakketje"> %}
 #### Metrics
 
 - **Throughput** (het pakketje): het aantal geleverde items in een periode, meestal een week.
-- **Doorlooptijd** (de stopwatch): de klok start bij het punt van toezegging en stopt als het item geleverd is. Het aantal kalenderdagen daartussen is de doorlooptijd.
-- **Cumulatief stroomdiagram (CFD)**: laat de vraag zien, het onderhanden werk, de geschatte gemiddelde doorlooptijd (de witte lijn) en het leveringstempo.
+- **Doorlooptijd** (de kalender met een klok): de klok start bij het punt van toezegging en stopt als het item geleverd is. Het aantal kalenderdagen daartussen is de doorlooptijd.
+- **Cumulatief stroomdiagram (CFD)**: laat de vraag zien, het onderhanden werk, de geschatte gemiddelde doorlooptijd (de oranje lijn) en het leveringstempo.
 
 Om deze metrics te verzamelen, heb je alleen de begin- en einddatum van elk item nodig. Tel daarna hoeveel items er elke dag in elke kolom staan.
 {% </example> %}

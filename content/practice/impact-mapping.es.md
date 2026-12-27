@@ -29,7 +29,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/impact-mapping-illustration.webp
-  jumbotronAlt: Un mapa de impacto dibujado. Una diana roja a la izquierda se ramifica en tres personas, cada persona se ramifica en flechas verdes para los impactos, y cada flecha se ramifica en paquetes naranjas para los entregables
+  jumbotronAlt: Un mapa de impacto dibujado sobre un tablero. Una diana roja a la izquierda se ramifica en tres personas, cada persona se ramifica en flechas verdes para los impactos, y cada flecha se ramifica en paquetes naranjas para los entregables
   participants:
   - Facilitador o facilitadora
   - Product owner

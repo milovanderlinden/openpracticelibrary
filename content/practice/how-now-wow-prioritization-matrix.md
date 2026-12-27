@@ -31,7 +31,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: easy
-  jumbotronAlt: A drawn two-by-two matrix with axes. Top left grey with a cross, top right yellow with a question mark, bottom left blue with a tick, and bottom right green with a star, outlined in green
+  jumbotronAlt: A two-by-two matrix with axes on a board. Top left grey with a cross, top right yellow with a question mark, bottom left blue with a tick, and bottom right green with a star, outlined in green
 ---
 
 ## Introduction

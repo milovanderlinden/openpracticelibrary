@@ -33,7 +33,7 @@ extra:
   perspectives:
   - product-ownership
   difficulty: easy
-  jumbotronAlt: Een getekende matrix van twee bij twee met assen. Linksboven grijs met een kruis, rechtsboven geel met een vraagteken, linksonder blauw met een vinkje, en rechtsonder groen met een ster, groen omlijnd
+  jumbotronAlt: Een matrix van twee bij twee met assen op een bord. Linksboven grijs met een kruis, rechtsboven geel met een vraagteken, linksonder blauw met een vinkje, en rechtsonder groen met een ster, groen omlijnd
 ---
 
 ## Introductie
