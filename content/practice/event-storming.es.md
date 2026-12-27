@@ -56,7 +56,7 @@ Al final de una tormenta de eventos tienes:
   - un inventario inicial de [agregados](https://martinfowler.com/bliki/DDD_Aggregate.html): grupos de objetos que van juntos y cambian juntos.
 - Un modelo físico en la pared, que después puedes pasar a un formato digital.
 
-{% <example img="/images/event-storming-key.webp" alt="Ocho notas adhesivas, cada una con un símbolo blanco: una nota naranja con un rayo, una azul con un signo de exclamación, una amarilla pequeña con una persona, una amarilla ancha con una caja, una morada con un engranaje, una verde con una pantalla, una rosa ancha con un enchufe y una magenta girada sobre una esquina con un signo de interrogación" wide={true}> %}
+{% <example img="/images/event-storming-key.webp" alt="Ocho notas adhesivas, cada una con un símbolo blanco: una nota naranja con un rayo, una azul con un signo de exclamación, una amarilla pequeña con una persona, una amarilla grande con una caja, una morada con un engranaje, una verde con una pantalla, una rosa grande con un enchufe y una magenta girada sobre una esquina con un signo de interrogación" wide={true}> %}
 #### Los colores
 
 Cada tipo de nota adhesiva tiene su propio color:
@@ -122,7 +122,7 @@ Una tormenta de eventos terminada puede cubrir una pared entera. Los eventos nar
 
 ### Materiales requeridos
 
-{% <example img="/images/event-storming-materials.webp" alt="Un rollo de papel que se desenrolla, dos notas adhesivas anchas en naranja y azul, cuatro notas cuadradas pequeñas en amarillo, morado, verde y magenta, y tres marcadores"> %}
+{% <example img="/images/event-storming-materials.webp" alt="Un rollo de papel que se desenrolla, dos notas adhesivas grandes en naranja y azul, cuatro notas cuadradas pequeñas en amarillo, morado, verde y magenta, y tres marcadores"> %}
 #### Materiales
 
 - Un rollo de papel para dibujar. Sin el papel, las notas adhesivas suelen caerse de la pared.

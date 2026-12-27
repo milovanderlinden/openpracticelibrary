@@ -62,7 +62,7 @@ At the end of an event storm you have:
   - a first list of [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html): groups of objects that belong together and change together.
 - A physical model on the wall, which you can then transfer to a digital format.
 
-{% <example img="/images/event-storming-key.webp" alt="Eight sticky notes, each with a white symbol: an orange note with a lightning bolt, a blue note with an exclamation mark, a small yellow note with a person, a wide yellow note with a box, a purple note with a gear, a green note with a screen, a wide pink note with a plug, and a magenta note turned on its corner with a question mark" wide={true}> %}
+{% <example img="/images/event-storming-key.webp" alt="Eight sticky notes, each with a white symbol: an orange note with a lightning bolt, a blue note with an exclamation mark, a small yellow note with a person, a large yellow note with a box, a purple note with a gear, a green note with a screen, a large pink note with a plug, and a magenta note turned on its corner with a question mark" wide={true}> %}
 #### The colours
 
 Each kind of sticky note has its own colour:
@@ -128,7 +128,7 @@ A finished event storm can cover a whole wall. The orange events run in a line f
 
 ### What you need
 
-{% <example img="/images/event-storming-materials.webp" alt="A roll of paper being unrolled, two wide sticky notes in orange and blue, four small square sticky notes in yellow, purple, green and magenta, and three markers"> %}
+{% <example img="/images/event-storming-materials.webp" alt="A roll of paper being unrolled, two large sticky notes in orange and blue, four small square sticky notes in yellow, purple, green and magenta, and three markers"> %}
 #### Materials
 
 - A roll of drawing paper for the wall. Sticky notes tend to fall off walls otherwise.

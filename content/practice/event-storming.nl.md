@@ -64,7 +64,7 @@ Aan het eind van een event storm heb je:
   - een eerste lijst van [aggregates](https://martinfowler.com/bliki/DDD_Aggregate.html) {{ <en /> }}: groepen objecten die bij elkaar horen en samen veranderen.
 - Een fysiek model aan de wand, dat je daarna naar een digitale vorm kunt overzetten.
 
-{% <example img="/images/event-storming-key.webp" alt="Acht plakbriefjes, elk met een wit symbool: een oranje briefje met een bliksemschicht, een blauw briefje met een uitroepteken, een klein geel briefje met een persoon, een breed geel briefje met een doos, een paars briefje met een tandwiel, een groen briefje met een scherm, een breed roze briefje met een stekker, en een magenta briefje op zijn punt gedraaid met een vraagteken" wide={true}> %}
+{% <example img="/images/event-storming-key.webp" alt="Acht plakbriefjes, elk met een wit symbool: een oranje briefje met een bliksemschicht, een blauw briefje met een uitroepteken, een klein geel briefje met een persoon, een groot geel briefje met een doos, een paars briefje met een tandwiel, een groen briefje met een scherm, een groot roze briefje met een stekker, en een magenta briefje op zijn punt gedraaid met een vraagteken" wide={true}> %}
 #### De kleuren
 
 Elk soort plakbriefje heeft een eigen kleur:
@@ -130,7 +130,7 @@ Een afgeronde event storm kan een hele wand beslaan. De oranje events lopen in e
 
 ### Wat je nodig hebt
 
-{% <example img="/images/event-storming-materials.webp" alt="Een rol papier die wordt afgerold, twee brede plakbriefjes in oranje en blauw, vier kleine vierkante plakbriefjes in geel, paars, groen en magenta, en drie stiften"> %}
+{% <example img="/images/event-storming-materials.webp" alt="Een rol papier die wordt afgerold, twee grote plakbriefjes in oranje en blauw, vier kleine vierkante plakbriefjes in geel, paars, groen en magenta, en drie stiften"> %}
 #### Materiaal
 
 - Een rol tekenpapier voor de wand. Anders vallen plakbriefjes vaak van de muur.

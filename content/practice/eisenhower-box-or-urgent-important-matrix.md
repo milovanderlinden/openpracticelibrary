@@ -18,7 +18,7 @@ extra:
   - ideate
   mobiusTag: options
   icon: /images/eisenhower-box-or-urgent-important-matrix-illustration.webp
-  jumbotronAlt: A square of four coloured quadrants. Top left, a flame for urgent and important work to do now. Top right, a calendar for important work to schedule. Bottom left, one person handing over to another, to delegate. Bottom right, a bin, to delete
+  jumbotronAlt: A board of four coloured quadrants, each with yellow sticky notes. Top left, a flame for urgent and important work to do now. Top right, a calendar for important work to schedule. Bottom left, a person with an arrow, handing over, to delegate. Bottom right, a bin, to delete
   people: 1 - 10
   time: Individual 10-25 mins / Team Session 30-45 mins
   difficulty: easy
