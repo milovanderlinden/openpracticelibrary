@@ -9,7 +9,7 @@ extra:
   - sherl0cks
   - rdebeasi
   jumbotron: /images/blog-domain-driven-design-illustration.webp
-  jumbotronAlt: Three drawn dashed circles, each holding a few connected coloured dots, with lines linking dots across the circles
+  jumbotronAlt: "Three dashed circles, each holding a few connected icons: a person, a shopping cart and a price tag; a parcel and a delivery truck; a receipt and a payment card. Lines link icons across the circles"
 ---
 
 ## What is it?

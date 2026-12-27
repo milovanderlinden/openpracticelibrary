@@ -11,7 +11,7 @@ extra:
   authors:
   - tdbeattie
   jumbotron: /images/product-ownership-illustration.webp
-  jumbotronAlt: A drawn product box above a person who stands between a development team, with a code symbol, and a group of users and stakeholders, with a heart
+  jumbotronAlt: An orange product box above a person who stands between a development team, with a code symbol, and a group of users and stakeholders, with a heart
 ---
 
 ## Introduction

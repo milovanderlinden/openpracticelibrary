@@ -11,7 +11,7 @@ extra:
   - sherl0cks
   - rdebeasi
   jumbotron: /images/blog-domain-driven-design-illustration.webp
-  jumbotronAlt: Tres círculos discontinuos dibujados, cada uno con unos cuantos puntos de colores conectados, y líneas que unen puntos de distintos círculos
+  jumbotronAlt: "Tres círculos discontinuos, cada uno con unos cuantos iconos conectados: una persona, un carrito de compra y una etiqueta de precio; un paquete y un camión de reparto; un recibo y una tarjeta de pago. Unas líneas unen iconos de distintos círculos"
 ---
 
 ## ¿Qué es?

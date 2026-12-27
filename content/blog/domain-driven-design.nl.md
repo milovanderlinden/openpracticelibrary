@@ -11,7 +11,7 @@ extra:
   - sherl0cks
   - rdebeasi
   jumbotron: /images/blog-domain-driven-design-illustration.webp
-  jumbotronAlt: Drie getekende gestippelde cirkels, elk met een paar verbonden gekleurde stippen, met lijnen die stippen in verschillende cirkels verbinden
+  jumbotronAlt: "Drie gestippelde cirkels, elk met een paar verbonden pictogrammen: een persoon, een winkelwagen en een prijskaartje; een pakket en een bestelwagen; een bon en een betaalkaart. Lijnen verbinden pictogrammen in verschillende cirkels"
 ---
 
 ## Wat is het?

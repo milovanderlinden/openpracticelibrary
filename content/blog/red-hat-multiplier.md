@@ -8,7 +8,7 @@ extra:
   authors:
   - shabnoorshah
   jumbotron: /images/blog-multiplier-illustration.webp
-  jumbotronAlt: A drawn person in a yellow circle with three green arrows pointing to a group of seven people
+  jumbotronAlt: A person with a yellow star in a yellow circle, with three orange arrows pointing to a group of seven people
 ---
 
 ## What is it?
