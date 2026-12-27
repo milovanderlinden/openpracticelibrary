@@ -9,7 +9,7 @@ extra:
   authors:
   - anand-viswanath-t
   jumbotron: /images/cricket-strategies-illustration.webp
-  jumbotronAlt: A drawn cricket bat and three stumps with the bails flying off as a red ball passes, next to a laptop showing code brackets
+  jumbotronAlt: A cricket bat and a red ball, an orange arrow, and a laptop showing code brackets
 ---
 
 ## Introduction

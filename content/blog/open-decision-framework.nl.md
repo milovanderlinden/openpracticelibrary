@@ -10,7 +10,7 @@ extra:
   authors:
   - shabnoorshah
   jumbotron: /images/blog-open-decision-framework-illustration.webp
-  jumbotronAlt: Vier getekende mensen met tekstballonnen rond een splitsing in een pad; de groene tak eindigt bij een vinkje, de grijze vervaagt
+  jumbotronAlt: Vier mensen met tekstballonnen rond een lijn die zich splitst in twee pijlen; de groene pijl naar rechts eindigt bij een vinkje, de grijze naar links niet
 ---
 
 ## Wat is het?

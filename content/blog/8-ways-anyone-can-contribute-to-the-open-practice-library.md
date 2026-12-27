@@ -8,7 +8,7 @@ extra:
   authors:
   - kattekrab
   jumbotron: /images/blog-contribute-illustration.webp
-  jumbotronAlt: A drawn shelf of colourful books with one new green book being added, marked with a plus, above three people
+  jumbotronAlt: A shelf with three colourful books and a new green book with a plus being added, above three people
 ---
 
 The [Open Practice Library](/learn) is a community-driven collection of practices for teams to use in support of working together. A "practice" is a behaviour or "trick" that teams use to improve how they achieve their goals. Sometimes those goals are technical, like programming and IT, but all teams can use help defining their practices. Whether you're a teacher, event planner, salesperson, or artist, the process is important. When you're a team, getting on the same page is vital, and that's what the Open Practice Library can help you do.

@@ -8,7 +8,7 @@ extra:
   authors:
   - cherylcwellness
   jumbotron: /images/blog-software-rollouts-illustration.webp
-  jumbotronAlt: A drawn rocket lifting off from a laptop, next to a clipboard with three green check marks
+  jumbotronAlt: An orange rocket taking off above a laptop, next to a clipboard with three lines, each with a green check mark
 ---
 
 *Image via [Pexels](https://www.pexels.com/photo/woman-wearing-red-and-black-checkered-blouse-using-macbook-1181472/)*

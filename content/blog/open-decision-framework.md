@@ -8,7 +8,7 @@ extra:
   authors:
   - shabnoorshah
   jumbotron: /images/blog-open-decision-framework-illustration.webp
-  jumbotronAlt: Four drawn people with speech bubbles around a fork in a path; the green branch ends at a check mark, the grey one fades
+  jumbotronAlt: Four people with speech bubbles around a line that splits into two arrows; the green arrow to the right ends at a check mark, the grey one to the left does not
 ---
 
 ## What is it?

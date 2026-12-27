@@ -9,7 +9,7 @@ extra:
   - dsunwar
   - mvmaestri
   jumbotron: /images/blog-home-working-space-illustration.webp
-  jumbotronAlt: A drawn desk with a laptop, a desk lamp and a plant, a chair, and a window with the sun outside
+  jumbotronAlt: A desk with a laptop, a young plant in a pot and a desk lamp that is on, an office chair, and a window with the sun outside
 ---
 
 ## Introduction:

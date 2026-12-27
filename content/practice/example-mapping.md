@@ -18,7 +18,7 @@ extra:
   tags: []
   perspectives: []
   icon: /images/example-mapping-illustration.webp
-  jumbotronAlt: A drawn example map. A yellow card at the top, a row of four blue cards below it, and columns of green cards under the blue ones. Three red cards to the right
+  jumbotronAlt: A drawn example map. A yellow sticky note at the top, a row of four blue sticky notes below it, and columns of green sticky notes under the blue ones. Three red sticky notes to the right
   people: 2+
   time: up to 30 minutes per story
   difficulty: easy
@@ -33,7 +33,7 @@ extra:
 
 Example Mapping is a short conversation that clarifies the acceptance criteria of a single story, before the team starts on it. Matt Wynne of Cucumber [introduced it in 2015](https://cucumber.io/blog/bdd/example-mapping-introduction/). It is based on the idea that several concrete examples explain a rule better than one abstract description.
 
-{% <example img="/images/example-mapping-map.webp" alt="An example map. A yellow card at the top, four blue cards in a row below it, and green cards in columns under the blue cards: two under the first, one under the second, two under the third and one under the fourth. Three red cards to the right" wide={true}> %}
+{% <example img="/images/example-mapping-map.webp" alt="An example map. A yellow sticky note at the top, four blue sticky notes in a row below it, and green sticky notes in columns under the blue sticky notes: two under the first, one under the second, two under the third and one under the fourth. Three red sticky notes to the right" wide={true}> %}
 #### Four colours
 
 You use cards or sticky notes in four colours:
@@ -54,7 +54,7 @@ You use cards or sticky notes in four colours:
 
 Use Example Mapping when you have the right people together: people who can explain the business rules and give examples, and a technical team that can ask the right questions about those rules.
 
-{% <example img="/images/example-mapping-feedback.webp" alt="Three small example maps on cards. The first has a story with two rules and a big pile of red cards. The second has a very wide row of six rules, with a dashed line and scissors through the middle. The third has three rules, one of which has a long column of six green examples" wide={true}> %}
+{% <example img="/images/example-mapping-feedback.webp" alt="Three small example maps on cards. The first has a story with two rules and a big pile of red sticky notes. The second has a very wide row of six rules, with a dashed line and scissors through the middle. The third has three rules, one of which has a long column of six green examples" wide={true}> %}
 #### Read the map
 
 - **Lots of red** means there is still a lot to learn about this story.
@@ -87,7 +87,7 @@ Pick one story and write it on a yellow card. In a row underneath, write the bus
 
 When a question comes up that nobody in the room can answer, write it on a red card and carry on. The red cards are the homework: who will find out the answer before the story starts? Discovering new rules or new stories is fine too: a new rule gets a blue card, a story that is out of scope gets a new yellow card.
 
-{% <example img="/images/example-mapping-amigos.webp" alt="Three people standing around a table with an example map on it, and an orange timer next to them"> %}
+{% <example img="/images/example-mapping-amigos.webp" alt="Three people standing around a table with an example map on it, and a 25-minute timer next to them"> %}
 #### Keep it short
 
 A small group, often a product owner, a developer and a tester (the "three amigos"), should be able to map a well-understood, well-sized story in about 25 minutes. If you can't, the story is probably too big or still too uncertain. That is useful to know too.

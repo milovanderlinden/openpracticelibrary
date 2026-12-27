@@ -20,7 +20,7 @@ extra:
   tags: []
   perspectives: []
   icon: /images/example-mapping-illustration.webp
-  jumbotronAlt: Een getekende example map. Bovenaan een gele kaart, daaronder een rij van vier blauwe kaarten, en kolommen groene kaarten onder de blauwe. Rechts drie rode kaarten
+  jumbotronAlt: Een getekende example map. Bovenaan een geel plakbriefje, daaronder een rij van vier blauwe plakbriefjes, en kolommen groene plakbriefjes onder de blauwe. Rechts drie rode plakbriefjes
   people: 2+
   time: tot 30 minuten per story
   difficulty: easy
@@ -35,7 +35,7 @@ extra:
 
 Example Mapping is een kort gesprek dat de acceptatiecriteria van één story verheldert, voordat het team eraan begint. Matt Wynne van Cucumber [introduceerde het in 2015](https://cucumber.io/blog/bdd/example-mapping-introduction/) {{ <en /> }}. Het is gebaseerd op het idee dat een aantal concrete voorbeelden een regel beter uitlegt dan één abstracte beschrijving.
 
-{% <example img="/images/example-mapping-map.webp" alt="Een example map. Bovenaan een gele kaart, daaronder vier blauwe kaarten op een rij, en groene kaarten in kolommen onder de blauwe: twee onder de eerste, één onder de tweede, twee onder de derde en één onder de vierde. Rechts drie rode kaarten" wide={true}> %}
+{% <example img="/images/example-mapping-map.webp" alt="Een example map. Bovenaan een geel plakbriefje, daaronder vier blauwe plakbriefjes op een rij, en groene plakbriefjes in kolommen onder de blauwe: twee onder de eerste, één onder de tweede, twee onder de derde en één onder de vierde. Rechts drie rode plakbriefjes" wide={true}> %}
 #### Vier kleuren
 
 Je gebruikt kaarten of plakbriefjes in vier kleuren:
@@ -56,7 +56,7 @@ Je gebruikt kaarten of plakbriefjes in vier kleuren:
 
 Gebruik Example Mapping als je de juiste mensen bij elkaar hebt: mensen die de bedrijfsregels kunnen uitleggen en voorbeelden kunnen geven, en een technisch team dat de juiste vragen over die regels kan stellen.
 
-{% <example img="/images/example-mapping-feedback.webp" alt="Drie kleine example maps op kaarten. De eerste heeft een story met twee regels en een grote stapel rode kaarten. De tweede heeft een heel brede rij van zes regels, met een stippellijn en een schaar door het midden. De derde heeft drie regels, waarvan één een lange kolom van zes groene voorbeelden heeft" wide={true}> %}
+{% <example img="/images/example-mapping-feedback.webp" alt="Drie kleine example maps op kaarten. De eerste heeft een story met twee regels en een grote stapel rode plakbriefjes. De tweede heeft een heel brede rij van zes regels, met een stippellijn en een schaar door het midden. De derde heeft drie regels, waarvan één een lange kolom van zes groene voorbeelden heeft" wide={true}> %}
 #### De map lezen
 
 - **Veel rood** betekent dat er nog veel te leren valt over deze story.
@@ -89,7 +89,7 @@ Kies één story en schrijf die op een gele kaart. Schrijf in een rij daaronder 
 
 Komt er een vraag op die niemand in de ruimte kan beantwoorden, schrijf die dan op een rode kaart en ga door. De rode kaarten zijn het huiswerk: wie zoekt het antwoord uit voordat de story begint? Nieuwe regels of nieuwe stories ontdekken is ook prima: een nieuwe regel krijgt een blauwe kaart, een story die buiten de scope valt krijgt een nieuwe gele kaart.
 
-{% <example img="/images/example-mapping-amigos.webp" alt="Drie mensen staan rond een tafel met een example map erop, met een oranje timer ernaast"> %}
+{% <example img="/images/example-mapping-amigos.webp" alt="Drie mensen staan rond een tafel met een example map erop, met een timer van 25 minuten ernaast"> %}
 #### Houd het kort
 
 Een kleine groep, vaak een Product Owner, een ontwikkelaar en een tester (de "three amigos"), moet een goed begrepen story van de juiste omvang in ongeveer 25 minuten in kaart kunnen brengen. Lukt dat niet, dan is de story waarschijnlijk te groot of nog te onzeker. Ook dat is nuttig om te weten.

@@ -12,7 +12,7 @@ extra:
   - mvmaestri
   - jonathanjohnston
   jumbotron: /images/blog-remote-facilitation-illustration.webp
-  jumbotronAlt: Een getekende monitor met een videogesprek met zes mensen in gekleurde vakjes, naast vier plakbriefjes en een klok
+  jumbotronAlt: Een getekende monitor met een videogesprek met zes mensen in gekleurde vakjes, naast vier plakbriefjes en een timer van 15 minuten
 ---
 
 ## Wat is het?

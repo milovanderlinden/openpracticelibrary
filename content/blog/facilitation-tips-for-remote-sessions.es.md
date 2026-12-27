@@ -12,7 +12,7 @@ extra:
   - mvmaestri
   - jonathanjohnston
   jumbotron: /images/blog-remote-facilitation-illustration.webp
-  jumbotronAlt: Un monitor dibujado con una videollamada de seis personas en recuadros de colores, junto a cuatro notas adhesivas y un reloj
+  jumbotronAlt: Un monitor dibujado con una videollamada de seis personas en recuadros de colores, junto a cuatro notas adhesivas y un temporizador de 15 minutos
 ---
 
 ## ¿Qué es?
