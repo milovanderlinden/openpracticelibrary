@@ -20,7 +20,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/abstraction-ladder-illustration.webp
-  jumbotronAlt: Een ladder met een probleemstelling op de middelste sport. Vragen waarom leidt omhoog naar bredere stellingen, vragen hoe leidt omlaag naar concretere.
+  jumbotronAlt: Een ladder met een plakbriefje op elke sport: de probleemstelling in geel op de middelste sport, blauwe briefjes erboven en groene eronder. Een pijl omhoog vanaf een vraagteken: vragen waarom leidt omhoog naar bredere stellingen. Een pijl omlaag vanaf een moersleutel: vragen hoe leidt omlaag naar concretere.
   people: 1-6
   time: 30-60 min
   difficulty: easy

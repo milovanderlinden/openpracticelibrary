@@ -18,7 +18,7 @@ extra:
   - insight
   mobiusTag: options
   icon: /images/action-steps-illustration.webp
-  jumbotronAlt: Footprints walking up to an action card with the fields who, what, when and with
+  jumbotronAlt: Footprints walking up to an action card with sticky notes on its edges. The card has four rows, for who, what, when and with: a person, a clipboard, a calendar and a group of people, each with a line to write on
   people: 3 or more
   time: 10 - 40 mins
   difficulty: easy

@@ -18,7 +18,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/abstraction-ladder-illustration.webp
-  jumbotronAlt: A ladder with a problem statement on the middle rung. Asking why leads up to broader statements, asking how leads down to more concrete ones.
+  jumbotronAlt: A ladder with a sticky note on each rung: the problem statement in yellow on the middle rung, blue notes above it and green notes below. An arrow up from a question mark: asking why leads up to broader statements. An arrow down from a wrench: asking how leads down to more concrete ones.
   people: 1-6
   time: 30-60 min
   difficulty: easy
