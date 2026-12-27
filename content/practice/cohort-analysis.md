@@ -21,7 +21,7 @@ extra:
   tags:
   - learn
   icon: /images/cohort-analysis-illustration.webp
-  jumbotronAlt: Six coloured groups of people, one per row, next to a triangle of blue squares that grow lighter from left to right. One row is outlined in orange
+  jumbotronAlt: On a white board, six coloured groups of people, one per row, next to a triangle of blue squares that grow lighter from left to right. One row of squares is outlined in orange
   area: delivery-measure-and-learn
   time: 2-4 hours
   people: 2+
