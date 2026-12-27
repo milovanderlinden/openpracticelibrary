@@ -83,7 +83,7 @@ Things to consider include, but are in no way limited to:
 
 ### An example
 
-{% <example img="/images/defence-in-depth-web-app.webp" alt="An attacker on the left. Arrows lead through four cards, each with a green shield: a brick wall for the web application firewall, code brackets for the application, a cookie for the session cookies, and a browser window" wide={true}> %}
+{% <example img="/images/defence-in-depth-web-app.webp" alt="An attacker on the left. Arrows lead through four cards, each with a green shield: a brick wall on fire for the web application firewall, code brackets for the application, a cookie for the session cookies, and a browser window" wide={true}> %}
 #### A web application, layer by layer
 
 A web application built with defence in depth in mind may have a Web Application Firewall (WAF) as the first line of defence against malicious data that users submit. But it doesn't stop there. The session cookies have strong security flags, the application sets a strict [Content Security Policy](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) (CSP), and the application logic never passes strings that users submit directly into program variables. If one control fails, for example when a request slips past the WAF, the next one still protects the application.

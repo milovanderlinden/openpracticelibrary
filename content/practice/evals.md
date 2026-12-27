@@ -56,7 +56,7 @@ Start narrow and work outwards. Better components make better segments, and bett
 
 Not all evals are fuzzy. Much of the talk about evals is about subjective judgements, but some evals are fully deterministic. Is a required field present? Is the response valid JSON? Does the summary stay under a token limit? Does any forbidden content appear? These are simple checks, just like traditional tests: they pass or they fail. They are fast, cheap and reliable, and they form the base of the eval pyramid described below.
 
-{% <example img="/images/evals-offline-online.webp" alt="Two cards side by side. On the left, a database with an arrow to a green tick, above a fixed row of coloured cards. On the right, three groups of people above a line chart that starts level and then falls"> %}
+{% <example img="/images/evals-offline-online.webp" alt="Two cards side by side. On the left, a database with an arrow to a green tick, above a fixed row of coloured sticky notes. On the right, three groups of people above a line chart that starts level and then falls"> %}
 #### Offline and online evals
 
 **Offline evals** run against a fixed dataset before you deploy. Because the inputs don't change, the results can be repeated and you can compare changes side by side. They give fast iteration and full control, which makes them your main tool for daily development. They may not reflect how real users behave, but they catch regressions before anything reaches users.
@@ -114,7 +114,7 @@ Track scores as trends, share them, and keep the dataset fresh.
 7. **Review, report and iterate.** Track eval scores as trends over time, not as one-off snapshots. Share the results with stakeholders to keep the work visible and trusted. Treat your evals as a living thing: refresh the dataset regularly with new cases from production and user feedback, so it doesn't go stale.
 {% </steps> %}
 
-{% <example img="/images/evals-pyramid.webp" alt="A pyramid in three layers. The wide green base holds a code symbol and a tick, the blue middle layer holds an AI symbol, and the small orange top holds a person. Next to each layer a stack of coins: one coin at the base, three in the middle and five at the top. To the left of the pyramid, separated by a dashed line, an orange shield" wide={true}> %}
+{% <example img="/images/evals-pyramid.webp" alt="A pyramid in three layers. The wide green base holds a code symbol and a tick, the blue middle layer holds an AI symbol, and the small orange top holds a person. Next to each layer a row of notes of money: one note at the base, three in the middle and five at the top. To the left of the pyramid, separated by a dashed line, an orange shield" wide={true}> %}
 #### The eval pyramid
 
 Eval costs can grow quickly, so the order in which you build your evals matters. Like the [test pyramid](https://martinfowler.com/bliki/TestPyramid.html), start with many cheap evals at the base and work upwards. Each layer adds nuance, and cost.
@@ -127,7 +127,7 @@ Eval costs can grow quickly, so the order in which you build your evals matters.
 Start at the base. Don't pay for model-graded or human evals to catch problems a simple format check would catch for free.
 {% </example> %}
 
-{% <example img="/images/evals-feedback.webp" alt="A loop of four white circles around an AI chip, joined by a dashed circle with orange arrows going clockwise: a group of users, a thumbs up and a thumbs down, clusters of pink and blue sticky notes, and a database with a green plus"> %}
+{% <example img="/images/evals-feedback.webp" alt="A loop of four white circles around an AI chip, joined by orange arrows going clockwise: a group of users, a thumbs up and a thumbs down, clusters of pink and blue sticky notes, and a database with a green plus"> %}
 #### From feedback to new evals
 
 Use both explicit and implicit feedback as a source of new eval cases. Explicit feedback is a thumbs up or down, a correction, an escalation or a complaint. Implicit feedback is behaviour: users rephrasing a question, abandoning a flow, copying an answer or ignoring it, or asking for a human.

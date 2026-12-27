@@ -22,7 +22,7 @@ extra:
   - insight
   mobiusTag: options
   icon: /images/cognitive-loadometer-illustration.webp
-  jumbotronAlt: A gauge with five coloured segments, from green 1 to red 5, with its needle close to 4. Below it, five faces go from a happy green face to an unhappy red one
+  jumbotronAlt: A gauge, filled in yellow up to its needle, which points straight up, at 3 on a scale of 1 to 5. Below it, five faces go from a happy green face to an unhappy red one
   difficulty: easy
   participants: []
 ---
