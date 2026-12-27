@@ -22,7 +22,7 @@ extra:
   - insight
   mobiusTag: foundation
   icon: /images/measuring-psychological-safety-illustration.webp
-  jumbotronAlt: Un indicador dibujado que va del rojo al verde con la aguja en el verde, sobre una fila de cinco personas de distintos colores
+  jumbotronAlt: Un indicador sobre un tablero, con la mayor parte del medio anillo en verde y la aguja al final del verde, sobre una fila de cinco personas
   people: 1+
   time: 15 minutos para la encuesta, cada 1-2 semanas en equipos nuevos y cada 2-3 meses en equipos maduros
   difficulty: moderate

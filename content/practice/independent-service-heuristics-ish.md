@@ -22,7 +22,7 @@ extra:
     date: '2026-12-22'
   mobiusTag: discovery
   icon: /images/independent-service-heuristics-ish-illustration.webp
-  jumbotronAlt: A drawn table with four purple sticky notes for the candidate streams in the first column and ten columns of green, yellow and red notes for yes, maybe and no
+  jumbotronAlt: A table on a board with four purple sticky notes for the candidate streams in the first column and ten columns of green, yellow and red notes for yes, maybe and no
   people: 2+
   time: 1 to 2 hours
   difficulty: easy
@@ -38,7 +38,7 @@ Independent Service Heuristics (ISH) is a set of questions that helps teams deci
 
 The heuristics are openly available, under a CC BY-SA licence, in the [Independent Service Heuristics repository](https://github.com/TeamTopologies/Independent-Service-Heuristics) on GitHub.
 
-{% <example img="/images/independent-service-heuristics-ish-saas.webp" alt="A package and a stack of coins inside a light blue cloud, with four people below and a green tick beside it"> %}
+{% <example img="/images/independent-service-heuristics-ish-saas.webp" alt="A package and a hand holding a coin inside a light blue cloud, with four people below and a green tick beside it"> %}
 #### Could it be a cloud service?
 
 The core question is: *"Could this thing be run as a cloud-hosted (SaaS) service or product?"* If a part of your business could stand on its own as a service, with its own customers and its own revenue, it is probably a good boundary for a team and its software.

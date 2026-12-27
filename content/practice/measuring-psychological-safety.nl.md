@@ -22,7 +22,7 @@ extra:
   - insight
   mobiusTag: foundation
   icon: /images/measuring-psychological-safety-illustration.webp
-  jumbotronAlt: Een getekende meter die loopt van rood naar groen met de naald in het groen, boven een rij van vijf mensen in verschillende kleuren
+  jumbotronAlt: Een meter op een bord, voor het grootste deel van de halve ring groen gevuld, met de naald aan het eind van het groen, boven een rij van vijf mensen
   people: 1+
   time: 15 minuten voor de vragenlijst, elke 1-2 weken voor nieuwe teams en elke 2-3 maanden voor volwassen teams
   difficulty: moderate

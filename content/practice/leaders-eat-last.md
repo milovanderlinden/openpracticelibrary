@@ -21,7 +21,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/leaders-eat-last-illustration.webp
-  jumbotronAlt: A drawn leader in orange stands behind a steaming pot at the end of a table and serves food with a ladle to four team members holding plates
+  jumbotronAlt: A leader in orange with a tie on a board, beside four team members, each with a full bowl of food
   participants:
   - Leaders
   area: foundation-culture-and-collaboration
@@ -47,7 +47,7 @@ This selfless act shows that the leaders care about their people: if food runs s
 
 This simple gesture can have a profound impact on the way a team works together.
 
-{% <example img="/images/leaders-eat-last-umbrella.webp" alt="A large orange umbrella sheltering a group of team members from the blue rain falling around it"> %}
+{% <example img="/images/leaders-eat-last-umbrella.webp" alt="A large orange umbrella sheltering two groups of team members from the blue raindrops falling around it"> %}
 #### Seniority means responsibility
 
 Putting the team's needs first breaks down the mindset "I am senior to you, so I have more privileges". It replaces it with "my seniority comes with more responsibilities: it is my duty to take care of my teammates and ensure their success".

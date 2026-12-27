@@ -20,7 +20,7 @@ extra:
   - insight
   mobiusTag: foundation
   icon: /images/measuring-psychological-safety-illustration.webp
-  jumbotronAlt: A drawn gauge running from red to green with the needle in the green, above a row of five people in different colours
+  jumbotronAlt: A gauge on a board, filled in green for most of its half ring, with the needle at the end of the green, above a row of five people
   people: 1+
   time: 15 minutes for the survey, every 1-2 weeks for new teams and every 2-3 months for mature teams
   difficulty: moderate
