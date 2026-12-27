@@ -20,7 +20,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/abstraction-ladder-illustration.webp
-  jumbotronAlt: Una escalera con una nota adhesiva en cada peldaño: el planteamiento del problema en amarillo en el peldaño central, notas azules encima y verdes debajo. Una flecha hacia arriba desde un signo de interrogación: preguntar por qué lleva hacia arriba, a planteamientos más amplios. Una flecha hacia abajo desde una llave inglesa: preguntar cómo lleva hacia abajo, a otros más concretos.
+  jumbotronAlt: 'Una escalera con una nota adhesiva en cada peldaño: el planteamiento del problema en amarillo en el peldaño central, notas azules encima y verdes debajo. Una flecha hacia arriba desde un signo de interrogación: preguntar por qué lleva hacia arriba, a planteamientos más amplios. Una flecha hacia abajo desde una llave inglesa: preguntar cómo lleva hacia abajo, a otros más concretos.'
   people: 1-6
   time: 30-60 min
   difficulty: easy

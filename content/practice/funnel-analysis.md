@@ -51,7 +51,7 @@ Funnel Analysis is an effective way to analyse conversion and fallout in applica
 - **Innovation accounting.** It is one of the practices that let you "tune the engine" and do innovation accounting, as described in [The Lean Startup by Eric Ries](https://theleanstartup.com/).
 - **Better outcomes.** It helps improve the performance of the product, the user experience and the business outcomes for your organisation.
 
-{% <example img="/images/funnel-analysis-steps.webp" alt="Five bars that get shorter from left to right, each under a symbol: an eye for viewing, a gear for customising, a cart, a payment card and a green tick for the purchase. A pale red block on top of each bar shows how many people dropped off at that step. The last bar is green"> %}
+{% <example img="/images/funnel-analysis-steps.webp" alt="Five bars that get shorter from left to right, each under a symbol on a white disc: an eye for viewing, sliders for customising, a cart with a plus for adding to the cart, a payment card and a green tick for the purchase. A pale red block on top of each bar shows how many people dropped off at that step. The last bar is green"> %}
 #### Where do people drop off?
 
 Each bar shows how many people reach a step. The pale part shows who dropped off since the step before. Look for the biggest drops: they tell you where to focus.
