@@ -21,7 +21,7 @@ extra:
   - validate
   mobiusTag: discovery
   icon: /images/business-priorities-exercise-illustration.webp
-  jumbotronAlt: Business priority cards on a table, such as Innovation, Revenue, People and Business Growth. Some cards have orange voting dots. The Customer Satisfaction card, with three dots, is picked up from the table
+  jumbotronAlt: Two rows of standing priority cards, each with a symbol, such as a light bulb for innovation, banknotes for revenue and a group for people, and an empty card with a plus. Some cards have orange voting dots. The card with a happy face for customer satisfaction, with three dots, is bigger than the others
   time: 60 Mins
   participants:
   - Business Decision Makers
@@ -87,12 +87,12 @@ Continue with Priority Sliders.
 An example of a set of priority cards: Innovation, Culture Change, Customer Satisfaction, Improve Product Quality, Efficiency, Operational Excellence, Revenue, Business Growth, Brand Perception, Business Development, People and Competitive Advantage. Open the photo to see it full size.
 {% </example> %}
 
-{% <example img="/images/business-priorities-cards-printable.webp" alt="A printable page with four priority cards, separated by dashed cutting lines: Innovation, Culture Change, Customer Satisfaction and Improve Product Quality"> %}
+{% <example img="/images/business-priorities-cards-printable.webp" alt="A printable page with four standing priority cards, separated by dashed cutting lines, each with a dark blue band, a symbol and its name: a light bulb for Innovation, people swapping places for Culture Change, a happy face for Customer Satisfaction and a seal with a check mark for Improve Product Quality"> %}
 #### Print your own cards
 
 The same twelve priorities, plus four empty cards for priorities of your own. Each A4 page holds four cards: cut along the dashed lines.
 
-<p><a class="practice-download" href="/downloads/business-priorities-cards.pdf" download>Download the cards for printing <span>PDF · 4 pages · A4 landscape</span></a></p>
+<p><a class="practice-download" href="/downloads/business-priorities-cards.pdf" download>Download the cards for printing <span>PDF · 4 pages · A4 portrait</span></a></p>
 {% </example> %}
 
 {% <example img="/images/business-priorities-exercise-example.webp" alt="A mind map around the priority Customer Satisfaction. Positives today, in green: loyal customers in the region, and a friendly service desk. Challenges today, in pink: slow response to complaints, and no view of what customers think. Hopes for the future, in blue: answer every question within a day, and ask for feedback after each order" wide={true}> %}

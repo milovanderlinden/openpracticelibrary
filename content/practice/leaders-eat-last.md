@@ -21,7 +21,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/leaders-eat-last-illustration.webp
-  jumbotronAlt: A leader in orange with a tie on a board, beside four team members, each with a full bowl of food
+  jumbotronAlt: "A leader in orange with a tie on a board, beside five team members, each with a different dish: a burger and drink, a croissant, a hot dog, a fried egg and a slice of bread"
   participants:
   - Leaders
   area: foundation-culture-and-collaboration

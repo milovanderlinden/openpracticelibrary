@@ -22,7 +22,7 @@ extra:
   tags: []
   mobiusTag: foundation
   icon: /images/containers-illustration.webp
-  jumbotronAlt: Drie containers in oranje, blauw en groen, met de labels App A, App B en App C, elk met hun eigen bibliotheken. Ze staan naast elkaar op één balk met het label Linux kernel, boven op een server
+  jumbotronAlt: Drie containers op treinwagons, in oranje, blauw en groen, elk met een eigen app. Ze staan naast elkaar op één donkerblauwe balk, de gedeelde kernel, boven op een server
   difficulty: moderate
   participants:
   - Ontwikkelaars
@@ -38,7 +38,7 @@ Een container is een manier om een applicatie of dienst te verpakken met alles w
 
 Technisch gezien is een Linux-container een afgeschermd proces, of een groep processen, geïsoleerd op een [virtuele machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine) {{ <en /> }} of een [bare-metal server](https://en.wikipedia.org/wiki/Bare-metal_server) {{ <en /> }}. De processen worden geïsoleerd met de beproefde mechanismen van Linux namespaces, cgroups en SELinux-contexten.
 
-{% <example img="/images/containers-analogy.webp" alt="Twee scènes naast elkaar. Ervoor: een gemengde lading vaten, kisten, zakken en koffers, stuk voor stuk geladen en gelost. Erna: zes identieke zeecontainers in verschillende kleuren, netjes gestapeld: elke inhoud, overal dezelfde behandeling" wide={true}> %}
+{% <example img="/images/containers-analogy.webp" alt="Twee scènes naast elkaar. Ervoor: een gemengde lading vaten, kisten, zakken en koffers, stuk voor stuk geladen en gelost. Erna: zes identieke containers op treinwagons in verschillende kleuren, in twee nette rijen op rails: elke inhoud, overal dezelfde behandeling" wide={true}> %}
 #### Net als een zeecontainer
 
 Vóór de zeecontainer was elke lading anders: vaten, kisten en zakken werden stuk voor stuk geladen en gelost, en elke haven deed dat op haar eigen manier. De standaardcontainer veranderde dat. Wat erin zit, maakt voor het schip, de kraan of de vrachtwagen niet meer uit. Softwarecontainers doen hetzelfde voor applicaties: welke taal of welk framework er ook in zit, elke container wordt op dezelfde manier gebouwd, verscheept en gedraaid.

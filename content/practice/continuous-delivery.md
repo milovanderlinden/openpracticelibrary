@@ -43,7 +43,7 @@ A true delivery is more than a file that happens to work. It is properly package
 
 What comes out at the end is a release that is ready to go. Whether it goes to production, and when, is a business decision; doing it is a matter of pressing a button.
 
-{% <example img="/images/continuous-delivery-pipeline.webp" alt="A pipeline of seven cards in two rows. In blue: a commit line, a gear for the build and a flask for the unit tests. In orange: a signed package, a test server and a clipboard with ticks for the acceptance tests. In green: a release button, which a person presses to send the change to a production server" wide={true}> %}
+{% <example img="/images/continuous-delivery-pipeline.webp" alt="A pipeline of seven cards in two rows. In blue: a commit line, a gear for the build and a flask for the unit tests. In orange: a signed package, a test server and a clipboard with a check for the acceptance tests. In green: a release button, which a person presses to send the change to a production server" wide={true}> %}
 #### The delivery pipeline
 
 Every change goes through the same steps, automatically:

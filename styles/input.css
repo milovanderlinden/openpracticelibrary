@@ -100,6 +100,23 @@
     @apply mb-4;
   }
 
+  /* Code blocks: room around the code, and a copy button (js/code-copy.js) in the top right corner */
+  .prose-opl pre {
+    @apply my-4 overflow-x-auto rounded-lg px-6 py-5 text-sm leading-relaxed;
+  }
+
+  .prose-opl .code-block {
+    @apply relative my-4;
+  }
+
+  .prose-opl .code-block pre {
+    @apply my-0 pr-24;
+  }
+
+  .code-copy {
+    @apply absolute right-3 top-3 rounded-md bg-white/10 px-3 py-1 text-xs font-semibold text-white/80 transition hover:bg-white/20 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-white;
+  }
+
   .prose-opl img {
     @apply my-4 w-full rounded-lg shadow;
   }

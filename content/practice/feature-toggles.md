@@ -20,7 +20,7 @@ extra:
   tags: []
   mobiusTag: options
   icon: /images/feature-toggles-illustration.webp
-  jumbotronAlt: A drawn path that splits at a green switch. The switch is on, so a solid green path leads up to a star, while a dotted grey path leads down to a grey box
+  jumbotronAlt: A drawn path that splits at a dark blue switch. The switch is on, so a solid green path leads up to a star, while a dotted grey path leads down to a grey box
   participants:
   - Product Owner
   - Product Team
@@ -38,12 +38,12 @@ Feature flags, also called feature toggles, bits, flipping or controls, are an e
 
 In software, a flag is a value that is either true or false. A feature is a piece of functionality that delivers some kind of value. In its simplest form, a feature flag is just an `if` statement around a piece of functionality.
 
-{% <example img="/images/feature-toggles-config.webp" alt="A configuration file with a green switch that is on, and an arrow to a screen that now shows a yellow banner with a star at the top" wide={true}> %}
+{% <example img="/images/feature-toggles-config.webp" alt="A configuration file with a dark blue switch that is on, and an arrow to a screen that now shows a yellow banner with a star at the top" wide={true}> %}
 #### A simple example
 
 This pseudo-code comes from the [CloudBees guide to feature flags](https://www.cloudbees.com/blog/ultimate-feature-flag-guide), formerly Rollout:
 
-```
+```javascript
 if(configFile["IsHoliday"] == true) {
   writeGreetingMessage("Happy holidays!");
 }
@@ -64,7 +64,7 @@ So feature flags separate **deploying** code from **releasing** a feature. The d
 - **Control in production.** Operators can turn off or reduce an expensive or risky feature without a new release.
 - **The business decides when.** The product owner can release a feature when it suits the business, not when the deployment happens.
 
-{% <example img="/images/feature-toggles-release.webp" alt="A timeline. At the start, a rocket for the deployment with a switch that is off. Further along, three points with switches that are on, with first one person, then two people, then four people above them"> %}
+{% <example img="/images/feature-toggles-release.webp" alt="A timeline. At the start, a rocket for the deployment with a switch that is off. Further along, three points with switches that are on, with first one person, then two people, then a group above them"> %}
 #### Deploy first, release later
 
 The code is deployed with the flag switched off: nobody sees the feature yet. Later you switch it on, for one person, for a group, and finally for everyone. If something goes wrong, you switch it off again.

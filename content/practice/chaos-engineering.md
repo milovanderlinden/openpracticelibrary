@@ -16,7 +16,7 @@ extra:
     date: '2026-12-21'
   mobiusTag: delivery
   icon: /images/chaos-engineering-illustration.webp
-  jumbotronAlt: Three servers behind a load balancer. A lightning bolt strikes the middle server, which is crossed out. The other two keep running, and a dashboard shows a steady line, well below its limit
+  jumbotronAlt: Three servers behind a load balancer. A lightning bolt strikes the middle server, which is faded and marked with a red cross. The other two keep running, and a dashboard shows a steady line, well below its limit
   participants: []
 ---
 

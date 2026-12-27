@@ -24,7 +24,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/premortem-illustration.webp
-  jumbotronAlt: An arrow leaps from today's calendar to a gravestone for our project, surrounded by sticky notes with reasons, and a second arrow leads back to today
+  jumbotronAlt: Today's calendar and a gravestone for our project, surrounded by sticky notes with reasons, with two circling arrows between them that go to the future and back to today
   people: 3+
   time: 30-60 min
   difficulty: easy

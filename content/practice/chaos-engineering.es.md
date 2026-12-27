@@ -18,7 +18,7 @@ extra:
     date: '2026-12-24'
   mobiusTag: delivery
   icon: /images/chaos-engineering-illustration.webp
-  jumbotronAlt: Tres servidores detrás de un balanceador de carga. Un rayo cae sobre el servidor del medio, que está tachado. Los otros dos siguen funcionando, y un panel muestra una línea estable, muy por debajo de su límite
+  jumbotronAlt: Tres servidores detrás de un balanceador de carga. Un rayo cae sobre el servidor del medio, que aparece atenuado y marcado con una cruz roja. Los otros dos siguen funcionando, y un panel muestra una línea estable, muy por debajo de su límite
   participants: []
 ---
 

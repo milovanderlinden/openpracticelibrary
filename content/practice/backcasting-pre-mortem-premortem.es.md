@@ -26,7 +26,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/premortem-illustration.webp
-  jumbotronAlt: Una flecha salta del calendario de hoy a una lápida de nuestro proyecto, rodeada de notas adhesivas con razones, y una segunda flecha vuelve a hoy
+  jumbotronAlt: El calendario de hoy y una lápida de nuestro proyecto, rodeada de notas adhesivas con razones, con dos flechas circulares entre ambos que van al futuro y vuelven a hoy
   people: 3+
   time: 30-60 min
   difficulty: easy

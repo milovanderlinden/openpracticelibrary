@@ -26,7 +26,7 @@ extra:
   perspectives:
   - product-ownership
   icon: /images/premortem-illustration.webp
-  jumbotronAlt: Een pijl springt van de kalender van vandaag naar een grafsteen voor ons project, omringd door plakbriefjes met redenen, en een tweede pijl leidt terug naar vandaag
+  jumbotronAlt: De kalender van vandaag en een grafsteen voor ons project, omringd door plakbriefjes met redenen, met twee rondgaande pijlen ertussen die naar de toekomst en terug naar vandaag gaan
   people: 3+
   time: 30-60 min
   difficulty: easy

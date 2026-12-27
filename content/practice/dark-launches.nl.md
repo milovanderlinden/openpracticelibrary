@@ -98,7 +98,7 @@ Het grootste risico voordat je live gaat, is hoe je gebruikers op je applicatie 
 
 ### Verwante praktijken
 
-{% <example img="/images/dark-launches-compare.webp" alt="Drie kaarten. Groen: een appvenster met een ster, gezien door twee van vier mensen. Blauw: twee versies van een appvenster, elk gezien door de helft van de mensen. Geel: een kanarie naast een server, met een dun geel plakje van de server gemarkeerd" wide={true}> %}
+{% <example img="/images/dark-launches-compare.webp" alt="Drie kaarten. Groen: een appvenster met een ster, gezien door twee van vier mensen. Blauw: twee versies van een appvenster, elk gezien door de helft van de mensen. Geel: een kanarie boven een server, met het bovenste deel van de server in geel" wide={true}> %}
 #### Dark launch, A/B-test of canary?
 
 Alle drie laten ze maar een deel van je gebruikers iets nieuws zien, maar ze beantwoorden verschillende vragen. In de tekening: groen voor een dark launch, een nieuwe feature voor een kleine groep; blauw voor een A/B-test, twee versies voor twee helften; geel voor een canary release, een nieuwe versie voor een dun plakje van het verkeer.

@@ -97,7 +97,7 @@ The biggest risk before going live is how your users will react to your applicat
 
 ### Related practices
 
-{% <example img="/images/dark-launches-compare.webp" alt="Three cards. Green: an app window with a star, seen by two of four people. Blue: two versions of an app window, each seen by half of the people. Yellow: a canary next to a server, with a thin yellow slice of the server marked" wide={true}> %}
+{% <example img="/images/dark-launches-compare.webp" alt="Three cards. Green: an app window with a star, seen by two of four people. Blue: two versions of an app window, each seen by half of the people. Yellow: a canary above a server, with the top part of the server in yellow" wide={true}> %}
 #### Dark launch, A/B test or canary?
 
 All three expose only part of your users to something new, but they answer different questions. In the drawing: green for a dark launch, a new feature for a small group; blue for an A/B test, two versions for two halves; yellow for a canary release, a new version for a thin slice of the traffic.

@@ -19,7 +19,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/backlog-filter-illustration.webp
-  jumbotronAlt: Backlog items drop into a funnel with a grid, which sorts them into three trays labelled proceed, plan and probe
+  jumbotronAlt: "Backlog items on yellow sticky notes drop into a filter, which sorts them with arrows into three trays of yellow notes: one with a green check mark for proceed, one with a blue calendar for plan and one with a red cross for probe"
   difficulty: easy
   participants: []
 ---

@@ -22,7 +22,7 @@ extra:
   tags: []
   mobiusTag: options
   icon: /images/feature-toggles-illustration.webp
-  jumbotronAlt: Een getekend pad dat zich splitst bij een groene schakelaar. De schakelaar staat aan, dus een doorgetrokken groen pad leidt omhoog naar een ster, terwijl een gestippeld grijs pad omlaag leidt naar een grijze doos
+  jumbotronAlt: Een getekend pad dat zich splitst bij een donkerblauwe schakelaar. De schakelaar staat aan, dus een doorgetrokken groen pad leidt omhoog naar een ster, terwijl een gestippeld grijs pad omlaag leidt naar een grijze doos
   participants:
   - Product Owner
   - Productteam
@@ -39,12 +39,12 @@ Feature flags, ook wel feature toggles, bits, flipping of controls genoemd, zijn
 
 In software is een flag een waarde die waar of onwaar is. Een feature is een stuk functionaliteit dat een bepaalde waarde levert. In zijn eenvoudigste vorm is een feature flag gewoon een `if`-statement rond een stuk functionaliteit.
 
-{% <example img="/images/feature-toggles-config.webp" alt="Een configuratiebestand met een groene schakelaar die aan staat, en een pijl naar een scherm dat nu bovenaan een gele banner met een ster toont" wide={true}> %}
+{% <example img="/images/feature-toggles-config.webp" alt="Een configuratiebestand met een donkerblauwe schakelaar die aan staat, en een pijl naar een scherm dat nu bovenaan een gele banner met een ster toont" wide={true}> %}
 #### Een eenvoudig voorbeeld
 
 Deze pseudocode komt uit de [gids over feature flags van CloudBees](https://www.cloudbees.com/blog/ultimate-feature-flag-guide) {{ <en /> }}, voorheen Rollout:
 
-```
+```javascript
 if(configFile["IsHoliday"] == true) {
   writeGreetingMessage("Happy holidays!");
 }
@@ -65,7 +65,7 @@ Feature flags scheiden dus het **uitrollen** van code van het **releasen** van e
 - **Controle in productie.** Beheerders kunnen een dure of riskante feature uitzetten of terugschroeven zonder nieuwe release.
 - **De business beslist wanneer.** De product owner kan een feature releasen wanneer het de business uitkomt, niet wanneer de deployment plaatsvindt.
 
-{% <example img="/images/feature-toggles-release.webp" alt="Een tijdlijn. Aan het begin een raket voor de deployment met een schakelaar die uit staat. Verderop drie punten met schakelaars die aan staan, met daarboven eerst één persoon, dan twee mensen, dan vier mensen"> %}
+{% <example img="/images/feature-toggles-release.webp" alt="Een tijdlijn. Aan het begin een raket voor de deployment met een schakelaar die uit staat. Verderop drie punten met schakelaars die aan staan, met daarboven eerst één persoon, dan twee mensen, dan een groep"> %}
 #### Eerst uitrollen, later releasen
 
 De code wordt uitgerold met de flag uit: nog niemand ziet de feature. Later zet je haar aan, voor één persoon, voor een groep, en uiteindelijk voor iedereen. Als er iets misgaat, zet je haar weer uit.

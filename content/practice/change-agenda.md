@@ -18,7 +18,7 @@ extra:
   - validate
   mobiusTag: discovery
   icon: /images/change-agenda-illustration.webp
-  jumbotronAlt: A grey box labelled From, today's starting point, and a yellow box labelled To, tomorrow's destination, with a green flag. Arrows between them are labelled with change dimensions such as Customers, Culture, Data, Process and People
+  jumbotronAlt: Four rows on a board. Each row runs from a grey sticky note for today, along an orange arrow through a change dimension, such as a cart for customers, a heart for culture, a database for data and a cog for process, to a yellow sticky note for tomorrow. A green flag marks the destination
   people: 1 or more
   time: 2-4 hours, if the overarching strategic vision, corporate goal, or engagement destination is defined
   difficulty: moderate

@@ -45,7 +45,7 @@ Een echte delivery is meer dan een bestand dat toevallig werkt. Het is netjes ve
 
 Wat er aan het eind uitkomt, is een release die klaar is om te gaan. Of die naar productie gaat, en wanneer, is een zakelijke beslissing; het doen is een kwestie van op een knop drukken.
 
-{% <example img="/images/continuous-delivery-pipeline.webp" alt="Een pipeline van zeven kaarten in twee rijen. In blauw: een commitlijn, een tandwiel voor de build en een kolf voor de unittests. In oranje: een ondertekend pakket, een testserver en een klembord met vinkjes voor de acceptatietests. In groen: een releaseknop, die iemand indrukt om de wijziging naar een productieserver te sturen" wide={true}> %}
+{% <example img="/images/continuous-delivery-pipeline.webp" alt="Een pipeline van zeven kaarten in twee rijen. In blauw: een commitlijn, een tandwiel voor de build en een kolf voor de unittests. In oranje: een ondertekend pakket, een testserver en een klembord met een vinkje voor de acceptatietests. In groen: een releaseknop, die iemand indrukt om de wijziging naar een productieserver te sturen" wide={true}> %}
 #### De delivery-pipeline
 
 Elke wijziging doorloopt automatisch dezelfde stappen:

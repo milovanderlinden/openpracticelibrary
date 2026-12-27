@@ -90,7 +90,7 @@ Prueba la siguiente idea
 7. **Vuelve a probar.** Usa la ganadora como punto de partida de la siguiente prueba.
 {% </steps> %}
 
-{% <example img="/images/split-testing-one-change.webp" alt="Un par de páginas web idénticas dibujadas, una con un botón verde cuadrado y otra con un botón azul redondeado; los botones están rodeados en rojo, con un signo igual y una cruz entre las páginas, y un puntero de ratón sobre el botón azul"> %}
+{% <example img="/images/split-testing-one-change.webp" alt="Un par de páginas web idénticas dibujadas, una con un botón verde cuadrado y otra con un botón azul redondeado; cada botón está sobre un círculo naranja claro, con un signo de distinto entre las páginas, y un puntero de ratón sobre el botón azul"> %}
 ### Cambia una sola cosa
 
 Dos versiones de una página son iguales en todo salvo en una cosa, aquí el botón. Cuando los resultados difieren, sabes qué lo causó. Si cambias varias cosas a la vez, no puedes saber qué cambio marcó la diferencia.

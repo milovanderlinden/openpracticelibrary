@@ -89,7 +89,7 @@ Test the next idea
 7. **Test again.** Use the winner as the starting point for the next test.
 {% </steps> %}
 
-{% <example img="/images/split-testing-one-change.webp" alt="A drawn pair of identical web pages, one with a green square button and one with a blue rounded button; the buttons are circled in red, with an equals sign and a cross between the pages, and a mouse pointer on the blue button"> %}
+{% <example img="/images/split-testing-one-change.webp" alt="A drawn pair of identical web pages, one with a green square button and one with a blue rounded button; each button is on a light orange circle, with a not-equal sign between the pages, and a mouse pointer on the blue button"> %}
 ### Change one thing
 
 Two versions of a page are the same in every way except one, here the button. When the results differ, you know what caused it. If you change several things at once, you can't tell which change made the difference.

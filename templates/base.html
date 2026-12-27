@@ -41,6 +41,9 @@
   {%- endif -%}
   {%- if "<img" in page_html or ".webp" in page_html or ".png" in page_html or ".jpg" in page_html or ".jpeg" in page_html or ".gif" in page_html or ".svg" in page_html or ".avif" in page_html %}
   <script src="{{ get_url(path='js/lightbox.js') | safe }}" data-open="{{ i18n.lightbox_open }}" data-close="{{ i18n.lightbox_close }}" data-previous="{{ i18n.lightbox_previous }}" data-next="{{ i18n.lightbox_next }}" defer></script>
+  {%- endif -%}
+  {%- if "<pre" in page_html %}
+  <script src="{{ get_url(path='js/code-copy.js') | safe }}" data-copy="{{ i18n.code_copy }}" data-copied="{{ i18n.code_copied }}" defer></script>
   {%- endif %}
   {% block scripts %}{% endblock scripts %}
 </body>

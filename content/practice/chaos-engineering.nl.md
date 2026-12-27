@@ -18,7 +18,7 @@ extra:
     date: '2026-12-24'
   mobiusTag: delivery
   icon: /images/chaos-engineering-illustration.webp
-  jumbotronAlt: Drie servers achter een load balancer. Een bliksemschicht treft de middelste server, die doorgestreept is. De andere twee blijven draaien, en een dashboard toont een stabiele lijn, ruim onder de grens
+  jumbotronAlt: Drie servers achter een load balancer. Een bliksemschicht treft de middelste server, die vervaagd is en een rood kruis heeft. De andere twee blijven draaien, en een dashboard toont een stabiele lijn, ruim onder de grens
   participants: []
 ---
 

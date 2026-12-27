@@ -91,7 +91,7 @@ Test het volgende idee
 7. **Test opnieuw.** Gebruik de winnaar als startpunt voor de volgende test.
 {% </steps> %}
 
-{% <example img="/images/split-testing-one-change.webp" alt="Een getekend paar identieke webpagina's, één met een groene vierkante knop en één met een blauwe afgeronde knop; de knoppen zijn rood omcirkeld, met een isgelijkteken en een kruis tussen de pagina's, en een muisaanwijzer op de blauwe knop"> %}
+{% <example img="/images/split-testing-one-change.webp" alt="Een getekend paar identieke webpagina's, één met een groene vierkante knop en één met een blauwe afgeronde knop; elke knop staat op een lichtoranje cirkel, met een is-niet-gelijkteken tussen de pagina's, en een muisaanwijzer op de blauwe knop"> %}
 ### Verander één ding
 
 Twee versies van een pagina zijn in alles gelijk op één ding na, hier de knop. Als de resultaten verschillen, weet je wat de oorzaak was. Als je meerdere dingen tegelijk verandert, kun je niet zeggen welke wijziging het verschil maakte.

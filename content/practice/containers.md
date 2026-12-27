@@ -20,7 +20,7 @@ extra:
   tags: []
   mobiusTag: foundation
   icon: /images/containers-illustration.webp
-  jumbotronAlt: Three containers in orange, blue and green, labelled App A, App B and App C, each holding its own libraries. They stand side by side on one bar labelled Linux kernel, on top of a server
+  jumbotronAlt: Three containers on train cars, in orange, blue and green, each holding its own app. They stand side by side on one dark blue bar, the shared kernel, on top of a server
   difficulty: moderate
   participants:
   - Developers
@@ -37,7 +37,7 @@ A container is a way of packaging an application or service with everything it n
 
 Technically, a Linux container is a sandboxed process, or group of processes, isolated on a [virtual machine (VM)](https://en.wikipedia.org/wiki/Virtual_machine) or a [bare-metal server](https://en.wikipedia.org/wiki/Bare-metal_server). The processes are isolated with the tried and tested mechanisms of Linux namespaces, cgroups and SELinux contexts.
 
-{% <example img="/images/containers-analogy.webp" alt="Two scenes side by side. Before: a mixed load of barrels, crates, sacks and cases, loaded and unloaded piece by piece. After: six identical shipping containers in different colours, stacked neatly: any content, the same handling everywhere" wide={true}> %}
+{% <example img="/images/containers-analogy.webp" alt="Two scenes side by side. Before: a mixed load of barrels, crates, sacks and cases, loaded and unloaded piece by piece. After: six identical containers on train cars in different colours, in two neat rows on rails: any content, the same handling everywhere" wide={true}> %}
 #### Like a shipping container
 
 Before the shipping container, every load was different: barrels, crates and sacks were loaded and unloaded piece by piece, and every port handled them its own way. The standard container changed that. What's inside no longer matters to the ship, the crane or the truck. Software containers do the same for applications: whatever the language or framework inside, every container is built, shipped and run the same way.
