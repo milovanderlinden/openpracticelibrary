@@ -22,7 +22,7 @@ extra:
     date: '2026-12-21'
   area: foundation-culture-and-collaboration
   icon: /images/agile-agenda-illustration.webp
-  jumbotronAlt: An agenda for one day, with a column of hours and two tracks of sticky notes, each with its owner's face, a clock, and one note being moved to a new time slot
+  jumbotronAlt: An agenda for one day on a board, with the hours from left to right and two tracks of sticky notes, each with its owner's smiling face on top, lunch between the tracks, a clock, and one note moved from its empty slot to a later one
   people: 2+
   time: 10 minutes
   difficulty: easy
