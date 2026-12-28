@@ -20,7 +20,7 @@ extra:
   - value
   mobiusTag: discovery
   icon: /images/cognitive-walkthrough-illustration.webp
-  jumbotronAlt: Four numbered screens of a service along a dotted path. Steps 1 and 2 have a green check mark; step 3 has an orange cross and a yellow sticky note with a problem. Below, a user with an accessibility symbol and three team members walk through the steps together
+  jumbotronAlt: Four screens of a service along a dotted path. Steps 1 and 2 have a green check mark; step 3 has an orange cross and a yellow sticky note with a problem. Below, a user with an accessibility symbol and three team members walk through the steps together
   difficulty: moderate
   participants: []
 ---

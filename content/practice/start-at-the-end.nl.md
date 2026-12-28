@@ -99,7 +99,7 @@ Verdeel een wand of een digitaal bord in vier vlakken: succes, mislukking, vrage
 Laat het bord tijdens het hele werk in de teamruimte hangen. Je kunt het doel ook gebruiken als begin van [Target Outcomes](/nl/practice/target-outcomes/) of een [impact map](/nl/practice/impact-mapping/).
 {% </example> %}
 
-{% <example img="/images/start-at-the-end-board-template.webp" alt="Een schermafbeelding van het digitale Start at the End-bord van de Open Practice Library, met links de stappen, tips en materialen, en vlakken voor succes, mislukking, vragen en aannames"> %}
+{% <example img="/images/start-at-the-end-board-template.webp" alt="Het digitale Start at the End-bord van de Open Practice Library, met links de stappen, tips en materialen, en vlakken voor succes, mislukking, vragen en aannames"> %}
 ### Het digitale template
 
 Het bord van de Open Practice Library voor sessies op afstand heeft links de stappen en tips, en rechts ruimte voor succes, mislukking, vragen en aannames. Er staat een kopie op [Miroverse](https://miro.com/miroverse/start-at-the-end/) {{ <en /> }}. Zie ook de [tips voor sessies op afstand](/nl/blog/facilitation-tips-for-remote-sessions/).

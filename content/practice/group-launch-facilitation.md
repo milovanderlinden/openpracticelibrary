@@ -76,7 +76,7 @@ Track actions and revisit.
 
 Collect what already exists: stakeholder maps, strategy documents, value stream maps, RAID logs (risks, assumptions, issues and dependencies) and current metrics. Invite the group's leaders and key team members: few enough to work efficiently, enough for a range of views.
 
-{% <example img="/images/OPL-RemoteAF-GroupLaunch.webp" alt="Four grey canvases titled group launch: context, work, agreement and meetings. Context has boxes for relationships, motives, dependency, edge and purpose. Work has workflow, measures and decision design. Agreement has values and behavior, team structure and group development. Meetings has channels of communication per year, quarter, month, two weeks and week" wide={true}> %}
+{% <example img="/images/OPL-RemoteAF-GroupLaunch.webp" alt="Four blue canvases titled group launch: context, work, agreement and meetings. Context has boxes for relationships, motives, dependency, edge and purpose. Work has workflow, measures and decision design. Agreement has values and behavior, team structure and group development. Meetings has channels of communication per year, quarter, month, two weeks and week" wide={true}> %}
 #### The four canvases
 
 Each session fills in one canvas. You can [download the canvases as PDFs](https://github.com/operationalX/organisational_methods/tree/main/Group%20Launch) from the Operational Excellence Co-Operative. They are licensed under Creative Commons Attribution 4.0 (CC BY 4.0).

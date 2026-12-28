@@ -18,7 +18,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/collaboration-pathways-illustration.webp
-  jumbotronAlt: Three groups of people in pink, yellow and green circles, each with an arrow pointing their own way, connected by dotted lines to a shared circle labelled Joint objective. A big orange arrow leads from the joint objective outwards
+  jumbotronAlt: Three groups of people in pink, yellow and green circles, each with an arrow pointing their own way, connected by dotted lines to a shared circle with a target, the joint objective. A big orange arrow leads from the joint objective outwards
   people: 2+
   time: 2+ hours
   difficulty: easy

@@ -92,7 +92,7 @@ Accuracy over time
 9. **Track it.** Record the results in a spreadsheet, so you can follow your accuracy from sprint to sprint.
 {% </steps> %}
 
-{% <example img="/images/story-repointing-tracker.webp" alt="Screenshot of a spreadsheet titled Sprint Estimation Accuracy Tracker, with tables for sprints 16, 17 and 18; each lists story numbers with the reviewed estimate, original estimate and accuracy differential, and a total row"> %}
+{% <example img="/images/story-repointing-tracker.webp" alt="A table titled Sprint Estimation Accuracy Tracker, with tables for sprints 16, 17 and 18; each lists story numbers with the reviewed estimate, original estimate and accuracy differential, and a total row"> %}
 ### Tracking accuracy
 
 Keep a table per sprint, with the reviewed estimate, the original estimate and the differential for each story, and a total. Over the sprints, you can see whether the team's estimates are getting closer to reality.

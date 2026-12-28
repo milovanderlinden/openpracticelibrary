@@ -18,7 +18,7 @@ extra:
   - culture
   mobiusTag: foundation
   icon: /images/architectural-decision-records-illustration.webp
-  jumbotronAlt: A timeline of numbered decision records, each with a status such as accepted, superseded or proposed, next to a signpost where option A is chosen over option B
+  jumbotronAlt: A board with a timeline of decision records, each with the colour of its status, such as accepted, superseded or proposed. The superseded record is struck through, with an arrow to the record that replaced it. Next to it a signpost, where the green sign with a tick is chosen over the grey one
   people: 2+
   difficulty: easy
   participants:

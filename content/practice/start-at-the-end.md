@@ -99,7 +99,7 @@ Divide a wall or a digital board into four areas: success, failure, questions an
 Keep the board up in the team space throughout the work. You can also use the goal as the start of [Target Outcomes](/practice/target-outcomes/) or an [Impact Map](/practice/impact-mapping/).
 {% </example> %}
 
-{% <example img="/images/start-at-the-end-board-template.webp" alt="A screenshot of the Open Practice Library's digital Start at the End board, with the steps, hints and tips and materials on the left, and areas for success, failure, questions and assumptions"> %}
+{% <example img="/images/start-at-the-end-board-template.webp" alt="The Open Practice Library's digital Start at the End board, with the steps, hints and tips and materials on the left, and areas for success, failure, questions and assumptions"> %}
 ### The digital template
 
 The Open Practice Library's board for remote sessions has the steps and tips on the left, and room for success, failure, questions and assumptions on the right. A copy is available on [Miroverse](https://miro.com/miroverse/start-at-the-end/). See also the [tips for remote sessions](/blog/facilitation-tips-for-remote-sessions/).

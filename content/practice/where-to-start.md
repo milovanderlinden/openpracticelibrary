@@ -103,7 +103,7 @@ For each system, add green notes for the value it brings, red notes for its pain
 Place the desired improvements on a timeline, for example at 3, 6, 12 and 18 months.
 {% </example> %}
 
-{% <example img="/images/where-to-start-prioritisation-board.webp" alt="A board titled group session prioritisation, with yellow sticky notes for four systems, each with a black circle showing its rank"> %}
+{% <example img="/images/where-to-start-prioritisation-board.webp" alt="A board titled group session prioritisation, with yellow sticky notes for four systems, each with a dark blue circle showing its rank"> %}
 ### Prioritise together
 
 Finally, rank the systems as a group to decide where to start. [Priority Sliders](/practice/priority-sliders/) can help to prioritise the improvements on the timeline.

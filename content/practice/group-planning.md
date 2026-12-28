@@ -108,7 +108,7 @@ Write down every action, with an owner and a date.
    - Hold a [retrospective](/practice/retrospectives/) to improve the process for the next cycle.
 {% </steps> %}
 
-{% <example img="/images/OPL-remoteaf-groupplan.webp" alt="Three grey canvases. Two are titled group plan: roadmap, one with eight week columns under now, the other with four month columns under next and three quarter columns under later. The canvas in the middle, group plan: context, has sections for group complications, action target and group landscape" wide={true}> %}
+{% <example img="/images/OPL-remoteaf-groupplan.webp" alt="Three blue canvases. Two are titled group plan: roadmap, one with eight week columns under now, the other with four month columns under next and three quarter columns under later. The canvas in the middle, group plan: context, has sections for group complications, action target and group landscape" wide={true}> %}
 #### The canvases
 
 The roadmap canvases hold the now, next and later plan. The context canvas holds the group's complications, an action target (do now, do soon, do later) and the group landscape: customers, stakeholders and dependencies. You can [download the canvases as PDFs](https://github.com/operationalX/organisational_methods/tree/main/Group%20Plan) from the Operational Excellence Co-Operative. They are licensed under Creative Commons Attribution 4.0 (CC BY 4.0).

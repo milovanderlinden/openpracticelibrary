@@ -99,7 +99,7 @@ Divide una pared o un tablero digital en cuatro áreas: éxito, fracaso, pregunt
 Mantén el tablero a la vista en el espacio del equipo durante todo el trabajo. También puedes usar el objetivo como punto de partida de los [Target Outcomes](/es/practice/target-outcomes/) o de un [Mapa de impacto](/es/practice/impact-mapping/).
 {% </example> %}
 
-{% <example img="/images/start-at-the-end-board-template.webp" alt="Una captura de pantalla del tablero digital de Start at the End de la Open Practice Library, con los pasos, consejos y materiales a la izquierda, y áreas para éxito, fracaso, preguntas y suposiciones"> %}
+{% <example img="/images/start-at-the-end-board-template.webp" alt="El tablero digital de Start at the End de la Open Practice Library, con los pasos, consejos y materiales a la izquierda, y áreas para éxito, fracaso, preguntas y suposiciones"> %}
 ### La plantilla digital
 
 El tablero de la Open Practice Library para sesiones en remoto tiene los pasos y los consejos a la izquierda, y espacio para el éxito, el fracaso, las preguntas y las suposiciones a la derecha. Hay una copia disponible en [Miroverse](https://miro.com/miroverse/start-at-the-end/) {{ <en /> }}. Consulta también los [consejos para sesiones en remoto](/es/blog/facilitation-tips-for-remote-sessions/).

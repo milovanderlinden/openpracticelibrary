@@ -113,7 +113,7 @@ Vote on the top three actions, for example with [Dot voting](/practice/dot-votin
 
 The outcome: teams with clear workflows aligned with customers, and measurably less friction between teams.
 
-{% <example img="/images/OPL-RemoteAF-InterTeamAgreement.webp" alt="A grey canvas titled inter-team agreement, with sections for the collective purpose, the interaction reflection (works well, doesn't work well, future challenges) and how we interact (eliminated interactions, streamlined interactions, communication reduction, productivity improvements)" wide={true}> %}
+{% <example img="/images/OPL-RemoteAF-InterTeamAgreement.webp" alt="A blue canvas titled inter-team agreement, with sections for the collective purpose, the interaction reflection (works well, doesn't work well, future challenges) and how we interact (eliminated interactions, streamlined interactions, communication reduction, productivity improvements)" wide={true}> %}
 #### The canvas
 
 You can [download the canvas as a PDF](https://github.com/operationalX/organisational_methods/tree/main/Inter-Team%20Agreement) from the Operational Excellence Co-Operative. It is licensed under Creative Commons Attribution 4.0 (CC BY 4.0).

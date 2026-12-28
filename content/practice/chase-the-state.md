@@ -18,7 +18,7 @@ extra:
   - validate
   mobiusTag: discovery
   icon: /images/chase-the-state-illustration.webp
-  jumbotronAlt: Seven rows of state cards on a table, in green, yellow and blue. In each row the achieved states sit on the left, the states still to reach sit on the right, and an arrow moves the next achieved card to the left
+  jumbotronAlt: Three rows of state cards on a board, in green, yellow and blue. In each row the achieved states sit on the left, the states still to reach sit on the right, and an arrow moves the next achieved card to the left
   people: 1-9 people
   time: 30-60 mins
   difficulty: moderate
