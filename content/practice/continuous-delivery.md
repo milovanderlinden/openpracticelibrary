@@ -69,7 +69,7 @@ The blue steps are Continuous Integration; Continuous Delivery adds the orange o
 - **Small, boring releases.** Releasing often means each release is small, so there is less to go wrong and less to roll back.
 - **Ready for push-button deployments.** The next step is [Continuous Deployment](/practice/continuous-deployment/), where every change that passes goes to production on its own.
 
-{% <example img="/images/continuous-delivery-vs-deployment.webp" alt="Two pipelines. Top: a commit goes through the pipeline, then a person presses a button to send it to production. Bottom: a commit goes through the pipeline, and a green gear sends it to production automatically" wide={true}> %}
+{% <example img="/images/continuous-delivery-vs-deployment.webp" alt="Two pipelines. Top: a commit goes through the pipeline, then a person presses a button to send it to production. Bottom: a commit goes through the pipeline, and a gear on a white disc sends it to production automatically" wide={true}> %}
 #### Delivery or deployment?
 
 The two terms are easy to mix up. With Continuous Delivery, every change *could* go live; a person decides when it does. With Continuous Deployment, every change that passes the pipeline *does* go live, without anyone pressing a button. Delivery comes first: a team can only deploy every change once it trusts its pipeline to catch the problems.

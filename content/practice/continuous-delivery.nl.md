@@ -71,7 +71,7 @@ De blauwe stappen zijn Continuous Integration; Continuous Delivery voegt de oran
 - **Kleine, saaie releases.** Vaak releasen betekent dat elke release klein is, dus er kan minder misgaan en er hoeft minder teruggedraaid te worden.
 - **Klaar voor deployments met één druk op de knop.** De volgende stap is [Continuous Deployment](/nl/practice/continuous-deployment/), waarbij elke wijziging die slaagt vanzelf naar productie gaat.
 
-{% <example img="/images/continuous-delivery-vs-deployment.webp" alt="Twee pipelines. Boven: een commit gaat door de pipeline, daarna drukt iemand op een knop om hem naar productie te sturen. Onder: een commit gaat door de pipeline, en een groen tandwiel stuurt hem automatisch naar productie" wide={true}> %}
+{% <example img="/images/continuous-delivery-vs-deployment.webp" alt="Twee pipelines. Boven: een commit gaat door de pipeline, daarna drukt iemand op een knop om hem naar productie te sturen. Onder: een commit gaat door de pipeline, en een tandwiel op een witte schijf stuurt hem automatisch naar productie" wide={true}> %}
 #### Delivery of deployment?
 
 De twee termen haal je makkelijk door elkaar. Bij Continuous Delivery *zou* elke wijziging live kunnen gaan; een mens beslist wanneer dat gebeurt. Bij Continuous Deployment *gaat* elke wijziging die door de pipeline komt live, zonder dat iemand op een knop drukt. Delivery komt eerst: een team kan pas elke wijziging uitrollen als het erop vertrouwt dat de pipeline de problemen opvangt.
