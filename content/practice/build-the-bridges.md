@@ -75,7 +75,7 @@ The facilitator explains the purpose of the workshop:
 - **Purple:** the link doesn't exist yet.
 {% </option> %}
 {% </options> %}
-{% <example img="/images/build-the-bridges-example.webp" alt="A bridge between our team and the finance team. Near our island, a green brick: Maria shares a status update every week. In the middle, an orange brick: we have a monthly meeting, but nobody knows what it is about. Near the finance team's island, a red brick: sometimes, Alex sends news about project X. Commitments: Alex sends information about project X systematically, from next week; Maria sends out an agenda before each monthly meeting, by 1 April" wide={true}> %}
+{% <example img="/images/build-the-bridges-example.webp" alt="A bridge between our team and the finance team. Near our island, a green brick: Maria shares a status update every week. In the middle, an orange brick: we have a monthly meeting, but nobody knows what it is about. Near the finance team's island, a red brick: sometimes, Alex sends news about project X. Commitments, each with an arrow from the note it comes from: from Maria's status update, Maria sends out an agenda before each monthly meeting, by 1 April; from Alex's news about project X, Alex sends information about project X systematically, from next week" wide={true}> %}
 #### One bridge, up close
 
 The green brick near our island is ours, and it works: Maria shares a weekly update. The orange brick in the middle is shared: a monthly meeting without a clear purpose. The red brick near the finance team's island is theirs: news about project X only arrives sometimes. The red and orange bricks get an owner, a commitment and a date.
